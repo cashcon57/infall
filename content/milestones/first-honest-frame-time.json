@@ -2,6 +2,6 @@
   "id": "first-honest-frame-time",
   "date": "2026-12-22",
   "time": "12:00",
-  "title": "First honest frame time",
-  "text": "31.0 ms in the alley. The goal is 25. At least it is known now."
+  "title": "First performance measurement",
+  "text": "The alley takes 31.0 ms per frame. The target is 25 ms."
 }

@@ -2,13 +2,13 @@
   "id": "rubbish-bags-hovered-above-the-ground",
   "category": "graphics",
   "priority": "high",
-  "title": "Rubbish bags hovered above the ground",
-  "wrong": "Loose things were placed by numbers and hung in the air.",
-  "seen": "The first picture of the alley: dark air under the bags.",
-  "plan": "Let them fall.",
+  "title": "Trash bags floated above the ground",
+  "wrong": "Loose objects were placed by coordinates and did not touch the ground.",
+  "seen": "There is a gap under the bags in the 11:17 screenshot.",
+  "plan": "Drop them onto the ground.",
   "date": "2026-12-22",
   "time": "11:17",
   "state": "solved",
   "solved": "2026-12-22",
-  "how": "Loose things are now dropped by the physics and stay where they land. A test lists everything that still hovers. Compare the alley at 11:17 and at 11:44."
+  "how": "Objects are now dropped into place, and a test lists anything that still floats. Compare the alley at 11:17 and 11:44."
 }

@@ -1,8 +1,8 @@
 {
   "id": "build-a-base",
   "state": "planned",
-  "title": "Build a base",
-  "text": "A roof first, then air, then a door that can be locked. The order matters.",
+  "title": "Base building",
+  "text": "Put up walls and a roof, get air and power running, and lock the door.",
   "date": "2026-12-22",
   "time": "12:20",
   "system": "land",
@@ -17,5 +17,5 @@
   },
   "alt": "A black house among red plants under a large ring, old version.",
   "kind": "old",
-  "made": "A picture from the old Godot version."
+  "made": "Screenshot from the old Godot version."
 }

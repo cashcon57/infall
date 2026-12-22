@@ -12,7 +12,7 @@
     "w": 900,
     "h": 1000
   },
-  "title": "One raw frame",
-  "text": "The same light as in the finished portrait, but only one frame of it. The noise is what the engine really computes in one go.",
-  "alt": "Portrait of a grey-haired woman, grainy and noisy."
+  "title": "Portrait, single frame",
+  "text": "The same shot without blending. This is how much noise the engine produces in one frame.",
+  "alt": "Portrait of a gray-haired woman, grainy and noisy."
 }

@@ -1,8 +1,8 @@
 {
   "id": "a-score-that-follows-you",
   "state": "planned",
-  "title": "A score that follows you",
-  "text": "Orchestra and synthesiser in layers, and beneath them small organic noises taken from the game itself. It knows whether you are hiding, running or alone with the Well.",
+  "title": "Music that reacts to the game",
+  "text": "Orchestra and synths in layers, mixed with small sounds taken from the game itself. The mix changes when you hide, run, fight or drift near the black hole.",
   "date": "2026-12-22",
   "time": "12:20",
   "system": "sound"

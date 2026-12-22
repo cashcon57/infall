@@ -1,8 +1,8 @@
 {
   "id": "every-ship-can-be-taken-apart",
   "state": "planned",
-  "title": "Every ship can be taken apart",
-  "text": "Nothing is a shell. What you see from outside is bolted to something inside, and what you unbolt can be sold.",
+  "title": "Ships you can take apart",
+  "text": "Every ship is built from real parts inside and out. Remove them, swap them or sell them.",
   "date": "2026-12-22",
   "time": "12:20",
   "system": "ships",
@@ -17,5 +17,5 @@
   },
   "alt": "A fighter taken apart into its pieces on trestles.",
   "kind": "goal",
-  "made": "A Blender render."
+  "made": "Blender render."
 }

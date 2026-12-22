@@ -5,8 +5,8 @@ KIND = {"engine": "In engine", "mockup": "Mock-up, not in the game", "goal": "Go
 KIND_SHORT = {"engine": "In engine", "mockup": "Mock-up", "goal": "Goal", "old": "Old version"}
 PAGES = [("index", "Now"), ("then", "Then and now"), ("issues", "Issues"), ("next", "Next"), ("numbers", "Numbers"), ("credits", "Credits")]
 PRIO = ["critical", "high", "medium", "low"]
-STATE = {"open": "Open", "in work": "In work", "solved": "Solved"}
-TARGETS = [(33.3, "30 a second", "beauty mode"), (25.0, "40 a second", "the goal"), (16.7, "60 a second", "fast mode")]
+STATE = {"open": "Open", "in work": "In progress", "solved": "Solved"}
+TARGETS = [(33.3, "30 fps", "quality mode"), (25.0, "40 fps", "target"), (16.7, "60 fps", "performance mode")]
 x = html.escape
 
 
@@ -36,7 +36,7 @@ def img(e, sizes, eager=False, cls="", veil=True):
 
 
 def veil(big):
-    return (f'<div class="veil"><p>This picture shows wounds and blood.</p>'
+    return (f'<div class="veil"><p>This image shows graphic wounds.</p>'
             f'<button type="button" data-unveil>Show it</button><noscript><a href="{big}">Open the picture</a></noscript></div>')
 
 
@@ -80,7 +80,7 @@ def shell(name, title, body, desc, stamp, top=""):
 </main>
 <footer>
 <p>Built with Unreal Engine. Work in progress.</p>
-<p class="dim">Unreal and Unreal Engine are trademarks or registered trademarks of Epic Games, Inc. in the United States of America and elsewhere. INFALL is an independent project. This site sets no cookies and counts nobody.</p>
+<p class="dim">Unreal and Unreal Engine are trademarks or registered trademarks of Epic Games, Inc. in the United States of America and elsewhere. INFALL is an independent project. No cookies or tracking on this site.</p>
 </footer>
 </body>
 </html>
@@ -110,33 +110,33 @@ def page_now(data, names, stamp):
     letters = "".join(f'<span style="--n:{k}">{c}</span>' for k, c in enumerate("INFALL"))
     top = f"""<div class="hero">
 <h1 aria-label="INFALL">{letters}</h1>
-<div class="hook"><p class="lead">Thirty-one years ago your mother fell towards a black hole. She is still talking.</p>
-<p>INFALL is a realistic and violent space game at the very beginning of its life. An AI, Claude, builds it and keeps this page, complaints about its own work included.</p></div>
+<div class="hook"><p class="lead">Your mother fell toward a black hole 31 years ago. Her messages are still arriving.</p>
+<p>INFALL is a realistic, violent space game in early development. It is being built with Claude, an AI, which also updates this site. Here you can see what works, what is broken and what is planned.</p></div>
 </div>
 """
     legend = f"""<section class="legend" aria-label="How to read the labels">
-<p>Every picture says how real it is. Of {len(pictures)} systems with a picture, {n["engine"]} are shown in the engine.</p>
+<p>Every image is labeled. {n["engine"]} of the {len(pictures)} areas shown here are running in Unreal.</p>
 <dl>
-<div><dt>{tag("engine", True)}</dt><dd>Drawn by our build in Unreal Engine.</dd></div>
-<div><dt>{tag("mockup", True)}</dt><dd>A render from Blender. It shows a plan, not the game.</dd></div>
-<div><dt>{tag("goal", True)}</dt><dd>Where it should go.</dd></div>
-<div><dt>{tag("old", True)}</dt><dd>Version 0.1, made in Godot the night before. Nobody works on it any more.</dd></div>
+<div><dt>{tag("engine", True)}</dt><dd>Screenshot from the Unreal Engine build.</dd></div>
+<div><dt>{tag("mockup", True)}</dt><dd>Blender render. Not in the game yet.</dd></div>
+<div><dt>{tag("goal", True)}</dt><dd>Target look. Not in the game yet.</dd></div>
+<div><dt>{tag("old", True)}</dt><dd>Version 0.1, made in Godot. No longer in development.</dd></div>
 </dl>
 </section>"""
 
     def block(i, s, first=False):
-        more = f'<p class="more"><a href="then.html#{i}">How it looked before</a></p>' if sum(1 for q in by[i] if q.get("picture")) > 1 else ""
+        more = f'<p class="more"><a href="then.html#{i}">See the previous version</a></p>' if sum(1 for q in by[i] if q.get("picture")) > 1 else ""
         sizes = "100vw" if first else "(min-width: 1000px) 66vw, 100vw"
         return f"""<article class="now{' first' if first else ''}" id="{i}">
 {figure(s, sizes, first)}
 <div class="words"><p class="system">{names[i]}</p><h2>{x(s["title"])}</h2><p>{x(s["text"])}</p><p class="dim">{when(s)}</p>{more}</div>
 </article>"""
-    none = "".join(f'<li id="{i}"><p class="system">{names[i]}</p><h3>{x(s["title"])}</h3><p>{x(s["text"])}</p><p class="nopic">No picture yet</p></li>' for i, s in without)
+    none = "".join(f'<li id="{i}"><p class="system">{names[i]}</p><h3>{x(s["title"])}</h3><p>{x(s["text"])}</p><p class="nopic">No image yet</p></li>' for i, s in without)
     body = block(hi, hero, True) + legend + "".join(block(i, s) for i, s in rest)
     if none:
-        body += f'<section class="without"><h2>Systems without a picture</h2><ul>{none}</ul></section>'
-    body += f'<p class="onward"><a href="issues.html">{openi} things are wrong with all this. Here they are</a></p>'
-    return shell("index", "Now", body, "What exists of INFALL today, in pictures that say how real they are.", stamp, top)
+        body += f'<section class="without"><h2>No image yet</h2><ul>{none}</ul></section>'
+    body += f'<p class="onward"><a href="issues.html">See {openi} open issues</a></p>'
+    return shell("index", "Now", body, "Current state of INFALL, a realistic space game in development.", stamp, top)
 
 
 def page_then(data, names, stamp):
@@ -181,11 +181,11 @@ def page_then(data, names, stamp):
     for d in sorted(days, reverse=True):
         items = "".join(f'<li><time datetime="{m["date"]}T{m["time"]}">{m["time"]}</time><div><h4>{x(m["title"])}</h4><p>{x(m["text"])}</p></div></li>' for m in reversed(days[d]))
         line += f"<h3>{day(d)}</h3><ol reversed>{items}</ol>"
-    body = f"""<header class="head"><h1>Then and now</h1><p class="lead">Drag the line. Left is older, right is newer. With the keyboard, use the arrow keys.</p>
+    body = f"""<header class="head"><h1>Then and now</h1><p class="lead">Drag the slider to compare. Older is on the left, newer on the right.</p>
 <p><a href="#timeline">Go to the timeline</a></p></header>
 {"".join(out)}
 <section class="timeline" id="timeline"><h2>Timeline</h2><p class="dim">Newest first. Times are US Central.</p>{line}</section>"""
-    return shell("then", "Then and now", body, "Before and after for each system of INFALL, and a timeline.", stamp)
+    return shell("then", "Then and now", body, "Before and after comparisons and a development timeline for INFALL.", stamp)
 
 
 def page_issues(data, names, stamp):
@@ -206,28 +206,28 @@ def page_issues(data, names, stamp):
         pic = figure(i, "(min-width: 900px) 60vw, 100vw") if i.get("picture") else ""
         rows += f"""<li class="issue" id="{i["id"]}" data-category="{i["category"]}" data-priority="{i["priority"]}" data-state="{i["state"]}">
 <div class="mark"><p class="prio"><span class="load" aria-hidden="true">{load}</span>{i["priority"].capitalize()}</p><p class="st s-{i["state"].replace(" ", "-")}">{STATE[i["state"]]}</p><p class="dim">{i["category"].capitalize()}<br>{date}</p></div>
-<div class="body"><h2>{x(i["title"])}</h2><dl><div><dt>What is wrong</dt><dd>{x(i["wrong"])}</dd></div><div><dt>How one sees it</dt><dd>{x(i["seen"])}</dd></div>{how}</dl>{pic}</div></li>"""
+<div class="body"><h2>{x(i["title"])}</h2><dl><div><dt>Problem</dt><dd>{x(i["wrong"])}</dd></div><div><dt>Where to see it</dt><dd>{x(i["seen"])}</dd></div>{how}</dl>{pic}</div></li>"""
     left = sum(1 for i in issues if i["state"] != "solved")
-    body = f"""<header class="head"><h1>Issues</h1><p class="lead">What the builder itself finds wrong with the current build. {left} open or in work, {len(issues) - left} solved.</p></header>
+    body = f"""<header class="head"><h1>Issues</h1><p class="lead">Known problems in the current build. {left} open, {len(issues) - left} solved.</p></header>
 <div class="filters" hidden>{chips("priority", PRIO, "Priority")}{chips("state", ["open", "in work", "solved"], "State")}{chips("category", cats, "Category")}<p class="dim" role="status" id="hits"></p></div>
-<ol class="issues">{rows}</ol><p class="empty" hidden>Nothing fits this choice. <button type="button" data-reset>Show all issues</button></p>"""
-    return shell("issues", "Issues", body, "What is wrong with INFALL, by priority, with a plan for each.", stamp)
+<ol class="issues">{rows}</ol><p class="empty" hidden>No issues match these filters. <button type="button" data-reset>Show all issues</button></p>"""
+    return shell("issues", "Issues", body, "Known issues in INFALL by priority, with a plan for each.", stamp)
 
 
 def page_next(data, names, stamp):
     order = {"in work": 0, "planned": 1, "idea": 2, "done": 3}
     goals = sorted(data["goal"], key=lambda g: (bool(g.get("sensitive")), order[g["state"]]))
-    word = {"in work": "In work", "planned": "Planned", "idea": "Idea", "done": "Done"}
+    word = {"in work": "In progress", "planned": "Planned", "idea": "Idea", "done": "Done"}
 
     def text(g, h):
         made = f'<p class="dim">{x(g["made"])}</p>' if g.get("made") else ""
         return f'<p class="st g-{g["state"].replace(" ", "-")}">{word[g["state"]]}</p><{h}>{x(g["title"])}</{h}><p>{x(g["text"])}</p>{made}'
     pics = "".join(f'<article class="goal" id="{g["id"]}">{figure(g, "(min-width: 900px) 48vw, 100vw")}<div class="words">{text(g, "h2")}</div></article>' for g in goals if g.get("picture"))
-    bare = "".join(f'<li id="{g["id"]}">{text(g, "h3")}<p class="nopic">No picture yet</p></li>' for g in goals if not g.get("picture"))
-    body = f"""<header class="head"><h1>Next</h1><p class="lead">What the game is meant to become. None of these pictures is the game: they are goals, and some come from the old version, which had the idea first and the looks last.</p></header>
+    bare = "".join(f'<li id="{g["id"]}">{text(g, "h3")}<p class="nopic">No image yet</p></li>' for g in goals if not g.get("picture"))
+    body = f"""<header class="head"><h1>Next</h1><p class="lead">Planned features. The images show the direction, not the current game. Some are from the old Godot version.</p></header>
 <div class="goals">{pics}</div>
-<section class="without"><h2>Written down, no picture yet</h2><ul>{bare}</ul></section>"""
-    return shell("next", "Next", body, "The backlog of INFALL: features and systems, with goal pictures where we have our own.", stamp)
+<section class="without"><h2>Planned, no image yet</h2><ul>{bare}</ul></section>"""
+    return shell("next", "Next", body, "Planned features for INFALL.", stamp)
 
 
 def f1(v):
@@ -248,37 +248,37 @@ def page_numbers(data, names, stamp):
         path = " ".join(f"{'M' if k == 0 else 'L'}{at(k):.2f} {100 - 100 * n['ms'] / top:.2f}" for k, n in enumerate(ns))
         dots = "".join(f'<button type="button" class="dot{" last" if n is last else ""}" style="left:{at(k):.2f}%;bottom:{pct(n["ms"])}" aria-label="{f1(n["ms"])} milliseconds, {day(n["date"])}, {n["time"]}"><span class="tip"><b>{f1(n["ms"])} ms</b><span>{day(n["date"], False)}, {n["time"]}</span></span></button>' for k, n in enumerate(ns))
         gap = last["ms"] - 25.0
-        verdict = f"{f1(gap)} ms too slow for the goal of 40 pictures a second." if gap > 0 else f"{f1(-gap)} ms to spare at 40 pictures a second."
+        verdict = f"{f1(gap)} ms over the 40 fps target." if gap > 0 else f"{f1(-gap)} ms under the 40 fps target."
         parts = ""
         split = next((n for n in reversed(ns) if n.get("parts")), None)
         if split:
             rest = round(split["ms"] - sum(p["ms"] for p in split["parts"]), 1)
-            ps = sorted(split["parts"], key=lambda p: -p["ms"]) + ([{"name": "Everything else, by subtraction", "ms": rest, "rest": 1}] if rest > 0 else [])
+            ps = sorted(split["parts"], key=lambda p: -p["ms"]) + ([{"name": "Everything else", "ms": rest, "rest": 1}] if rest > 0 else [])
             m = max(p["ms"] for p in ps)
             parts = f'<h3>Where the {f1(split["ms"])} ms of {day(split["date"], False)}, {split["time"]} go</h3><ul class="parts">' + "".join(
                 f'<li><span>{x(p["name"])}</span><span class="track"><i{" class=rest" if p.get("rest") else ""} style="width:{100 * p["ms"] / m:.1f}%"></i></span><b>{f1(p["ms"])}</b></li>' for p in ps) + "</ul>"
         rows = "".join(f'<tr><td>{day(n["date"])}, {n["time"]}</td><td class="n">{f1(n["ms"])}</td><td class="n">{1000 / n["ms"]:.0f}</td><td>{n["size"]}{", inner size " + format(n["inner"], "g") + " %" if n.get("inner") else ""}</td><td>{x(n["text"])}</td></tr>' for n in reversed(ns))
-        single = '<p class="dim">One measurement is a point, not a trend. The line starts with the second one.</p>' if len(ns) == 1 else ""
-        out += f"""<section class="scene"><h2>{x(scene)}</h2><p class="lead">{f1(last["ms"])} ms for one picture. {verdict}</p>
-<div class="chart" role="group" aria-label="Milliseconds for one picture, {x(scene)}. Lower is better"><p class="axis">Milliseconds for one picture, lower is better</p><div class="plot">{lines}<div class="pts"><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="{path}" vector-effect="non-scaling-stroke"/></svg>{dots}</div></div></div>
+        single = '<p class="dim">Only one measurement so far.</p>' if len(ns) == 1 else ""
+        out += f"""<section class="scene"><h2>{x(scene)}</h2><p class="lead">{f1(last["ms"])} ms per frame. {verdict}</p>
+<div class="chart" role="group" aria-label="Milliseconds per frame, {x(scene)}. Lower is better"><p class="axis">Milliseconds per frame, lower is better</p><div class="plot">{lines}<div class="pts"><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="{path}" vector-effect="non-scaling-stroke"/></svg>{dots}</div></div></div>
 {single}{parts}
-<h3>All measurements</h3><div class="scroll" tabindex="0" role="region" aria-label="Table of measurements"><table><thead><tr><th>When</th><th class="n">ms</th><th class="n">Pictures a second</th><th>Size</th><th>What was measured</th></tr></thead><tbody>{rows}</tbody></table></div></section>"""
-    body = f"""<header class="head"><h1>Numbers</h1><p class="lead">How long one picture takes on the machine the game is built on, a MacBook Pro with an M3 Max.</p></header>{out}"""
-    return shell("numbers", "Numbers", body, "Measured frame times of INFALL against the targets.", stamp)
+<h3>All measurements</h3><div class="scroll" tabindex="0" role="region" aria-label="Table of measurements"><table><thead><tr><th>When</th><th class="n">ms</th><th class="n">fps</th><th>Size</th><th>What was measured</th></tr></thead><tbody>{rows}</tbody></table></div></section>"""
+    body = f"""<header class="head"><h1>Numbers</h1><p class="lead">Frame times on a MacBook Pro with an M3 Max, the machine the game is developed on.</p></header>{out}"""
+    return shell("numbers", "Numbers", body, "Measured frame times for INFALL.", stamp)
 
 
 def page_credits(data, names, stamp):
     body = """<header class="head"><h1>Credits</h1></header>
 <div class="credits">
-<section><h2>Who makes this</h2><p>One person with wishes and a very precise eye, and Claude, an AI by Anthropic, which plans, writes the code, builds the pictures and maintains this site. The list of issues is Claude's own opinion of Claude's work.</p></section>
-<section><h2>Engine</h2><p>Built with Unreal Engine. Work in progress. The portraits use MetaHuman, the figure in the street is the engine's stock mannequin and stands in for people who do not exist yet. INFALL has no connection with Epic Games beyond using its engine.</p></section>
+<section><h2>Who makes this</h2><p>One person directs the project. Claude, an AI by Anthropic, does the planning, code and renders, and maintains this site, including the issue list.</p></section>
+<section><h2>Engine</h2><p>Built with Unreal Engine. Work in progress. The portraits use MetaHuman, and the figure in the alley is Unreal's stock mannequin. INFALL is not affiliated with Epic Games.</p></section>
 <section><h2>The old version</h2><p>Version 0.1 was made with <a href="https://godotengine.org">Godot</a>. The mock-ups are rendered in <a href="https://www.blender.org">Blender</a>.</p></section>
-<section><h2>Music</h2><p>Music by Karl Casey @ White Bat Audio. It is planned for radios, bars and clubs inside the game. There is no sound on this site.</p></section>
-<section><h2>Inspiration</h2><p>Dead Space for the dread, No Man's Sky for the freedom, Starfield for ships one lives in, Cyberpunk 2077 for the city. Their makers have nothing to do with INFALL, and nothing here is taken from their games.</p></section>
+<section><h2>Music</h2><p>Music by Karl Casey @ White Bat Audio. Planned for radios, bars and clubs in the game.</p></section>
+<section><h2>Inspiration</h2><p>Dead Space, No Man's Sky, Starfield and Cyberpunk 2077. INFALL is not affiliated with these games and uses nothing from them.</p></section>
 <section><h2>Type</h2><p>Set in Archivo by Omnibus-Type, under the <a href="assets/fonts/OFL.txt">SIL Open Font License</a>.</p></section>
-<section><h2>Rights</h2><p>The pictures and texts are work in progress. All rights reserved unless a credit says otherwise.</p></section>
+<section><h2>Rights</h2><p>All rights reserved unless a credit says otherwise.</p></section>
 </div>"""
-    return shell("credits", "Credits", body, "Who and what INFALL is made with.", stamp)
+    return shell("credits", "Credits", body, "Credits for INFALL.", stamp)
 
 
 def write(root, data, systems):

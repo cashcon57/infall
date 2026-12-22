@@ -2,10 +2,10 @@
   "id": "steam-does-not-know-that-you-are-there",
   "category": "atmosphere",
   "priority": "high",
-  "title": "Steam does not know that you are there",
-  "wrong": "Steam and smoke are moving patterns. Walk through and nothing stirs.",
+  "title": "Steam does not react to the player",
+  "wrong": "Steam and smoke are looping patterns, so walking through them has no effect.",
   "seen": "Walk through the steam in the alley.",
-  "plan": "Air that carries smoke along: bodies, doors, vents and engines push it. The plan is written, the code is not.",
+  "plan": "Simulate air movement so that people, doors, vents and engines push smoke around. In progress.",
   "date": "2026-12-22",
   "time": "11:57",
   "state": "open"

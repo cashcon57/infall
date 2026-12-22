@@ -1,8 +1,8 @@
 {
   "id": "crowds-with-errands",
   "state": "planned",
-  "title": "Crowds with errands",
-  "text": "People who are on their way somewhere, step aside, stare, or run once it gets loud.",
+  "title": "Crowds",
+  "text": "People walking to work, shopping and waiting in line. They step around you and run when shooting starts.",
   "date": "2026-12-22",
   "time": "12:20",
   "system": "people"

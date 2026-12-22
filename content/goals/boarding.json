@@ -2,7 +2,7 @@
   "id": "boarding",
   "state": "planned",
   "title": "Boarding",
-  "text": "A pod with claws sits down on your hull and starts to cut. You hear it before you see it, and you have about a minute to find a weapon.",
+  "text": "Enemies can clamp a pod onto your hull, cut through and come inside. You can do the same to them.",
   "date": "2026-12-22",
   "time": "12:20",
   "system": "ships",
@@ -17,5 +17,5 @@
   },
   "alt": "A pod with claws cuts into a metal hull, sparks fly.",
   "kind": "goal",
-  "made": "A Blender render."
+  "made": "Blender render."
 }

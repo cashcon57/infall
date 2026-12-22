@@ -1,7 +1,7 @@
 {
   "id": "rubbish-that-behaves-like-rubbish",
-  "title": "Rubbish that behaves like rubbish",
-  "text": "Kick a bag and it gives way, slumps and spills. Wire bends, cloth folds, and a full crate is hard to move.",
+  "title": "Trash with physics",
+  "text": "Kick a trash bag and it sags, tears and spills. Wires bend, cloth folds and full crates are hard to push.",
   "state": "planned",
   "time": "12:26",
   "date": "2026-12-22"

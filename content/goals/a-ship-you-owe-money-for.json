@@ -1,8 +1,8 @@
 {
   "id": "a-ship-you-owe-money-for",
   "state": "in work",
-  "title": "A ship you owe money for",
-  "text": "Home, workplace and debt in one. You know which door sticks. The crane is for cargo, and for everything that is not cargo.",
+  "title": "Your first ship, bought on credit",
+  "text": "You live in it, work out of it and still have payments to make. It has a cargo crane, a ramp and room to move around inside.",
   "date": "2026-12-22",
   "time": "12:20",
   "system": "ships",
@@ -17,5 +17,5 @@
   },
   "alt": "The worn yellow ship from behind on desert ground with its ramp open and a crane.",
   "kind": "goal",
-  "made": "A Blender render of the bush plane, one of three candidates."
+  "made": "Blender render of the bush plane, one of three candidates."
 }

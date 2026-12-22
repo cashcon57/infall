@@ -1,8 +1,8 @@
 {
   "id": "air-that-notices-you",
   "state": "planned",
-  "title": "Air that notices you",
-  "text": "Steam parts around you and closes behind you. A vent pulls smoke towards itself, a door lets a draught in, and an open hull takes everything.",
+  "title": "Smoke and steam that react to you",
+  "text": "Walk through steam and it moves out of the way. Vents pull smoke in, open doors cause drafts, and a hull breach sucks the air out.",
   "date": "2026-12-22",
   "time": "12:20",
   "system": "effects"

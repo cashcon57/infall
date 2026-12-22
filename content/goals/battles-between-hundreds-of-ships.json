@@ -1,8 +1,8 @@
 {
   "id": "battles-between-hundreds-of-ships",
   "state": "planned",
-  "title": "Battles between hundreds of ships",
-  "text": "From far away it is a pretty light. Closer, it is work. Closest, it is somebody you know.",
+  "title": "Fleet battles",
+  "text": "Hundreds of ships in one fight that you can watch from a distance or fly into.",
   "date": "2026-12-22",
   "time": "12:20",
   "system": "ships",
@@ -15,7 +15,7 @@
     "w": 1920,
     "h": 1080
   },
-  "alt": "A small ship flies towards two giant ships that exchange beams in front of a large ring, old version.",
+  "alt": "A small ship flies toward two giant ships that exchange beams in front of a large ring, old version.",
   "kind": "old",
-  "made": "A picture from the old Godot version."
+  "made": "Screenshot from the old Godot version."
 }

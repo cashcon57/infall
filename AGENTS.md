@@ -5,12 +5,12 @@ If it prints `STOPPED: ...`, nothing was changed, and the sentence says why. Add
 `list` shows all ids, `issue --help` (or any other command) all options. Never edit HTML or `content/` by hand.
 
 ## How a system looks now (the state before it moves to "Then and now")
-    tools/showcase.sh state --system ships --kind mockup --picture front.jpg --title "The tug, second candidate" --alt "A worn yellow tug-like spaceship with tyres and bumpers on desert ground" --text "Built to push things that weigh more than itself, with tyres where others have wings. Blender, not the engine."
+    tools/showcase.sh state --system ships --kind mockup --picture front.jpg --title "The tug, second candidate" --alt "A worn yellow tug-like spaceship with tires and bumpers on desert ground" --text "Built to push much heavier ships, with bumpers and tires along the hull. Blender render."
 `--kind`: `engine` only for a real picture out of Unreal, `mockup` for Blender, `goal`, `old` for Godot. `--alt` says what one really sees.
 `--front` shows it under "Now" although a newer or more real one exists. `--sensitive` for gore. `--crop 900x600+100+50` cuts.
 
 ## Something is wrong, in work, solved
-    tools/showcase.sh issue --category physics --priority medium --title "Nothing soft is soft" --wrong "Rubbish bags are as stiff as stone." --seen "The bags in the alley keep their shape, whatever hits them." --plan "Bags that give way."
+    tools/showcase.sh issue --category physics --priority medium --title "Soft objects are rigid" --wrong "Trash bags do not bend or deform." --seen "The bags in the alley keep their shape when hit." --plan "Soft-body bags."
     tools/showcase.sh work the-streets-are-empty
     tools/showcase.sh solve one-can-see-the-sky-through-the-black-hole --how "Air in front of it, nothing through it. Compare the dusk pictures."
 
@@ -21,10 +21,19 @@ If it prints `STOPPED: ...`, nothing was changed, and the sentence says why. Add
 Write a scene in the same words each time, then its points join up in one chart.
 
 ## Change, remove, many at once
-    tools/showcase.sh edit rubbish-that-behaves-like-rubbish 'text=Kick a bag and it gives way.' state=done
+    tools/showcase.sh edit rubbish-that-behaves-like-rubbish 'text=Kick a trash bag and it sags and spills.' state=done
     tools/showcase.sh remove some-id
     tools/showcase.sh batch entries.jsonl      # one JSON object per line, with "add": "issue" and the fields above
 
 ## Rules
-Look at each picture at full size first. Only what is visible or measured counts as done. No plot, no names of people, no private paths, no pictures from other games. Plain short sentences, dry humour, no advertising. Times are US Central.
+Look at each picture at full size first. Only what is visible or measured counts as done. No plot, no names of people, no private paths, no pictures from other games. Style: see "How to write" below. Times are US Central.
 Design lives in `tools/pages.py`, `css/`, `js/`: commit and push it, then `tools/showcase.sh rebuild`.
+
+## How to write
+The owner called the first texts "very AI-slop-like". Write like a developer's changelog, in plain American English:
+- Title = the thing's ordinary name ("Smoke and steam that react to you", "Cut rocks do not fall apart"). No poetry, no riddles.
+- Text = what it is or does, then its state. One to three sentences, then stop. Delete the last sentence if it only sounds good.
+- **Never:** a punchline at the end; objects with feelings or opinions; "not X, but Y"; "It is X. It is also Y."; three-part lists for rhythm; paradoxes; "honest", "quiet", "somebody who"; one-word sentences for effect; jokes about the old version.
+- Say fps, frame, screenshot, trash, gray, tires, "the black hole" (not "the Well").
+- Specific beats clever. If there is no fact to add, write less.
+- Read it aloud. If nobody would say it to a friend who asks what is new, rewrite it.

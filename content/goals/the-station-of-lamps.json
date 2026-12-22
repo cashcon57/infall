@@ -1,8 +1,8 @@
 {
   "id": "the-station-of-lamps",
   "state": "planned",
-  "title": "The station of lamps",
-  "text": "An old station, dark except for its lamps. Where gravity comes from depends on where you stand. More is not said here.",
+  "title": "The lamp station",
+  "text": "A huge old station lit by hundreds of lamps, where the direction of gravity changes from place to place.",
   "date": "2026-12-22",
   "time": "12:20",
   "system": "rooms"

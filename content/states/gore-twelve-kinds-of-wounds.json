@@ -13,8 +13,8 @@
     "w": 2400,
     "h": 1800
   },
-  "title": "Twelve kinds of wounds",
-  "text": "Every weapon should leave its own mark, so there are twelve of them on one sheet of skin. Not yet in the engine.",
+  "title": "Twelve wound types",
+  "text": "Each weapon type leaves a different wound. This is a Blender test sheet and not in the engine yet.",
   "alt": "Twelve different wound types on a flat sheet of skin.",
   "sensitive": true
 }

@@ -6,7 +6,7 @@
   "ms": 31.0,
   "size": "3456x2234",
   "inner": 50,
-  "text": "The scene of the wet alley, alone on the graphics chip, without crowds. Inner size is the size that is really drawn before upscaling. Readings vary by up to 0.8 ms.",
+  "text": "The wet alley with no crowd and nothing else running. Inner size is the resolution before upscaling. Results vary by up to 0.8 ms.",
   "parts": [
     {
       "name": "Reflections",

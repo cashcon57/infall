@@ -1,8 +1,8 @@
 {
   "id": "weather-that-arrives",
   "state": "planned",
-  "title": "Weather that arrives",
-  "text": "You see the front an hour before it reaches you. Then you tie things down, or you find out what was loose.",
+  "title": "Weather",
+  "text": "You can see a storm coming from miles away. When it hits, wind and dust push around anything that is not tied down.",
   "date": "2026-12-22",
   "time": "12:20",
   "system": "effects",
@@ -17,5 +17,5 @@
   },
   "alt": "A wall of brown dust balls rolls over a plain, old version.",
   "kind": "old",
-  "made": "A picture from the old Godot version, brown balls included."
+  "made": "Screenshot from the old Godot version. The brown balls were supposed to be dust."
 }

@@ -2,13 +2,13 @@
   "id": "a-hard-cut-ran-through-the-reflections-on-the-st",
   "category": "graphics",
   "priority": "high",
-  "title": "A hard cut ran through the reflections on the street",
-  "wrong": "From a certain distance on, the wet ground lost its lamps.",
-  "seen": "A straight line across the ground in the first picture.",
-  "plan": "Find the limit at which lamps are dropped.",
+  "title": "Reflections cut off on the wet street",
+  "wrong": "Lamp reflections stopped at a certain distance.",
+  "seen": "A straight line across the ground in the 11:17 screenshot.",
+  "plan": "Find the setting that drops the lamps.",
   "date": "2026-12-22",
   "time": "11:17",
   "state": "solved",
   "solved": "2026-12-22",
-  "how": "The engine was dropping weak and distant lamps too early. With other limits the line is gone. Compare the alley at 11:17 and at 11:44."
+  "how": "The engine was dropping weak and distant lamps too early. Changing its limits fixed it. Compare the alley at 11:17 and 11:44."
 }

@@ -1,8 +1,8 @@
 {
   "id": "bodies-that-lose-their-balance",
   "state": "in work",
-  "title": "Bodies that lose their balance",
-  "text": "A shove, a step missed, a bullet in the leg: people stumble, catch themselves or do not. No two falls are the same.",
+  "title": "Bodies with weight",
+  "text": "People stumble when shoved, limp when hit in the leg and try to catch themselves when they fall.",
   "date": "2026-12-22",
   "time": "12:20",
   "system": "movement"

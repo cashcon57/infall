@@ -1,8 +1,8 @@
 {
   "id": "shipyards-that-disagree",
   "state": "planned",
-  "title": "Shipyards that disagree",
-  "text": "Every maker has its own idea of what a ship is, from flying toolboxes to jewellery with guns. Parts are modular and can be swapped, as long as physics agrees. A few ships cannot be changed at all, and their owners will tell you why.",
+  "title": "Ship brands",
+  "text": "Each manufacturer has its own design style, from industrial haulers to luxury warships. Most ships are modular, and a few are fixed one-offs.",
   "date": "2026-12-22",
   "time": "12:20",
   "system": "ships",
@@ -17,5 +17,5 @@
   },
   "alt": "Eight fighters of four makers in different styles.",
   "kind": "goal",
-  "made": "A Blender render: eight fighters of four makers."
+  "made": "Blender render of eight fighters by four manufacturers."
 }
