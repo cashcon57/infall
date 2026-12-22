@@ -8,12 +8,13 @@
       960,
       1920
     ],
-    "w": 3600,
-    "h": 2025
+    "w": 3840,
+    "h": 2160
   },
   "title": "The Kestrel line in black paint",
   "text": "The eight Kestrel warships on a wet landing field, with trucks and people for size. The destroyer stays in the air because it is too heavy to land. Blender render, not in the engine yet.",
   "alt": "Seven black angular warships of very different shape stand on wet ground in gray haze, with glowing orange fins and small trucks and figures between them. A huge ship with a long ribbed gun hangs in the sky above.",
   "time": "15:53",
-  "date": "2026-12-22"
+  "date": "2026-12-22",
+  "front": true
 }
