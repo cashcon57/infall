@@ -1030,6 +1030,18 @@
    "time": "12:28",
    "date": "2026-12-22",
    "state": "open"
+  },
+  {
+   "id": "many-lamps-drown-the-reflections",
+   "category": "performance",
+   "priority": "critical",
+   "title": "Many lamps drown the reflections",
+   "wrong": "With 256 lamps in the alley one picture takes 65 ms, and 38 of them go into reflections. Each reflected ray asks every lamp again.",
+   "seen": "Light up a whole street and count to fifteen pictures a second.",
+   "plan": "Let reflections use light that is already worked out. Then merge far lamps for bounced light: eight become four, then two.",
+   "time": "12:39",
+   "date": "2026-12-22",
+   "state": "open"
   }
  ],
  "goal": [
