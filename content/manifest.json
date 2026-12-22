@@ -1007,7 +1007,7 @@
    "category": "ships",
    "priority": "medium",
    "title": "None of the new ships can be flown",
-   "wrong": "Fighters from four manufacturers, a boarding pod and a mothership exist only as Blender models.",
+   "wrong": "About twenty ships by seven makers exist only as Blender models. None has been built for the engine.",
    "seen": "They are all labeled Mock-up under Ships.",
    "plan": "Finish one small ship completely, with rooms, damage and flight, before starting the others.",
    "date": "2026-12-22",
