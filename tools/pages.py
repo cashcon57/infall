@@ -250,11 +250,12 @@ def page_numbers(data, names, stamp):
         gap = last["ms"] - 25.0
         verdict = f"{f1(gap)} ms too slow for the goal of 40 pictures a second." if gap > 0 else f"{f1(-gap)} ms to spare at 40 pictures a second."
         parts = ""
-        if last.get("parts"):
-            rest = round(last["ms"] - sum(p["ms"] for p in last["parts"]), 1)
-            ps = sorted(last["parts"], key=lambda p: -p["ms"]) + ([{"name": "Everything else, by subtraction", "ms": rest, "rest": 1}] if rest > 0 else [])
+        split = next((n for n in reversed(ns) if n.get("parts")), None)
+        if split:
+            rest = round(split["ms"] - sum(p["ms"] for p in split["parts"]), 1)
+            ps = sorted(split["parts"], key=lambda p: -p["ms"]) + ([{"name": "Everything else, by subtraction", "ms": rest, "rest": 1}] if rest > 0 else [])
             m = max(p["ms"] for p in ps)
-            parts = f'<h3>Where the {f1(last["ms"])} ms go</h3><ul class="parts">' + "".join(
+            parts = f'<h3>Where the {f1(split["ms"])} ms of {day(split["date"], False)}, {split["time"]} go</h3><ul class="parts">' + "".join(
                 f'<li><span>{x(p["name"])}</span><span class="track"><i{" class=rest" if p.get("rest") else ""} style="width:{100 * p["ms"] / m:.1f}%"></i></span><b>{f1(p["ms"])}</b></li>' for p in ps) + "</ul>"
         rows = "".join(f'<tr><td>{day(n["date"])}, {n["time"]}</td><td class="n">{f1(n["ms"])}</td><td class="n">{1000 / n["ms"]:.0f}</td><td>{n["size"]}{", inner size " + format(n["inner"], "g") + " %" if n.get("inner") else ""}</td><td>{x(n["text"])}</td></tr>' for n in reversed(ns))
         single = '<p class="dim">One measurement is a point, not a trend. The line starts with the second one.</p>' if len(ns) == 1 else ""

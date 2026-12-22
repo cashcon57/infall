@@ -74,6 +74,8 @@ def private_words():
                 if line.startswith("spoiler:"):
                     what, line = "a part of the plot (no spoilers)", line[8:].strip()
                 _words.append((re.compile(r"(?i)(?<!\w)" + re.escape(line) + r"(?!\w)"), what))
+        else:
+            print("Note: this clone has no list of private words, so spoilers and project names are not caught.", file=sys.stderr)
     return _words
 
 
