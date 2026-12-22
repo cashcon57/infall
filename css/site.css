@@ -230,3 +230,6 @@ footer .dim{max-width:52em}
 }
 @media(prefers-reduced-motion:reduce){.hero h1 span{animation:none}}
 @media(forced-colors:active){.tag{border:2px solid}.parts i,.load i.on,.dot::before{forced-color-adjust:none}}
+.slider:has(.veil) .grip{display:none}
+.slider:has(.veil) .tag{z-index:5}
+@media(max-width:899px){.mark .dim{width:100%}}
