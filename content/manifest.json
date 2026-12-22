@@ -1249,9 +1249,9 @@
    "category": "performance",
    "priority": "critical",
    "title": "Reflections get slow with many lamps",
-   "wrong": "Going from 8 to 64 lamps raises the cost of reflections from 5.3 to 12.7 ms per frame, and the whole frame from 29.0 to 36.7 ms. With 256 lamps or more, some lamps are also missing in reflections, because a second lamp list in the engine is full.",
+   "wrong": "Going from 8 to 64 lamps raised the cost of reflections from 5.3 to 12.7 ms per frame, and the whole frame from 29.0 to 36.7 ms. These times were measured while bounced light was missing and are being measured again. With 256 lamps or more, some lamps are also missing in reflections, because a second lamp list in the engine is full.",
    "seen": "The frame rate drops as lamps are added to a street. With hundreds of lamps, reflections get too dark.",
-   "plan": "Limit the reach of lamps so that about 100 at most reach the same place. Test the engine's world cache for reflections, then merge distant lamps. A mode that reuses stored lighting was tested and saved no time.",
+   "plan": "Measure again with bounced light working. Limit the reach of lamps so that about 100 at most reach the same place, then merge distant lamps.",
    "time": "12:39",
    "date": "2026-12-22",
    "state": "open"
