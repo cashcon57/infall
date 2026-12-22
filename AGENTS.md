@@ -10,7 +10,7 @@ If it prints `STOPPED: ...`, nothing was changed, and the sentence says why. Add
 `--front` shows it under "Now" although a newer or more real one exists. `--sensitive` for gore. `--crop 900x600+100+50` cuts.
 
 ## Something is wrong, in work, solved
-    tools/showcase.sh issue --category ships --priority medium --title "..." --wrong "..." --seen "..." --plan "..."
+    tools/showcase.sh issue --category physics --priority medium --title "Nothing soft is soft" --wrong "Rubbish bags are as stiff as stone." --seen "The bags in the alley keep their shape, whatever hits them." --plan "Bags that give way."
     tools/showcase.sh work the-streets-are-empty
     tools/showcase.sh solve one-can-see-the-sky-through-the-black-hole --how "Air in front of it, nothing through it. Compare the dusk pictures."
 
