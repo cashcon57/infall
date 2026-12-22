@@ -1,0 +1,19 @@
+{
+  "id": "ships-the-tug-second-candidate",
+  "time": "10:53",
+  "picture": {
+    "name": "ships-the-tug-second-candidate",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1080
+  },
+  "kind": "mockup",
+  "alt": "A worn yellow tug-like spaceship with tyres and bumpers on desert ground",
+  "system": "ships",
+  "title": "The tug, second candidate",
+  "text": "Built to push things that weigh more than itself, with tyres where others have wings. Blender, not the engine.",
+  "date": "2026-12-22"
+}
