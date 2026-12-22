@@ -3,7 +3,7 @@
   "category": "performance",
   "priority": "critical",
   "title": "The alley runs 6 ms too slow",
-  "wrong": "A frame takes 31 ms. The target is 25 ms, and there is no crowd in the scene yet.",
+  "wrong": "A frame takes 31 ms. The target is 25 ms, and there is no crowd in the scene yet. This was measured while bounced light was missing and is being measured again.",
   "seen": "About 32 fps instead of 40.",
   "plan": "Reduce the biggest costs first: reflections (6.2 ms), lamps (5.8 ms) and upscaling (5.5 ms). Fog takes about 2 ms.",
   "date": "2026-12-22",
