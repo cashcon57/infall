@@ -3,7 +3,7 @@
   "category": "performance",
   "priority": "critical",
   "title": "Many lamps drown the reflections",
-  "wrong": "Each reflected ray asks every lamp again. In a first test, going from 8 to 64 lamps raised reflections from 6 to about 15 ms a picture. An earlier figure here for 256 lamps was wrong: the engine had run out of room and left lamps out. We are measuring again.",
+  "wrong": "Each reflected ray asks every lamp again. In a first test, going from 8 to 64 lamps raised reflections from 6 to about 15 ms a picture. Our figures above 8 lamps are not confirmed: with very many lamps the picture had dark blocks where light was missing. We are measuring again.",
   "seen": "Hang many lamps in one street and the picture rate drops.",
   "plan": "Let reflections use light that is already worked out. Then merge far lamps for bounced light: eight become four, then two.",
   "time": "12:39",
