@@ -1,0 +1,20 @@
+{
+  "id": "ships-verdict-a-gunship-by-kestrel-arsenal",
+  "system": "ships",
+  "kind": "mockup",
+  "front": true,
+  "picture": {
+    "name": "ships-verdict-a-gunship-by-kestrel-arsenal",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 3200,
+    "h": 1800
+  },
+  "title": "VERDICT, a gunship by Kestrel Arsenal",
+  "text": "A 32 m warship with a crew of four, built around one large gun. It has no windows: the crew sees the outside through cameras and screens. Blender render, not in the engine yet.",
+  "alt": "A black angular spaceship on heavy legs on a wet landing field at dusk, with a lit sensor strip, an orange light deep in its open front and glowing fins at the back. A grey figure stands beside it for size.",
+  "time": "15:30",
+  "date": "2026-12-22"
+}

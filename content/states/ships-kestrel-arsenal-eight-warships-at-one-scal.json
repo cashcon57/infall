@@ -1,0 +1,19 @@
+{
+  "id": "ships-kestrel-arsenal-eight-warships-at-one-scal",
+  "system": "ships",
+  "kind": "mockup",
+  "picture": {
+    "name": "ships-kestrel-arsenal-eight-warships-at-one-scal",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 4000,
+    "h": 1512
+  },
+  "title": "Kestrel Arsenal: eight warships at one scale",
+  "text": "From a one-seat interceptor of 14 m to a destroyer of 275 m. Each ship is built around one job, such as boarding, rescue or laying mines. Clay models, not in the engine yet.",
+  "alt": "Eight grey angular warships in side view at the same scale. A huge destroyer with a long bare gun fills the upper half, seven smaller ships stand on the ground below it with their names and lengths.",
+  "time": "15:30",
+  "date": "2026-12-22"
+}

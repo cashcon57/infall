@@ -1,0 +1,19 @@
+{
+  "id": "ships-ships-to-live-in-by-three-makers",
+  "system": "ships",
+  "kind": "mockup",
+  "picture": {
+    "name": "ships-ships-to-live-in-by-three-makers",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 3840,
+    "h": 1385
+  },
+  "title": "Ships to live in, by three makers",
+  "text": "Each maker builds in its own style. Most ships are homes with beds, a kitchen and a shower. Below each ship is the same model cut open. Clay models, not in the engine yet.",
+  "alt": "Three grey spaceship models side by side, each with a cutaway below: a small one made of a container, a truck cab and a greenhouse, a blocky freighter with a crane, and a row of round drums under a girder. Small people stand beside them for size.",
+  "time": "15:30",
+  "date": "2026-12-22"
+}

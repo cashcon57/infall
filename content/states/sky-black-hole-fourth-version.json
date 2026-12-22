@@ -1,0 +1,20 @@
+{
+  "id": "sky-black-hole-fourth-version",
+  "system": "sky",
+  "kind": "engine",
+  "front": true,
+  "picture": {
+    "name": "sky-black-hole-fourth-version",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 3456,
+    "h": 2234
+  },
+  "title": "Black hole, fourth version",
+  "text": "Rendered in Unreal from low above the disc. The dot pattern in the bright gas is gone, a fine soft grain remains at full size. Drawing it takes 7.1 ms per frame in this view and 0.5 ms when it is small in the sky.",
+  "alt": "A black hole with a white and gold rim on the left, seen from low above a wide disc of orange and gold gas that sweeps toward the lower right in torn bands. Stars and a pale cloud in the black sky at the upper right.",
+  "time": "15:30",
+  "date": "2026-12-22"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "the-black-hole-is-slow-when-it-fills-the-screen",
+  "category": "performance",
+  "priority": "high",
+  "title": "The black hole is slow when it fills the screen",
+  "wrong": "It takes 4.7 ms when it fills the width from far away and 7.1 ms from low above the disc. A whole frame has 25 ms. Small in the sky it takes 0.5 ms, which is fine.",
+  "seen": "The frame rate will drop on a flight toward the hole.",
+  "plan": "Cut work that nobody can see, for example detail in gas that is overexposed to white. The targets are 3 ms and 4.5 ms, with no visible change.",
+  "time": "15:30",
+  "date": "2026-12-22",
+  "state": "open"
+}

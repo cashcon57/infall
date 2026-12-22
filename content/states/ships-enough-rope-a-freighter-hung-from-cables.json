@@ -1,0 +1,19 @@
+{
+  "id": "ships-enough-rope-a-freighter-hung-from-cables",
+  "system": "ships",
+  "kind": "mockup",
+  "picture": {
+    "name": "ships-enough-rope-a-freighter-hung-from-cables",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 3200,
+    "h": 2000
+  },
+  "title": "ENOUGH ROPE, a freighter hung from cables",
+  "text": "210 m long, 24 people on board. Cargo hangs from the cables in round holds, the crew lives in a tower, and the bow is a hangar for a 32 m ship. Clay model, not in the engine yet.",
+  "alt": "A grey model of a long spaceship built like a suspension bridge, with four towers, two hanging cables, round cargo holds below and an open round hangar at the front in which a smaller angular ship is parked.",
+  "time": "15:30",
+  "date": "2026-12-22"
+}

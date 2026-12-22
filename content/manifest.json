@@ -682,6 +682,103 @@
    "front": true,
    "time": "14:26",
    "date": "2026-12-22"
+  },
+  {
+   "id": "ships-enough-rope-a-freighter-hung-from-cables",
+   "system": "ships",
+   "kind": "mockup",
+   "picture": {
+    "name": "ships-enough-rope-a-freighter-hung-from-cables",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 3200,
+    "h": 2000
+   },
+   "title": "ENOUGH ROPE, a freighter hung from cables",
+   "text": "210 m long, 24 people on board. Cargo hangs from the cables in round holds, the crew lives in a tower, and the bow is a hangar for a 32 m ship. Clay model, not in the engine yet.",
+   "alt": "A grey model of a long spaceship built like a suspension bridge, with four towers, two hanging cables, round cargo holds below and an open round hangar at the front in which a smaller angular ship is parked.",
+   "time": "15:30",
+   "date": "2026-12-22"
+  },
+  {
+   "id": "ships-kestrel-arsenal-eight-warships-at-one-scal",
+   "system": "ships",
+   "kind": "mockup",
+   "picture": {
+    "name": "ships-kestrel-arsenal-eight-warships-at-one-scal",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 4000,
+    "h": 1512
+   },
+   "title": "Kestrel Arsenal: eight warships at one scale",
+   "text": "From a one-seat interceptor of 14 m to a destroyer of 275 m. Each ship is built around one job, such as boarding, rescue or laying mines. Clay models, not in the engine yet.",
+   "alt": "Eight grey angular warships in side view at the same scale. A huge destroyer with a long bare gun fills the upper half, seven smaller ships stand on the ground below it with their names and lengths.",
+   "time": "15:30",
+   "date": "2026-12-22"
+  },
+  {
+   "id": "ships-ships-to-live-in-by-three-makers",
+   "system": "ships",
+   "kind": "mockup",
+   "picture": {
+    "name": "ships-ships-to-live-in-by-three-makers",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 3840,
+    "h": 1385
+   },
+   "title": "Ships to live in, by three makers",
+   "text": "Each maker builds in its own style. Most ships are homes with beds, a kitchen and a shower. Below each ship is the same model cut open. Clay models, not in the engine yet.",
+   "alt": "Three grey spaceship models side by side, each with a cutaway below: a small one made of a container, a truck cab and a greenhouse, a blocky freighter with a crane, and a row of round drums under a girder. Small people stand beside them for size.",
+   "time": "15:30",
+   "date": "2026-12-22"
+  },
+  {
+   "id": "ships-verdict-a-gunship-by-kestrel-arsenal",
+   "system": "ships",
+   "kind": "mockup",
+   "front": true,
+   "picture": {
+    "name": "ships-verdict-a-gunship-by-kestrel-arsenal",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 3200,
+    "h": 1800
+   },
+   "title": "VERDICT, a gunship by Kestrel Arsenal",
+   "text": "A 32 m warship with a crew of four, built around one large gun. It has no windows: the crew sees the outside through cameras and screens. Blender render, not in the engine yet.",
+   "alt": "A black angular spaceship on heavy legs on a wet landing field at dusk, with a lit sensor strip, an orange light deep in its open front and glowing fins at the back. A grey figure stands beside it for size.",
+   "time": "15:30",
+   "date": "2026-12-22"
+  },
+  {
+   "id": "sky-black-hole-fourth-version",
+   "system": "sky",
+   "kind": "engine",
+   "front": true,
+   "picture": {
+    "name": "sky-black-hole-fourth-version",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 3456,
+    "h": 2234
+   },
+   "title": "Black hole, fourth version",
+   "text": "Rendered in Unreal from low above the disc. The dot pattern in the bright gas is gone, a fine soft grain remains at full size. Drawing it takes 7.1 ms per frame in this view and 0.5 ms when it is small in the sky.",
+   "alt": "A black hole with a white and gold rim on the left, seen from low above a wide disc of orange and gold gas that sweeps toward the lower right in torn bands. Stars and a pale cloud in the black sky at the upper right.",
+   "time": "15:30",
+   "date": "2026-12-22"
   }
  ],
  "issue": [
@@ -1118,6 +1215,18 @@
    "seen": "The frame rate drops as lamps are added to a street. With hundreds of lamps, reflections get too dark.",
    "plan": "Limit the reach of lamps so that about 100 at most reach the same place. Test the engine's world cache for reflections, then merge distant lamps. A mode that reuses stored lighting was tested and saved no time.",
    "time": "12:39",
+   "date": "2026-12-22",
+   "state": "open"
+  },
+  {
+   "id": "the-black-hole-is-slow-when-it-fills-the-screen",
+   "category": "performance",
+   "priority": "high",
+   "title": "The black hole is slow when it fills the screen",
+   "wrong": "It takes 4.7 ms when it fills the width from far away and 7.1 ms from low above the disc. A whole frame has 25 ms. Small in the sky it takes 0.5 ms, which is fine.",
+   "seen": "The frame rate will drop on a flight toward the hole.",
+   "plan": "Cut work that nobody can see, for example detail in gas that is overexposed to white. The targets are 3 ms and 4.5 ms, with no visible change.",
+   "time": "15:30",
    "date": "2026-12-22",
    "state": "open"
   }
