@@ -37,10 +37,14 @@ button{font:inherit;color:inherit;cursor:pointer}
 .bar li a[aria-current]{color:var(--bone);border-color:var(--paint)}
 .index .home{display:none}
 
-/* the name falls */
-.hero{--f:min(19vw,40vh);background:#000;position:relative;z-index:1;pointer-events:none;padding:clamp(1rem,2vw,1.8rem) var(--pad) 0}
-.hero h1{display:flex;justify-content:space-between;font-size:var(--f);line-height:.72;font-weight:900;height:1.62em;margin:0}
-.hero h1 span{display:block;height:.72em;transform-origin:50% 0;font-stretch:calc(125% - var(--n)*12.6%);transform:scaleY(var(--s));animation:fall 2.2s cubic-bezier(.5,0,.15,1) backwards}
+/* the name falls into the black hole */
+/* The first screen is only the name and the hole. While one scrolls, hero.js sets --p from 0 to 1: the name is pulled in, the hole grows until it fills the screen. */
+.stage{--bar:3.9rem;height:100vh;height:100svh;margin-top:calc(-1*var(--bar));background:#000}
+.moves .stage{height:230vh;height:230svh}
+.hero{--p:0;--f:min(19vw,34svh);--top:calc(var(--bar) + clamp(.6rem,1.6vw,1.5rem));--w:max(6.35*var(--f),120vw);--x:calc(100% - var(--pad) - .2*var(--f));--y:calc(var(--top) + 1.86*var(--f));
+ position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:#000;pointer-events:none}
+.hero h1{position:relative;display:flex;justify-content:space-between;font-size:var(--f);line-height:.72;font-weight:900;margin:0;padding:var(--top) var(--pad) 0;transform-origin:var(--x) var(--y);transform:scale(clamp(0,1 - var(--p)*2.1,1))}
+.hero h1 span{display:block;height:.72em;transform-origin:50% 0;font-stretch:calc(125% - var(--n)*12.6%);transform:scaleY(calc(var(--s)*(1 + var(--p)*var(--n)*.35)));animation:fall 2.2s cubic-bezier(.5,0,.15,1) backwards}
 .hero h1 span:nth-child(1){--s:1}
 .hero h1 span:nth-child(2){--s:1.04}
 .hero h1 span:nth-child(3){--s:1.16}
@@ -48,9 +52,15 @@ button{font:inherit;color:inherit;cursor:pointer}
 .hero h1 span:nth-child(5){--s:1.92}
 .hero h1 span:nth-child(6){--s:2.78}
 @keyframes fall{from{transform:scaleY(1)}}
-.hook{position:absolute;left:var(--pad);bottom:1.8rem;width:min(56vw,46rem);display:grid;gap:.7rem}
-.hook .lead{font-weight:600}
-.hook p:last-child{color:var(--dim)}
+/* In hole.webp the shadow lies at 79.6 % / 35.5 %. The box is placed so that this point is under the foot of the last letter. */
+.hole{position:absolute;width:var(--w);aspect-ratio:12/5;left:calc(var(--x) - .796*var(--w));top:calc(var(--y) - .355*.41667*var(--w));transform-origin:79.6% 37%;transform:scale(var(--z,1));opacity:clamp(0,(1 - var(--p))*7,1);
+ -webkit-mask-image:linear-gradient(#0000 0,#000 24%,#000 82%,#0000);mask-image:linear-gradient(#0000 0,#000 24%,#000 82%,#0000)}
+.hole img,.hole canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+.hole canvas[hidden]{display:none}
+.moves .hook{margin-top:-30vh;margin-top:-30svh;background:linear-gradient(#0000 30vh,#000 30vh)}
+.hook{position:relative;z-index:1;background:#000;padding:clamp(2rem,9vh,6rem) var(--pad) clamp(4rem,16vh,10rem);display:grid;gap:1.4rem}
+.hook .lead{font-weight:700;font-size:clamp(1.7rem,1rem + 3vw,3.6rem);line-height:1.12;max-width:20em;text-wrap:balance}
+.hook p{max-width:40em}
 
 /* labels on pictures */
 .tag{display:inline-block;padding:.28em .7em .3em;font-weight:700;font-size:.875rem;line-height:1.2;border:2px solid transparent}
@@ -214,8 +224,9 @@ footer .dim{max-width:52em}
 
 @media(max-width:700px){
  .hero{--f:25vw}
- .hero h1{height:1.98em}
- .hook{position:static;width:auto;padding:1.4rem 0 1.8rem}
+ .stage{--bar:0rem;height:calc(100svh - 5.2rem)}
+ .moves .stage{height:210svh}
+ .hero{--f:25vw;--w:max(200vw,150svh);height:calc(100svh - 5.2rem)}
  html{scroll-padding-top:1rem}
  .bar{position:static;display:block;padding-block:.6rem}
  .bar ul{flex-wrap:wrap;gap:0 1.3rem}

@@ -108,11 +108,16 @@ def page_now(data, names, stamp):
     n = {k: sum(1 for _, s in pictures if s["kind"] == k) for k in KIND}
     openi = sum(1 for i in data["issue"] if i["state"] != "solved")
     letters = "".join(f'<span style="--n:{k}">{c}</span>' for k, c in enumerate("INFALL"))
-    top = f"""<div class="hero">
+    top = f"""<div class="stage">
+<div class="hero">
+<div class="hole" data-flow="assets/hero/flow.webp"><img src="assets/hero/hole.webp" srcset="assets/hero/hole-small.webp 1100w, assets/hero/hole.webp 1920w" sizes="(max-width: 700px) 200vw, 120vw" width="1920" height="800" alt="" fetchpriority="high"></div>
 <h1 aria-label="INFALL">{letters}</h1>
-<div class="hook"><p class="lead">Your mother fell toward a black hole 31 years ago. Her messages are still arriving.</p>
-<p>INFALL is a realistic, violent space game in early development. It is being built with Claude, an AI, which also updates this site. Here you can see what works, what is broken and what is planned.</p></div>
 </div>
+</div>
+<div class="hook"><p class="lead">Your mother fell toward a black hole 31 years ago. Her messages are still arriving.</p>
+<p>INFALL is a realistic, violent space game in early development. It is being built with Claude, an AI, which also updates this site. Here you can see what works, what is broken and what is planned.</p>
+<p class="dim">The black hole above is an Unreal screenshot, mirrored. Its motion is added in the browser.</p></div>
+<script src="js/hero.js?{stamp}" type="module"></script>
 """
     legend = f"""<section class="legend" aria-label="How to read the labels">
 <p>Every image is labeled. {n["engine"]} of the {len(pictures)} areas shown here are running in Unreal.</p>
@@ -283,7 +288,7 @@ def page_credits(data, names, stamp):
 
 def write(root, data, systems):
     names = {i: s["name"] for i, s in systems.items()}
-    stamp = hashlib.sha256((root / "css/site.css").read_bytes() + (root / "js/site.js").read_bytes()).hexdigest()[:8]
+    stamp = hashlib.sha256((root / "css/site.css").read_bytes() + (root / "js/site.js").read_bytes() + (root / "js/hero.js").read_bytes()).hexdigest()[:8]
     for name, make in (("index", page_now), ("then", page_then), ("issues", page_issues), ("next", page_next), ("numbers", page_numbers), ("credits", page_credits)):
         (root / f"{name}.html").write_text(make(data, names, stamp))
     (root / "content" / "manifest.json").write_text(json.dumps({"systems": list(systems.values()), **data}, indent=1, ensure_ascii=False) + "\n")
