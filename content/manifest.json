@@ -779,6 +779,44 @@
    "alt": "A black hole with a white and gold rim on the left, seen from low above a wide disc of orange and gold gas that sweeps toward the lower right in torn bands. Stars and a pale cloud in the black sky at the upper right.",
    "time": "15:30",
    "date": "2026-12-22"
+  },
+  {
+   "id": "rooms-a-ship-interior-made-of-screens",
+   "system": "rooms",
+   "kind": "mockup",
+   "picture": {
+    "name": "rooms-a-ship-interior-made-of-screens",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1080
+   },
+   "title": "A ship interior made of screens",
+   "text": "Walls, floor and ceiling show the camera view of the outside. Thin lines mark edges, steps and doors, and a grid lights up when somebody gets close to a wall. Blender render with our own black hole picture on the walls.",
+   "alt": "Four people around a breakfast table and a cook at a counter in a room whose walls and floor show a black hole with glowing orange gas. Thin light lines trace steps, a door and the edges of the room.",
+   "time": "15:53",
+   "date": "2026-12-22"
+  },
+  {
+   "id": "ships-the-kestrel-line-in-black-paint",
+   "system": "ships",
+   "kind": "mockup",
+   "picture": {
+    "name": "ships-the-kestrel-line-in-black-paint",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 3600,
+    "h": 2025
+   },
+   "title": "The Kestrel line in black paint",
+   "text": "The eight Kestrel warships on a wet landing field, with trucks and people for size. The destroyer stays in the air because it is too heavy to land. Blender render, not in the engine yet.",
+   "alt": "Seven black angular warships of very different shape stand on wet ground in gray haze, with glowing orange fins and small trucks and figures between them. A huge ship with a long ribbed gun hangs in the sky above.",
+   "time": "15:53",
+   "date": "2026-12-22"
   }
  ],
  "issue": [
@@ -1227,6 +1265,18 @@
    "seen": "The frame rate will drop on a flight toward the hole.",
    "plan": "Cut work that nobody can see, for example detail in gas that is overexposed to white. The targets are 3 ms and 4.5 ms, with no visible change.",
    "time": "15:30",
+   "date": "2026-12-22",
+   "state": "open"
+  },
+  {
+   "id": "bounced-light-was-missing",
+   "category": "graphics",
+   "priority": "critical",
+   "title": "Bounced light was missing",
+   "wrong": "Light from surfaces outside the screenshot did not reach the scene, because one of the engine's light caches stays empty on this Mac.",
+   "seen": "Every Unreal screenshot taken before 15:50 on December 22 is too dark in the shadows. On the street the average difference to a reference render was 14.1 out of 255.",
+   "plan": "Turn that cache off and take the screenshots again.",
+   "time": "15:53",
    "date": "2026-12-22",
    "state": "open"
   }

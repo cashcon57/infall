@@ -1,0 +1,12 @@
+{
+  "id": "bounced-light-was-missing",
+  "category": "graphics",
+  "priority": "critical",
+  "title": "Bounced light was missing",
+  "wrong": "Light from surfaces outside the screenshot did not reach the scene, because one of the engine's light caches stays empty on this Mac.",
+  "seen": "Every Unreal screenshot taken before 15:50 on December 22 is too dark in the shadows. On the street the average difference to a reference render was 14.1 out of 255.",
+  "plan": "Turn that cache off and take the screenshots again.",
+  "time": "15:53",
+  "date": "2026-12-22",
+  "state": "open"
+}
