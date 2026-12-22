@@ -1,0 +1,20 @@
+{
+  "id": "sky-new-black-hole",
+  "picture": {
+    "name": "sky-new-black-hole",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 800
+  },
+  "kind": "engine",
+  "alt": "A black hole with a cream and orange disc bent into an arch above and below it, a thin bright ring around the dark center, and a pale ring of bent Milky Way light around everything",
+  "system": "sky",
+  "title": "New black hole",
+  "text": "Rebuilt from scratch in Unreal. The disc is a real volume, and light from the disc and the stars bends around the hole. The front of the disc is still too thin and dark, and the outer edge breaks up.",
+  "front": true,
+  "time": "13:11",
+  "date": "2026-12-22"
+}
