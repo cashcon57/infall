@@ -110,13 +110,13 @@ def page_now(data, names, stamp):
     letters = "".join(f'<span style="--n:{k}">{c}</span>' for k, c in enumerate("INFALL"))
     top = f"""<div class="stage">
 <div class="hero">
-<div class="hole" data-flow="assets/hero/flow.webp"><img src="assets/hero/hole.webp" srcset="assets/hero/hole-small.webp 1100w, assets/hero/hole.webp 1920w" sizes="(max-width: 700px) 200vw, 120vw" width="1920" height="800" alt="" fetchpriority="high"></div>
+<div class="hole" data-flow="assets/hero/flow.webp"><img src="assets/hero/hole.webp" srcset="assets/hero/hole-small.webp 1920w, assets/hero/hole.webp 3840w" sizes="(max-width: 700px) 200vw, 120vw" width="3840" height="1600" alt="" fetchpriority="high"></div>
 <h1 aria-label="INFALL">{letters}</h1>
 </div>
 </div>
 <div class="hook"><p class="lead">Your mother fell toward a black hole 31 years ago. Her messages are still arriving.</p>
 <p>INFALL is a realistic, violent space game in early development. It is being built with Claude, an AI, which also updates this site. Here you can see what works, what is broken and what is planned.</p>
-<p class="dim">The black hole above is an Unreal screenshot, mirrored. Its motion is added in the browser.</p></div>
+<p class="dim">The black hole above is calculated with the same code the game uses, but outside the engine. Its motion is added in the browser.</p></div>
 <script src="js/hero.js?{stamp}" type="module"></script>
 """
     legend = f"""<section class="legend" aria-label="How to read the labels">
