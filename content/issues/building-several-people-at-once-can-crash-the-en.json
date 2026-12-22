@@ -1,0 +1,12 @@
+{
+  "id": "building-several-people-at-once-can-crash-the-en",
+  "category": "tools",
+  "priority": "high",
+  "title": "Building several people at once can crash the engine",
+  "wrong": "It stops in the graphics part while it copies data. The cause is unknown.",
+  "seen": "Build three people in a row and watch it leave.",
+  "plan": "Find the smallest case that still crashes. Until then: one person at a time.",
+  "date": "2026-12-22",
+  "time": "12:20",
+  "state": "open"
+}

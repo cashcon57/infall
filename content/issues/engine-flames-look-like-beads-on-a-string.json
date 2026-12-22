@@ -1,0 +1,12 @@
+{
+  "id": "engine-flames-look-like-beads-on-a-string",
+  "category": "graphics",
+  "priority": "medium",
+  "title": "Engine flames look like beads on a string",
+  "wrong": "The flames have regular bright spots, and the light beams end like searchlights.",
+  "seen": "The ship at two kilometres.",
+  "plan": "One continuous jet that widens in thin air, with shock patterns only where physics puts them.",
+  "date": "2026-12-22",
+  "time": "11:50",
+  "state": "open"
+}

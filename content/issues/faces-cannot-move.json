@@ -1,0 +1,12 @@
+{
+  "id": "faces-cannot-move",
+  "category": "people and animation",
+  "priority": "high",
+  "title": "Faces cannot move",
+  "wrong": "The heads look good and do nothing. No blink, no speech, no pain.",
+  "seen": "Look at the portrait for longer than three seconds.",
+  "plan": "Connect the face rig, then blinking and gaze first, because those are missed first.",
+  "date": "2026-12-22",
+  "time": "12:20",
+  "state": "open"
+}

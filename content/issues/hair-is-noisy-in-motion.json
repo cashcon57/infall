@@ -1,0 +1,12 @@
+{
+  "id": "hair-is-noisy-in-motion",
+  "category": "people and animation",
+  "priority": "medium",
+  "title": "Hair is noisy in motion",
+  "wrong": "The calm portrait adds up forty frames. A single frame has grain, worst in the hair.",
+  "seen": "The raw frame under Then and now shows it.",
+  "plan": "Test cheaper hair for people further away, and measure what clean hair costs up close.",
+  "date": "2026-12-22",
+  "time": "12:20",
+  "state": "open"
+}

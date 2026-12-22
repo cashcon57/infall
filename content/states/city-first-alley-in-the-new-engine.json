@@ -1,0 +1,19 @@
+{
+  "id": "city-first-alley-in-the-new-engine",
+  "system": "city",
+  "date": "2026-12-22",
+  "time": "11:17",
+  "kind": "engine",
+  "picture": {
+    "name": "city-first-alley-in-the-new-engine",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1080
+  },
+  "title": "First alley in the new engine",
+  "text": "Real light and real materials for the first time. Also: rubbish bags that hover, and a hard cut across the reflections on the ground.",
+  "alt": "A dark narrow alley with a cyan sign SLEEP 9 MIN, a sign NOODLES, rubbish bags above the ground and a pale figure at a noodle counter."
+}

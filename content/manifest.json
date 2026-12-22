@@ -1,0 +1,1499 @@
+{
+ "systems": [
+  {
+   "id": "city",
+   "name": "Streets and cities"
+  },
+  {
+   "id": "sky",
+   "name": "The Well and the sky"
+  },
+  {
+   "id": "flight",
+   "name": "Flight"
+  },
+  {
+   "id": "ships",
+   "name": "Ships"
+  },
+  {
+   "id": "people",
+   "name": "People"
+  },
+  {
+   "id": "land",
+   "name": "Worlds and ground"
+  },
+  {
+   "id": "mining",
+   "name": "Mining"
+  },
+  {
+   "id": "effects",
+   "name": "Fire, smoke and air"
+  },
+  {
+   "id": "rooms",
+   "name": "Rooms"
+  },
+  {
+   "id": "gore",
+   "name": "Wounds and blood"
+  },
+  {
+   "id": "wildlife",
+   "name": "Animals and plants"
+  },
+  {
+   "id": "movement",
+   "name": "Movement"
+  },
+  {
+   "id": "sound",
+   "name": "Sound and music"
+  },
+  {
+   "id": "story",
+   "name": "Story"
+  }
+ ],
+ "state": [
+  {
+   "id": "city-a-street-of-boxes",
+   "system": "city",
+   "date": "2026-12-22",
+   "time": "03:39",
+   "kind": "old",
+   "picture": {
+    "name": "city-a-street-of-boxes",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1080
+   },
+   "title": "A street of boxes",
+   "text": "Three dozen people who have all agreed to stand the same distance apart, and fire made of white blobs.",
+   "alt": "A street between box houses at night, with evenly spaced people and white blob fires."
+  },
+  {
+   "id": "effects-a-storm-of-brown-balls",
+   "system": "effects",
+   "date": "2026-12-22",
+   "time": "03:39",
+   "kind": "old",
+   "picture": {
+    "name": "effects-a-storm-of-brown-balls",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1080
+   },
+   "title": "A storm of brown balls",
+   "text": "This was meant to be dust.",
+   "alt": "A wall of large brown balls rolls over a plain."
+  },
+  {
+   "id": "flight-launch-in-the-old-version",
+   "system": "flight",
+   "date": "2026-12-22",
+   "time": "03:39",
+   "kind": "old",
+   "picture": {
+    "name": "flight-launch-in-the-old-version",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1080
+   },
+   "title": "Launch in the old version",
+   "text": "It flew. That is the nicest thing to say about it.",
+   "alt": "A dark blue and yellow ship with two blue flames climbs into a green sky."
+  },
+  {
+   "id": "gore-blood-made-of-glass-beads",
+   "system": "gore",
+   "date": "2026-12-22",
+   "time": "03:39",
+   "kind": "old",
+   "picture": {
+    "name": "gore-blood-made-of-glass-beads",
+    "widths": [
+     960,
+     1600
+    ],
+    "w": 1600,
+    "h": 900
+   },
+   "title": "Blood made of glass beads",
+   "text": "The old version. It looked like an accident in a jewellery shop.",
+   "alt": "Still from the old version: blood as red glassy beads.",
+   "sensitive": true
+  },
+  {
+   "id": "land-a-black-house-on-a-plain",
+   "system": "land",
+   "date": "2026-12-22",
+   "time": "03:39",
+   "kind": "old",
+   "picture": {
+    "name": "land-a-black-house-on-a-plain",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1080
+   },
+   "title": "A black house on a plain",
+   "text": "Ground, plants, sky. None of them had met before.",
+   "alt": "A black house among red plants with a large ring in the sky."
+  },
+  {
+   "id": "people-a-man-of-clay",
+   "system": "people",
+   "date": "2026-12-22",
+   "time": "03:39",
+   "kind": "old",
+   "picture": {
+    "name": "people-a-man-of-clay",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1080
+   },
+   "title": "A man of clay",
+   "text": "The old version's idea of a face. He reads the news.",
+   "alt": "A clay-like man in a suit on large tower screens."
+  },
+  {
+   "id": "ships-a-fighter-made-of-simple-shapes",
+   "system": "ships",
+   "date": "2026-12-22",
+   "time": "03:39",
+   "kind": "old",
+   "picture": {
+    "name": "ships-a-fighter-made-of-simple-shapes",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1080
+   },
+   "title": "A fighter made of simple shapes",
+   "text": "A pointed thing with red fins and a red flame. From this side it even looks fast.",
+   "alt": "A beige and red fighter with a red flame in front of a large orange ring."
+  },
+  {
+   "id": "sky-a-large-orange-ring",
+   "system": "sky",
+   "date": "2026-12-22",
+   "time": "03:39",
+   "kind": "old",
+   "picture": {
+    "name": "sky-a-large-orange-ring",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1080
+   },
+   "title": "A large orange ring",
+   "text": "The old Well: flat, very orange and very sure of itself.",
+   "alt": "A big orange glowing ring with a black centre and a tiny ship in front of it."
+  },
+  {
+   "id": "wildlife-shaggy-animals-with-lamps",
+   "system": "wildlife",
+   "date": "2026-12-22",
+   "time": "03:39",
+   "kind": "old",
+   "picture": {
+    "name": "wildlife-shaggy-animals-with-lamps",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1080
+   },
+   "title": "Shaggy animals with lamps",
+   "text": "Only the old version has animals. The new engine has none, and no plants worth the word.",
+   "alt": "Shaggy animals with glowing bulbs in a red forest."
+  },
+  {
+   "id": "gore-a-wound-with-depth",
+   "system": "gore",
+   "date": "2026-12-22",
+   "time": "09:27",
+   "kind": "old",
+   "picture": {
+    "name": "gore-a-wound-with-depth",
+    "widths": [
+     960,
+     1600
+    ],
+    "w": 1600,
+    "h": 900
+   },
+   "title": "A wound with depth",
+   "text": "The new method, tried on the old body: the wound is carved into the body instead of painted on it.",
+   "alt": "Close view of a carved chest wound on the old game body.",
+   "sensitive": true
+  },
+  {
+   "id": "gore-twelve-kinds-of-wounds",
+   "system": "gore",
+   "date": "2026-12-22",
+   "time": "09:30",
+   "kind": "mockup",
+   "picture": {
+    "name": "gore-twelve-kinds-of-wounds",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 2400,
+    "h": 1800
+   },
+   "title": "Twelve kinds of wounds",
+   "text": "Every weapon should leave its own mark, so there are twelve of them on one sheet of skin. Not yet in the engine.",
+   "alt": "Twelve different wound types on a flat sheet of skin.",
+   "sensitive": true
+  },
+  {
+   "id": "rooms-a-cabin-as-a-study-of-light",
+   "system": "rooms",
+   "date": "2026-12-22",
+   "time": "10:30",
+   "kind": "mockup",
+   "picture": {
+    "name": "rooms-a-cabin-as-a-study-of-light",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1080
+   },
+   "title": "A cabin, as a study of light",
+   "text": "One bulb, one bunk, one porthole. Four empty sockets wait for something. A Blender render that shows how rooms should be lit.",
+   "alt": "A narrow worn cabin with a bare bulb, a bunk, a porthole and four hexagonal sockets."
+  },
+  {
+   "id": "people-one-raw-frame",
+   "system": "people",
+   "date": "2026-12-22",
+   "time": "10:50",
+   "kind": "engine",
+   "picture": {
+    "name": "people-one-raw-frame",
+    "widths": [
+     900
+    ],
+    "w": 900,
+    "h": 1000
+   },
+   "title": "One raw frame",
+   "text": "The same light as in the finished portrait, but only one frame of it. The noise is what the engine really computes in one go.",
+   "alt": "Portrait of a grey-haired woman, grainy and noisy."
+  },
+  {
+   "id": "ships-the-bush-plane-first-candidate",
+   "system": "ships",
+   "date": "2026-12-22",
+   "time": "11:04",
+   "kind": "mockup",
+   "picture": {
+    "name": "ships-the-bush-plane-first-candidate",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1080
+   },
+   "title": "The bush plane, first candidate",
+   "text": "The first proposal for the player's ship: something that lands where there is no airport and leaves with part of the bush.",
+   "alt": "A worn yellow ship like a bush plane on desert ground, with the name SECOND MORTGAGE on its nose."
+  },
+  {
+   "id": "people-a-face-that-has-slept-badly",
+   "system": "people",
+   "date": "2026-12-22",
+   "time": "11:16",
+   "kind": "engine",
+   "picture": {
+    "name": "people-a-face-that-has-slept-badly",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 2400,
+    "h": 1600
+   },
+   "title": "A face that has slept badly",
+   "text": "Forty frames add up to one quiet picture, so this is a still and not yet what a moving game shows. She is a stock face from MetaHuman, not a character. She cannot blink.",
+   "alt": "Portrait of a grey-haired woman in a grey T-shirt in front of a worn metal wall, lit by one lamp."
+  },
+  {
+   "id": "city-first-alley-in-the-new-engine",
+   "system": "city",
+   "date": "2026-12-22",
+   "time": "11:17",
+   "kind": "engine",
+   "picture": {
+    "name": "city-first-alley-in-the-new-engine",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1080
+   },
+   "title": "First alley in the new engine",
+   "text": "Real light and real materials for the first time. Also: rubbish bags that hover, and a hard cut across the reflections on the ground.",
+   "alt": "A dark narrow alley with a cyan sign SLEEP 9 MIN, a sign NOODLES, rubbish bags above the ground and a pale figure at a noodle counter."
+  },
+  {
+   "id": "city-a-wet-alley-with-nine-minute-beds",
+   "system": "city",
+   "date": "2026-12-22",
+   "time": "11:44",
+   "kind": "engine",
+   "picture": {
+    "name": "city-a-wet-alley-with-nine-minute-beds",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1080
+   },
+   "title": "A wet alley with nine-minute beds",
+   "text": "The bags lie on the ground now, the cut in the reflections is gone, and there is haze, steam and drizzle. The customer at the noodle counter is a mannequin. There is no food either.",
+   "alt": "A wet alley at night in blue and pink light, puddles, steam, rubbish bags on the ground, a cyan sign SLEEP 9 MIN and a pale mannequin at a noodle counter."
+  },
+  {
+   "id": "effects-a-burning-drum",
+   "system": "effects",
+   "date": "2026-12-22",
+   "time": "11:50",
+   "kind": "engine",
+   "picture": {
+    "name": "effects-a-burning-drum",
+    "widths": [
+     960,
+     1280
+    ],
+    "w": 1280,
+    "h": 720
+   },
+   "title": "A burning drum",
+   "text": "A test of fire, smoke and welding sparks. The smoke begins in mid-air, well above the flame, and is therefore on the list of issues.",
+   "alt": "A burning drum in a concrete yard, smoke above it and bright welding sparks."
+  },
+  {
+   "id": "flight-from-the-ground-to-orbit-without-a-cut",
+   "system": "flight",
+   "date": "2026-12-22",
+   "time": "11:50",
+   "kind": "engine",
+   "picture": {
+    "name": "flight-from-the-ground-to-orbit-without-a-cut",
+    "widths": [
+     960
+    ],
+    "w": 960,
+    "h": 540
+   },
+   "title": "From the ground to orbit without a cut",
+   "text": "The whole trip has been flown by the autopilot: start, orbit, another planet, landing, in 190.6 seconds, with a touchdown at 0.00 m/s. This is two kilometres up. The ship is a placeholder and looks it.",
+   "alt": "A yellow ship climbs over brown table mountains, a large white ring stands in the sky behind it."
+  },
+  {
+   "id": "land-down-on-the-second-planet",
+   "system": "land",
+   "date": "2026-12-22",
+   "time": "11:50",
+   "kind": "engine",
+   "picture": {
+    "name": "land-down-on-the-second-planet",
+    "widths": [
+     960
+    ],
+    "w": 960,
+    "h": 540
+   },
+   "title": "Down on the second planet",
+   "text": "The end of the first whole trip. The plain is empty because nobody has put anything there.",
+   "alt": "A dark ship over a pale empty plain with a tank, a white streaming ring in the sky."
+  },
+  {
+   "id": "sky-the-well-from-space",
+   "system": "sky",
+   "date": "2026-12-22",
+   "time": "11:50",
+   "kind": "engine",
+   "picture": {
+    "name": "sky-the-well-from-space",
+    "widths": [
+     960
+    ],
+    "w": 960,
+    "h": 540
+   },
+   "title": "The Well from space",
+   "text": "The light of the disc now bends around the hole. The far side of the disc appears above it, as it should. The ship is a placeholder.",
+   "alt": "A black hole with a thin bright ring and disc line, a sun on the left, a small dark ship seen from behind."
+  },
+  {
+   "id": "effects-an-explosion-with-a-dark-side",
+   "system": "effects",
+   "date": "2026-12-22",
+   "time": "11:51",
+   "kind": "engine",
+   "picture": {
+    "name": "effects-an-explosion-with-a-dark-side",
+    "widths": [
+     960,
+     1280
+    ],
+    "w": 1280,
+    "h": 720
+   },
+   "title": "An explosion with a dark side",
+   "text": "A test in a concrete yard: fire that turns into soot, and debris that leaves in a hurry. The grey dummy volunteered.",
+   "alt": "An orange and black fireball in a concrete yard with streaking debris and a grey dummy."
+  },
+  {
+   "id": "land-the-view-from-the-seat",
+   "system": "land",
+   "date": "2026-12-22",
+   "time": "11:51",
+   "kind": "engine",
+   "picture": {
+    "name": "land-the-view-from-the-seat",
+    "widths": [
+     960
+    ],
+    "w": 960,
+    "h": 540
+   },
+   "title": "The view from the seat",
+   "text": "Dunes and craters out to the horizon, seen through the window of a placeholder cockpit. No plants, no rocks, no reason to stop.",
+   "alt": "View from a plain cockpit over dunes and craters at dusk."
+  },
+  {
+   "id": "mining-a-rock-cut-open",
+   "system": "mining",
+   "date": "2026-12-22",
+   "time": "12:10",
+   "kind": "engine",
+   "picture": {
+    "name": "mining-a-rock-cut-open",
+    "widths": [
+     960,
+     1280
+    ],
+    "w": 1280,
+    "h": 720
+   },
+   "title": "A rock, cut open",
+   "text": "A test: the beam really divides the rock, and the inside has veins of its own. The rock does not fall apart yet and nobody pays for it.",
+   "alt": "A large rock with a bright cut face with streaks and a glowing cut line, on red desert ground."
+  },
+  {
+   "id": "ships-second-mortgage-the-space-truck",
+   "system": "ships",
+   "date": "2026-12-22",
+   "time": "12:12",
+   "kind": "mockup",
+   "picture": {
+    "name": "ships-second-mortgage-the-space-truck",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1080
+   },
+   "title": "SECOND MORTGAGE, the space truck",
+   "text": "The third candidate for the player's ship, next to a bush plane and a tug: cab, crane, one blue door, and a name that explains the paint. It is a render from Blender. It has not been in the engine yet.",
+   "alt": "A big worn yellow truck-like spaceship on landing legs in a red desert, with a crane, round engines, a blue door, a stair and a person beside it for size.",
+   "front": true
+  },
+  {
+   "id": "sky-dusk-under-the-well",
+   "system": "sky",
+   "date": "2026-12-22",
+   "time": "12:17",
+   "kind": "engine",
+   "picture": {
+    "name": "sky-dusk-under-the-well",
+    "widths": [
+     960,
+     1152
+    ],
+    "w": 1152,
+    "h": 745
+   },
+   "title": "Dusk under the Well",
+   "text": "A test of the sky: clouds, two crescent moons, and the ring stretched across a quarter of the view. One can see clouds through the middle of the black hole. Black holes do not do that.",
+   "alt": "Dusk over a dark plain with table mountains. A huge pale ring with a long arc hangs in an orange sky, clouds and two thin crescents beside it."
+  },
+  {
+   "id": "movement-a-body-leaps-off-a-platform",
+   "system": "movement",
+   "date": "2026-12-22",
+   "time": "12:18",
+   "kind": "engine",
+   "picture": {
+    "name": "movement-a-body-leaps-off-a-platform",
+    "widths": [
+     960,
+     1280
+    ],
+    "w": 1280,
+    "h": 720
+   },
+   "title": "A body leaps off a platform",
+   "text": "A scripted test film: the figure walks, climbs stairs, runs, jumps and lands. Nobody has steered it by hand yet, so nobody can say how it feels.",
+   "alt": "An orange jointed test figure leaps through a sandy test yard with concrete blocks and rocks behind it."
+  },
+  {
+   "id": "sound-silence",
+   "system": "sound",
+   "date": "2026-12-22",
+   "time": "12:20",
+   "title": "Silence",
+   "text": "There is no sound in the new engine at all. There is a plan for a score in layers that follows what happens, somewhere between an orchestra and a synthesiser."
+  },
+  {
+   "id": "story-written-not-playable",
+   "system": "story",
+   "date": "2026-12-22",
+   "time": "12:20",
+   "title": "Written, not playable",
+   "text": "The beginning: your mother fell towards the Well thirty-one years ago, and her voice still arrives. The rest is written down and stays off this site. None of it can be played in the new engine."
+  }
+ ],
+ "issue": [
+  {
+   "id": "the-mac-ran-out-of-memory-once",
+   "category": "tools",
+   "priority": "medium",
+   "title": "The Mac ran out of memory once",
+   "wrong": "Too many programs were building pictures at the same time.",
+   "seen": "Everything stopped, today, once.",
+   "plan": "A watch on the memory now holds back new work. It has to prove itself over a few days.",
+   "date": "2026-12-22",
+   "time": "10:30",
+   "state": "in work"
+  },
+  {
+   "id": "a-hard-cut-ran-through-the-reflections-on-the-st",
+   "category": "graphics",
+   "priority": "high",
+   "title": "A hard cut ran through the reflections on the street",
+   "wrong": "From a certain distance on, the wet ground lost its lamps.",
+   "seen": "A straight line across the ground in the first picture.",
+   "plan": "Find the limit at which lamps are dropped.",
+   "date": "2026-12-22",
+   "time": "11:17",
+   "state": "solved",
+   "solved": "2026-12-22",
+   "how": "The engine was dropping weak and distant lamps too early. With other limits the line is gone. Compare the alley at 11:17 and at 11:44."
+  },
+  {
+   "id": "a-mannequin-orders-noodles",
+   "category": "graphics",
+   "priority": "low",
+   "title": "A mannequin orders noodles",
+   "wrong": "The figure in the street is the stock body of the engine.",
+   "seen": "White, smooth, no face, patient.",
+   "plan": "The first finished person takes the seat.",
+   "date": "2026-12-22",
+   "time": "11:17",
+   "state": "open"
+  },
+  {
+   "id": "rubbish-bags-hovered-above-the-ground",
+   "category": "graphics",
+   "priority": "high",
+   "title": "Rubbish bags hovered above the ground",
+   "wrong": "Loose things were placed by numbers and stood a hand's width too high.",
+   "seen": "The first picture of the alley: dark air under the bags.",
+   "plan": "Let them fall.",
+   "date": "2026-12-22",
+   "time": "11:17",
+   "state": "solved",
+   "solved": "2026-12-22",
+   "how": "Loose things are now dropped by the physics and stay where they land. A test lists everything that still hovers. Compare the alley at 11:17 and at 11:44."
+  },
+  {
+   "id": "engine-flames-look-like-beads-on-a-string",
+   "category": "graphics",
+   "priority": "medium",
+   "title": "Engine flames look like beads on a string",
+   "wrong": "The flames have regular bright spots, and the light beams end like searchlights.",
+   "seen": "The ship at two kilometres.",
+   "plan": "One continuous jet that widens in thin air, with shock patterns only where physics puts them.",
+   "date": "2026-12-22",
+   "time": "11:50",
+   "state": "open"
+  },
+  {
+   "id": "flight-pictures-are-small-and-streaky",
+   "category": "graphics",
+   "priority": "high",
+   "title": "Flight pictures are small and streaky",
+   "wrong": "The stills from the first trip are 960 by 540, and stars leave short lines when the camera moves.",
+   "seen": "Open one of them large.",
+   "plan": "Take them again in full size, with stars that do not smear.",
+   "date": "2026-12-22",
+   "time": "11:50",
+   "state": "open"
+  },
+  {
+   "id": "the-smoke-starts-above-the-fire",
+   "category": "atmosphere",
+   "priority": "medium",
+   "title": "The smoke starts above the fire",
+   "wrong": "There is a gap between the flame in the drum and its own smoke.",
+   "seen": "See the burning drum under Then and now.",
+   "plan": "Let the smoke begin in the tip of the flame and give it the light of the fire.",
+   "date": "2026-12-22",
+   "time": "11:50",
+   "state": "open"
+  },
+  {
+   "id": "steam-does-not-know-that-you-are-there",
+   "category": "atmosphere",
+   "priority": "high",
+   "title": "Steam does not know that you are there",
+   "wrong": "Steam and smoke are moving patterns. Walk through and nothing stirs.",
+   "seen": "Walk through the steam in the alley.",
+   "plan": "Air that carries smoke along: bodies, doors, vents and engines push it. The plan is written, the code is not.",
+   "date": "2026-12-22",
+   "time": "11:57",
+   "state": "open"
+  },
+  {
+   "id": "nothing-but-the-alley-has-been-measured",
+   "category": "performance",
+   "priority": "medium",
+   "title": "Nothing but the alley has been measured",
+   "wrong": "There is one honest number. Flight, planets, fire and people have none.",
+   "seen": "The page Numbers has one point.",
+   "plan": "A fixed measuring run for every scene, alone on the chip, after each larger change.",
+   "date": "2026-12-22",
+   "time": "12:00",
+   "state": "open"
+  },
+  {
+   "id": "the-street-misses-its-target-by-6-ms",
+   "category": "performance",
+   "priority": "critical",
+   "title": "The street misses its target by 6 ms",
+   "wrong": "One picture takes 31.0 ms. The goal is 25. And that is an alley without a crowd.",
+   "seen": "At 32 pictures a second, turning the head feels heavy.",
+   "plan": "Look at the largest eaters first: reflections (6.2 ms), lamps (5.8) and upscaling (5.5). Fog costs about 2.",
+   "date": "2026-12-22",
+   "time": "12:00",
+   "state": "open"
+  },
+  {
+   "id": "a-cut-rock-does-not-fall",
+   "category": "physics",
+   "priority": "medium",
+   "title": "A cut rock does not fall",
+   "wrong": "The beam divides the rock, but the pieces stay where they are.",
+   "seen": "The test picture under Mining: a clean cut, no movement.",
+   "plan": "Weight and balance for each piece, then dust, then money.",
+   "date": "2026-12-22",
+   "time": "12:10",
+   "state": "open"
+  },
+  {
+   "id": "one-can-see-the-sky-through-the-black-hole",
+   "category": "stellar bodies and awe",
+   "priority": "critical",
+   "title": "One can see the sky through the black hole",
+   "wrong": "Seen from the ground, clouds and the colour of the air show through the middle of the Well. It looks like a ring glued to the sky.",
+   "seen": "Look into the centre at dusk: there are clouds in it.",
+   "plan": "Put the hole behind the air correctly: air in front of it may glow, but nothing from behind may come through.",
+   "date": "2026-12-22",
+   "time": "12:17",
+   "state": "open"
+  },
+  {
+   "id": "bodies-have-no-weight-in-the-new-engine",
+   "category": "physics",
+   "priority": "high",
+   "title": "Bodies have no weight in the new engine",
+   "wrong": "There is no stumbling, no falling and no body that reacts to a push. A robust system for it is a wish of the owner.",
+   "seen": "Push the mannequin. It does not mind.",
+   "plan": "Muscles that hold the pose, joints with limits, and a loss of balance that depends on where and how hard one is hit.",
+   "date": "2026-12-22",
+   "time": "12:20",
+   "state": "open"
+  },
+  {
+   "id": "building-several-people-at-once-can-crash-the-en",
+   "category": "tools",
+   "priority": "high",
+   "title": "Building several people at once can crash the engine",
+   "wrong": "It stops in the graphics part while it copies data. The cause is unknown.",
+   "seen": "Build three people in a row and watch it leave.",
+   "plan": "Find the smallest case that still crashes. Until then: one person at a time.",
+   "date": "2026-12-22",
+   "time": "12:20",
+   "state": "open"
+  },
+  {
+   "id": "everybody-has-the-same-outfit",
+   "category": "people and animation",
+   "priority": "medium",
+   "title": "Everybody has the same outfit",
+   "wrong": "There is one set of clothes for all people so far, a shirt with shorts, in every climate.",
+   "seen": "Two people next to each other look like a team.",
+   "plan": "Clothes in layers with wear, dirt and different cuts, made for work and not for a catalogue.",
+   "date": "2026-12-22",
+   "time": "12:20",
+   "state": "open"
+  },
+  {
+   "id": "faces-cannot-move",
+   "category": "people and animation",
+   "priority": "high",
+   "title": "Faces cannot move",
+   "wrong": "The heads look good and do nothing. No blink, no speech, no pain.",
+   "seen": "Look at the portrait for longer than three seconds.",
+   "plan": "Connect the face rig, then blinking and gaze first, because those are missed first.",
+   "date": "2026-12-22",
+   "time": "12:20",
+   "state": "open"
+  },
+  {
+   "id": "hair-is-noisy-in-motion",
+   "category": "people and animation",
+   "priority": "medium",
+   "title": "Hair is noisy in motion",
+   "wrong": "The calm portrait adds up forty frames. A single frame has grain, worst in the hair.",
+   "seen": "The raw frame under Then and now shows it.",
+   "plan": "Test cheaper hair for people further away, and measure what clean hair costs up close.",
+   "date": "2026-12-22",
+   "time": "12:20",
+   "state": "open"
+  },
+  {
+   "id": "low-obstacles-stop-a-running-body-dead",
+   "category": "movement",
+   "priority": "high",
+   "title": "Low obstacles stop a running body dead",
+   "wrong": "In the old prototype a knee-high edge worked like a wall. The new movement still has to prove that it does better.",
+   "seen": "Run into a kerb at full speed.",
+   "plan": "The body climbs, vaults or stumbles, depending on height and speed.",
+   "date": "2026-12-22",
+   "time": "12:20",
+   "state": "open"
+  },
+  {
+   "id": "no-maker-s-ship-can-be-flown",
+   "category": "ships",
+   "priority": "medium",
+   "title": "No maker's ship can be flown",
+   "wrong": "Fighters of four makers, a boarding pod and a mothership exist as mock-ups only.",
+   "seen": "Everything under Ships that looks good says Mock-up.",
+   "plan": "One small ship first, all the way: rooms, damage, flight. Then the shipyards.",
+   "date": "2026-12-22",
+   "time": "12:20",
+   "state": "open"
+  },
+  {
+   "id": "no-wound-has-been-in-the-new-engine",
+   "category": "gore",
+   "priority": "high",
+   "title": "No wound has been in the new engine",
+   "wrong": "All of the new wounds are mock-ups or were tried on the old body.",
+   "seen": "The gore pictures carry the label Mock-up or Old version. None says In engine.",
+   "plan": "Bring one wound onto one moving body, at full quality, and measure it before there are twelve.",
+   "date": "2026-12-22",
+   "time": "12:20",
+   "state": "open"
+  },
+  {
+   "id": "nobody-has-played-the-movement-yet",
+   "category": "movement",
+   "priority": "high",
+   "title": "Nobody has played the movement yet",
+   "wrong": "Walking, running and jumping exist as measured curves and scripted films. No hand has steered them.",
+   "seen": "There is no way to see it, which is the problem.",
+   "plan": "A playable yard with a controller in the hand of the owner, then adjust until it feels right.",
+   "date": "2026-12-22",
+   "time": "12:20",
+   "state": "open"
+  },
+  {
+   "id": "nothing-makes-a-sound",
+   "category": "sound",
+   "priority": "high",
+   "title": "Nothing makes a sound",
+   "wrong": "No steps, no engines, no rain, no music. Voices are not cast.",
+   "seen": "Turn it up as far as you like.",
+   "plan": "Steps, room tone and the ship first. Then the score that follows the action.",
+   "date": "2026-12-22",
+   "time": "12:20",
+   "state": "open"
+  },
+  {
+   "id": "one-picture-for-each-kind-of-wound",
+   "category": "gore",
+   "priority": "medium",
+   "title": "One picture for each kind of wound",
+   "wrong": "The same weapon leaves the same wound every time.",
+   "seen": "Shoot twice.",
+   "plan": "Several shapes for each kind, and size and direction from the actual hit.",
+   "date": "2026-12-22",
+   "time": "12:20",
+   "state": "open"
+  },
+  {
+   "id": "planets-are-bare",
+   "category": "stellar bodies and awe",
+   "priority": "high",
+   "title": "Planets are bare",
+   "wrong": "Soft craters and dunes, no plants, no rocks of a size one could trip over, no trace of anybody.",
+   "seen": "The view from the seat: nothing to fly to.",
+   "plan": "Rock, dust and debris close to the player, landmarks far away, different rules for each world.",
+   "date": "2026-12-22",
+   "time": "12:20",
+   "state": "open"
+  },
+  {
+   "id": "the-cockpit-is-a-set-of-boards",
+   "category": "ships",
+   "priority": "medium",
+   "title": "The cockpit is a set of boards",
+   "wrong": "No switches, no scratches, nothing to read.",
+   "seen": "The view from the seat, lower half.",
+   "plan": "The cab of the chosen ship gets controls that work and a life before you.",
+   "date": "2026-12-22",
+   "time": "12:20",
+   "state": "open"
+  },
+  {
+   "id": "the-fog-is-an-even-veil",
+   "category": "atmosphere",
+   "priority": "medium",
+   "title": "The fog is an even veil",
+   "wrong": "The haze in the street is equally thick everywhere.",
+   "seen": "Compare the entrance of the alley with its end: same grey.",
+   "plan": "Thicker over warm drains and wet ground, thinner in a draught.",
+   "date": "2026-12-22",
+   "time": "12:20",
+   "state": "open"
+  },
+  {
+   "id": "the-player-s-ship-is-a-placeholder",
+   "category": "ships",
+   "priority": "critical",
+   "title": "The player's ship is a placeholder",
+   "wrong": "The ship in every flight picture was put together to test flying. It has no real cabin, no wear and no charm.",
+   "seen": "Smooth yellow shapes, a cockpit of plain boards.",
+   "plan": "Three candidates exist as mock-ups: bush plane, tug and truck. One gets chosen, then built for the engine with rooms inside.",
+   "date": "2026-12-22",
+   "time": "12:20",
+   "state": "open"
+  },
+  {
+   "id": "the-streets-are-empty",
+   "category": "people and animation",
+   "priority": "critical",
+   "title": "The streets are empty",
+   "wrong": "Not one person walks through the city. How many the Mac can carry has not been measured.",
+   "seen": "A noodle bar with one customer, and that one is a mannequin.",
+   "plan": "Build a crowd that gets cheaper with distance, measure it, then decide how full a street may be.",
+   "date": "2026-12-22",
+   "time": "12:20",
+   "state": "open"
+  },
+  {
+   "id": "the-voices-have-no-actors",
+   "category": "story",
+   "priority": "medium",
+   "title": "The voices have no actors",
+   "wrong": "The lines are written. How they will sound is open.",
+   "seen": "The mother speaks, in text.",
+   "plan": "Test readings, then a decision. Nothing goes on this site before that.",
+   "date": "2026-12-22",
+   "time": "12:20",
+   "state": "open"
+  },
+  {
+   "id": "the-well-does-not-light-the-world-enough",
+   "category": "stellar bodies and awe",
+   "priority": "high",
+   "title": "The Well does not light the world enough",
+   "wrong": "A thing that fills a quarter of the sky should colour the ground and give shadows. It hardly does.",
+   "seen": "The plain at dusk is lit by the sun alone, as far as one can tell.",
+   "plan": "Treat it as a lamp with a size: soft shadows, its own colour, visible at night.",
+   "date": "2026-12-22",
+   "time": "12:20",
+   "state": "open"
+  },
+  {
+   "id": "the-well-is-too-tidy",
+   "category": "stellar bodies and awe",
+   "priority": "high",
+   "title": "The Well is too tidy",
+   "wrong": "Its ring glows evenly. No knots, no flicker, and the side that turns towards us is hardly brighter.",
+   "seen": "The ring from space looks like a neon tube.",
+   "plan": "Uneven, turning matter, one clearly brighter side, slow changes one notices after a minute.",
+   "date": "2026-12-22",
+   "time": "12:20",
+   "state": "open"
+  },
+  {
+   "id": "there-is-no-game-in-the-new-engine",
+   "category": "story",
+   "priority": "critical",
+   "title": "There is no game in the new engine",
+   "wrong": "The old version could be played. The new one has a street, a sky, a flight and tests, but no mission, no shop and no reason to do anything.",
+   "seen": "Start it and wait for something to happen.",
+   "plan": "Join the parts in one short playable stretch first: get up, walk through the street, board, fly, land.",
+   "date": "2026-12-22",
+   "time": "12:20",
+   "state": "open"
+  },
+  {
+   "id": "torn-skin-looks-like-small-tongues",
+   "category": "gore",
+   "priority": "high",
+   "title": "Torn skin looks like small tongues",
+   "wrong": "The edges of the large wounds curl in even, rounded flaps. Real tears are uneven.",
+   "seen": "Look at the rim of the larger wounds.",
+   "plan": "Tear along the directions of the skin, with different lengths and thin, drying edges.",
+   "date": "2026-12-22",
+   "time": "12:20",
+   "state": "open"
+  },
+  {
+   "id": "wounds-are-too-clean-and-blood-stays-where-it-is",
+   "category": "gore",
+   "priority": "medium",
+   "title": "Wounds are too clean, and blood stays where it is",
+   "wrong": "There is no powder, no cloth, no dirt in them, and blood does not run down.",
+   "seen": "Every wound looks washed.",
+   "plan": "Blood that follows gravity, soaks into cloth and dries. Dirt from the ground it fell on.",
+   "date": "2026-12-22",
+   "time": "12:20",
+   "state": "open"
+  }
+ ],
+ "goal": [
+  {
+   "id": "a-city-that-does-not-end-after-one-street",
+   "state": "planned",
+   "title": "A city that does not end after one street",
+   "text": "Look up and there is more of it. Fly up and there is still more.",
+   "date": "2026-12-22",
+   "time": "12:20",
+   "system": "city",
+   "picture": {
+    "name": "a-city-that-does-not-end-after-one-street",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1080
+   },
+   "alt": "The skyline of a large night city in the old version.",
+   "kind": "old",
+   "made": "A picture from the old Godot version. The idea is right. The boxes are boxes."
+  },
+  {
+   "id": "a-score-that-follows-you",
+   "state": "planned",
+   "title": "A score that follows you",
+   "text": "Orchestra and synthesiser in layers, and beneath them small organic noises taken from the game itself. It knows whether you are hiding, running or alone with the Well.",
+   "date": "2026-12-22",
+   "time": "12:20",
+   "system": "sound"
+  },
+  {
+   "id": "a-ship-you-owe-money-for",
+   "state": "in work",
+   "title": "A ship you owe money for",
+   "text": "Home, workplace and debt in one. You know which door sticks. The crane is for cargo, and for everything that is not cargo.",
+   "date": "2026-12-22",
+   "time": "12:20",
+   "system": "ships",
+   "picture": {
+    "name": "a-ship-you-owe-money-for",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1080
+   },
+   "alt": "The worn yellow ship from behind on desert ground with its ramp open and a crane.",
+   "kind": "goal",
+   "made": "A Blender render of the bush plane, one of three candidates."
+  },
+  {
+   "id": "a-spaceport",
+   "state": "planned",
+   "title": "A spaceport",
+   "text": "Noise, heat, floodlights, queues. A ship lands next to you, and you feel in your stomach how heavy it is.",
+   "date": "2026-12-22",
+   "time": "12:20",
+   "system": "ships"
+  },
+  {
+   "id": "air-that-notices-you",
+   "state": "planned",
+   "title": "Air that notices you",
+   "text": "Steam parts around you and closes behind you. A vent pulls smoke towards itself, a door lets a draught in, and an open hull takes everything.",
+   "date": "2026-12-22",
+   "time": "12:20",
+   "system": "effects"
+  },
+  {
+   "id": "animals-that-have-other-things-to-do",
+   "state": "idea",
+   "title": "Animals that have other things to do",
+   "text": "They eat, flee, sleep and get in the way. Some of them give light. None of them is there for you.",
+   "date": "2026-12-22",
+   "time": "12:20",
+   "system": "wildlife",
+   "picture": {
+    "name": "animals-that-have-other-things-to-do",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1080
+   },
+   "alt": "Shaggy animals with glowing bulbs in a red forest, old version.",
+   "kind": "old",
+   "made": "A picture from the old Godot version."
+  },
+  {
+   "id": "battles-between-hundreds-of-ships",
+   "state": "planned",
+   "title": "Battles between hundreds of ships",
+   "text": "From far away it is a pretty light. Closer, it is work. Closest, it is somebody you know.",
+   "date": "2026-12-22",
+   "time": "12:20",
+   "system": "ships",
+   "picture": {
+    "name": "battles-between-hundreds-of-ships",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1080
+   },
+   "alt": "A small ship flies towards two giant ships that exchange beams in front of a large ring, old version.",
+   "kind": "old",
+   "made": "A picture from the old Godot version."
+  },
+  {
+   "id": "boarding",
+   "state": "planned",
+   "title": "Boarding",
+   "text": "A pod with claws sits down on your hull and starts to cut. You hear it before you see it, and you have about a minute to find a weapon.",
+   "date": "2026-12-22",
+   "time": "12:20",
+   "system": "ships",
+   "picture": {
+    "name": "boarding",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1080
+   },
+   "alt": "A pod with claws cuts into a metal hull, sparks fly.",
+   "kind": "goal",
+   "made": "A Blender render."
+  },
+  {
+   "id": "bodies-that-lose-their-balance",
+   "state": "in work",
+   "title": "Bodies that lose their balance",
+   "text": "A shove, a step missed, a bullet in the leg: people stumble, catch themselves or do not. No two falls are the same.",
+   "date": "2026-12-22",
+   "time": "12:20",
+   "system": "movement"
+  },
+  {
+   "id": "build-a-base",
+   "state": "planned",
+   "title": "Build a base",
+   "text": "A roof first, then air, then a door that can be locked. The order matters.",
+   "date": "2026-12-22",
+   "time": "12:20",
+   "system": "land",
+   "picture": {
+    "name": "build-a-base",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1080
+   },
+   "alt": "A black house among red plants under a large ring, old version.",
+   "kind": "old",
+   "made": "A picture from the old Godot version."
+  },
+  {
+   "id": "crowds-with-errands",
+   "state": "planned",
+   "title": "Crowds with errands",
+   "text": "People who are on their way somewhere, step aside, stare, or run once it gets loud.",
+   "date": "2026-12-22",
+   "time": "12:20",
+   "system": "people"
+  },
+  {
+   "id": "every-ship-can-be-taken-apart",
+   "state": "planned",
+   "title": "Every ship can be taken apart",
+   "text": "Nothing is a shell. What you see from outside is bolted to something inside, and what you unbolt can be sold.",
+   "date": "2026-12-22",
+   "time": "12:20",
+   "system": "ships",
+   "picture": {
+    "name": "every-ship-can-be-taken-apart",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1080
+   },
+   "alt": "A fighter taken apart into its pieces on trestles.",
+   "kind": "goal",
+   "made": "A Blender render."
+  },
+  {
+   "id": "layered-wounds",
+   "state": "in work",
+   "title": "Layered wounds",
+   "text": "Cloth, skin, fat, muscle, bone, and each of them reacts in its own way to a blade, a bullet or a fire. It should be hard to look at and never be a joke.",
+   "date": "2026-12-22",
+   "time": "12:20",
+   "system": "gore",
+   "sensitive": true,
+   "picture": {
+    "name": "layered-wounds",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 2400,
+    "h": 1800
+   },
+   "alt": "Twelve different wound types on a flat sheet of skin.",
+   "kind": "goal",
+   "made": "A Blender render, the same sheet as under Now."
+  },
+  {
+   "id": "living-on-board",
+   "state": "planned",
+   "title": "Living on board",
+   "text": "Sleep, cook, repair, hang up a picture. After ten hours the ship should look as if it were you who lived there.",
+   "date": "2026-12-22",
+   "time": "12:20",
+   "system": "rooms",
+   "picture": {
+    "name": "living-on-board",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1080
+   },
+   "alt": "A narrow worn cabin with a bare bulb, a bunk and a porthole.",
+   "kind": "goal",
+   "made": "A Blender render, the same study as under Now."
+  },
+  {
+   "id": "many-star-systems",
+   "state": "planned",
+   "title": "Many star systems",
+   "text": "Each with its own light, its own law and its own way to be poor. Travel takes a decision and not a loading screen.",
+   "date": "2026-12-22",
+   "time": "12:20",
+   "system": "sky"
+  },
+  {
+   "id": "mining-that-pays",
+   "state": "planned",
+   "title": "Mining that pays",
+   "text": "Cut the rock, let it break, sort what is worth something. The vein inside is really there before you cut.",
+   "date": "2026-12-22",
+   "time": "12:20",
+   "system": "mining"
+  },
+  {
+   "id": "motherships",
+   "state": "planned",
+   "title": "Motherships",
+   "text": "So large that you mistake it for a place. It has docks, offices, and somebody with a window seat who watches you arrive.",
+   "date": "2026-12-22",
+   "time": "12:20",
+   "system": "ships",
+   "picture": {
+    "name": "motherships",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1080
+   },
+   "alt": "A long black mothership of two ribbons with a thin pink line of light, in space.",
+   "kind": "goal",
+   "made": "A Blender render."
+  },
+  {
+   "id": "movement-with-weight",
+   "state": "in work",
+   "title": "Movement with weight",
+   "text": "Fast, but never weightless. You feel the start, the turn and the landing, and after a week your hands do it alone.",
+   "date": "2026-12-22",
+   "time": "12:20",
+   "system": "movement"
+  },
+  {
+   "id": "radios-bars-and-clubs-with-music",
+   "state": "planned",
+   "title": "Radios, bars and clubs with music",
+   "text": "Synthwave from a bad loudspeaker behind the counter, muffled through the wall next door, planned with the music of Karl Casey.",
+   "date": "2026-12-22",
+   "time": "12:20",
+   "system": "sound"
+  },
+  {
+   "id": "ships-that-break-open",
+   "state": "planned",
+   "title": "Ships that break open",
+   "text": "A hit opens the hull where it was hit. Behind it are rooms, and in the rooms were people.",
+   "date": "2026-12-22",
+   "time": "12:20",
+   "system": "ships",
+   "picture": {
+    "name": "ships-that-break-open",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1080
+   },
+   "alt": "A large hole in the hull of a black ship shows several decks inside.",
+   "kind": "goal",
+   "made": "A Blender render."
+  },
+  {
+   "id": "shipyards-that-disagree",
+   "state": "planned",
+   "title": "Shipyards that disagree",
+   "text": "Every maker has its own idea of what a ship is, from flying toolboxes to jewellery with guns. Parts are modular and can be swapped, as long as physics agrees. A few ships cannot be changed at all, and their owners will tell you why.",
+   "date": "2026-12-22",
+   "time": "12:20",
+   "system": "ships",
+   "picture": {
+    "name": "shipyards-that-disagree",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1080
+   },
+   "alt": "Eight fighters of four makers in different styles.",
+   "kind": "goal",
+   "made": "A Blender render: eight fighters of four makers."
+  },
+  {
+   "id": "the-station-of-lamps",
+   "state": "planned",
+   "title": "The station of lamps",
+   "text": "An old station, dark except for its lamps. Where gravity comes from depends on where you stand. More is not said here.",
+   "date": "2026-12-22",
+   "time": "12:20",
+   "system": "rooms"
+  },
+  {
+   "id": "trade-law-and-debts",
+   "state": "planned",
+   "title": "Trade, law and debts",
+   "text": "Everything has a price, a tax and somebody who avoids both. Crime works until it does not.",
+   "date": "2026-12-22",
+   "time": "12:20",
+   "system": "story"
+  },
+  {
+   "id": "weather-that-arrives",
+   "state": "planned",
+   "title": "Weather that arrives",
+   "text": "You see the front an hour before it reaches you. Then you tie things down, or you find out what was loose.",
+   "date": "2026-12-22",
+   "time": "12:20",
+   "system": "effects",
+   "picture": {
+    "name": "weather-that-arrives",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1080
+   },
+   "alt": "A wall of brown dust balls rolls over a plain, old version.",
+   "kind": "old",
+   "made": "A picture from the old Godot version, brown balls included."
+  }
+ ],
+ "number": [
+  {
+   "id": "2026-12-22-1200-the-alley-at-night",
+   "date": "2026-12-22",
+   "time": "12:00",
+   "scene": "The alley at night",
+   "ms": 31.0,
+   "size": "3456x2234",
+   "inner": 50,
+   "text": "The scene of the wet alley, alone on the graphics chip, without crowds. Inner size is the size that is really drawn before upscaling. Readings vary by up to 0.8 ms.",
+   "parts": [
+    {
+     "name": "Reflections",
+     "ms": 6.2
+    },
+    {
+     "name": "Lamps and their shadows",
+     "ms": 5.8
+    },
+    {
+     "name": "Upscaling to full size",
+     "ms": 5.5
+    },
+    {
+     "name": "Bounced light",
+     "ms": 3.5
+    },
+    {
+     "name": "Putting light on surfaces",
+     "ms": 3.1
+    }
+   ]
+  }
+ ],
+ "milestone": [
+  {
+   "id": "version-0-1-a-playable-sketch",
+   "date": "2026-12-22",
+   "time": "03:39",
+   "title": "Version 0.1, a playable sketch",
+   "text": "Made in Godot in one night. Streets, flight, fights, a base, all of it crude. It proved the idea and nothing about the looks."
+  },
+  {
+   "id": "the-decision-for-unreal-engine-5-9",
+   "date": "2026-12-22",
+   "time": "09:12",
+   "title": "The decision for Unreal Engine 5.9",
+   "text": "The old version is frozen. The new one starts from nothing, because realistic was the word."
+  },
+  {
+   "id": "first-day-in-the-new-engine",
+   "date": "2026-12-22",
+   "time": "10:18",
+   "title": "First day in the new engine",
+   "text": "The project, the rules for builds and the first plans are stored."
+  },
+  {
+   "id": "a-law-for-many-star-systems",
+   "date": "2026-12-22",
+   "time": "10:54",
+   "title": "A law for many star systems",
+   "text": "Everything a machine makes has to follow one set of rules, so that a hundred systems still fit together."
+  },
+  {
+   "id": "a-target-40-pictures-a-second",
+   "date": "2026-12-22",
+   "time": "11:11",
+   "title": "A target: 40 pictures a second",
+   "text": "30 in a beauty mode, 60 in a fast one. Everything is measured against it from now on."
+  },
+  {
+   "id": "the-first-good-face",
+   "date": "2026-12-22",
+   "time": "11:16",
+   "title": "The first good face",
+   "text": "A stock face, one lamp, forty frames added up."
+  },
+  {
+   "id": "the-parts-agree-on-how-they-talk-to-each-other",
+   "date": "2026-12-22",
+   "time": "11:44",
+   "title": "The parts agree on how they talk to each other",
+   "text": "19 of 19 tests pass. Several parts can now be built side by side."
+  },
+  {
+   "id": "the-alley-gets-weather",
+   "date": "2026-12-22",
+   "time": "11:49",
+   "title": "The alley gets weather",
+   "text": "Fog, steam and drizzle. Loose things rest on the ground, and the cut in the reflections is gone."
+  },
+  {
+   "id": "first-whole-trip-without-a-cut",
+   "date": "2026-12-22",
+   "time": "11:50",
+   "title": "First whole trip without a cut",
+   "text": "Ground, orbit, another planet, landing. 190.6 seconds, touchdown at 0.00 m/s, with a placeholder ship and an autopilot that does not get nervous."
+  },
+  {
+   "id": "first-honest-frame-time",
+   "date": "2026-12-22",
+   "time": "12:00",
+   "title": "First honest frame time",
+   "text": "31.0 ms in the alley. The goal is 25. At least it is known now."
+  },
+  {
+   "id": "shipyards-on-paper",
+   "date": "2026-12-22",
+   "time": "12:09",
+   "title": "Shipyards on paper",
+   "text": "Makers with their own styles, modular ships, and physical rules that both have to obey."
+  },
+  {
+   "id": "a-body-runs",
+   "date": "2026-12-22",
+   "time": "12:18",
+   "title": "A body runs",
+   "text": "Stairs, a leap and a landing in a scripted test film."
+  }
+ ]
+}

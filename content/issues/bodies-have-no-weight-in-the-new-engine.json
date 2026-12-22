@@ -1,0 +1,12 @@
+{
+  "id": "bodies-have-no-weight-in-the-new-engine",
+  "category": "physics",
+  "priority": "high",
+  "title": "Bodies have no weight in the new engine",
+  "wrong": "There is no stumbling, no falling and no body that reacts to a push. A robust system for it is a wish of the owner.",
+  "seen": "Push the mannequin. It does not mind.",
+  "plan": "Muscles that hold the pose, joints with limits, and a loss of balance that depends on where and how hard one is hit.",
+  "date": "2026-12-22",
+  "time": "12:20",
+  "state": "open"
+}

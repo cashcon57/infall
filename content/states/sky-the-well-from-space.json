@@ -1,0 +1,18 @@
+{
+  "id": "sky-the-well-from-space",
+  "system": "sky",
+  "date": "2026-12-22",
+  "time": "11:50",
+  "kind": "engine",
+  "picture": {
+    "name": "sky-the-well-from-space",
+    "widths": [
+      960
+    ],
+    "w": 960,
+    "h": 540
+  },
+  "title": "The Well from space",
+  "text": "The light of the disc now bends around the hole. The far side of the disc appears above it, as it should. The ship is a placeholder.",
+  "alt": "A black hole with a thin bright ring and disc line, a sun on the left, a small dark ship seen from behind."
+}

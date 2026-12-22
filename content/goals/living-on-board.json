@@ -1,0 +1,21 @@
+{
+  "id": "living-on-board",
+  "state": "planned",
+  "title": "Living on board",
+  "text": "Sleep, cook, repair, hang up a picture. After ten hours the ship should look as if it were you who lived there.",
+  "date": "2026-12-22",
+  "time": "12:20",
+  "system": "rooms",
+  "picture": {
+    "name": "living-on-board",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1080
+  },
+  "alt": "A narrow worn cabin with a bare bulb, a bunk and a porthole.",
+  "kind": "goal",
+  "made": "A Blender render, the same study as under Now."
+}

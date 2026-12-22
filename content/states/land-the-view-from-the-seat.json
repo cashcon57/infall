@@ -1,0 +1,18 @@
+{
+  "id": "land-the-view-from-the-seat",
+  "system": "land",
+  "date": "2026-12-22",
+  "time": "11:51",
+  "kind": "engine",
+  "picture": {
+    "name": "land-the-view-from-the-seat",
+    "widths": [
+      960
+    ],
+    "w": 960,
+    "h": 540
+  },
+  "title": "The view from the seat",
+  "text": "Dunes and craters out to the horizon, seen through the window of a placeholder cockpit. No plants, no rocks, no reason to stop.",
+  "alt": "View from a plain cockpit over dunes and craters at dusk."
+}

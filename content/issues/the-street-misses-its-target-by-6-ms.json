@@ -1,0 +1,12 @@
+{
+  "id": "the-street-misses-its-target-by-6-ms",
+  "category": "performance",
+  "priority": "critical",
+  "title": "The street misses its target by 6 ms",
+  "wrong": "One picture takes 31.0 ms. The goal is 25. And that is an alley without a crowd.",
+  "seen": "At 32 pictures a second, turning the head feels heavy.",
+  "plan": "Look at the largest eaters first: reflections (6.2 ms), lamps (5.8) and upscaling (5.5). Fog costs about 2.",
+  "date": "2026-12-22",
+  "time": "12:00",
+  "state": "open"
+}

@@ -1,0 +1,12 @@
+{
+  "id": "the-streets-are-empty",
+  "category": "people and animation",
+  "priority": "critical",
+  "title": "The streets are empty",
+  "wrong": "Not one person walks through the city. How many the Mac can carry has not been measured.",
+  "seen": "A noodle bar with one customer, and that one is a mannequin.",
+  "plan": "Build a crowd that gets cheaper with distance, measure it, then decide how full a street may be.",
+  "date": "2026-12-22",
+  "time": "12:20",
+  "state": "open"
+}

@@ -1,0 +1,19 @@
+{
+  "id": "city-a-wet-alley-with-nine-minute-beds",
+  "system": "city",
+  "date": "2026-12-22",
+  "time": "11:44",
+  "kind": "engine",
+  "picture": {
+    "name": "city-a-wet-alley-with-nine-minute-beds",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1080
+  },
+  "title": "A wet alley with nine-minute beds",
+  "text": "The bags lie on the ground now, the cut in the reflections is gone, and there is haze, steam and drizzle. The customer at the noodle counter is a mannequin. There is no food either.",
+  "alt": "A wet alley at night in blue and pink light, puddles, steam, rubbish bags on the ground, a cyan sign SLEEP 9 MIN and a pale mannequin at a noodle counter."
+}

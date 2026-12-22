@@ -1,0 +1,16 @@
+[
+  {"id": "city", "name": "Streets and cities"},
+  {"id": "sky", "name": "The Well and the sky"},
+  {"id": "flight", "name": "Flight"},
+  {"id": "ships", "name": "Ships"},
+  {"id": "people", "name": "People"},
+  {"id": "land", "name": "Worlds and ground"},
+  {"id": "mining", "name": "Mining"},
+  {"id": "effects", "name": "Fire, smoke and air"},
+  {"id": "rooms", "name": "Rooms"},
+  {"id": "gore", "name": "Wounds and blood"},
+  {"id": "wildlife", "name": "Animals and plants"},
+  {"id": "movement", "name": "Movement"},
+  {"id": "sound", "name": "Sound and music"},
+  {"id": "story", "name": "Story"}
+]

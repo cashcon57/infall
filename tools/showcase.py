@@ -1,0 +1,557 @@
+"""The showcase tool: checks an entry, makes the web pictures, rebuilds the pages, publishes. Standard library only.
+
+Every change is made in a throwaway worktree on top of the newest published state. The clone itself and the site
+change only after everything has passed, so a mistake leaves nothing behind."""
+import argparse, datetime, importlib.util, json, os, pathlib, re, subprocess, sys, tempfile, time, zoneinfo
+
+CLONE = pathlib.Path(__file__).resolve().parent.parent
+LOCK = CLONE / ".git" / "showcase.lock"
+PRIVATE = CLONE / ".git" / "info" / "showcase-private.txt"   # words that may not appear. Never published, on purpose.
+KINDS = ("engine", "mockup", "goal", "old")
+CATEGORIES = ("graphics", "performance", "physics", "movement", "people and animation", "gore",
+              "stellar bodies and awe", "atmosphere", "ships", "sound", "story", "tools")
+PRIORITIES = ("critical", "high", "medium", "low")
+ISSUE_STATES = ("open", "in work", "solved")
+GOAL_STATES = ("idea", "planned", "in work", "done")
+FOLDERS = {"state": "states", "issue": "issues", "goal": "goals", "number": "numbers", "milestone": "milestones"}
+FIELDS = {  # needed, allowed besides
+    "state": ({"system", "title", "text", "date", "time"}, {"kind", "picture", "alt", "sensitive", "front"}),
+    "issue": ({"category", "priority", "title", "wrong", "seen", "plan", "state", "date", "time"}, {"solved", "how", "picture", "alt", "kind", "sensitive"}),
+    "goal": ({"title", "text", "state", "date", "time"}, {"system", "kind", "picture", "alt", "made", "sensitive"}),
+    "number": ({"scene", "ms", "size", "text", "date", "time"}, {"inner", "parts"}),
+    "milestone": ({"title", "text", "date", "time"}, set()),
+}
+
+
+class Stop(Exception):
+    pass
+
+
+def run(*cmd, cwd=None, ok=False):
+    r = subprocess.run([str(c) for c in cmd], cwd=cwd, capture_output=True, text=True)
+    if r.returncode and not ok:
+        raise Stop(f"`{' '.join(str(c) for c in cmd[:4])}` failed: {(r.stderr or r.stdout).strip()[-400:]}")
+    return r
+
+
+def git(*a, cwd=CLONE, ok=False):
+    return run("git", *a, cwd=cwd, ok=ok)
+
+
+def now():
+    return datetime.datetime.now(zoneinfo.ZoneInfo("America/Chicago"))
+
+
+# ---------------------------------------------------------------- what may not be published
+SECRETS = [
+    (r"/Users/|/home/\w|/private/|/Volumes/|/var/folders|(?<![\w.])~/", "a private file path"),
+    (r"[\w.+-]+@[\w-]+\.[A-Za-z]{2,}", "an email address"),
+    (r"\b(?:10|127)\.\d+\.\d+\.\d+\b|\b192\.168\.\d+\.\d+\b|\b172\.(?:1[6-9]|2\d|3[01])\.\d+\.\d+\b|\b100\.(?:6[4-9]|[7-9]\d|1[01]\d|12[0-7])\.\d+\.\d+\b|\b[\w-]+\.(?:local|ts\.net)\b", "a home network address"),
+    (r"\bsk-[\w-]{16,}|\bgh[oprsu]_\w{20,}|\bgithub_pat_\w+|\bAKIA\w{12,}|\bxox[abp]-|-----BEGIN|\beyJ[\w-]{20,}\.|\bhf_\w{20,}|\bAIza[\w-]{30,}", "a key or token"),
+    (r"(?i)\b(?:password|passwd|secret|api[_ ]?key|token)\s*[:=]\s*\S+", "a password or key"),
+    (r"\b[0-9a-f]{40,}\b", "a long key-like number"),
+]
+_words = _quotes = None
+
+
+def private_words():
+    """Names from this Mac and the private list, one per line. `spoiler: x` lines are plot."""
+    global _words
+    if _words is None:
+        _words = []
+        full = run("id", "-F", ok=True).stdout.split()
+        for w in full[1:] + [run("scutil", "--get", "LocalHostName", ok=True).stdout.strip()]:
+            if len(w) > 3:
+                _words.append((re.compile(r"(?i)(?<!\w)" + re.escape(w) + r"(?!\w)"), "a personal name"))
+        if full and len(full[0]) > 2:   # may be an ordinary word too: only with a capital letter
+            _words.append((re.compile(r"(?<!\w)" + re.escape(full[0].capitalize()) + r"(?!\w)"), "a personal name"))
+        if PRIVATE.exists():
+            for line in PRIVATE.read_text().splitlines():
+                line = line.strip()
+                if not line or line[0] == "#":
+                    continue
+                what = "something private"
+                if line.startswith("spoiler:"):
+                    what, line = "a part of the plot (no spoilers)", line[8:].strip()
+                _words.append((re.compile(r"(?i)(?<!\w)" + re.escape(line) + r"(?!\w)"), what))
+    return _words
+
+
+def shingles(text, n=7):
+    w = re.findall(r"[a-z0-9']+", text.lower().replace("\u2019", "'"))
+    return {" ".join(w[i:i + n]) for i in range(len(w) - n + 1)}
+
+
+def quoted():
+    """Seven words in a row out of something that stands in quotes in the design papers: a message or a line of the story."""
+    global _quotes
+    if _quotes is None:
+        _quotes = set()
+        for f in (CLONE.parent / "infall-ue" / "docs").glob("*.md"):
+            for q in re.findall(r"[\"\u201c]([^\"\u201d\n]{30,})[\"\u201d]", f.read_text(errors="ignore")):
+                _quotes |= shingles(q)
+    return _quotes
+
+
+def refuse_private(text, where):
+    for pattern, what in SECRETS:
+        m = re.search(pattern, text)
+        if m:
+            raise Stop(f"{where} contains {what} (starts with \"{m.group(0)[:6]}\"). Take it out and try again.")
+    for pattern, what in private_words():
+        m = pattern.search(text)
+        if m:
+            raise Stop(f"{where} contains {what}: \"{m.group(0)}\". Take it out and try again.")
+
+
+# ---------------------------------------------------------------- checks
+def systems(root):
+    return {s["id"]: s for s in json.loads((root / "content" / "systems.json").read_text())}
+
+
+def check_entry(root, kind, e, where=None):
+    where = where or f"This {kind}"
+    need, more = FIELDS[kind]
+    missing = sorted(k for k in need if e.get(k) in (None, ""))
+    if missing:
+        raise Stop(f"{where} lacks: {', '.join(missing)}.")
+    extra = sorted(set(e) - need - more - {"id"})
+    if extra:
+        raise Stop(f"{where} has unknown fields: {', '.join(extra)}. Allowed: {', '.join(sorted(need | more))}.")
+
+    def one_of(field, allowed):
+        if e.get(field) is not None and e[field] not in allowed:
+            raise Stop(f"{where}: {field} is \"{e[field]}\", but it has to be one of: {', '.join(allowed)}.")
+    one_of("kind", KINDS)
+    one_of("system", tuple(systems(root)))
+    if kind == "issue":
+        one_of("category", CATEGORIES), one_of("priority", PRIORITIES), one_of("state", ISSUE_STATES)
+        if e["state"] == "solved" and not (e.get("solved") and e.get("how")):
+            raise Stop(f"{where} is solved, so it needs the date (solved) and how it was solved (how).")
+    if kind == "goal":
+        one_of("state", GOAL_STATES)
+    for f in ("date", "solved"):
+        if e.get(f):
+            try:
+                day = datetime.date.fromisoformat(e[f])
+            except (ValueError, TypeError):
+                raise Stop(f"{where}: {f} is \"{e[f]}\", but it has to look like 2026-12-22.")
+            if day > now().date():
+                raise Stop(f"{where}: {f} {e[f]} lies in the future.")
+    if not re.fullmatch(r"([01]\d|2[0-3]):[0-5]\d", e["time"]):
+        raise Stop(f"{where}: time is \"{e['time']}\", but it has to look like 14:05 (US Central).")
+    if kind == "number":
+        if not isinstance(e["ms"], (int, float)) or not 0 < e["ms"] < 2000:
+            raise Stop(f"{where}: ms has to be a number of milliseconds for one picture, for example 31.0.")
+        if not re.fullmatch(r"\d{3,5}x\d{3,5}", e["size"]):
+            raise Stop(f"{where}: size has to look like 3456x2234.")
+        if sum(p["ms"] for p in e.get("parts", [])) > e["ms"] + 0.05:
+            raise Stop(f"{where}: the parts add up to more than the whole picture.")
+    if len(e.get("title", "")) > 90:
+        raise Stop(f"{where}: the title has {len(e['title'])} characters, at most 90 fit.")
+    for f, v in e.items():
+        if isinstance(v, str) and len(v) > 900:
+            raise Stop(f"{where}: {f} has {len(v)} characters, at most 900 fit.")
+    if e.get("picture"):
+        if not e.get("alt"):
+            raise Stop(f"{where} has a picture, so it needs --alt: what one really sees in it.")
+        if not e.get("kind"):
+            raise Stop(f"{where} has a picture, so it needs --kind: {', '.join(KINDS)}.")
+    elif e.get("kind"):
+        raise Stop(f"{where} has a kind but no picture. Leave --kind out: the page then says \"No picture yet\".")
+    refuse_private(json.dumps({k: v for k, v in e.items() if k != "picture"}, ensure_ascii=False), where)
+    hit = [s for f in ("title", "text", "wrong", "seen", "plan", "how", "alt") for s in shingles(e.get(f, "")) if s in quoted()]
+    if hit:
+        raise Stop(f"{where} repeats quoted words from the design papers (\"{hit[0]}\"). Say it in other words.")
+
+
+def load(root):
+    data = {}
+    for kind, folder in FOLDERS.items():
+        data[kind] = []
+        for f in sorted((root / "content" / folder).glob("*.json")):
+            try:
+                e = json.loads(f.read_text())
+            except ValueError as err:
+                raise Stop(f"{folder}/{f.name} is not valid JSON: {err}")
+            if e.get("id") != f.stem:
+                raise Stop(f"{folder}/{f.name}: the id inside is \"{e.get('id')}\".")
+            data[kind].append(e)
+        data[kind].sort(key=lambda e: (e.get("date", ""), e.get("time", ""), e["id"]))
+    return data
+
+
+def check_all(root):
+    data = load(root)
+    used = set()
+    for kind, entries in data.items():
+        for e in entries:
+            check_entry(root, kind, e, f"{FOLDERS[kind]}/{e['id']}")
+            p = e.get("picture")
+            if p:
+                for v in [f"{p['name']}-{w}.webp" for w in p["widths"]] + ([f"{p['name']}-veil.webp"] if e.get("sensitive") else []):
+                    if not (root / "pics" / v).is_file():
+                        raise Stop(f"{FOLDERS[kind]}/{e['id']}: the picture pics/{v} is missing.")
+                    used.add(v)
+    for f in (root / "pics").glob("*"):
+        if f.name not in used:
+            raise Stop(f"pics/{f.name} belongs to no entry.")
+        head = f.read_bytes()
+        if b"EXIF" in head[:64] or b"XMP " in head[-4096:] or b"EXIF" in head[-4096:]:
+            raise Stop(f"pics/{f.name} still carries metadata.")
+    for f in git("ls-files", "-co", "--exclude-standard", cwd=root).stdout.splitlines():
+        if f.endswith((".md", ".html", ".json", ".css", ".js", ".sh", ".py", ".txt", ".svg", ".xml")) \
+                and f not in ("tools/showcase.py", "assets/fonts/OFL.txt") and (root / f).exists():
+            refuse_private((root / f).read_text(errors="ignore"), f)
+    return data
+
+
+# ---------------------------------------------------------------- pictures
+def size_of(path):
+    out = run("magick", "identify", "-format", "%w %h\n", str(path) + "[0]", ok=True)
+    if out.returncode or not out.stdout.strip():
+        raise Stop(f"{pathlib.Path(path).name} is not a picture that can be read.")
+    return tuple(int(x) for x in out.stdout.split()[:2])
+
+
+def make_picture(root, source, name, crop=None, sensitive=False):
+    src = pathlib.Path(source).expanduser()
+    if not src.is_file():
+        raise Stop(f"There is no picture at {source}.")
+    if "Epic Games" in str(src):
+        raise Stop("Pictures of the engine maker are not ours to publish.")
+    w, h = size_of(src)
+    if crop:
+        m = re.fullmatch(r"(\d+)x(\d+)\+(\d+)\+(\d+)", crop)
+        if not m or int(m[1]) + int(m[3]) > w or int(m[2]) + int(m[4]) > h:
+            raise Stop(f"--crop {crop} does not fit into {w}x{h}. It has to look like 900x1000+0+0.")
+        w, h = int(m[1]), int(m[2])
+    if w < 800:
+        raise Stop(f"{src.name} is only {w} wide. At least 800 is needed.")
+    widths = [960] if w <= 960 else [960, min(w, 1920)]
+    widths = [min(x, w) for x in widths]
+    (root / "pics").mkdir(exist_ok=True)
+    for x in widths:
+        cmd = ["cwebp", "-quiet", "-m", "6", "-q", "84", "-metadata", "none", "-sharp_yuv"]
+        if crop:
+            cmd += ["-crop", m[3], m[4], m[1], m[2]]
+        if x != w:
+            cmd += ["-resize", x, 0]
+        run(*cmd, src, "-o", root / "pics" / f"{name}-{x}.webp")
+    if sensitive:
+        big = root / "pics" / f"{name}-{widths[0]}.webp"
+        run("magick", big, "-resize", "24x", "-blur", "0x2", "-modulate", "55,45", "-strip", "-quality", "60", root / "pics" / f"{name}-veil.webp")
+    return {"name": name, "widths": widths, "w": w, "h": h}
+
+
+# ---------------------------------------------------------------- publishing
+def take_lock():
+    end = time.time() + 180
+    told = False
+    while True:
+        try:
+            LOCK.mkdir()
+            (LOCK / "pid").write_text(str(os.getpid()))
+            return
+        except FileExistsError:
+            try:
+                pid = int((LOCK / "pid").read_text())
+                os.kill(pid, 0)
+            except (OSError, ValueError):
+                # the owner is gone, or has not written its number yet
+                try:
+                    if time.time() - LOCK.stat().st_mtime > 5:
+                        drop_lock()
+                        continue
+                except OSError:
+                    continue
+            if not told:
+                print("Somebody else is publishing. Waiting.", file=sys.stderr)
+                told = True
+            if time.time() > end:
+                raise Stop("Another agent has held the lock for three minutes. Nothing was changed. Try again later.")
+            time.sleep(0.4)
+
+
+def drop_lock():
+    (LOCK / "pid").unlink(missing_ok=True)
+    try:
+        LOCK.rmdir()
+    except OSError:
+        pass
+
+
+def build(root):
+    spec = importlib.util.spec_from_file_location("pages", root / "tools" / "pages.py")
+    pages = importlib.util.module_from_spec(spec)
+    sys.dont_write_bytecode = True
+    spec.loader.exec_module(pages)
+    pages.write(root, load(root), systems(root))
+
+
+def publish(change, message, dry=False):
+    """change(root) edits a fresh worktree of the newest state. It may run more than once, if somebody pushed meanwhile."""
+    take_lock()
+    tree = pathlib.Path(tempfile.mkdtemp(prefix="showcase-")) / "site"
+    try:
+        for attempt in range(5):
+            r = git("fetch", "-q", "origin", "main", ok=True)
+            if r.returncode:
+                raise Stop("GitHub cannot be reached. Nothing was changed.")
+            git("worktree", "prune")
+            git("worktree", "add", "-q", "--detach", tree, "origin/main")
+            change(tree)
+            build(tree)
+            check_all(tree)
+            git("add", "-A", cwd=tree)
+            files = git("diff", "--cached", "--name-only", cwd=tree).stdout.split()
+            if not files:
+                raise Stop("That changes nothing: the site says so already.")
+            if dry:
+                print("DRY RUN. Everything passed, nothing was published. It would change:")
+                print("  " + "\n  ".join(files))
+                return
+            refuse_private(message, "The title")
+            git("commit", "-q", "-m", message, cwd=tree)
+            if git("push", "-q", "origin", "HEAD:main", cwd=tree, ok=True).returncode == 0:
+                git("fetch", "-q", "origin", "main")
+                back = git("pull", "-q", "--rebase", "origin", "main", ok=True)
+                if back.returncode:
+                    print("Note: the clone has unpublished changes of its own and was not updated. The site is fine.", file=sys.stderr)
+                print("Published. Visible in about a minute: https://cashcon57.github.io/infall/")
+                return
+            git("worktree", "remove", "--force", tree)
+            time.sleep(1 + attempt)
+        raise Stop("GitHub refused five times. Nothing was changed.")
+    finally:
+        if tree.exists():
+            git("worktree", "remove", "--force", tree, ok=True)
+        try:
+            tree.parent.rmdir()
+        except OSError:
+            pass
+        drop_lock()
+
+
+# ---------------------------------------------------------------- entries
+def slug(text):
+    return re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")[:48].strip("-")
+
+
+def add(root, kind, raw):
+    e = {k: v for k, v in raw.items() if v not in (None, False) and k not in ("crop", "replace")}
+    t = now()
+    if "time" not in e:
+        e["time"] = t.strftime("%H:%M") if e.get("date", t.date().isoformat()) == t.date().isoformat() else "12:00"
+    e.setdefault("date", t.date().isoformat())
+    if kind in ("issue", "goal"):
+        e.setdefault("state", "open" if kind == "issue" else "idea")
+    name = e.get("scene") if kind == "number" else e.get("title")
+    if not name:
+        raise Stop(f"This {kind} lacks a {'scene' if kind == 'number' else 'title'}.")
+    if "id" not in e:
+        first = {"state": e.get("system", ""), "number": e["date"] + "-" + e["time"].replace(":", "")}.get(kind, "")
+        e["id"] = slug(f"{first} {name}")
+    if not re.fullmatch(r"[a-z0-9][a-z0-9-]{1,79}", e["id"]):
+        raise Stop(f"The id \"{e['id']}\" may only have a-z, 0-9 and hyphens.")
+    path = root / "content" / FOLDERS[kind] / f"{e['id']}.json"
+    if path.exists():
+        raise Stop(f"There is already a {kind} \"{e['id']}\". Change it with `edit {e['id']} field=value`, or give another --id.")
+    e = {"id": e.pop("id"), **e}
+    check_entry(root, kind, e)
+    if e.get("picture"):
+        e["picture"] = make_picture(root, e["picture"], e["id"], raw.get("crop"), e.get("sensitive"))
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(e, indent=2, ensure_ascii=False) + "\n")
+    return e
+
+
+def find(root, ident):
+    hits = [(k, root / "content" / f / f"{ident}.json") for k, f in FOLDERS.items() if (root / "content" / f / f"{ident}.json").exists()]
+    if not hits:
+        near = [e["id"] for v in load(root).values() for e in v if slug(ident)[:8] in e["id"]][:5]
+        raise Stop(f"There is no entry \"{ident}\"." + (f" Did you mean: {', '.join(near)}?" if near else " `list` shows them all."))
+    return hits[0]
+
+
+def edit(root, ident, changes, only=None):
+    kind, path = find(root, ident)
+    if only and kind != only:
+        raise Stop(f"\"{ident}\" is a {kind}, not an {only}.")
+    e = json.loads(path.read_text())
+    for k, v in changes.items():
+        if k == "id":
+            raise Stop("The id cannot be changed.")
+        if k == "picture" and v:
+            v = make_picture(root, v, ident, None, changes.get("sensitive", e.get("sensitive")))
+            for f in (root / "pics").glob(f"{ident}-*.webp"):
+                if f.name not in [f"{ident}-{w}.webp" for w in v["widths"]] + [f"{ident}-veil.webp"]:
+                    f.unlink()
+        elif k in ("sensitive", "front"):
+            v = str(v).lower() in ("yes", "true", "1")
+            if k == "sensitive" and v != bool(e.get(k)):
+                raise Stop("To change `sensitive`, remove the entry and add it again with its picture.")
+        elif k == "ms":
+            v = number(v)
+        if v in ("", False, None):
+            e.pop(k, None)
+        else:
+            e[k] = v
+    check_entry(root, kind, e)
+    path.write_text(json.dumps(e, indent=2, ensure_ascii=False) + "\n")
+
+
+def remove(root, ident):
+    kind, path = find(root, ident)
+    p = json.loads(path.read_text()).get("picture")
+    if p:
+        for v in [*p["widths"], "veil"]:
+            (root / "pics" / f"{p['name']}-{v}.webp").unlink(missing_ok=True)
+    path.unlink()
+
+
+def number(s):
+    try:
+        return float(s)
+    except ValueError:
+        raise Stop(f"\"{s}\" is not a number.")
+
+
+def parse_parts(s):
+    out = []
+    for piece in s.split(","):
+        name, eq, ms = piece.partition("=")
+        if not eq:
+            raise Stop("--parts has to look like \"reflections=6.2, lamps=5.8\".")
+        out.append({"name": name.strip(), "ms": number(ms)})
+    return out
+
+
+# ---------------------------------------------------------------- command line
+class Parser(argparse.ArgumentParser):
+    def error(self, message):
+        raise Stop(f"{message}. `showcase.sh {self.prog.split()[-1]} --help` shows what it needs.".replace("showcase.sh showcase.sh", "showcase.sh"))
+
+
+def main():
+    p = Parser(prog="showcase.sh", description="Changes the public showcase of INFALL. One command, one entry, published at once.")
+    sub = p.add_subparsers(dest="cmd", required=True, metavar="command", parser_class=Parser)
+    ids = ", ".join(systems(CLONE))
+
+    def cmd(name, text, picture=False, entry=True):
+        s = sub.add_parser(name, help=text, description=text)
+        s.add_argument("--dry-run", action="store_true", help="do everything except publish")
+        if entry:
+            s.add_argument("--date", help="2026-12-22, default today")
+            s.add_argument("--time", help="14:05, US Central, default now")
+            s.add_argument("--id", help="default: made from the title")
+        if picture:
+            s.add_argument("--picture", help="any picture file, at least 800 wide. Look at it at full size first")
+            s.add_argument("--kind", choices=KINDS, help="engine = Unreal, mockup = Blender render, goal = where it should go, old = the Godot version")
+            s.add_argument("--alt", help="what one really sees in the picture")
+            s.add_argument("--crop", help="use only a part: WIDTHxHEIGHT+X+Y")
+            s.add_argument("--sensitive", action="store_true", help="gore: blurred behind a warning until clicked")
+        return s
+    s = cmd("state", "How a system looks now. The state before it stays under Then and now", True)
+    s.add_argument("--system", required=True, help=ids)
+    s.add_argument("--title", required=True), s.add_argument("--text", required=True)
+    s.add_argument("--front", action="store_true", help="show this one under Now even if a newer or a more real picture exists")
+    s = cmd("issue", "Something is wrong", True)
+    s.add_argument("--category", required=True, help=", ".join(CATEGORIES))
+    s.add_argument("--priority", required=True, help=", ".join(PRIORITIES))
+    s.add_argument("--title", required=True)
+    s.add_argument("--wrong", required=True, help="what is wrong"), s.add_argument("--seen", required=True, help="how one notices it")
+    s.add_argument("--plan", required=True, help="what is planned")
+    s = cmd("work", "An issue is being worked on", entry=False)
+    s.add_argument("ident", metavar="id"), s.add_argument("--plan", help="new plan, if it changed")
+    s = cmd("solve", "An issue is solved", entry=False)
+    s.add_argument("ident", metavar="id"), s.add_argument("--how", required=True, help="what solved it and how one can see that")
+    s.add_argument("--date")
+    s = cmd("goal", "Something for the backlog", True)
+    s.add_argument("--title", required=True), s.add_argument("--text", required=True, help="what it should feel like")
+    s.add_argument("--state", default="idea", help=", ".join(GOAL_STATES)), s.add_argument("--system", help=ids)
+    s.add_argument("--made", help="how the picture was made, if that needs saying")
+    s = cmd("number", "A measured frame time")
+    s.add_argument("--scene", required=True, help="write the same scene in the same words, then the points join up")
+    s.add_argument("--ms", required=True), s.add_argument("--size", required=True, help="3456x2234")
+    s.add_argument("--inner", help="inner size in percent, 50")
+    s.add_argument("--text", required=True, help="what exactly was measured, and what was missing in the scene")
+    s.add_argument("--parts", help="\"reflections=6.2, lamps=5.8\"")
+    s = cmd("milestone", "Something for the timeline")
+    s.add_argument("--title", required=True), s.add_argument("--text", required=True)
+    s = cmd("edit", "Change fields of an entry: edit <id> text=\"...\" priority=high", entry=False)
+    s.add_argument("ident", metavar="id"), s.add_argument("change", nargs="+", metavar="field=value")
+    s = cmd("remove", "Take an entry and its pictures off the site", entry=False)
+    s.add_argument("ident", metavar="id")
+    s = cmd("batch", "Several entries in one go: a file with one JSON object per line, each with \"add\": state, issue, ...", entry=False)
+    s.add_argument("file")
+    s = cmd("rebuild", "Build the pages again, after a change to the design was pushed", entry=False)
+    s = sub.add_parser("list", help="Show the entries: list, list issue, list goal ...")
+    s.add_argument("what", nargs="?", choices=list(FOLDERS))
+    sub.add_parser("check", help="Check everything that is in the clone")
+    sub.add_parser("help", help="Show this")
+
+    if len(sys.argv) < 2 or sys.argv[1] == "help":
+        return p.print_help()
+    a = p.parse_args()
+    if a.cmd == "list":
+        for kind, entries in load(CLONE).items():
+            if a.what in (None, kind):
+                for e in entries:
+                    note = {"state": lambda: f"{e['system']}, {e.get('kind', 'no picture')}", "issue": lambda: f"{e['priority']}, {e['state']}, {e['category']}",
+                            "goal": lambda: e["state"], "number": lambda: f"{e['ms']} ms", "milestone": lambda: e["time"]}[kind]()
+                    print(f"{kind:<10}{e['date']}  {e['id']:<52}{note}")
+        return
+    if a.cmd == "check":
+        data = check_all(CLONE)
+        print("All fine: " + ", ".join(f"{len(v)} {FOLDERS[k]}" for k, v in data.items()) + ".")
+        return
+    if a.cmd in FOLDERS:
+        raw = {k: v for k, v in vars(a).items() if k not in ("cmd", "dry_run")}
+        if a.cmd == "number":
+            raw["ms"] = number(raw["ms"])
+            raw["inner"] = number(raw["inner"]) if raw["inner"] else None
+            raw["parts"] = parse_parts(raw["parts"]) if raw["parts"] else None
+        publish(lambda root: add(root, a.cmd, raw), f"{a.cmd.capitalize()}: {raw.get('title') or raw.get('scene')}", a.dry_run)
+    elif a.cmd == "work":
+        publish(lambda root: edit(root, a.ident, {"state": "in work", **({"plan": a.plan} if a.plan else {})}, "issue"), f"In work: {a.ident}", a.dry_run)
+    elif a.cmd == "solve":
+        publish(lambda root: edit(root, a.ident, {"state": "solved", "how": a.how, "solved": a.date or now().date().isoformat()}, "issue"), f"Solved: {a.ident}", a.dry_run)
+    elif a.cmd == "edit":
+        if any("=" not in c for c in a.change):
+            raise Stop("Changes have to look like field=value.")
+        changes = dict(c.split("=", 1) for c in a.change)
+        publish(lambda root: edit(root, a.ident, changes), f"Edit: {a.ident}", a.dry_run)
+    elif a.cmd == "remove":
+        publish(lambda root: remove(root, a.ident), f"Remove: {a.ident}", a.dry_run)
+    elif a.cmd == "rebuild":
+        publish(lambda root: None, "Rebuild the pages", a.dry_run)
+    elif a.cmd == "batch":
+        try:
+            rows = [json.loads(x) for x in pathlib.Path(a.file).read_text().splitlines() if x.strip()]
+        except (OSError, ValueError) as err:
+            raise Stop(f"{a.file} cannot be read: {err}")
+
+        def all_rows(root):
+            for i, row in enumerate(rows, 1):
+                row = dict(row)
+                kind = row.pop("add", None)
+                if kind not in FOLDERS:
+                    raise Stop(f"Line {i}: \"add\" has to be one of {', '.join(FOLDERS)}.")
+                try:
+                    add(root, kind, row)
+                except Stop as s:
+                    raise Stop(f"Line {i}: {s}")
+        publish(all_rows, f"Add {len(rows)} entries", a.dry_run)
+
+
+if __name__ == "__main__":
+    os.umask(0o022)
+    try:
+        main()
+    except Stop as s:
+        print(f"STOPPED: {s}", file=sys.stderr)
+        sys.exit(1)
+    except KeyboardInterrupt:
+        print("STOPPED: interrupted. Nothing was changed.", file=sys.stderr)
+        sys.exit(130)

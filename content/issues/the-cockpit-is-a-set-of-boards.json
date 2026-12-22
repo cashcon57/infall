@@ -1,0 +1,12 @@
+{
+  "id": "the-cockpit-is-a-set-of-boards",
+  "category": "ships",
+  "priority": "medium",
+  "title": "The cockpit is a set of boards",
+  "wrong": "No switches, no scratches, nothing to read.",
+  "seen": "The view from the seat, lower half.",
+  "plan": "The cab of the chosen ship gets controls that work and a life before you.",
+  "date": "2026-12-22",
+  "time": "12:20",
+  "state": "open"
+}

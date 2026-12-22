@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Numbers, INFALL</title>
+<meta name="description" content="Measured frame times of INFALL against the targets.">
+<meta name="robots" content="noindex">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#000000">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css?406a18c7">
+<script src="js/site.js?406a18c7" defer></script>
+</head>
+<body class="numbers">
+<a class="skip" href="#main">Skip to the content</a>
+<header class="bar"><a class="home" href="./">INFALL</a><nav aria-label="Pages"><ul><li><a href="./">Now</a></li><li><a href="then.html">Then and now</a></li><li><a href="issues.html">Issues</a></li><li><a href="next.html">Next</a></li><li><a href="numbers.html" aria-current=page>Numbers</a></li><li><a href="credits.html">Credits</a></li></ul></nav></header>
+<main id="main">
+<header class="head"><h1>Numbers</h1><p class="lead">How long one picture takes on the machine the game is built on, a MacBook Pro with an M3 Max.</p></header><section class="scene"><h2>The alley at night</h2><p class="lead">31.0 ms for one picture. 6.0 ms too slow for the goal of 40 pictures a second.</p>
+<div class="chart" role="group" aria-label="Milliseconds for one picture, The alley at night. Lower is better"><p class="axis">Milliseconds for one picture, lower is better</p><div class="plot"><div class="target" style="bottom:83.25%"><span><b>33.3 ms</b> 30 a second, beauty mode</span></div><div class="target goal" style="bottom:62.50%"><span><b>25.0 ms</b> 40 a second, the goal</span></div><div class="target" style="bottom:41.75%"><span><b>16.7 ms</b> 60 a second, fast mode</span></div><div class="pts"><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="M50.00 22.50" vector-effect="non-scaling-stroke"/></svg><button type="button" class="dot last" style="left:50.00%;bottom:77.50%" aria-label="31.0 milliseconds, 22 December 2026, 12:00"><span class="tip"><b>31.0 ms</b><span>22 December, 12:00</span></span></button></div></div></div>
+<p class="dim">One measurement is a point, not a trend. The line starts with the second one.</p><h3>Where the 31.0 ms go</h3><ul class="parts"><li><span>Reflections</span><span class="track"><i style="width:89.9%"></i></span><b>6.2</b></li><li><span>Lamps and their shadows</span><span class="track"><i style="width:84.1%"></i></span><b>5.8</b></li><li><span>Upscaling to full size</span><span class="track"><i style="width:79.7%"></i></span><b>5.5</b></li><li><span>Bounced light</span><span class="track"><i style="width:50.7%"></i></span><b>3.5</b></li><li><span>Putting light on surfaces</span><span class="track"><i style="width:44.9%"></i></span><b>3.1</b></li><li><span>Everything else, by subtraction</span><span class="track"><i class=rest style="width:100.0%"></i></span><b>6.9</b></li></ul>
+<h3>All measurements</h3><div class="scroll" tabindex="0" role="region" aria-label="Table of measurements"><table><thead><tr><th>When</th><th class="n">ms</th><th class="n">Pictures a second</th><th>Size</th><th>What was measured</th></tr></thead><tbody><tr><td>22 December 2026, 12:00</td><td class="n">31.0</td><td class="n">32</td><td>3456x2234, inner size 50 %</td><td>The scene of the wet alley, alone on the graphics chip, without crowds. Inner size is the size that is really drawn before upscaling. Readings vary by up to 0.8 ms.</td></tr></tbody></table></div></section>
+</main>
+<footer>
+<p>Built with Unreal Engine. Work in progress.</p>
+<p class="dim">Unreal and Unreal Engine are trademarks or registered trademarks of Epic Games, Inc. in the United States of America and elsewhere. INFALL is an independent project. This site sets no cookies and counts nobody.</p>
+</footer>
+</body>
+</html>

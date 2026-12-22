@@ -1,0 +1,14 @@
+{
+  "id": "rubbish-bags-hovered-above-the-ground",
+  "category": "graphics",
+  "priority": "high",
+  "title": "Rubbish bags hovered above the ground",
+  "wrong": "Loose things were placed by numbers and stood a hand's width too high.",
+  "seen": "The first picture of the alley: dark air under the bags.",
+  "plan": "Let them fall.",
+  "date": "2026-12-22",
+  "time": "11:17",
+  "state": "solved",
+  "solved": "2026-12-22",
+  "how": "Loose things are now dropped by the physics and stay where they land. A test lists everything that still hovers. Compare the alley at 11:17 and at 11:44."
+}

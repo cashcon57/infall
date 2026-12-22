@@ -1,0 +1,21 @@
+{
+  "id": "weather-that-arrives",
+  "state": "planned",
+  "title": "Weather that arrives",
+  "text": "You see the front an hour before it reaches you. Then you tie things down, or you find out what was loose.",
+  "date": "2026-12-22",
+  "time": "12:20",
+  "system": "effects",
+  "picture": {
+    "name": "weather-that-arrives",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1080
+  },
+  "alt": "A wall of brown dust balls rolls over a plain, old version.",
+  "kind": "old",
+  "made": "A picture from the old Godot version, brown balls included."
+}

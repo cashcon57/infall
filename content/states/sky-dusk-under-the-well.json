@@ -1,0 +1,19 @@
+{
+  "id": "sky-dusk-under-the-well",
+  "system": "sky",
+  "date": "2026-12-22",
+  "time": "12:17",
+  "kind": "engine",
+  "picture": {
+    "name": "sky-dusk-under-the-well",
+    "widths": [
+      960,
+      1152
+    ],
+    "w": 1152,
+    "h": 745
+  },
+  "title": "Dusk under the Well",
+  "text": "A test of the sky: clouds, two crescent moons, and the ring stretched across a quarter of the view. One can see clouds through the middle of the black hole. Black holes do not do that.",
+  "alt": "Dusk over a dark plain with table mountains. A huge pale ring with a long arc hangs in an orange sky, clouds and two thin crescents beside it."
+}

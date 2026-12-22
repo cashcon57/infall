@@ -1,0 +1,21 @@
+{
+  "id": "motherships",
+  "state": "planned",
+  "title": "Motherships",
+  "text": "So large that you mistake it for a place. It has docks, offices, and somebody with a window seat who watches you arrive.",
+  "date": "2026-12-22",
+  "time": "12:20",
+  "system": "ships",
+  "picture": {
+    "name": "motherships",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1080
+  },
+  "alt": "A long black mothership of two ribbons with a thin pink line of light, in space.",
+  "kind": "goal",
+  "made": "A Blender render."
+}

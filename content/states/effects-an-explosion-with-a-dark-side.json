@@ -1,0 +1,19 @@
+{
+  "id": "effects-an-explosion-with-a-dark-side",
+  "system": "effects",
+  "date": "2026-12-22",
+  "time": "11:51",
+  "kind": "engine",
+  "picture": {
+    "name": "effects-an-explosion-with-a-dark-side",
+    "widths": [
+      960,
+      1280
+    ],
+    "w": 1280,
+    "h": 720
+  },
+  "title": "An explosion with a dark side",
+  "text": "A test in a concrete yard: fire that turns into soot, and debris that leaves in a hurry. The grey dummy volunteered.",
+  "alt": "An orange and black fireball in a concrete yard with streaking debris and a grey dummy."
+}

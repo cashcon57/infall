@@ -1,0 +1,21 @@
+{
+  "id": "animals-that-have-other-things-to-do",
+  "state": "idea",
+  "title": "Animals that have other things to do",
+  "text": "They eat, flee, sleep and get in the way. Some of them give light. None of them is there for you.",
+  "date": "2026-12-22",
+  "time": "12:20",
+  "system": "wildlife",
+  "picture": {
+    "name": "animals-that-have-other-things-to-do",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1080
+  },
+  "alt": "Shaggy animals with glowing bulbs in a red forest, old version.",
+  "kind": "old",
+  "made": "A picture from the old Godot version."
+}

@@ -1,0 +1,18 @@
+{
+  "id": "land-down-on-the-second-planet",
+  "system": "land",
+  "date": "2026-12-22",
+  "time": "11:50",
+  "kind": "engine",
+  "picture": {
+    "name": "land-down-on-the-second-planet",
+    "widths": [
+      960
+    ],
+    "w": 960,
+    "h": 540
+  },
+  "title": "Down on the second planet",
+  "text": "The end of the first whole trip. The plain is empty because nobody has put anything there.",
+  "alt": "A dark ship over a pale empty plain with a tank, a white streaming ring in the sky."
+}

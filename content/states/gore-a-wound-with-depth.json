@@ -1,0 +1,20 @@
+{
+  "id": "gore-a-wound-with-depth",
+  "system": "gore",
+  "date": "2026-12-22",
+  "time": "09:27",
+  "kind": "old",
+  "picture": {
+    "name": "gore-a-wound-with-depth",
+    "widths": [
+      960,
+      1600
+    ],
+    "w": 1600,
+    "h": 900
+  },
+  "title": "A wound with depth",
+  "text": "The new method, tried on the old body: the wound is carved into the body instead of painted on it.",
+  "alt": "Close view of a carved chest wound on the old game body.",
+  "sensitive": true
+}

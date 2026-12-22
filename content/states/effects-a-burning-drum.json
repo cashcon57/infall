@@ -1,0 +1,19 @@
+{
+  "id": "effects-a-burning-drum",
+  "system": "effects",
+  "date": "2026-12-22",
+  "time": "11:50",
+  "kind": "engine",
+  "picture": {
+    "name": "effects-a-burning-drum",
+    "widths": [
+      960,
+      1280
+    ],
+    "w": 1280,
+    "h": 720
+  },
+  "title": "A burning drum",
+  "text": "A test of fire, smoke and welding sparks. The smoke begins in mid-air, well above the flame, and is therefore on the list of issues.",
+  "alt": "A burning drum in a concrete yard, smoke above it and bright welding sparks."
+}

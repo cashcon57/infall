@@ -1,0 +1,12 @@
+{
+  "id": "flight-pictures-are-small-and-streaky",
+  "category": "graphics",
+  "priority": "high",
+  "title": "Flight pictures are small and streaky",
+  "wrong": "The stills from the first trip are 960 by 540, and stars leave short lines when the camera moves.",
+  "seen": "Open one of them large.",
+  "plan": "Take them again in full size, with stars that do not smear.",
+  "date": "2026-12-22",
+  "time": "11:50",
+  "state": "open"
+}

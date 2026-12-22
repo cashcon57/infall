@@ -1,0 +1,12 @@
+{
+  "id": "there-is-no-game-in-the-new-engine",
+  "category": "story",
+  "priority": "critical",
+  "title": "There is no game in the new engine",
+  "wrong": "The old version could be played. The new one has a street, a sky, a flight and tests, but no mission, no shop and no reason to do anything.",
+  "seen": "Start it and wait for something to happen.",
+  "plan": "Join the parts in one short playable stretch first: get up, walk through the street, board, fly, land.",
+  "date": "2026-12-22",
+  "time": "12:20",
+  "state": "open"
+}

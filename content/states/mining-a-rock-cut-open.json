@@ -1,0 +1,19 @@
+{
+  "id": "mining-a-rock-cut-open",
+  "system": "mining",
+  "date": "2026-12-22",
+  "time": "12:10",
+  "kind": "engine",
+  "picture": {
+    "name": "mining-a-rock-cut-open",
+    "widths": [
+      960,
+      1280
+    ],
+    "w": 1280,
+    "h": 720
+  },
+  "title": "A rock, cut open",
+  "text": "A test: the beam really divides the rock, and the inside has veins of its own. The rock does not fall apart yet and nobody pays for it.",
+  "alt": "A large rock with a bright cut face with streaks and a glowing cut line, on red desert ground."
+}

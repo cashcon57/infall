@@ -1,0 +1,18 @@
+{
+  "id": "people-one-raw-frame",
+  "system": "people",
+  "date": "2026-12-22",
+  "time": "10:50",
+  "kind": "engine",
+  "picture": {
+    "name": "people-one-raw-frame",
+    "widths": [
+      900
+    ],
+    "w": 900,
+    "h": 1000
+  },
+  "title": "One raw frame",
+  "text": "The same light as in the finished portrait, but only one frame of it. The noise is what the engine really computes in one go.",
+  "alt": "Portrait of a grey-haired woman, grainy and noisy."
+}

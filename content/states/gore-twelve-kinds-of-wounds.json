@@ -1,0 +1,20 @@
+{
+  "id": "gore-twelve-kinds-of-wounds",
+  "system": "gore",
+  "date": "2026-12-22",
+  "time": "09:30",
+  "kind": "mockup",
+  "picture": {
+    "name": "gore-twelve-kinds-of-wounds",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 2400,
+    "h": 1800
+  },
+  "title": "Twelve kinds of wounds",
+  "text": "Every weapon should leave its own mark, so there are twelve of them on one sheet of skin. Not yet in the engine.",
+  "alt": "Twelve different wound types on a flat sheet of skin.",
+  "sensitive": true
+}

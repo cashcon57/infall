@@ -1,0 +1,19 @@
+{
+  "id": "rooms-a-cabin-as-a-study-of-light",
+  "system": "rooms",
+  "date": "2026-12-22",
+  "time": "10:30",
+  "kind": "mockup",
+  "picture": {
+    "name": "rooms-a-cabin-as-a-study-of-light",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1080
+  },
+  "title": "A cabin, as a study of light",
+  "text": "One bulb, one bunk, one porthole. Four empty sockets wait for something. A Blender render that shows how rooms should be lit.",
+  "alt": "A narrow worn cabin with a bare bulb, a bunk, a porthole and four hexagonal sockets."
+}

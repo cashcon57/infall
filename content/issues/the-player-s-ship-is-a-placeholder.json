@@ -1,0 +1,12 @@
+{
+  "id": "the-player-s-ship-is-a-placeholder",
+  "category": "ships",
+  "priority": "critical",
+  "title": "The player's ship is a placeholder",
+  "wrong": "The ship in every flight picture was put together to test flying. It has no real cabin, no wear and no charm.",
+  "seen": "Smooth yellow shapes, a cockpit of plain boards.",
+  "plan": "Three candidates exist as mock-ups: bush plane, tug and truck. One gets chosen, then built for the engine with rooms inside.",
+  "date": "2026-12-22",
+  "time": "12:20",
+  "state": "open"
+}

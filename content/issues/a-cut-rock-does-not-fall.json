@@ -1,0 +1,12 @@
+{
+  "id": "a-cut-rock-does-not-fall",
+  "category": "physics",
+  "priority": "medium",
+  "title": "A cut rock does not fall",
+  "wrong": "The beam divides the rock, but the pieces stay where they are.",
+  "seen": "The test picture under Mining: a clean cut, no movement.",
+  "plan": "Weight and balance for each piece, then dust, then money.",
+  "date": "2026-12-22",
+  "time": "12:10",
+  "state": "open"
+}

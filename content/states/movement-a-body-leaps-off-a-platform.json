@@ -1,0 +1,19 @@
+{
+  "id": "movement-a-body-leaps-off-a-platform",
+  "system": "movement",
+  "date": "2026-12-22",
+  "time": "12:18",
+  "kind": "engine",
+  "picture": {
+    "name": "movement-a-body-leaps-off-a-platform",
+    "widths": [
+      960,
+      1280
+    ],
+    "w": 1280,
+    "h": 720
+  },
+  "title": "A body leaps off a platform",
+  "text": "A scripted test film: the figure walks, climbs stairs, runs, jumps and lands. Nobody has steered it by hand yet, so nobody can say how it feels.",
+  "alt": "An orange jointed test figure leaps through a sandy test yard with concrete blocks and rocks behind it."
+}

@@ -1,0 +1,19 @@
+{
+  "id": "people-a-man-of-clay",
+  "system": "people",
+  "date": "2026-12-22",
+  "time": "03:39",
+  "kind": "old",
+  "picture": {
+    "name": "people-a-man-of-clay",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1080
+  },
+  "title": "A man of clay",
+  "text": "The old version's idea of a face. He reads the news.",
+  "alt": "A clay-like man in a suit on large tower screens."
+}

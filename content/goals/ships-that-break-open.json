@@ -1,0 +1,21 @@
+{
+  "id": "ships-that-break-open",
+  "state": "planned",
+  "title": "Ships that break open",
+  "text": "A hit opens the hull where it was hit. Behind it are rooms, and in the rooms were people.",
+  "date": "2026-12-22",
+  "time": "12:20",
+  "system": "ships",
+  "picture": {
+    "name": "ships-that-break-open",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1080
+  },
+  "alt": "A large hole in the hull of a black ship shows several decks inside.",
+  "kind": "goal",
+  "made": "A Blender render."
+}

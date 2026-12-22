@@ -1,0 +1,12 @@
+{
+  "id": "wounds-are-too-clean-and-blood-stays-where-it-is",
+  "category": "gore",
+  "priority": "medium",
+  "title": "Wounds are too clean, and blood stays where it is",
+  "wrong": "There is no powder, no cloth, no dirt in them, and blood does not run down.",
+  "seen": "Every wound looks washed.",
+  "plan": "Blood that follows gravity, soaks into cloth and dries. Dirt from the ground it fell on.",
+  "date": "2026-12-22",
+  "time": "12:20",
+  "state": "open"
+}

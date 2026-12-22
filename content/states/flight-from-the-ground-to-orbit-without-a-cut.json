@@ -1,0 +1,18 @@
+{
+  "id": "flight-from-the-ground-to-orbit-without-a-cut",
+  "system": "flight",
+  "date": "2026-12-22",
+  "time": "11:50",
+  "kind": "engine",
+  "picture": {
+    "name": "flight-from-the-ground-to-orbit-without-a-cut",
+    "widths": [
+      960
+    ],
+    "w": 960,
+    "h": 540
+  },
+  "title": "From the ground to orbit without a cut",
+  "text": "The whole trip has been flown by the autopilot: start, orbit, another planet, landing, in 190.6 seconds, with a touchdown at 0.00 m/s. This is two kilometres up. The ship is a placeholder and looks it.",
+  "alt": "A yellow ship climbs over brown table mountains, a large white ring stands in the sky behind it."
+}

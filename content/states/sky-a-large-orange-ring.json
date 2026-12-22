@@ -1,0 +1,19 @@
+{
+  "id": "sky-a-large-orange-ring",
+  "system": "sky",
+  "date": "2026-12-22",
+  "time": "03:39",
+  "kind": "old",
+  "picture": {
+    "name": "sky-a-large-orange-ring",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1080
+  },
+  "title": "A large orange ring",
+  "text": "The old Well: flat, very orange and very sure of itself.",
+  "alt": "A big orange glowing ring with a black centre and a tiny ship in front of it."
+}
