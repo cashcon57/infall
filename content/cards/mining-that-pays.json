@@ -1,0 +1,25 @@
+{
+  "id": "mining-that-pays",
+  "title": "Mining",
+  "text": "Cut a rock open, collect the pieces and sell them. In the game since build 4b, with iron.",
+  "state": "in the game",
+  "system": "mining",
+  "order": 1,
+  "history": [
+    {
+      "date": "2026-12-22",
+      "time": "12:20",
+      "to": "planned",
+      "text": "Added."
+    },
+    {
+      "date": "2026-12-22",
+      "time": "21:27",
+      "to": "in the game",
+      "text": "In build 4b."
+    }
+  ],
+  "build": "4b",
+  "date": "2026-12-22",
+  "time": "21:27"
+}

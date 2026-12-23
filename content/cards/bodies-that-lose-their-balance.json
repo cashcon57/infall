@@ -1,0 +1,40 @@
+{
+  "id": "bodies-that-lose-their-balance",
+  "title": "Bodies with weight",
+  "text": "People stumble when shoved, limp when hit in the leg and try to catch themselves when they fall.",
+  "state": "in work",
+  "system": "movement",
+  "order": 1,
+  "history": [
+    {
+      "date": "2026-12-22",
+      "time": "12:20",
+      "to": "in work",
+      "text": "Added."
+    }
+  ],
+  "steps": [
+    {
+      "text": "Raiders stagger when hit",
+      "done": true
+    },
+    {
+      "text": "Bodies fall with physics when they die",
+      "done": true
+    },
+    {
+      "text": "Limping and dragging a leg",
+      "done": false
+    },
+    {
+      "text": "Stepping off a ledge without a jerk",
+      "done": false
+    },
+    {
+      "text": "Softer landings from a jump",
+      "done": false
+    }
+  ],
+  "date": "2026-12-22",
+  "time": "12:20"
+}

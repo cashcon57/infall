@@ -1,0 +1,68 @@
+{
+  "id": "derelict-ships-you-can-repair-and-a-yard-that-se",
+  "title": "Derelict ships you can repair, and a yard that sells ships",
+  "text": "You find a dead ship, go in with a lamp and find out what broke. Repairs to power, seals, engine and controls bring it back, and then you can fly it or sell it. At the yard you can buy and sell ships and add parts to your own, such as engines, tanks and hold racks. The picture shows the first derelict after its repair in a development version. Its rooms are still almost black and its hull needs better surfaces. It is not in a build yet.",
+  "state": "testing",
+  "system": "ships",
+  "order": 1,
+  "history": [
+    {
+      "date": "2026-12-23",
+      "time": "00:49",
+      "to": "planned",
+      "text": "Added."
+    },
+    {
+      "date": "2026-12-23",
+      "time": "02:30",
+      "to": "in work",
+      "text": "Work started."
+    },
+    {
+      "date": "2026-12-23",
+      "time": "10:50",
+      "to": "testing",
+      "text": "An automated player repaired and flew the first one, and it was seen in the engine."
+    }
+  ],
+  "build": "8",
+  "steps": [
+    {
+      "text": "Repair and flight pass an automated test",
+      "done": true
+    },
+    {
+      "text": "First picture in the engine",
+      "done": true
+    },
+    {
+      "text": "Light in the rooms",
+      "done": false
+    },
+    {
+      "text": "Hull surfaces from scans",
+      "done": false
+    },
+    {
+      "text": "A yard that buys and sells ships",
+      "done": false
+    },
+    {
+      "text": "In a playable build",
+      "done": false
+    }
+  ],
+  "alt": "A repaired cargo ship with a glass nose and an upright engine stands on orange sand under a sky full of red dust streaks",
+  "kind": "engine",
+  "date": "2026-12-23",
+  "time": "10:50",
+  "picture": {
+    "name": "derelict-ships-you-can-repair-and-a-yard-that-se",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1080
+  }
+}

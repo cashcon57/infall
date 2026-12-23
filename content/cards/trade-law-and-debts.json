@@ -1,0 +1,38 @@
+{
+  "id": "trade-law-and-debts",
+  "title": "Trade, law and debt",
+  "text": "Prices follow supply and demand. You can trade, smuggle or steal, and the police respond. So far there is one trader who buys iron and sells gear.",
+  "state": "in work",
+  "system": "trade",
+  "order": 3,
+  "history": [
+    {
+      "date": "2026-12-22",
+      "time": "12:20",
+      "to": "planned",
+      "text": "Added."
+    },
+    {
+      "date": "2026-12-22",
+      "time": "22:35",
+      "to": "in work",
+      "text": "Work started."
+    }
+  ],
+  "steps": [
+    {
+      "text": "One trader who buys iron and sells gear",
+      "done": true
+    },
+    {
+      "text": "Prices that follow supply and demand",
+      "done": false
+    },
+    {
+      "text": "Smuggling and police",
+      "done": false
+    }
+  ],
+  "date": "2026-12-22",
+  "time": "22:35"
+}

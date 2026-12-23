@@ -161,6 +161,54 @@ dialog.large{border:0;padding:0;background:#000;width:100vw;height:100vh;height:
 dialog.large img{width:100%;height:100%;object-fit:contain}
 dialog.large button{position:absolute;right:0;top:0;z-index:1;background:var(--bone);color:#000;border:0;font-weight:700;padding:.7rem 1.3rem}
 
+/* roadmap */
+.roadbar{padding:0 var(--pad) 1.6rem;display:flex;flex-wrap:wrap;gap:.8rem 1.4rem;align-items:center}
+.roadbar[hidden],.tabs[hidden],.card[hidden]{display:none!important}
+.roadbar select{margin-left:.4rem;max-width:12rem}
+input[type=search]{font:inherit;color:inherit;background:var(--ground);border:1px solid var(--seam);padding:.4rem .6rem;margin-left:.4rem;width:12rem;border-radius:0}
+.tabs{padding:0 var(--pad) 1.2rem}
+.far{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+#board{padding:0 var(--pad) 3rem;display:grid;grid-template-columns:minmax(0,1fr);gap:2.4rem 1rem;align-items:start}
+.col>h2{font-size:1.25rem;font-weight:800;padding-bottom:.6rem;border-bottom:3px solid var(--seam)}
+.col[data-col=in-work]>h2{border-color:var(--sign)}
+.col[data-col=testing]>h2,.col[data-col=in-the-game]>h2{border-color:var(--paint)}
+.col ul{list-style:none}
+.count{color:var(--dim);font-weight:500;font-variant-numeric:tabular-nums}
+.card{position:relative;background:var(--plate);margin-top:.8rem;padding:.8rem .9rem .9rem}
+.card.fresh{outline:2px solid var(--paint)}
+.card .open{display:block;text-decoration:none}
+.card .open::after{content:"";position:absolute;inset:0}
+.card:hover .name,.card .open:focus-visible .name{text-decoration:underline;text-decoration-color:var(--paint);text-underline-offset:.2em}
+.card .name{display:block;font-weight:700;line-height:1.25}
+.card .dim{font-size:.875rem;line-height:1.4}
+.face{display:block;position:relative;margin:-.8rem -.9rem .7rem}
+.face img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;object-position:50% 22%}
+.face .tag{position:absolute;left:0;top:0;font-size:.75rem}
+.done-bar{display:block;height:5px;background:var(--seam);margin:.55rem 0 .2rem}
+.done-bar i{display:block;height:100%;background:var(--sign)}
+.live .card details{display:none}
+.card details{position:relative;z-index:1;margin-top:.5rem}
+.full h4{font-size:1rem;font-weight:750;margin:1.4rem 0 .4rem}
+.full figure{margin-top:1.1rem}
+.full ul,.full ol{list-style:none}
+.full li{padding:.2rem 0}
+.steps li::before{content:"";display:inline-block;width:.7em;height:.7em;margin-right:.6em;border:2px solid var(--sign)}
+.steps li.done::before{background:var(--sign)}
+.past time{color:var(--dim);display:inline-block;min-width:12.5rem}
+.small{font-size:.9375rem;padding:0 var(--pad) 3rem}
+dialog.sheet{border:0;padding:0 1.4rem 2rem;background:var(--ground);color:var(--bone);width:min(48rem,100vw);max-width:100vw;max-height:100dvh;margin:auto;overscroll-behavior:contain}
+dialog.sheet::backdrop{background:rgb(0 0 0/.75)}
+dialog.sheet h2{font-weight:850;font-size:clamp(1.5rem,1.2rem + 1.4vw,2.2rem);line-height:1.1;padding:1.4rem 6rem .8rem 0}
+dialog.sheet .full>.st{margin-bottom:.8rem}
+.end{position:sticky;top:0;float:right;margin-right:-1.4rem;z-index:6;background:var(--bone);color:#000;border:0;font:inherit;font-weight:700;padding:.7rem 1.3rem;cursor:pointer}
+#board.list{display:block}
+#board.list .col{margin-bottom:2.4rem}
+#board.list .face,#board.list .done-bar{display:none}
+#board.list .card{display:grid;grid-template-columns:minmax(0,1fr);gap:.1rem 1.2rem;margin-top:2px;padding:.6rem .9rem}
+@media(max-width:899px){.live #board .col:not(.on){display:none}.live #board:not(.list) .col>h2,.live #board.list .col>h2{display:none}.live .col ul{margin-top:-.8rem}.past time{display:block}}
+@media(min-width:700px){#board.list .card{grid-template-columns:minmax(0,1fr) 16rem 8rem 15rem}#board.list .card>.dim:not(.facts):not(.moved){grid-column:3;grid-row:1}#board.list .moved{grid-column:4}}
+@media(min-width:900px){.tabs.chips{display:none}#board:not(.list){grid-template-columns:repeat(5,minmax(0,1fr))}}
+
 /* then and now */
 .compare{padding:0 var(--pad) clamp(3.5rem,8vw,7rem);max-width:96rem;margin:auto}
 .compare>h2,.timeline>h2{font-weight:800;font-stretch:112%;font-size:clamp(1.6rem,1.1rem + 2vw,2.6rem);line-height:1.1;margin-bottom:1rem}

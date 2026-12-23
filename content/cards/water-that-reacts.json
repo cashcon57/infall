@@ -1,0 +1,24 @@
+{
+  "id": "water-that-reacts",
+  "title": "Water that reacts",
+  "text": "People, crates and bullets make waves, and breaking waves flow around bodies and push them. A ship flying low presses a dish into the water, blows foam and spray outward, and leaves a wake at least 300 meters long. The waves reach the shore and come back. The first place for it is the lagoon on Brine.",
+  "state": "in work",
+  "system": "effects",
+  "order": 1,
+  "history": [
+    {
+      "date": "2026-12-23",
+      "time": "09:40",
+      "to": "planned",
+      "text": "Added."
+    },
+    {
+      "date": "2026-12-23",
+      "time": "10:02",
+      "to": "in work",
+      "text": "Work started."
+    }
+  ],
+  "date": "2026-12-23",
+  "time": "10:02"
+}

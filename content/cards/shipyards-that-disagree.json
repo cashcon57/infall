@@ -1,0 +1,30 @@
+{
+  "id": "shipyards-that-disagree",
+  "title": "Ship brands",
+  "text": "Each manufacturer has its own design style, from industrial haulers to luxury warships. Most ships are modular, and a few are fixed one-offs.",
+  "state": "planned",
+  "system": "ships",
+  "order": 2,
+  "history": [
+    {
+      "date": "2026-12-22",
+      "time": "12:20",
+      "to": "planned",
+      "text": "Added."
+    }
+  ],
+  "made": "Blender render of eight fighters by four manufacturers.",
+  "alt": "Eight fighters of four makers in different styles.",
+  "kind": "goal",
+  "date": "2026-12-22",
+  "time": "12:20",
+  "picture": {
+    "name": "shipyards-that-disagree",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1080
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "every-ship-can-be-taken-apart",
+  "title": "Ships you can take apart",
+  "text": "Every ship is built from real parts inside and out. Remove them, swap them or sell them.",
+  "state": "planned",
+  "system": "ships",
+  "order": 3,
+  "history": [
+    {
+      "date": "2026-12-22",
+      "time": "12:20",
+      "to": "planned",
+      "text": "Added."
+    }
+  ],
+  "made": "Blender render.",
+  "alt": "A fighter taken apart into its pieces on trestles.",
+  "kind": "goal",
+  "date": "2026-12-22",
+  "time": "12:20",
+  "picture": {
+    "name": "every-ship-can-be-taken-apart",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1080
+  }
+}

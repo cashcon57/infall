@@ -1,0 +1,30 @@
+{
+  "id": "a-city-that-does-not-end-after-one-street",
+  "title": "A full-size city",
+  "text": "Streets, rooftops and airspace in one continuous city that you can walk or fly through.",
+  "state": "planned",
+  "system": "city",
+  "order": 3,
+  "history": [
+    {
+      "date": "2026-12-22",
+      "time": "12:20",
+      "to": "planned",
+      "text": "Added."
+    }
+  ],
+  "made": "Screenshot from the old Godot version. The scale is right, the buildings are plain boxes.",
+  "alt": "The skyline of a large night city in the old version.",
+  "kind": "old",
+  "date": "2026-12-22",
+  "time": "12:20",
+  "picture": {
+    "name": "a-city-that-does-not-end-after-one-street",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1080
+  }
+}

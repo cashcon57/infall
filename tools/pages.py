@@ -1,9 +1,9 @@
 """Turns content/ into the pages. Called by showcase.py; nothing here is edited by hand after a change of content."""
-import datetime, hashlib, html, json
+import datetime, hashlib, html, json, re
 
 KIND = {"engine": "In engine", "mockup": "Mock-up, not in the game", "goal": "Goal, not in the game", "old": "Old version in Godot"}
 KIND_SHORT = {"engine": "In engine", "mockup": "Mock-up", "goal": "Goal", "old": "Old version"}
-PAGES = [("index", "Now"), ("progress", "Progress"), ("then", "Then and now"), ("issues", "Issues"), ("next", "Next"), ("numbers", "Numbers"), ("credits", "Credits")]
+PAGES = [("index", "Now"), ("progress", "Progress"), ("then", "Then and now"), ("issues", "Issues"), ("roadmap", "Roadmap"), ("numbers", "Numbers"), ("credits", "Credits")]
 PRIO = ["critical", "high", "medium", "low"]
 STATE = {"open": "Open", "in work": "In progress", "solved": "Solved"}
 MARK = {"new": "New", "fixed": "Fixed", "better": "Better", "work": "In work"}
@@ -167,23 +167,24 @@ def page_now(data, names, stamp):
 
 # ---------------------------------------------------------------- the log: made from all entries, nobody writes it by hand
 def log_rows(data):
-    """What really changed, newest first. A milestone counts with its mark, an issue when it is solved, a goal when it is done, a state always.
+    """What really changed, newest first. A milestone counts with its mark, an issue when it is solved, a state always,
+    a card of the roadmap when it is in the game, or when it got a new picture on the way there.
     `shows` folds other entries into one, so that one thing stands there once; `before` is the older picture to compare with."""
-    every = {e["id"]: e for kind in ("milestone", "goal", "issue", "state") for e in data[kind]}
+    every = {e["id"]: e for kind in ("milestone", "card", "issue", "state") for e in data[kind]}
     folded = {i for v in data.values() for e in v for i in e.get("shows", [])}
     rows = []
-    for kind in ("milestone", "state", "issue", "goal"):
+    for kind in ("milestone", "state", "issue", "card"):
         for e in data[kind]:
-            mark = e.get("mark") or {"state": "better" if e.get("before") else "new", "issue": "fixed", "goal": "new"}.get(kind, "none")
-            if mark == "none" or e["id"] in folded or (kind == "issue" and e["state"] != "solved") or (kind == "goal" and e["state"] != "done"):
+            mark = e.get("mark") or {"state": "better" if e.get("before") else "new", "issue": "fixed", "card": "new" if e.get("state") == "in the game" else "work" if e.get("shown") and e["state"] != "idea" else "none"}.get(kind, "none")
+            if mark == "none" or e["id"] in folded or (kind == "issue" and e["state"] != "solved"):
                 continue
-            at = {"issue": ("solved", "solved_time"), "goal": ("done", "done_time")}.get(kind, ("date", "time"))
+            at = {"issue": ("solved", "solved_time"), "card": ("date", "time") if e.get("state") == "in the game" else ("shown", "shown_time")}.get(kind, ("date", "time"))
             shots = [q for q in [e, *(every[i] for i in e.get("shows", []) if i in every)] if q.get("picture")]
             k = shots[0].get("kind") if shots else ""
-            where = e.get("where") or ("game" if e.get("build") else {"mockup": "render", "old": "old"}.get(k, "test"))
+            where = e.get("where") or ("game" if e.get("build") and (kind != "card" or e["state"] == "in the game") else {"mockup": "render", "old": "old"}.get(k, "test"))
             rows.append({"id": e["id"], "from": kind, "mark": mark, "area": e.get("system") or AREA_OF.get(e.get("category"), e.get("category", "tools")),
                          "title": ("Fixed: " if kind == "issue" else "") + e["title"], "text": e["how"] if kind == "issue" else e["text"], "date": e.get(at[0]) or e["date"], "time": e.get(at[1]) or e["time"],
-                         "where": where, "build": e.get("build"), "release": bool(e.get("release")), "shots": shots, "before": every.get(e.get("before")),
+                         "where": where, "build": e.get("build"), "card": e["id"] if kind == "card" else e.get("card"), "release": bool(e.get("release")), "shots": shots, "before": every.get(e.get("before")),
                          "stale": kind == "issue" and bool(e.get("picture")) and not e.get("after")})
     return sorted(rows, key=lambda r: (r["date"], r["time"], r["release"]), reverse=True)
 
@@ -224,7 +225,7 @@ def page_progress(data, names, stamp):
     for d, rs in days.items():
         items = "".join(f"""<li class="entry{' release' if r["release"] else ''}" id="{r["id"]}" data-mark="{r["mark"]}" data-area="{r["area"]}" data-pics="{int(bool(r["shots"]))}">
 <div class="mark"><time datetime="{r["date"]}T{r["time"]}">{clock(r["time"])}</time><p class="st m-{r["mark"]}">{MARK[r["mark"]]}</p><p class="dim">{names[r["area"]]}<br>{where_text(r)}</p></div>
-<div class="body"><h3>{x(r["title"])}</h3><p>{x(r["text"])}</p>{media(r)}</div></li>""" for r in rs)
+<div class="body"><h3>{x(r["title"])}</h3><p>{x(r["text"])}</p>{media(r)}{f'<p class="more"><a href="roadmap.html#card={r["card"]}">On the roadmap</a></p>' if r["card"] else ""}</div></li>""" for r in rs)
         out += f'<section class="day"><h2><time datetime="{d}">{day(d)}</time></h2><ol>{items}</ol></section>'
     used = [i for i in names if any(r["area"] == i for r in rows)]
     n = {m: sum(1 for r in rows if r["mark"] == m) for m in MARK}
@@ -312,24 +313,80 @@ def page_issues(data, names, stamp):
     return shell("issues", "Issues", body, "Known issues in INFALL by priority, with a plan for each.", stamp)
 
 
-def page_next(data, names, stamp):
-    order = {"in work": 0, "planned": 1, "idea": 2, "done": 3}
-    first = [g for g in reversed(data["goal"]) if g.get("front") and g["state"] != "done"]
-    goals = sorted((g for g in data["goal"] if g not in first), key=lambda g: (bool(g.get("sensitive")), order[g["state"]]))
-    word = {"in work": "In progress", "planned": "Planned", "idea": "Idea", "done": "Done"}
+COLUMNS = (("idea", "Ideas"), ("planned", "Planned"), ("in work", "In work"), ("testing", "Testing"), ("in the game", "In the game"))
+ORDER = {1: "Now", 2: "Soon", 3: "Later"}
+STEP = {"idea": "Idea", "planned": "Planned", "in work": "In work", "testing": "Testing", "in the game": "In the game"}
 
-    def text(g, h):
-        made = f'<p class="dim">{x(g["made"])}</p>' if g.get("made") else ""
-        return f'<p class="st g-{g["state"].replace(" ", "-")}">{word[g["state"]]}</p><{h}>{x(g["title"])}</{h}><p>{x(g["text"])}</p>{made}'
-    pics = "".join(f'<article class="goal" id="{g["id"]}">{figure(g, "(min-width: 900px) 48vw, 100vw")}<div class="words">{text(g, "h2")}</div></article>' for g in goals if g.get("picture"))
-    bare = "".join(f'<li id="{g["id"]}">{text(g, "h3")}<p class="nopic">No image yet</p></li>' for g in goals if not g.get("picture"))
-    top = "".join(f'<li id="{g["id"]}"><p class="st g-{g["state"].replace(" ", "-")}">{word[g["state"]]}</p><h3>{x(g["title"])}</h3><div><p>{x(g["text"])}</p>{figure(g, "(min-width: 900px) 48vw, 100vw") if g.get("picture") else ""}</div></li>' for g in first)
-    top = f'<section class="top"><h2>Top of the list</h2><ol>{top}</ol></section>' if first else ""
-    body = f"""<header class="head"><h1>Next</h1><p class="lead">Planned features. The images show the direction, not the current game. Some are from the old Godot version.</p></header>
-{top}
-<div class="goals">{pics}</div>
-<section class="without"><h2>No image yet</h2><ul>{bare}</ul></section>"""
-    return shell("next", "Next", body, "Planned features for INFALL.", stamp)
+
+def page_roadmap(data, names, stamp):
+    cards = data["card"]
+    title = {c["id"]: c["title"] for c in cards}
+    linked = {}
+    for r in log_rows(data):
+        if r["card"]:
+            linked.setdefault(r["card"], []).append(r)
+    late = lambda c: (c["date"], c["time"])
+
+    def card(c):
+        steps, done = c.get("steps", []), sum(1 for q in c.get("steps", []) if q.get("done"))
+        pic = ""
+        if c.get("picture"):
+            p = c["picture"]
+            src = f'pics/{p["name"]}-{"veil" if c.get("sensitive") else p["widths"][0]}.webp'
+            pic = f'<span class="face"><img src="{src}" width="{p["w"]}" height="{p["h"]}" alt="" loading="lazy" decoding="async">{tag(c["kind"], True)}</span>'
+        bar = f'<span class="done-bar"><i style="width:{100 * done / len(steps):.0f}%"></i></span><span class="dim">{done} of {len(steps)} steps done</span>' if steps else ""
+        facts = " · ".join([names[c["system"]], *([f'build {c["build"]}'] if c.get("build") else []), *([ORDER[c["order"]].lower()] if c["state"] != "in the game" and c["order"] > 1 else [])])
+        todo = "".join(f'<li class="{"done" if q.get("done") else "open"}">{x(q["text"])}<span class="far">{", done" if q.get("done") else ", not done"}</span></li>' for q in steps)
+        needs = "".join(f'<li><a href="#card={i}">{x(title[i])}</a></li>' for i in c.get("needs", []))
+        past = "".join(f'<li><time datetime="{h["date"]}T{h["time"]}">{day(h["date"], False)}, {clock(h["time"])}</time> <b>{STEP[h["to"]]}</b>{" " + x(h["text"]) if h.get("text") else ""}</li>' for h in reversed(c["history"]))
+        news = "".join(f'<li><a href="progress.html#{r["id"]}">{x(r["title"])}</a> <span class="dim">{day(r["date"], False)}</span></li>' for r in linked.get(c["id"], []))
+        full = (f'<p>{x(c["text"])}</p>' + (figure(c, "(min-width: 900px) 46rem, 100vw") if c.get("picture") else '<p class="nopic">No picture yet</p>')
+                + (f'<p class="dim">{x(c["made"])}</p>' if c.get("made") else "") + (f'<h4>Steps</h4><ul class="steps">{todo}</ul>' if todo else "")
+                + (f"<h4>Needs first</h4><ul>{needs}</ul>" if needs else "") + (f"<h4>On the Progress page</h4><ul>{news}</ul>" if news else "") + f'<h4>History</h4><ol class="past">{past}</ol>')
+        words = " ".join([c["title"], c["text"], names[c["system"]], *(q["text"] for q in steps)]).lower()
+        return f"""<li class="card" id="{c["id"]}" data-area="{c["system"]}" data-build="{c.get("build", "")}" data-order="{c["order"]}" data-words="{x(words)}">
+<a class="open" href="#card={c["id"]}">{pic}<b class="name">{x(c["title"])}</b></a><p class="dim facts">{facts}</p>{bar}<p class="dim moved">Moved {day(c["date"], False)}, {clock(c["time"])}</p>
+<details><summary>Details</summary><div class="full" data-title="{x(c["title"])}"><p class="st">{STEP[c["state"]]} <span class="dim">{facts}</span></p>{full}</div></details></li>"""
+    out = tabs = ""
+    for state, name in COLUMNS:
+        mine = sorted((c for c in cards if c["state"] == state), key=late, reverse=True)
+        if state != "in the game":
+            mine.sort(key=lambda c: c["order"])
+        key = state.replace(" ", "-")
+        out += f'<section class="col" data-col="{key}"><h2>{name} <span class="count">{len(mine)}</span></h2><ul>{"".join(map(card, mine))}</ul></section>'
+        tabs += f'<button type="button" data-tab="{key}" aria-pressed="false">{name} <span class="count">{len(mine)}</span></button>'
+    opt = lambda f, rows: "".join(f'<option value="{v}">{t}</option>' for v, t in rows)
+    areas = opt("area", ((i, n) for i, n in names.items() if any(c["system"] == i for c in cards)))
+    builds = opt("build", ((b, f"Build {b}") for b in sorted({c["build"] for c in cards if c.get("build")}, key=lambda b: int(re.match(r"\d+", b)[0]), reverse=True)))
+    changed, _, at = road_changed(data).partition("T")
+    body = f"""<header class="head"><h1>Roadmap</h1><p class="lead">Everything planned for the game and where it stands. A card counts as in the game only when a build you can play has it.</p>
+<p class="dim">Last change <time id="changed" datetime="{changed}T{at}">{day(changed, False)}, {clock(at)}</time> US Central. <span id="live" role="status"></span></p></header>
+<div class="roadbar" hidden><label>Search <input type="search" autocomplete="off"></label><label>Area <select data-f="area"><option value="">All</option>{areas}</select></label>
+<label>Build <select data-f="build"><option value="">All</option>{builds}</select></label><label>Order <select data-f="order"><option value="">All</option>{opt("order", ORDER.items())}</select></label>
+<div class="chips"><div role="group" aria-label="View"><button type="button" data-view="" aria-pressed="true">Board</button><button type="button" data-view="list" aria-pressed="false">List</button></div></div></div>
+<div class="tabs chips" hidden><div role="group" aria-label="Column">{tabs}</div></div>
+<div id="board" data-version="{road_version(data)}">{out}</div><p class="empty" hidden>No card matches. <button type="button" data-reset>Show everything</button></p>
+<p class="dim small">This page looks for changes every minute while it is open. GitHub needs {PAGES_DELAY} to put a change online.</p>"""
+    return shell("roadmap", "Roadmap", body, "What is planned, in work, being tested and in the game for INFALL.", stamp)
+
+
+CHANGED = None      # when the list last changed, set by write()
+PAGES_DELAY = "about one to three minutes"
+
+
+def road_changed(data):
+    return CHANGED or max(f'{c["date"]}T{c["time"]}' for c in data["card"])
+
+
+def road_version(data):
+    """Changes with everything that stands on the page, also with a new entry on the Progress page that belongs to a card."""
+    news = [(r["id"], r["card"], r["title"]) for r in log_rows(data) if r["card"]]
+    return hashlib.sha256(json.dumps([data["card"], news], sort_keys=True).encode()).hexdigest()[:12]
+
+
+def page_next(data, names, stamp):
+    body = """<header class="head"><h1>Roadmap</h1><p class="lead">The list of planned features is now the <a id="gone" href="roadmap.html">Roadmap</a>.</p></header>"""
+    return shell("next", "Next", body, "Planned features for INFALL.", stamp).replace("</title>", '</title>\n<meta http-equiv="refresh" content="2; url=roadmap.html">', 1)
 
 
 def f1(v):
@@ -408,8 +465,13 @@ def page_credits(data, names, stamp):
 
 
 def write(root, data, systems):
+    f = root / "content" / "roadmap.json"
+    global CHANGED
+    CHANGED = json.loads(f.read_text())["changed"] if f.exists() else None
     names = {i: s["name"] for i, s in systems.items()}
     stamp = hashlib.sha256((root / "css/site.css").read_bytes() + (root / "js/site.js").read_bytes() + (root / "js/hero.js").read_bytes()).hexdigest()[:8]
-    for name, make in (("index", page_now), ("progress", page_progress), ("then", page_then), ("issues", page_issues), ("next", page_next), ("numbers", page_numbers), ("credits", page_credits)):
+    for name, make in (("index", page_now), ("progress", page_progress), ("then", page_then), ("issues", page_issues), ("roadmap", page_roadmap), ("next", page_next), ("numbers", page_numbers), ("credits", page_credits)):
         (root / f"{name}.html").write_text(make(data, names, stamp))
+    (root / "roadmap.json").write_text(json.dumps({"version": road_version(data), "changed": road_changed(data), "cards": [
+        {k: c[k] for k in ("id", "title", "text", "state", "system", "build", "order", "needs", "steps", "history", "date", "time") if k in c} for c in data["card"]]}, ensure_ascii=False) + "\n")
     (root / "content" / "manifest.json").write_text(json.dumps({"systems": list(systems.values()), **data}, indent=1, ensure_ascii=False) + "\n")

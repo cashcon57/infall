@@ -15,23 +15,26 @@ If it prints `STOPPED: ...`, nothing was changed, and the sentence says why. Add
     tools/showcase.sh work the-streets-are-empty
     tools/showcase.sh solve one-can-see-the-sky-through-the-black-hole --how "Air in front of it, nothing through it. Compare the dusk pictures."
 
-## Backlog, timeline, frame time
-    tools/showcase.sh goal --state planned --system ships --title "A second-hand ship with a past" --text "Cheap, sixty years old, and somebody has painted over something."
+## Plans and ideas: the roadmap
+Not here. The list lives in the project: `tools/road.sh` there (add, move, step, list, mine, check). Its public part comes to roadmap.html by itself; `showcase.sh cards` is its last step.
+A card that is in the game, or gets a new picture on the way, stands on the Progress page by itself. `--card ID` ties a state, issue or milestone to a card.
+
+## Timeline, frame time
     tools/showcase.sh milestone --mark fixed --system sound --build 7 --title "Missing gunshot sounds" --text "When many guns fired at once, the newest shots were dropped. Now all of them can be heard."
     tools/showcase.sh number --scene "The alley at night" --ms 28.4 --size 3456x2234 --inner 50 --text "Same place, cheaper reflections" --parts "Reflections=3.9, Lamps=5.5"
-With `--mode Beauty --target 30` the picture modes of a scene stand side by side. `goal --front` puts something at the top of "Next". The newest three entries of the Progress page stand under "Latest" on the first page.
+With `--mode Beauty --target 30` the picture modes of a scene stand side by side. The newest three entries of the Progress page stand under "Latest" on the first page.
 Write a scene in the same words each time, then its points join up in one chart.
 
 ## The Progress page (progress.html) writes itself
-Every state, solved issue, finished goal and marked milestone stands there. Nothing with a new picture can be published past it: the tool stops and says what is missing.
+Every state, solved issue, finished card and marked milestone stands there. Nothing with a new picture can be published past it: the tool stops and says what is missing.
 `--mark new|fixed|better|work|none` (milestones must have one; `work` needs a picture or a number; plans and orders are `none`), `--build 7` = "In the game since build 7", else `--where test|unseen|render|trailer`.
 `--before ID` puts the older picture beside the new one. `--shows ID,ID` folds entries that are the same thing into one. `--release` makes a build a large heading. Clips: at most 8 MB, the tool shrinks them.
 A solved issue shows its picture as "Before the fix"; if the picture is newer than the fix, `edit ID after=true`.
 
 ## Change, remove, many at once
-    tools/showcase.sh edit rubbish-that-behaves-like-rubbish 'text=Kick a trash bag and it sags and spills.' state=done
+    tools/showcase.sh edit first-playtest 'text=Build 5, played with a trackpad.'
     tools/showcase.sh remove some-id
-    tools/showcase.sh batch entries.jsonl      # one JSON object per line, "add": state, issue, goal, number, milestone, system, edit, solve or remove
+    tools/showcase.sh batch entries.jsonl      # one JSON object per line, "add": state, issue, number, milestone, system, edit, solve or remove
     tools/showcase.sh system trailer --name "Trailer" --after play      # adds, renames or moves an area
 
 ## Rules

@@ -1,0 +1,36 @@
+{
+  "id": "colony-ships-with-an-outdoors-inside",
+  "title": "Colony ships with an outdoors inside",
+  "text": "Ships several kilometers long that people live on for generations. Inside: fields with crops, an artificial sky with day and night, scheduled rain, homes, shops, restaurants, a gym, a pool and a spa. You can walk through all of it, and a hull breach or power failure affects all of it too. A first valley exists as a trailer set in Blender.",
+  "state": "planned",
+  "system": "ships",
+  "order": 3,
+  "history": [
+    {
+      "date": "2026-12-22",
+      "time": "13:56",
+      "to": "idea",
+      "text": "Added."
+    },
+    {
+      "date": "2026-12-22",
+      "time": "22:58",
+      "to": "planned",
+      "text": "Planned."
+    }
+  ],
+  "made": "Blender render of a trailer set.",
+  "alt": "A bright valley inside a ship: people on a white path, sunflowers, a lake with sailboats, green terraced towers and large ribs across an artificial sky.",
+  "kind": "goal",
+  "date": "2026-12-22",
+  "time": "22:58",
+  "picture": {
+    "name": "colony-ships-with-an-outdoors-inside",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1080
+  }
+}

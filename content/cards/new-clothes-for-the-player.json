@@ -1,0 +1,55 @@
+{
+  "id": "new-clothes-for-the-player",
+  "title": "New clothes for the player",
+  "text": "Jacket, shirt, pants, gloves, belt and cap are made from sewing patterns, and the folds are simulated on the body. The shoulder straps that stood off the back are removed. The outfit is ready to import but not in the game yet.",
+  "state": "testing",
+  "system": "people",
+  "order": 1,
+  "history": [
+    {
+      "date": "2026-12-23",
+      "time": "01:20",
+      "to": "in work",
+      "text": "Added."
+    },
+    {
+      "date": "2026-12-23",
+      "time": "10:50",
+      "to": "testing",
+      "text": "The player wears the outfit in a development version."
+    }
+  ],
+  "build": "8",
+  "steps": [
+    {
+      "text": "Sewing patterns and folds",
+      "done": true
+    },
+    {
+      "text": "Straps that touch the body",
+      "done": true
+    },
+    {
+      "text": "On the player in the engine",
+      "done": true
+    },
+    {
+      "text": "In a playable build",
+      "done": false
+    }
+  ],
+  "made": "Blender render in neutral light.",
+  "alt": "Blender render of a worn blue denim jacket with stitched seams, metal buttons and a patched sleeve over a beige shirt",
+  "kind": "mockup",
+  "date": "2026-12-23",
+  "time": "10:50",
+  "picture": {
+    "name": "new-clothes-for-the-player",
+    "widths": [
+      960,
+      1400
+    ],
+    "w": 1400,
+    "h": 860
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "easier-flying-with-more-weight",
+  "title": "Easier flying with more weight",
+  "text": "Let go of the controls and the ship flies level and straight. The nose starts and ends a turn softly, the hull leans into curves, and a full hold makes the ship slower. Boost gets one button, and a faster drive for trips between planets charges for one to two seconds and goes where the nose points. Climbing will push less hard: at most 6 g instead of about 12.",
+  "state": "in work",
+  "system": "flight",
+  "order": 1,
+  "history": [
+    {
+      "date": "2026-12-23",
+      "time": "10:17",
+      "to": "in work",
+      "text": "Added."
+    }
+  ],
+  "steps": [
+    {
+      "text": "New flight model and controls",
+      "done": true
+    },
+    {
+      "text": "First flight in the engine",
+      "done": false
+    },
+    {
+      "text": "Boost and fast travel drive",
+      "done": false
+    },
+    {
+      "text": "Clip from the seat and from outside",
+      "done": false
+    },
+    {
+      "text": "Tried by hand",
+      "done": false
+    }
+  ],
+  "date": "2026-12-23",
+  "time": "10:17"
+}

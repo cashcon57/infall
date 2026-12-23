@@ -1,0 +1,45 @@
+{
+  "id": "things-to-do-after-the-landing",
+  "title": "Things to do after the landing",
+  "text": "Build 7 has a scanner, four places between 0.5 and 7 km from the landing pad, each with something different to cut or carry home, and a cargo hold that takes four full packs. The trader buys straight from the hold and pays less if you bring too much of one ore. Jobs and more gear are planned for build 8. A second ship will be something to save up for. By our calculation it takes about two and a half hours of play.",
+  "state": "in work",
+  "system": "play",
+  "order": 1,
+  "history": [
+    {
+      "date": "2026-12-22",
+      "time": "23:30",
+      "to": "in work",
+      "text": "Added."
+    }
+  ],
+  "build": "8",
+  "steps": [
+    {
+      "text": "Scanner",
+      "done": true
+    },
+    {
+      "text": "Four places to visit",
+      "done": true
+    },
+    {
+      "text": "Cargo hold",
+      "done": true
+    },
+    {
+      "text": "Jobs at the counter and by radio",
+      "done": false
+    },
+    {
+      "text": "More places",
+      "done": false
+    },
+    {
+      "text": "Gear that opens new places",
+      "done": false
+    }
+  ],
+  "date": "2026-12-22",
+  "time": "23:30"
+}

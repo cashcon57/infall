@@ -1,0 +1,44 @@
+{
+  "id": "a-ship-you-owe-money-for",
+  "title": "Your first ship, bought on credit",
+  "text": "You live in it, work out of it and still have payments to make. The truck is in the playable build, and you can walk in and fly it. There are no payments yet.",
+  "state": "in work",
+  "system": "ships",
+  "order": 2,
+  "history": [
+    {
+      "date": "2026-12-22",
+      "time": "12:20",
+      "to": "in work",
+      "text": "Added."
+    }
+  ],
+  "steps": [
+    {
+      "text": "The truck is in the game",
+      "done": true
+    },
+    {
+      "text": "You can walk in and fly it",
+      "done": true
+    },
+    {
+      "text": "Payments",
+      "done": false
+    }
+  ],
+  "made": "Blender render of the truck.",
+  "alt": "A worn yellow truck-like spaceship with an open cargo hold. A crane lifts a crate, and a person stands on the ramp.",
+  "kind": "goal",
+  "date": "2026-12-22",
+  "time": "12:20",
+  "picture": {
+    "name": "a-ship-you-owe-money-for",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1080
+  }
+}

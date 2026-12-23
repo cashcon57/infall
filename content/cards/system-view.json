@@ -1,0 +1,18 @@
+{
+  "id": "system-view",
+  "title": "System view",
+  "text": "A live view of the whole planetary system, from the black hole down to a single landing place. It shows your course, prices, news and places nobody has explored yet.",
+  "state": "in work",
+  "system": "menus",
+  "order": 2,
+  "history": [
+    {
+      "date": "2026-12-23",
+      "time": "09:45",
+      "to": "in work",
+      "text": "Added."
+    }
+  ],
+  "date": "2026-12-23",
+  "time": "09:45"
+}

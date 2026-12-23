@@ -1,0 +1,36 @@
+{
+  "id": "fire-that-spreads",
+  "title": "Fire that spreads",
+  "text": "Fire burns fuel, spreads to things that can burn and leans with the wind. Smoke gathers under ceilings, and rain puts the fire out. The limit is 2 ms per frame.",
+  "state": "planned",
+  "system": "effects",
+  "order": 2,
+  "history": [
+    {
+      "date": "2026-12-23",
+      "time": "09:56",
+      "to": "planned",
+      "text": "Added."
+    }
+  ],
+  "steps": [
+    {
+      "text": "Plan for fuel, heat and spread",
+      "done": true
+    },
+    {
+      "text": "Rules tested outside the engine",
+      "done": false
+    },
+    {
+      "text": "Flames and smoke in the engine",
+      "done": false
+    },
+    {
+      "text": "At most 2 ms per frame",
+      "done": false
+    }
+  ],
+  "date": "2026-12-23",
+  "time": "09:56"
+}

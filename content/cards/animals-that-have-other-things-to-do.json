@@ -1,0 +1,36 @@
+{
+  "id": "animals-that-have-other-things-to-do",
+  "title": "Wildlife",
+  "text": "Animals that graze, sleep, hunt and run away whether or not you are there. Some are friendly, some glow, some will kill you. The first one, a large shaggy grazer, walks around in a test scene in Unreal.",
+  "state": "planned",
+  "system": "wildlife",
+  "order": 2,
+  "history": [
+    {
+      "date": "2026-12-22",
+      "time": "12:20",
+      "to": "idea",
+      "text": "Added."
+    },
+    {
+      "date": "2026-12-22",
+      "time": "23:36",
+      "to": "planned",
+      "text": "Planned."
+    }
+  ],
+  "made": "Screenshot from the old Godot version.",
+  "alt": "Shaggy animals with glowing bulbs in a red forest, old version.",
+  "kind": "old",
+  "date": "2026-12-22",
+  "time": "23:36",
+  "picture": {
+    "name": "animals-that-have-other-things-to-do",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1080
+  }
+}

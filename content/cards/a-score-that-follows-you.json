@@ -1,0 +1,42 @@
+{
+  "id": "a-score-that-follows-you",
+  "title": "Music that reacts to the game",
+  "text": "Orchestra and synths in layers, mixed with small sounds taken from the game itself. The mix changes when you hide, run, fight or drift near the black hole. So far there is music on the title screen and in fights.",
+  "state": "in work",
+  "system": "sound",
+  "order": 2,
+  "history": [
+    {
+      "date": "2026-12-22",
+      "time": "12:20",
+      "to": "planned",
+      "text": "Added."
+    },
+    {
+      "date": "2026-12-22",
+      "time": "22:35",
+      "to": "in work",
+      "text": "Work started."
+    }
+  ],
+  "steps": [
+    {
+      "text": "Music on the title screen and in fights",
+      "done": true
+    },
+    {
+      "text": "One piece in layers that stay on the beat",
+      "done": false
+    },
+    {
+      "text": "Layers that follow danger, speed and calm",
+      "done": false
+    },
+    {
+      "text": "Small sounds cut from the game itself",
+      "done": false
+    }
+  ],
+  "date": "2026-12-22",
+  "time": "22:35"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "inventory-screen",
+  "title": "Inventory screen",
+  "text": "One screen for everything you carry and wear. You can put on and take off each piece of clothing, and the change is visible on your character. It shares one frame of tabs with jobs, ship and system view, and opens at any time without a stutter.",
+  "state": "in work",
+  "system": "menus",
+  "order": 1,
+  "history": [
+    {
+      "date": "2026-12-23",
+      "time": "09:45",
+      "to": "in work",
+      "text": "Added."
+    }
+  ],
+  "date": "2026-12-23",
+  "time": "09:45"
+}

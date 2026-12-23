@@ -1,0 +1,30 @@
+{
+  "id": "boarding",
+  "title": "Boarding",
+  "text": "Enemies can clamp a pod onto your hull, cut through and come inside. You can do the same to them.",
+  "state": "planned",
+  "system": "ships",
+  "order": 3,
+  "history": [
+    {
+      "date": "2026-12-22",
+      "time": "12:20",
+      "to": "planned",
+      "text": "Added."
+    }
+  ],
+  "made": "Blender render.",
+  "alt": "A pod with claws cuts into a metal hull, sparks fly.",
+  "kind": "goal",
+  "date": "2026-12-22",
+  "time": "12:20",
+  "picture": {
+    "name": "boarding",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1080
+  }
+}

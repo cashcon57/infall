@@ -1,0 +1,24 @@
+{
+  "id": "volumetric-clouds-everywhere",
+  "title": "Volumetric clouds everywhere",
+  "text": "On every world with air, clouds will be real volumes that you can fly into, through and out of at the top. They cast shadows on land and sea and show up in the water's reflection. The limit is 3 ms per frame on the ground and 4 ms inside a cloud.",
+  "state": "in work",
+  "system": "sky",
+  "order": 1,
+  "history": [
+    {
+      "date": "2026-12-23",
+      "time": "09:40",
+      "to": "planned",
+      "text": "Added."
+    },
+    {
+      "date": "2026-12-23",
+      "time": "10:02",
+      "to": "in work",
+      "text": "Work started."
+    }
+  ],
+  "date": "2026-12-23",
+  "time": "10:02"
+}

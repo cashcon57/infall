@@ -1,0 +1,18 @@
+{
+  "id": "hands-that-talk-along",
+  "title": "Gestures during speech",
+  "text": "People move their head and hands while they talk, timed to what they say. Each person has their own habits, with small variations every time.",
+  "state": "planned",
+  "system": "people",
+  "order": 3,
+  "history": [
+    {
+      "date": "2026-12-22",
+      "time": "12:39",
+      "to": "planned",
+      "text": "Added."
+    }
+  ],
+  "date": "2026-12-22",
+  "time": "12:39"
+}

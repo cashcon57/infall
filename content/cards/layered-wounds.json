@@ -1,0 +1,53 @@
+{
+  "id": "layered-wounds",
+  "title": "Layered wounds",
+  "text": "Clothing, skin, fat, muscle and bone are separate layers. Blades, bullets and fire damage each of them differently.",
+  "state": "in work",
+  "system": "gore",
+  "order": 1,
+  "history": [
+    {
+      "date": "2026-12-22",
+      "time": "12:20",
+      "to": "in work",
+      "text": "Added."
+    }
+  ],
+  "steps": [
+    {
+      "text": "Wounds appear where a shot hits",
+      "done": true
+    },
+    {
+      "text": "Raiders bleed in the latest test",
+      "done": true
+    },
+    {
+      "text": "Holes with real depth",
+      "done": false
+    },
+    {
+      "text": "Drops and threads of blood",
+      "done": false
+    },
+    {
+      "text": "Clothes that tear",
+      "done": false
+    }
+  ],
+  "made": "Blender render, the same sheet as on the Now page.",
+  "sensitive": true,
+  "alt": "Twelve different wound types on a flat sheet of skin.",
+  "kind": "goal",
+  "date": "2026-12-22",
+  "time": "12:20",
+  "picture": {
+    "name": "layered-wounds",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 2400,
+    "h": 1800
+  }
+}

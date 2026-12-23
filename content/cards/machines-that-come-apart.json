@@ -1,0 +1,36 @@
+{
+  "id": "machines-that-come-apart",
+  "title": "Machines that come apart",
+  "text": "Robot enemies are built from plates, joints, legs, engines and sensors, and each part does something. Shoot off a leg and the machine stumbles and limps on; hit an engine and it spins or crashes. Fallen parts stay on the ground, and you can cut, carry and sell them. We start with a flying machine and a walker the size of a car. Design has started, and there is nothing to show yet.",
+  "state": "in work",
+  "system": "combat",
+  "order": 2,
+  "history": [
+    {
+      "date": "2026-12-23",
+      "time": "10:21",
+      "to": "in work",
+      "text": "Added."
+    }
+  ],
+  "steps": [
+    {
+      "text": "Walking tested outside the engine",
+      "done": false
+    },
+    {
+      "text": "A flying machine",
+      "done": false
+    },
+    {
+      "text": "A walker the size of a car",
+      "done": false
+    },
+    {
+      "text": "Parts you can cut, carry and sell",
+      "done": false
+    }
+  ],
+  "date": "2026-12-23",
+  "time": "10:21"
+}

@@ -1,0 +1,48 @@
+{
+  "id": "trailer-through-the-wreck-into-the-valley",
+  "title": "Trailer, part two",
+  "text": "The camera continues through the wreck and into the valley. A preview of the wreck exists. Before the valley is rendered, one shot is rebuilt with more detail, and the rest will follow in that look.",
+  "state": "in work",
+  "system": "trailer",
+  "order": 2,
+  "history": [
+    {
+      "date": "2026-12-22",
+      "time": "22:58",
+      "to": "in work",
+      "text": "Added."
+    }
+  ],
+  "steps": [
+    {
+      "text": "Preview of the whole wreck",
+      "done": true
+    },
+    {
+      "text": "One shot rebuilt with more detail",
+      "done": false
+    },
+    {
+      "text": "The rest in that look",
+      "done": false
+    },
+    {
+      "text": "The valley",
+      "done": false
+    }
+  ],
+  "made": "Frame from the trailer, rendered in Blender.",
+  "alt": "A torn hole in a hallway wall with hanging cables and flying sheets of paper, and behind it a wood-paneled corridor with warm light.",
+  "kind": "mockup",
+  "date": "2026-12-22",
+  "time": "22:58",
+  "picture": {
+    "name": "trailer-through-the-wreck-into-the-valley",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1080
+  }
+}

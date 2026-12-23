@@ -1,0 +1,18 @@
+{
+  "id": "curated-worlds",
+  "title": "Curated worlds",
+  "text": "We use generators to propose land, plants and places, then keep, change or throw away each result by hand. The game generates nothing new while you play, and every player sees the same worlds. There will be a few large worlds instead of an endless number.",
+  "state": "planned",
+  "system": "land",
+  "order": 2,
+  "history": [
+    {
+      "date": "2026-12-23",
+      "time": "09:47",
+      "to": "planned",
+      "text": "Added."
+    }
+  ],
+  "date": "2026-12-23",
+  "time": "09:47"
+}

@@ -12,8 +12,8 @@ CATEGORIES = ("graphics", "performance", "physics", "movement", "combat and cont
               "stellar bodies and awe", "atmosphere", "ships", "sound", "story", "tools")
 PRIORITIES = ("critical", "high", "medium", "low")
 ISSUE_STATES = ("open", "in work", "solved")
-GOAL_STATES = ("idea", "planned", "in work", "done")
-FOLDERS = {"state": "states", "issue": "issues", "goal": "goals", "number": "numbers", "milestone": "milestones"}
+CARD_STATES = ("idea", "planned", "in work", "testing", "in the game")
+FOLDERS = {"state": "states", "issue": "issues", "card": "cards", "number": "numbers", "milestone": "milestones"}
 MARKS = ("new", "fixed", "better", "work", "none")
 WHERES = ("game", "test", "unseen", "render", "trailer", "old")
 EXTRA_AREAS = ("graphics", "performance", "tools")    # areas of the Progress page that are no systems
@@ -21,10 +21,13 @@ LOG = {"mark", "where", "build", "shows", "before"}   # how an entry stands on t
 FIELDS = {  # needed, allowed besides
     "state": ({"system", "title", "text", "date", "time"}, {"kind", "picture", "alt", "sensitive", "front", "video"} | LOG),
     "issue": ({"category", "priority", "title", "wrong", "seen", "plan", "state", "date", "time"}, {"solved", "solved_time", "how", "picture", "alt", "kind", "sensitive", "system", "after"} | LOG),
-    "goal": ({"title", "text", "state", "date", "time"}, {"system", "kind", "picture", "alt", "made", "sensitive", "front", "done", "done_time"} | LOG),
+    # comes from the list of the project (tools/road.sh there), never by hand. Nothing else of a card may be public.
+    "card": ({"title", "text", "state", "system", "order", "date", "time", "history"}, {"build", "needs", "steps", "kind", "picture", "alt", "made", "sensitive", "video", "look", "shown", "shown_time", "mark"}),
     "number": ({"scene", "ms", "size", "text", "date", "time"}, {"inner", "parts", "mode", "target"}),
     "milestone": ({"title", "text", "date", "time", "mark"}, {"system", "kind", "picture", "alt", "sensitive", "video", "release"} | LOG),
 }
+for _k in ("state", "issue", "milestone"):
+    FIELDS[_k][1].add("card")      # id of the card on the Roadmap page it belongs to
 
 
 class Stop(Exception):
@@ -145,9 +148,9 @@ def check_entry(root, kind, e, where=None):
         one_of("category", CATEGORIES), one_of("priority", PRIORITIES), one_of("state", ISSUE_STATES)
         if e["state"] == "solved" and not (e.get("solved") and e.get("how")):
             raise Stop(f"{where} is solved, so it needs the date (solved) and how it was solved (how).")
-    if kind == "goal":
-        one_of("state", GOAL_STATES)
-    for f in ("date", "solved", "done"):
+    if kind == "card":
+        check_card(e, where)
+    for f in ("date", "solved", "shown"):
         if e.get(f):
             try:
                 day = datetime.date.fromisoformat(e[f])
@@ -155,7 +158,7 @@ def check_entry(root, kind, e, where=None):
                 raise Stop(f"{where}: {f} is \"{e[f]}\", but it has to look like 2026-12-22.")
             if day > now().date():
                 raise Stop(f"{where}: {f} {e[f]} lies in the future.")
-    for f in ("time", "solved_time", "done_time"):
+    for f in ("time", "solved_time", "shown_time"):
         if f in e and not re.fullmatch(r"([01]\d|2[0-3]):[0-5]\d", e[f]):
             raise Stop(f"{where}: {f} is \"{e[f]}\", but it has to look like 14:05 (US Central).")
     if kind == "number":
@@ -191,6 +194,76 @@ def check_entry(root, kind, e, where=None):
         raise Stop(f"{where} repeats quoted words from the design papers (\"{hit[0]}\"). Say it in other words.")
 
 
+def check_card(e, where):
+    if e["state"] not in CARD_STATES:
+        raise Stop(f"{where}: state is \"{e['state']}\", but it has to be one of: {', '.join(CARD_STATES)}.")
+    if e["order"] not in (1, 2, 3):
+        raise Stop(f"{where}: order has to be 1 (now), 2 (soon) or 3 (later).")
+    if e["state"] == "in the game" and not e.get("build"):
+        raise Stop(f"{where} is in the game, so it needs the build that has it.")
+    for name, allowed in (("steps", {"text", "done"}), ("history", {"date", "time", "to", "text"})):
+        for row in e.get(name, []):
+            if not isinstance(row, dict) or set(row) - allowed:
+                raise Stop(f"{where}: {name} has a field that is not public. Allowed: {', '.join(sorted(allowed))}.")
+    lines = [r["text"] for n in ("steps", "history") for r in e.get(n, []) if r.get("text")]
+    if any(len(t) > 300 for t in lines):
+        raise Stop(f"{where}: a step or a line of the history is longer than 300 characters.")
+    hit = [q for t in lines for q in shingles(t) if q in quoted()]
+    if hit:
+        raise Stop(f"{where} repeats quoted words from the design papers (\"{hit[0]}\"). Say it in other words.")
+
+
+def put_cards(root, cards):
+    """The whole public list replaces the old one. `picture` and `video` are files on this Mac, or "keep" for what the site has already."""
+    folder = root / "content" / "cards"
+    folder.mkdir(parents=True, exist_ok=True)
+    old = {f.stem: json.loads(f.read_text()) for f in folder.glob("*.json")}
+    ids = {c.get("id") for c in cards}
+    if len(ids) != len(cards):
+        raise Stop("Two cards have the same id.")
+    if old and len(cards) < len(old) * 0.7:
+        raise Stop(f"The list has {len(cards)} cards and the site {len(old)}. That looks like a mistake; nothing was changed.")
+    t, loud = now(), []
+    for c in cards:
+        if not re.fullmatch(r"[a-z0-9][a-z0-9-]{1,79}", c.get("id", "")):
+            raise Stop(f"The id \"{c.get('id')}\" may only have a-z, 0-9 and hyphens.")
+        was = old.get(c["id"], {})
+        check_entry(root, "card", c, f"The card \"{c['id']}\"")
+        for i in c.get("needs", []):
+            if i not in ids:
+                raise Stop(f"The card \"{c['id']}\" needs \"{i}\", but there is no such public card.")
+        same = c.get("look") and c.get("look") == was.get("look")
+        for f in ("picture", "video"):
+            if c.get(f) and (c[f] == "keep" or same):
+                if not was.get(f):
+                    raise Stop(f"The card \"{c['id']}\" keeps a {f}, but the site has none.")
+                c[f] = was[f]
+        if isinstance(c.get("picture"), str):
+            c["picture"] = make_picture(root, c["picture"], c["id"], None, c.get("sensitive"))
+            c["shown"], c["shown_time"] = t.date().isoformat(), t.strftime("%H:%M")
+            loud.append(c["id"])
+        elif c.get("picture") and was.get("shown"):
+            c["shown"], c["shown_time"] = was["shown"], was["shown_time"]
+        if isinstance(c.get("video"), str):
+            c["video"] = make_video(root, c["video"], c["id"])
+        (folder / f"{c['id']}.json").write_text(json.dumps(c, indent=2, ensure_ascii=False) + "\n")
+    for i in set(old) - ids:
+        (folder / f"{i}.json").unlink()
+    keep = {f"{e[k]['name']}" for v in load(root).values() for e in v for k in ("picture", "video") if e.get(k)}
+    for i, e in old.items():
+        now_has = json.loads((folder / f"{i}.json").read_text()) if i in ids else {}
+        if e.get("picture") and not now_has.get("picture") and e["picture"]["name"] not in keep:
+            for f in (root / "pics").glob(f"{e['picture']['name']}-*.webp"):
+                if re.fullmatch(re.escape(e["picture"]["name"]) + r"-(\d+|veil)\.webp", f.name):
+                    f.unlink()
+        if e.get("video") and not now_has.get("video") and e["video"]["name"] not in keep:
+            (root / "clips" / f"{e['video']['name']}.mp4").unlink(missing_ok=True)
+    new = {f.stem: json.loads(f.read_text()) for f in folder.glob("*.json")}
+    if new != old:
+        (root / "content" / "roadmap.json").write_text(json.dumps({"changed": t.strftime("%Y-%m-%dT%H:%M")}) + "\n")
+    return loud
+
+
 def load(root):
     data = {}
     for kind, folder in FOLDERS.items():
@@ -213,7 +286,7 @@ def check_all(root):
     known = {e["id"] for v in data.values() for e in v}
     for v in data.values():
         for e in v:
-            for i in [*e.get("shows", []), *([e["before"]] if e.get("before") else [])]:
+            for i in [*e.get("shows", []), *(e[f] for f in ("before", "card") if e.get(f))]:
                 if i not in known:
                     raise Stop(f"{e['id']} points to \"{i}\", but there is no such entry.")
     for kind, entries in data.items():
@@ -422,8 +495,8 @@ def add(root, kind, raw):
     if "time" not in e:
         e["time"] = t.strftime("%H:%M") if e.get("date", t.date().isoformat()) == t.date().isoformat() else "12:00"
     e.setdefault("date", t.date().isoformat())
-    if kind in ("issue", "goal"):
-        e.setdefault("state", "open" if kind == "issue" else "idea")
+    if kind == "issue":
+        e.setdefault("state", "open")
     if isinstance(e.get("shows"), str):
         e["shows"] = [i.strip() for i in e["shows"].split(",") if i.strip()]
     name = e.get("scene") if kind == "number" else e.get("title")
@@ -460,11 +533,11 @@ def edit(root, ident, changes, only=None):
     kind, path = find(root, ident)
     if only and kind != only:
         raise Stop(f"\"{ident}\" is a {kind}, not an {only}.")
+    if kind == "card":
+        raise Stop(f"\"{ident}\" is a card of the roadmap. Change it with tools/road.sh in the project; it comes here by itself.")
     e = json.loads(path.read_text())
     changes = {k: v for k, v in changes.items() if k != "quiet"}
     t = now()
-    if kind == "goal" and changes.get("state") == "done" and e["state"] != "done":
-        changes = {"done": t.date().isoformat(), "done_time": t.strftime("%H:%M"), **changes}
     if kind == "issue" and changes.get("state") == "solved" and e["state"] != "solved":
         day = changes.get("solved", t.date().isoformat())
         changes = {"solved": day, "solved_time": t.strftime("%H:%M") if day == t.date().isoformat() else "12:00", **changes}
@@ -496,6 +569,8 @@ def edit(root, ident, changes, only=None):
 
 def remove(root, ident):
     kind, path = find(root, ident)
+    if kind == "card":
+        raise Stop(f"\"{ident}\" is a card of the roadmap. Use tools/road.sh in the project.")
     p = json.loads(path.read_text()).get("picture")
     (root / "clips" / f"{ident}.mp4").unlink(missing_ok=True)
     if p:
@@ -540,7 +615,7 @@ def deed_edit(root, row):
 
 
 def deed_solve(root, row):
-    more = {k: row[k] for k in ("build", "where", "shows", "before", "system") if row.get(k)}
+    more = {k: row[k] for k in ("build", "where", "shows", "before", "system", "card") if row.get(k)}
     if row.get("date"):
         more["solved"] = row["date"]
     if row.get("time"):
@@ -593,6 +668,7 @@ def main():
             s.add_argument("--sensitive", action="store_true", help="gore: blurred behind a warning until clicked")
         return s
     def logged(s, mark=None):
+        s.add_argument("--card", metavar="ID", help="the card of the roadmap this belongs to")
         s.add_argument("--build", help="the build that has it, for example 7: \"In the game since build 7\"")
         s.add_argument("--where", choices=WHERES, help="if no build has it: test (default), unseen (nobody saw it on screen yet), render, trailer")
         s.add_argument("--before", metavar="ID", help="entry with the older picture: both stand side by side on the Progress page")
@@ -616,11 +692,8 @@ def main():
     s = cmd("solve", "An issue is solved", entry=False)
     s.add_argument("ident", metavar="id"), s.add_argument("--how", required=True, help="what solved it and how one can see that")
     s.add_argument("--date"), s.add_argument("--time"), logged(s)
-    s = cmd("goal", "Something for the backlog", True)
-    s.add_argument("--title", required=True), s.add_argument("--text", required=True, help="what it should feel like")
-    s.add_argument("--state", default="idea", help=", ".join(GOAL_STATES)), s.add_argument("--system", help=ids)
-    s.add_argument("--made", help="how the picture was made, if that needs saying")
-    s.add_argument("--front", action="store_true", help="put it at the top of the Next page")
+    s = cmd("cards", "The public part of the roadmap. tools/road.sh in the project calls this by itself", entry=False)
+    s.add_argument("file")
     s = cmd("number", "A measured frame time")
     s.add_argument("--scene", required=True, help="write the same scene in the same words, then the points join up")
     s.add_argument("--ms", required=True), s.add_argument("--size", required=True, help="3456x2234")
@@ -645,7 +718,7 @@ def main():
     s = cmd("batch", "Several entries in one go: a file with one JSON object per line, each with \"add\": state, issue, ...", entry=False)
     s.add_argument("file")
     s = cmd("rebuild", "Build the pages again, after a change to the design was pushed", entry=False)
-    s = sub.add_parser("list", help="Show the entries: list, list issue, list goal ...")
+    s = sub.add_parser("list", help="Show the entries: list, list issue, list card ...")
     s.add_argument("what", nargs="?", choices=list(FOLDERS))
     sub.add_parser("check", help="Check everything that is in the clone")
     sub.add_parser("help", help="Show this")
@@ -658,7 +731,7 @@ def main():
             if a.what in (None, kind):
                 for e in entries:
                     note = {"state": lambda: f"{e['system']}, {e.get('kind', 'no picture')}", "issue": lambda: f"{e['priority']}, {e['state']}, {e['category']}",
-                            "goal": lambda: e["state"], "number": lambda: f"{e['ms']} ms", "milestone": lambda: e["time"]}[kind]()
+                            "card": lambda: e["state"], "number": lambda: f"{e['ms']} ms", "milestone": lambda: e["time"]}[kind]()
                     print(f"{kind:<10}{e['date']}  {e['id']:<52}{note}")
         return
     if a.cmd == "check":
@@ -675,7 +748,7 @@ def main():
     elif a.cmd == "work":
         publish(lambda root: edit(root, a.ident, {"state": "in work", **({"plan": a.plan} if a.plan else {})}, "issue"), f"In work: {a.ident}", a.dry_run)
     elif a.cmd == "solve":
-        publish(lambda root: deed_solve(root, {"id": a.ident, **{k: v for k, v in vars(a).items() if k in ("how", "date", "time", "build", "where", "before") and v},
+        publish(lambda root: deed_solve(root, {"id": a.ident, **{k: v for k, v in vars(a).items() if k in ("how", "date", "time", "build", "where", "before", "card") and v},
                                               **({"shows": a.shows.split(",")} if a.shows else {})}), f"Solved: {a.ident}", a.dry_run)
     elif a.cmd == "edit":
         if any("=" not in c for c in a.change):
@@ -686,6 +759,9 @@ def main():
         publish(lambda root: remove(root, a.ident), f"Remove: {a.ident}", a.dry_run)
     elif a.cmd == "system":
         publish(lambda root: set_system(root, a.ident, a.name, a.first, a.after), f"Area: {a.name or a.ident}", a.dry_run)
+    elif a.cmd == "cards":
+        cards = json.loads(pathlib.Path(a.file).read_text())
+        publish(lambda root: put_cards(root, json.loads(json.dumps(cards))), "Roadmap: bring the cards up to date", a.dry_run)
     elif a.cmd == "rebuild":
         publish(lambda root: None, "Rebuild the pages", a.dry_run)
     elif a.cmd == "batch":
@@ -699,8 +775,10 @@ def main():
             for i, row in enumerate(rows, 1):
                 row = dict(row)
                 kind = row.pop("add", None)
+                if kind in ("goal", "card"):
+                    raise Stop(f"Line {i}: plans live on the roadmap now. Use tools/road.sh add in the project; the site follows by itself.")
                 if kind not in FOLDERS and kind not in DEEDS:
-                    raise Stop(f"Line {i}: \"add\" has to be one of {', '.join([*FOLDERS, *DEEDS])}.")
+                    raise Stop(f"Line {i}: \"add\" has to be one of {', '.join([*(k for k in FOLDERS if k != 'card'), *DEEDS])}.")
                 if row.get("picture") and not row.get("quiet") and kind in ("edit", "state", "milestone") and row.get("mark") != "none":
                     loud.append(row.get("id") or slug(f"{row.get('system', '') if kind == 'state' else ''} {row.get('title', '')}"))
                 try:

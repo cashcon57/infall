@@ -1,9 +1,0 @@
-{
-  "id": "fire-that-spreads",
-  "system": "effects",
-  "state": "planned",
-  "title": "Fire that spreads",
-  "text": "Fire burns fuel, spreads to things that can burn and leans with the wind. Smoke gathers under ceilings, and rain puts the fire out. The limit is 2 ms per frame.",
-  "date": "2026-12-23",
-  "time": "09:56"
-}

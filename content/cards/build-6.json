@@ -1,0 +1,25 @@
+{
+  "id": "build-6",
+  "title": "Build 6",
+  "text": "A first gun with 60 rounds, slower bleeding, new blood, stairs you can walk, a reworked ship sound, fewer and more varied stars, more light in the ship and the wreck, hands in first-person view, and aiming with the Option key. Not everything in it has been checked by a player yet.",
+  "state": "in the game",
+  "system": "play",
+  "order": 1,
+  "history": [
+    {
+      "date": "2026-12-22",
+      "time": "22:35",
+      "to": "in work",
+      "text": "Added."
+    },
+    {
+      "date": "2026-12-23",
+      "time": "01:11",
+      "to": "in the game",
+      "text": "In build 6."
+    }
+  ],
+  "build": "6",
+  "date": "2026-12-23",
+  "time": "01:11"
+}

@@ -1,0 +1,18 @@
+{
+  "id": "bullet-impacts-that-show-what-was-hit",
+  "title": "Bullet impacts that show what was hit",
+  "text": "Each material gets its own sparks, dust or splinters, its own sound and a hole or dent that stays. Guns recoil and settle with more weight.",
+  "state": "planned",
+  "system": "combat",
+  "order": 1,
+  "history": [
+    {
+      "date": "2026-12-23",
+      "time": "10:21",
+      "to": "planned",
+      "text": "Added."
+    }
+  ],
+  "date": "2026-12-23",
+  "time": "10:21"
+}

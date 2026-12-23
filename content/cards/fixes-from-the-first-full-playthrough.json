@@ -1,0 +1,53 @@
+{
+  "id": "fixes-from-the-first-full-playthrough",
+  "title": "Fixes from the first full playthrough",
+  "text": "Guns with more rounds, aim help for trackpad and controller, a new damage and bleeding system, visible blood on raiders, better faces and clothes, sand with depth, softer ship sounds, stairs you can walk on, more objects inside the ship, and bodies that are easier to search.",
+  "state": "in work",
+  "system": "play",
+  "order": 1,
+  "history": [
+    {
+      "date": "2026-12-22",
+      "time": "23:28",
+      "to": "in work",
+      "text": "Added."
+    }
+  ],
+  "build": "8",
+  "steps": [
+    {
+      "text": "Guns with more rounds",
+      "done": true
+    },
+    {
+      "text": "Aim help",
+      "done": true
+    },
+    {
+      "text": "Stairs you can walk on",
+      "done": true
+    },
+    {
+      "text": "Bodies that are easier to search",
+      "done": true
+    },
+    {
+      "text": "Sand with depth",
+      "done": true
+    },
+    {
+      "text": "Better faces",
+      "done": false
+    },
+    {
+      "text": "Clearly visible blood",
+      "done": false
+    },
+    {
+      "text": "A check of the ship sound by ear",
+      "done": false
+    }
+  ],
+  "date": "2026-12-22",
+  "time": "23:28"
+}

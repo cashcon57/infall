@@ -1,0 +1,30 @@
+{
+  "id": "ships-that-break-open",
+  "title": "Ship damage",
+  "text": "Hulls break where they are hit and expose the rooms behind them.",
+  "state": "planned",
+  "system": "ships",
+  "order": 3,
+  "history": [
+    {
+      "date": "2026-12-22",
+      "time": "12:20",
+      "to": "planned",
+      "text": "Added."
+    }
+  ],
+  "made": "Blender render.",
+  "alt": "A large hole in the hull of a black ship shows several decks inside.",
+  "kind": "goal",
+  "date": "2026-12-22",
+  "time": "12:20",
+  "picture": {
+    "name": "ships-that-break-open",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1080
+  }
+}

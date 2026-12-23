@@ -1,0 +1,65 @@
+{
+  "id": "clothes-that-move",
+  "title": "Clothes that move",
+  "text": "Jackets and pants react to walking, turning, wind and gravity while you play. The player's outfit is ready and passes its first tests. The fabric still crumples under raised arms and forms a small spike at the elbow in a sprint. It is not in the game yet, and we have not measured what it costs.",
+  "state": "testing",
+  "system": "people",
+  "order": 1,
+  "history": [
+    {
+      "date": "2026-12-23",
+      "time": "01:24",
+      "to": "planned",
+      "text": "Added."
+    },
+    {
+      "date": "2026-12-23",
+      "time": "05:48",
+      "to": "in work",
+      "text": "Work started."
+    },
+    {
+      "date": "2026-12-23",
+      "time": "10:50",
+      "to": "testing",
+      "text": "The outfit passed its first tests in the engine."
+    }
+  ],
+  "build": "8",
+  "steps": [
+    {
+      "text": "Fabric simulated in the engine",
+      "done": true
+    },
+    {
+      "text": "First tests passed",
+      "done": true
+    },
+    {
+      "text": "Clean folds under raised arms",
+      "done": false
+    },
+    {
+      "text": "Cost measured",
+      "done": false
+    },
+    {
+      "text": "In a playable build",
+      "done": false
+    }
+  ],
+  "made": "Movement simulated in Unreal, rendered outside of it on a gray fitting body.",
+  "alt": "A running gray mannequin in a blue work jacket, brown pants, leather gloves, boots and a belt with pouches",
+  "kind": "mockup",
+  "date": "2026-12-23",
+  "time": "10:50",
+  "picture": {
+    "name": "clothes-that-move",
+    "widths": [
+      960,
+      1400
+    ],
+    "w": 1400,
+    "h": 1080
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "motherships",
+  "title": "Motherships",
+  "text": "Ships the size of a town, with docks, offices and people living on board.",
+  "state": "planned",
+  "system": "ships",
+  "order": 3,
+  "history": [
+    {
+      "date": "2026-12-22",
+      "time": "12:20",
+      "to": "planned",
+      "text": "Added."
+    }
+  ],
+  "made": "Blender render.",
+  "alt": "A long black mothership of two ribbons with a thin pink line of light, in space.",
+  "kind": "goal",
+  "date": "2026-12-22",
+  "time": "12:20",
+  "picture": {
+    "name": "motherships",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1080
+  }
+}
