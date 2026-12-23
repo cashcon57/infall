@@ -1075,7 +1075,8 @@
    },
    "title": "A trader who buys iron and sells gear",
    "text": "He pays in scrap. On this screen, 21 units of iron are worth 200 scrap, and gear costs between 120 and 200.",
-   "alt": "Trading screen named ORE BUYER over a view of a stall. A bald man with glasses and a leather apron stands behind the counter with lumps of ore. List: sell everything 21, plus 200, wide lens 120, steel plates 160, hip rack 180, second pump 200."
+   "alt": "Trading screen named ORE BUYER over a view of a stall. A bald man with glasses and a leather apron stands behind the counter with lumps of ore. List: sell everything 21, plus 200, wide lens 120, steel plates 160, hip rack 180, second pump 200.",
+   "front": true
   },
   {
    "id": "sky-black-hole-over-the-moon-drouth",
