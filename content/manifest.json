@@ -1973,7 +1973,7 @@
    "title": "The ship sounds harsh",
    "wrong": "In flight the ship sounds like grinding metal.",
    "seen": "Fly the ship and listen inside the cab.",
-   "plan": "The cause is measured: engine, hum and wind rang in a steel box of one meter that the game used as the cab. The fix is in build 6 and makes the cab about 15 dB quieter in flight. Nobody has listened to it yet.",
+   "plan": "The game heard the ship from up to 17 meters behind the seat and took the cab for a steel box of one meter. Build 6 has a first fix that makes the cab about 15 dB quieter. In build 7 the listener stays in the seat, and the ringing tone is gone in the measurements. Nobody has listened to either yet.",
    "state": "in work",
    "date": "2026-12-22",
    "time": "22:44"
@@ -2084,7 +2084,7 @@
    "title": "Dust and smoke take too much processor time",
    "wrong": "Every puff asks for the wind 60 times per second, and each time the game searches all marks on the ground. This costs about 7 ms per frame. A whole frame should take 25 ms.",
    "seen": "Stand on the landing pad in build 6 and do nothing.",
-   "plan": "Keep the wind and ground height for a few seconds instead of calculating them for every puff."
+   "plan": "The game now keeps the wind and ground height for a few seconds instead of calculating them for every puff. The change is merged and comes with build 7. The time it saves still has to be measured on the landing pad."
   }
  ],
  "goal": [
@@ -2550,7 +2550,7 @@
    "state": "in work",
    "date": "2026-12-22",
    "title": "A ship interior that looks lived in",
-   "text": "197 small objects in the truck, such as tools, mugs, blankets and canned food. Loose ones slide and fall when the ship moves. In a test they made the flight stutter for up to 0.9 seconds, so fewer of them will move at the same time. This is planned for build 7.",
+   "text": "197 small objects in the truck, such as tools, mugs, blankets and canned food. Loose ones slide and fall when the ship moves, and at most ten move at once in flight. The first pictures from the engine exist, and the faults seen in them are being fixed. This is planned for build 7.",
    "time": "22:58"
   },
   {
@@ -3066,6 +3066,13 @@
    "time": "01:49",
    "title": "First parts of build 7 are merged",
    "text": "Guns, raider behavior, wounds, dust and smoke, the ground and a faster start are in the main version now. The ship, player, trade and screens are still missing. Build 7 is not out yet."
+  },
+  {
+   "id": "stutter-in-flight-fixed-in-the-test-version-of-b",
+   "date": "2026-12-23",
+   "time": "02:02",
+   "title": "Stutter in flight fixed in the test version of build 7",
+   "text": "Loose objects in the ship had caused pauses of up to 1.2 seconds. Now only ten of them can move at once in flight. In the same test flight without graphics the longest frame was 44 ms."
   }
  ]
 }
