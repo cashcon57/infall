@@ -1,8 +1,8 @@
 {
   "id": "a-score-that-follows-you",
-  "state": "planned",
+  "state": "in work",
   "title": "Music that reacts to the game",
-  "text": "Orchestra and synths in layers, mixed with small sounds taken from the game itself. The mix changes when you hide, run, fight or drift near the black hole.",
+  "text": "Orchestra and synths in layers, mixed with small sounds taken from the game itself. The mix changes when you hide, run, fight or drift near the black hole. So far there is music on the title screen and in fights.",
   "date": "2026-12-22",
   "time": "12:20",
   "system": "sound"

@@ -1,0 +1,12 @@
+{
+  "id": "radio-lines-come-too-late",
+  "category": "sound",
+  "priority": "high",
+  "title": "Radio lines come too late",
+  "wrong": "The voice on the radio still talks about cutting rocks when you already stand at the trader, and about shopping when the raid has started.",
+  "seen": "Cut some iron and go straight to the trader.",
+  "plan": "Lines expire after five seconds, and warnings interrupt whatever is playing.",
+  "state": "in work",
+  "date": "2026-12-22",
+  "time": "21:59"
+}

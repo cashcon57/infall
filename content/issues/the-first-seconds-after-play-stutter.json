@@ -1,0 +1,12 @@
+{
+  "id": "the-first-seconds-after-play-stutter",
+  "category": "performance",
+  "priority": "high",
+  "title": "The first seconds after pressing Play stutter",
+  "wrong": "In the first eight seconds the picture stalls 25 times for 60 to 270 ms. The first view also takes 26.7 ms of graphics time at the lowest inner resolution. The target is 25 ms.",
+  "seen": "Press Play and look around.",
+  "plan": "Find out what is still being prepared at that point and do it behind the title screen.",
+  "state": "in work",
+  "date": "2026-12-22",
+  "time": "22:09"
+}

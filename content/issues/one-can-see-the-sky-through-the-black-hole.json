@@ -8,5 +8,7 @@
   "plan": "Fix the draw order so that only air in front of the hole is visible.",
   "date": "2026-12-22",
   "time": "12:17",
-  "state": "open"
+  "state": "solved",
+  "how": "The middle of the hole now stays dark, and only the haze in front of it is visible. See Black hole and sky.",
+  "solved": "2026-12-22"
 }

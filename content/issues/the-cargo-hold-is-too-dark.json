@@ -1,0 +1,23 @@
+{
+  "id": "the-cargo-hold-is-too-dark",
+  "category": "ships",
+  "priority": "high",
+  "title": "The cargo hold is too dark",
+  "wrong": "The lamps barely light the walls and crates, and the frame of the cab is almost black.",
+  "seen": "Walk up the ramp into the ship.",
+  "plan": "1.3 stops more light in the rooms and 0.9 stops in the cab. Both go into build 6.",
+  "state": "in work",
+  "date": "2026-12-22",
+  "time": "22:05",
+  "picture": {
+    "name": "the-cargo-hold-is-too-dark",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 3456,
+    "h": 2234
+  },
+  "kind": "engine",
+  "alt": "The player from behind in the dim cargo hold, with rusty crates, beige walls, pipes and three bright lamp tubes."
+}

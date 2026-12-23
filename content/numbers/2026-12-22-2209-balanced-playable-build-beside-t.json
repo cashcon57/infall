@@ -1,0 +1,12 @@
+{
+  "id": "2026-12-22-2209-balanced-playable-build-beside-t",
+  "scene": "Playable build, beside the ship",
+  "mode": "Balanced",
+  "target": 40,
+  "ms": 25.0,
+  "size": "3456x2234",
+  "inner": 51,
+  "date": "2026-12-22",
+  "time": "22:09",
+  "text": "Build 5, standing beside the ship with nothing else running. The graphics chip is busy for 22.1 ms. No frame took longer than 60 ms."
+}

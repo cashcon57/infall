@@ -8,5 +8,7 @@
   "plan": "Give each piece weight and physics, then add dust and ore pickup.",
   "date": "2026-12-22",
   "time": "12:10",
-  "state": "open"
+  "state": "solved",
+  "how": "In the playable build the cut piece falls and breaks, and the iron goes into your pack.",
+  "solved": "2026-12-22"
 }

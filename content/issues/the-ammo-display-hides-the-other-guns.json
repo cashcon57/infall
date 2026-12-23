@@ -1,0 +1,12 @@
+{
+  "id": "the-ammo-display-hides-the-other-guns",
+  "category": "combat and controls",
+  "priority": "medium",
+  "title": "The ammo display hides your other guns",
+  "wrong": "It only shows the gun in your hand. In the first playtest it looked like nine shells were all there was, although the second gun had 240 rounds.",
+  "seen": "Fire all shells of the Doorknocker.",
+  "plan": "Show every gun with its ammo, start with more shells and switch guns when one is empty.",
+  "state": "in work",
+  "date": "2026-12-22",
+  "time": "22:26"
+}

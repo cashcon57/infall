@@ -1,0 +1,12 @@
+{
+  "id": "new-players-bleed-to-death-in-the-first-raid",
+  "category": "combat and controls",
+  "priority": "critical",
+  "title": "New players bleed to death in the first raid",
+  "wrong": "In the first playtest the player died twice in the first raid, both times from bleeding. The first time the hits took 22 percent of the health and the bleeding 64 percent. The second time the raid was already won.",
+  "seen": "Get grazed at the head or neck and do not use a bandage.",
+  "plan": "Grazes will bleed far less in the next build. After that comes a large bandage prompt, and nobody bleeds to death once a raid is over.",
+  "state": "in work",
+  "date": "2026-12-22",
+  "time": "22:25"
+}

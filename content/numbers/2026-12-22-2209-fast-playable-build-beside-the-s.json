@@ -1,0 +1,12 @@
+{
+  "id": "2026-12-22-2209-fast-playable-build-beside-the-s",
+  "scene": "Playable build, beside the ship",
+  "mode": "Fast",
+  "target": 60,
+  "ms": 16.7,
+  "size": "3456x2234",
+  "inner": 41,
+  "date": "2026-12-22",
+  "time": "22:09",
+  "text": "Build 5, standing beside the ship with nothing else running. The graphics chip is busy for 14.1 ms. No frame took longer than 60 ms."
+}

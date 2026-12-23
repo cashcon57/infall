@@ -1,0 +1,24 @@
+{
+  "id": "blood-looks-like-a-bright-red-ball",
+  "category": "gore",
+  "priority": "critical",
+  "title": "Blood looks like a bright red ball",
+  "wrong": "A hit throws one bright red clump through the air for about half a second. There is no spray, and the sand and the clothes stay clean.",
+  "seen": "Shoot a raider from about five meters in build 5.",
+  "plan": "Darker blood that sprays in a cone, falls, stains the ground and forms a pool under the body. It is written and goes into build 6.",
+  "state": "in work",
+  "date": "2026-12-22",
+  "time": "22:01",
+  "picture": {
+    "name": "blood-looks-like-a-bright-red-ball",
+    "widths": [
+      960,
+      964
+    ],
+    "w": 964,
+    "h": 310
+  },
+  "kind": "engine",
+  "sensitive": true,
+  "alt": "Two frames: a raider in a long coat stands on red sand, and a bright red clump of blood hangs in the air above the raider's shoulder."
+}

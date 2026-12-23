@@ -8,5 +8,7 @@
   "plan": "Fix the star smearing and retake them at full resolution.",
   "date": "2026-12-22",
   "time": "11:50",
-  "state": "open"
+  "state": "solved",
+  "how": "The screenshots of build 5 are 3456 by 2234.",
+  "solved": "2026-12-22"
 }

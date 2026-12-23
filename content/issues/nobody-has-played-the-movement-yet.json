@@ -8,5 +8,7 @@
   "plan": "Build a small playable test area and tune it by feel.",
   "date": "2026-12-22",
   "time": "12:20",
-  "state": "open"
+  "state": "solved",
+  "how": "First playtest on December 22, in build 5, with keyboard and trackpad.",
+  "solved": "2026-12-22"
 }

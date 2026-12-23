@@ -1,0 +1,12 @@
+{
+  "id": "beauty-mode-froze-for-6-8-seconds",
+  "category": "performance",
+  "priority": "high",
+  "title": "Beauty mode froze for 6.8 seconds",
+  "wrong": "In the first playtest the picture stopped for 6.8 seconds, 24 seconds after Play. We have not seen this in the other two modes.",
+  "seen": "Choose Beauty in the settings and start the game.",
+  "plan": "We suspect the glass of the ship's cab, which needs an extra reflection step in this mode. That step will be turned off or prepared earlier.",
+  "state": "in work",
+  "date": "2026-12-22",
+  "time": "22:21"
+}

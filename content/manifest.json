@@ -983,6 +983,26 @@
    "title": "A trader who buys iron and sells gear",
    "text": "He pays in scrap. On this screen, 21 units of iron are worth 200 scrap, and gear costs between 120 and 200.",
    "alt": "Trading screen named ORE BUYER over a view of a stall. A bald man with glasses and a leather apron stands behind the counter with lumps of ore. List: sell everything 21, plus 200, wide lens 120, steel plates 160, hip rack 180, second pump 200."
+  },
+  {
+   "id": "sky-black-hole-over-the-moon-drouth",
+   "system": "sky",
+   "title": "Black hole over the moon Drouth",
+   "kind": "engine",
+   "front": true,
+   "date": "2026-12-22",
+   "time": "22:08",
+   "picture": {
+    "name": "sky-black-hole-over-the-moon-drouth",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 3456,
+    "h": 2234
+   },
+   "alt": "The player stands on orange sand between a huge torn wreck and a truck-like ship. A black hole with a wide swirling disc fills the sky, and a pale star stands low on the right.",
+   "text": "The new black hole now stands in the game's sky, with light bent around it. The clouds are made from photographs, and the star sets after 25 minutes of play. Still to fix: behind clouds the star looks like a pale disc."
   }
  ],
  "issue": [
@@ -1060,7 +1080,9 @@
    "plan": "Fix the star smearing and retake them at full resolution.",
    "date": "2026-12-22",
    "time": "11:50",
-   "state": "open"
+   "state": "solved",
+   "how": "The screenshots of build 5 are 3456 by 2234.",
+   "solved": "2026-12-22"
   },
   {
    "id": "the-smoke-starts-above-the-fire",
@@ -1079,20 +1101,20 @@
    "category": "atmosphere",
    "priority": "high",
    "title": "Steam does not react to the player",
-   "wrong": "Steam and smoke are looping patterns, so walking through them has no effect.",
+   "wrong": "The steam in the alley is a looping pattern, so walking through it has no effect. Smoke and dust in the playable build drift with a simulated wind. That wind includes people who walk, but we have not checked how it looks.",
    "seen": "Walk through the steam in the alley.",
-   "plan": "Simulate air movement so that people, doors, vents and engines push smoke around. In progress.",
+   "plan": "Use the same air in the alley, then add doors and vents.",
    "date": "2026-12-22",
    "time": "11:57",
-   "state": "open"
+   "state": "in work"
   },
   {
    "id": "nothing-but-the-alley-has-been-measured",
    "category": "performance",
    "priority": "medium",
-   "title": "Only one scene has been measured",
-   "wrong": "We have no performance numbers for flight, planets, fire or characters.",
-   "seen": "The Numbers page has one entry.",
+   "title": "Flight and fights have not been measured",
+   "wrong": "We have frame times for the alley and for the start of the playable build. There are none for flight, orbit or a raid.",
+   "seen": "See the Numbers page.",
    "plan": "A fixed benchmark for every scene, repeated after each big change.",
    "date": "2026-12-22",
    "time": "12:00",
@@ -1120,7 +1142,9 @@
    "plan": "Give each piece weight and physics, then add dust and ore pickup.",
    "date": "2026-12-22",
    "time": "12:10",
-   "state": "open"
+   "state": "solved",
+   "how": "In the playable build the cut piece falls and breaks, and the iron goes into your pack.",
+   "solved": "2026-12-22"
   },
   {
    "id": "one-can-see-the-sky-through-the-black-hole",
@@ -1132,7 +1156,9 @@
    "plan": "Fix the draw order so that only air in front of the hole is visible.",
    "date": "2026-12-22",
    "time": "12:17",
-   "state": "open"
+   "state": "solved",
+   "how": "The middle of the hole now stays dark, and only the haze in front of it is visible. See Black hole and sky.",
+   "solved": "2026-12-22"
   },
   {
    "id": "bodies-have-no-weight-in-the-new-engine",
@@ -1144,7 +1170,9 @@
    "plan": "Muscle-driven poses, joint limits, and loss of balance based on where and how hard a body is hit.",
    "date": "2026-12-22",
    "time": "12:20",
-   "state": "open"
+   "state": "solved",
+   "how": "Raiders stagger when they are hit. When they die, their muscles go limp and the body falls with physics.",
+   "solved": "2026-12-22"
   },
   {
    "id": "building-several-people-at-once-can-crash-the-en",
@@ -1168,7 +1196,9 @@
    "plan": "Layered clothing with different cuts, wear and dirt.",
    "date": "2026-12-22",
    "time": "12:20",
-   "state": "open"
+   "state": "solved",
+   "how": "The player, the trader and four raiders all wear different clothes.",
+   "solved": "2026-12-22"
   },
   {
    "id": "faces-cannot-move",
@@ -1210,8 +1240,8 @@
    "id": "no-maker-s-ship-can-be-flown",
    "category": "ships",
    "priority": "medium",
-   "title": "None of the new ships can be flown",
-   "wrong": "About twenty ships by seven makers exist only as Blender models. None has been built for the engine.",
+   "title": "Only one ship can be flown",
+   "wrong": "The player's truck is in the game. About twenty other ships by seven makers exist only as Blender models.",
    "seen": "They are all labeled Mock-up under Ships.",
    "plan": "Finish one small ship completely, with rooms, damage and flight, before starting the others.",
    "date": "2026-12-22",
@@ -1228,7 +1258,9 @@
    "plan": "Get one wound working at full quality on a moving body, and measure its cost before adding more.",
    "date": "2026-12-22",
    "time": "12:20",
-   "state": "open"
+   "state": "solved",
+   "how": "Since build 4b, the player and the raiders get wounds where they are hit, and they bleed.",
+   "solved": "2026-12-22"
   },
   {
    "id": "nobody-has-played-the-movement-yet",
@@ -1240,7 +1272,9 @@
    "plan": "Build a small playable test area and tune it by feel.",
    "date": "2026-12-22",
    "time": "12:20",
-   "state": "open"
+   "state": "solved",
+   "how": "First playtest on December 22, in build 5, with keyboard and trackpad.",
+   "solved": "2026-12-22"
   },
   {
    "id": "nothing-makes-a-sound",
@@ -1252,7 +1286,9 @@
    "plan": "Footsteps, room ambience and the ship first, then the music.",
    "date": "2026-12-22",
    "time": "12:20",
-   "state": "open"
+   "state": "solved",
+   "how": "The playable build has footsteps, wind, engines, guns, voices and music.",
+   "solved": "2026-12-22"
   },
   {
    "id": "one-picture-for-each-kind-of-wound",
@@ -1270,9 +1306,9 @@
    "id": "planets-are-bare",
    "category": "stellar bodies and awe",
    "priority": "high",
-   "title": "Planets are empty",
-   "wrong": "Only soft craters and dunes. No plants, no large rocks, no buildings.",
-   "seen": "See the view from the cockpit.",
+   "title": "Planets are mostly empty",
+   "wrong": "The moon Drouth has mesas, stones, bones, a wreck and a landing pad, but there is only something to do near the start. The other planets have only craters and dunes.",
+   "seen": "Fly a few kilometers away from the landing pad.",
    "plan": "Rocks and debris near the player, landmarks in the distance, and different terrain for each planet.",
    "date": "2026-12-22",
    "time": "12:20",
@@ -1288,7 +1324,9 @@
    "plan": "Build a proper cockpit with working controls once the player ship is chosen.",
    "date": "2026-12-22",
    "time": "12:20",
-   "state": "open"
+   "state": "solved",
+   "how": "The player ship has a cab with gauges, a display, wipers and a windshield. See Interiors.",
+   "solved": "2026-12-22"
   },
   {
    "id": "the-fog-is-an-even-veil",
@@ -1333,9 +1371,9 @@
    "category": "story",
    "priority": "medium",
    "title": "Voices are not final",
-   "wrong": "The lines are written and we are testing AI voices. None has been chosen.",
-   "seen": "There is no voice acting in the build.",
-   "plan": "Finish the test recordings and pick a voice for each character.",
+   "wrong": "The playable build has 458 recorded lines from an AI voice model. They are a first pass.",
+   "seen": "Listen to the radio, the trader or the raiders in build 5.",
+   "plan": "Record the lines again with a model that can act, then pick a voice for each character.",
    "date": "2026-12-22",
    "time": "12:20",
    "state": "open"
@@ -1362,7 +1400,9 @@
    "plan": "Rebuild the disc with thick, uneven, rotating strands and much stronger orange. In progress.",
    "date": "2026-12-22",
    "time": "12:20",
-   "state": "in work"
+   "state": "solved",
+   "how": "Rebuilt. The disc now has uneven strands, dust lanes and dark gaps.",
+   "solved": "2026-12-22"
   },
   {
    "id": "there-is-no-game-in-the-new-engine",
@@ -1451,6 +1491,230 @@
    "state": "solved",
    "how": "That cache is now off, so rays that leave the screen find light again. On the street the average difference to the reference render fell from 14.1 to 11.0 out of 255. The screenshots on this site are being taken again.",
    "solved": "2026-12-22"
+  },
+  {
+   "id": "coats-of-dead-raiders-stand-up",
+   "category": "people and animation",
+   "priority": "low",
+   "title": "Coats of dead raiders stand up",
+   "wrong": "When a raider in a long coat falls, the coat stays stiff and sticks up in the air.",
+   "seen": "Seen in build 4b.",
+   "plan": "The coat was rebuilt for build 5. We have not checked it in a fight yet.",
+   "state": "in work",
+   "date": "2026-12-22",
+   "time": "21:05"
+  },
+  {
+   "id": "too-many-stars-of-the-same-size",
+   "category": "stellar bodies and awe",
+   "priority": "high",
+   "title": "Too many stars, all the same size",
+   "wrong": "From orbit you see thousands of stars of nearly the same size and brightness. It looks like snow.",
+   "seen": "Climb to orbit.",
+   "plan": "About a third as many, with real differences in brightness and a pale band for the galaxy. Written for build 6.",
+   "state": "in work",
+   "date": "2026-12-22",
+   "time": "21:18",
+   "picture": {
+    "name": "too-many-stars-of-the-same-size",
+    "widths": [
+     900
+    ],
+    "w": 900,
+    "h": 520
+   },
+   "kind": "engine",
+   "alt": "A black sky full of evenly spread white dots above the blue edge of the moon."
+  },
+  {
+   "id": "no-hands-in-first-person-view",
+   "category": "movement",
+   "priority": "medium",
+   "title": "No hands in first-person view",
+   "wrong": "In first person you see neither your hands nor your tool.",
+   "seen": "Press V while you hold a tool.",
+   "plan": "Written for build 6. We have not checked it in the game yet.",
+   "state": "in work",
+   "date": "2026-12-22",
+   "time": "21:43"
+  },
+  {
+   "id": "the-camera-jumps-under-the-ship",
+   "category": "movement",
+   "priority": "medium",
+   "title": "The camera jumps when you run under the ship",
+   "wrong": "It moves 4.5 meters in a single frame.",
+   "seen": "Run under the parked ship.",
+   "plan": "The camera will pull in gradually. Written for build 6.",
+   "state": "in work",
+   "date": "2026-12-22",
+   "time": "21:43"
+  },
+  {
+   "id": "radio-lines-come-too-late",
+   "category": "sound",
+   "priority": "high",
+   "title": "Radio lines come too late",
+   "wrong": "The voice on the radio still talks about cutting rocks when you already stand at the trader, and about shopping when the raid has started.",
+   "seen": "Cut some iron and go straight to the trader.",
+   "plan": "Lines expire after five seconds, and warnings interrupt whatever is playing.",
+   "state": "in work",
+   "date": "2026-12-22",
+   "time": "21:59"
+  },
+  {
+   "id": "blood-looks-like-a-bright-red-ball",
+   "category": "gore",
+   "priority": "critical",
+   "title": "Blood looks like a bright red ball",
+   "wrong": "A hit throws one bright red clump through the air for about half a second. There is no spray, and the sand and the clothes stay clean.",
+   "seen": "Shoot a raider from about five meters in build 5.",
+   "plan": "Darker blood that sprays in a cone, falls, stains the ground and forms a pool under the body. It is written and goes into build 6.",
+   "state": "in work",
+   "date": "2026-12-22",
+   "time": "22:01",
+   "picture": {
+    "name": "blood-looks-like-a-bright-red-ball",
+    "widths": [
+     960,
+     964
+    ],
+    "w": 964,
+    "h": 310
+   },
+   "kind": "engine",
+   "sensitive": true,
+   "alt": "Two frames: a raider in a long coat stands on red sand, and a bright red clump of blood hangs in the air above the raider's shoulder."
+  },
+  {
+   "id": "the-trader-s-face-is-too-dark",
+   "category": "graphics",
+   "priority": "high",
+   "title": "The trader's face is too dark",
+   "wrong": "The trader's face is about two stops darker than the wall behind it.",
+   "seen": "Talk to the trader at the landing pad.",
+   "plan": "A shaded work lamp in front of the counter. It is built and goes into build 6.",
+   "state": "in work",
+   "date": "2026-12-22",
+   "time": "22:01",
+   "picture": {
+    "name": "the-trader-s-face-is-too-dark",
+    "widths": [
+     960,
+     1200
+    ],
+    "w": 1200,
+    "h": 900
+   },
+   "kind": "engine",
+   "alt": "The trader, bald with wire glasses, a jacket and an apron, in front of shelves with boxes. The face is darker than the blue wall."
+  },
+  {
+   "id": "the-cargo-hold-is-too-dark",
+   "category": "ships",
+   "priority": "high",
+   "title": "The cargo hold is too dark",
+   "wrong": "The lamps barely light the walls and crates, and the frame of the cab is almost black.",
+   "seen": "Walk up the ramp into the ship.",
+   "plan": "1.3 stops more light in the rooms and 0.9 stops in the cab. Both go into build 6.",
+   "state": "in work",
+   "date": "2026-12-22",
+   "time": "22:05",
+   "picture": {
+    "name": "the-cargo-hold-is-too-dark",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 3456,
+    "h": 2234
+   },
+   "kind": "engine",
+   "alt": "The player from behind in the dim cargo hold, with rusty crates, beige walls, pipes and three bright lamp tubes."
+  },
+  {
+   "id": "the-first-seconds-after-play-stutter",
+   "category": "performance",
+   "priority": "high",
+   "title": "The first seconds after pressing Play stutter",
+   "wrong": "In the first eight seconds the picture stalls 25 times for 60 to 270 ms. The first view also takes 26.7 ms of graphics time at the lowest inner resolution. The target is 25 ms.",
+   "seen": "Press Play and look around.",
+   "plan": "Find out what is still being prepared at that point and do it behind the title screen.",
+   "state": "in work",
+   "date": "2026-12-22",
+   "time": "22:09"
+  },
+  {
+   "id": "landing-kicks-up-almost-no-dust",
+   "category": "atmosphere",
+   "priority": "medium",
+   "title": "Landing kicks up almost no dust",
+   "wrong": "The engines blow on loose sand and very little of it moves. In the build before, the dust looked like orange cotton balls.",
+   "seen": "Land the ship on sand.",
+   "plan": "A low, torn sheet of dust that spreads along the ground and is gone a few seconds after the engines stop.",
+   "state": "in work",
+   "date": "2026-12-22",
+   "time": "22:13"
+  },
+  {
+   "id": "the-wreck-is-almost-black-inside",
+   "category": "graphics",
+   "priority": "medium",
+   "title": "The wreck is almost black inside",
+   "wrong": "From outside, the open decks look like black holes. Inside you can barely see the walls.",
+   "seen": "Walk into the wreck next to the landing pad.",
+   "plan": "Stronger lamps in the rooms, and a wider helmet lamp that turns on by itself in the dark.",
+   "state": "in work",
+   "date": "2026-12-22",
+   "time": "22:15"
+  },
+  {
+   "id": "beauty-mode-froze-for-6-8-seconds",
+   "category": "performance",
+   "priority": "high",
+   "title": "Beauty mode froze for 6.8 seconds",
+   "wrong": "In the first playtest the picture stopped for 6.8 seconds, 24 seconds after Play. We have not seen this in the other two modes.",
+   "seen": "Choose Beauty in the settings and start the game.",
+   "plan": "We suspect the glass of the ship's cab, which needs an extra reflection step in this mode. That step will be turned off or prepared earlier.",
+   "state": "in work",
+   "date": "2026-12-22",
+   "time": "22:21"
+  },
+  {
+   "id": "you-cannot-aim-and-shoot-on-a-trackpad",
+   "category": "combat and controls",
+   "priority": "high",
+   "title": "Aiming and shooting do not work together on a trackpad",
+   "wrong": "You aim by holding the right button and shoot by clicking. A MacBook trackpad cannot do both at once.",
+   "seen": "Play without a mouse or a controller.",
+   "plan": "The left Option key will aim too. Later a short press will keep you aiming.",
+   "state": "in work",
+   "date": "2026-12-22",
+   "time": "22:21"
+  },
+  {
+   "id": "new-players-bleed-to-death-in-the-first-raid",
+   "category": "combat and controls",
+   "priority": "critical",
+   "title": "New players bleed to death in the first raid",
+   "wrong": "In the first playtest the player died twice in the first raid, both times from bleeding. The first time the hits took 22 percent of the health and the bleeding 64 percent. The second time the raid was already won.",
+   "seen": "Get grazed at the head or neck and do not use a bandage.",
+   "plan": "Grazes will bleed far less in the next build. After that comes a large bandage prompt, and nobody bleeds to death once a raid is over.",
+   "state": "in work",
+   "date": "2026-12-22",
+   "time": "22:25"
+  },
+  {
+   "id": "the-ammo-display-hides-the-other-guns",
+   "category": "combat and controls",
+   "priority": "medium",
+   "title": "The ammo display hides your other guns",
+   "wrong": "It only shows the gun in your hand. In the first playtest it looked like nine shells were all there was, although the second gun had 240 rounds.",
+   "seen": "Fire all shells of the Doorknocker.",
+   "plan": "Show every gun with its ammo, start with more shells and switch guns when one is empty.",
+   "state": "in work",
+   "date": "2026-12-22",
+   "time": "22:26"
   }
  ],
  "goal": [
@@ -1477,9 +1741,9 @@
   },
   {
    "id": "a-score-that-follows-you",
-   "state": "planned",
+   "state": "in work",
    "title": "Music that reacts to the game",
-   "text": "Orchestra and synths in layers, mixed with small sounds taken from the game itself. The mix changes when you hide, run, fight or drift near the black hole.",
+   "text": "Orchestra and synths in layers, mixed with small sounds taken from the game itself. The mix changes when you hide, run, fight or drift near the black hole. So far there is music on the title screen and in fights.",
    "date": "2026-12-22",
    "time": "12:20",
    "system": "sound"
@@ -1700,9 +1964,9 @@
   },
   {
    "id": "mining-that-pays",
-   "state": "planned",
+   "state": "done",
    "title": "Mining",
-   "text": "Cut a rock open, follow the ore veins inside, collect the pieces and sell them.",
+   "text": "Cut a rock open, collect the pieces and sell them. In the game since build 4b, with iron.",
    "date": "2026-12-22",
    "time": "12:20",
    "system": "mining"
@@ -1732,7 +1996,7 @@
    "id": "movement-with-weight",
    "state": "in work",
    "title": "Movement",
-   "text": "Fast and responsive, but you can feel the weight when you start, turn and land. Includes sliding, climbing and a jetpack.",
+   "text": "Fast and responsive, but you can feel the weight when you start, turn and land. Sprinting, sliding, jumping and the jetpack are in the playable build. Climbing still needs a test.",
    "date": "2026-12-22",
    "time": "12:20",
    "system": "movement"
@@ -1799,9 +2063,9 @@
   },
   {
    "id": "trade-law-and-debts",
-   "state": "planned",
+   "state": "in work",
    "title": "Trade, law and debt",
-   "text": "Prices follow supply and demand. You can trade, smuggle or steal, and the police respond.",
+   "text": "Prices follow supply and demand. You can trade, smuggle or steal, and the police respond. So far there is one trader who buys iron and sells gear.",
    "date": "2026-12-22",
    "time": "12:20",
    "system": "story"
@@ -1879,6 +2143,24 @@
    "system": "ships",
    "time": "13:56",
    "date": "2026-12-22"
+  },
+  {
+   "id": "build-6",
+   "system": "play",
+   "state": "in work",
+   "date": "2026-12-22",
+   "title": "Build 6",
+   "text": "New blood, fewer and more varied stars, more light in the ship and the wreck, hands in first-person view, a wider helmet lamp, and aiming with the Option key.",
+   "time": "22:35"
+  },
+  {
+   "id": "difficulty-levels-and-aim-help",
+   "system": "combat",
+   "state": "in work",
+   "date": "2026-12-22",
+   "title": "Difficulty levels and aim help",
+   "text": "Easy, Normal and Brutal in the settings. Aim help is strong on a controller, light on a mouse or trackpad, and can be turned off.",
+   "time": "22:35"
   }
  ],
  "number": [
@@ -1913,6 +2195,42 @@
      "ms": 3.1
     }
    ]
+  },
+  {
+   "id": "2026-12-22-2209-balanced-playable-build-beside-t",
+   "scene": "Playable build, beside the ship",
+   "mode": "Balanced",
+   "target": 40,
+   "ms": 25.0,
+   "size": "3456x2234",
+   "inner": 51,
+   "date": "2026-12-22",
+   "time": "22:09",
+   "text": "Build 5, standing beside the ship with nothing else running. The graphics chip is busy for 22.1 ms. No frame took longer than 60 ms."
+  },
+  {
+   "id": "2026-12-22-2209-beauty-playable-build-beside-the",
+   "scene": "Playable build, beside the ship",
+   "mode": "Beauty",
+   "target": 30,
+   "ms": 33.4,
+   "size": "3456x2234",
+   "inner": 59,
+   "date": "2026-12-22",
+   "time": "22:09",
+   "text": "Build 5, standing beside the ship with nothing else running. The graphics chip is busy for 29.5 ms. No frame took longer than 60 ms."
+  },
+  {
+   "id": "2026-12-22-2209-fast-playable-build-beside-the-s",
+   "scene": "Playable build, beside the ship",
+   "mode": "Fast",
+   "target": 60,
+   "ms": 16.7,
+   "size": "3456x2234",
+   "inner": 41,
+   "date": "2026-12-22",
+   "time": "22:09",
+   "text": "Build 5, standing beside the ship with nothing else running. The graphics chip is busy for 14.1 ms. No frame took longer than 60 ms."
   }
  ],
  "milestone": [
@@ -2020,6 +2338,20 @@
    "time": "22:06",
    "title": "Build 5",
    "text": "The second playable version. The screenshots of the playable build on the Now page were taken in it."
+  },
+  {
+   "id": "all-three-picture-modes-hit-their-target",
+   "time": "22:09",
+   "date": "2026-12-22",
+   "title": "All three picture modes hit their target",
+   "text": "Beauty runs at 30 fps, Balanced at 40 and Fast at 60, measured beside the ship in build 5."
+  },
+  {
+   "id": "first-playtest",
+   "time": "22:15",
+   "date": "2026-12-22",
+   "title": "First playtest",
+   "text": "Build 5, played on a MacBook with its trackpad. The biggest problems were bleeding, aiming and ammo. They are on the Issues page."
   }
  ]
 }

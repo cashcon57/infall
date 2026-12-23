@@ -1,0 +1,22 @@
+{
+  "id": "too-many-stars-of-the-same-size",
+  "category": "stellar bodies and awe",
+  "priority": "high",
+  "title": "Too many stars, all the same size",
+  "wrong": "From orbit you see thousands of stars of nearly the same size and brightness. It looks like snow.",
+  "seen": "Climb to orbit.",
+  "plan": "About a third as many, with real differences in brightness and a pale band for the galaxy. Written for build 6.",
+  "state": "in work",
+  "date": "2026-12-22",
+  "time": "21:18",
+  "picture": {
+    "name": "too-many-stars-of-the-same-size",
+    "widths": [
+      900
+    ],
+    "w": 900,
+    "h": 520
+  },
+  "kind": "engine",
+  "alt": "A black sky full of evenly spread white dots above the blue edge of the moon."
+}

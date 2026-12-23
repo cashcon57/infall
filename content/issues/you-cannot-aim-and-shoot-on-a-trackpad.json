@@ -1,0 +1,12 @@
+{
+  "id": "you-cannot-aim-and-shoot-on-a-trackpad",
+  "category": "combat and controls",
+  "priority": "high",
+  "title": "Aiming and shooting do not work together on a trackpad",
+  "wrong": "You aim by holding the right button and shoot by clicking. A MacBook trackpad cannot do both at once.",
+  "seen": "Play without a mouse or a controller.",
+  "plan": "The left Option key will aim too. Later a short press will keep you aiming.",
+  "state": "in work",
+  "date": "2026-12-22",
+  "time": "22:21"
+}

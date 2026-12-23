@@ -1,0 +1,12 @@
+{
+  "id": "no-hands-in-first-person-view",
+  "category": "movement",
+  "priority": "medium",
+  "title": "No hands in first-person view",
+  "wrong": "In first person you see neither your hands nor your tool.",
+  "seen": "Press V while you hold a tool.",
+  "plan": "Written for build 6. We have not checked it in the game yet.",
+  "state": "in work",
+  "date": "2026-12-22",
+  "time": "21:43"
+}

@@ -3,9 +3,9 @@
   "category": "story",
   "priority": "medium",
   "title": "Voices are not final",
-  "wrong": "The lines are written and we are testing AI voices. None has been chosen.",
-  "seen": "There is no voice acting in the build.",
-  "plan": "Finish the test recordings and pick a voice for each character.",
+  "wrong": "The playable build has 458 recorded lines from an AI voice model. They are a first pass.",
+  "seen": "Listen to the radio, the trader or the raiders in build 5.",
+  "plan": "Record the lines again with a model that can act, then pick a voice for each character.",
   "date": "2026-12-22",
   "time": "12:20",
   "state": "open"

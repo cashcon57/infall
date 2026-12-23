@@ -3,10 +3,10 @@
   "category": "atmosphere",
   "priority": "high",
   "title": "Steam does not react to the player",
-  "wrong": "Steam and smoke are looping patterns, so walking through them has no effect.",
+  "wrong": "The steam in the alley is a looping pattern, so walking through it has no effect. Smoke and dust in the playable build drift with a simulated wind. That wind includes people who walk, but we have not checked how it looks.",
   "seen": "Walk through the steam in the alley.",
-  "plan": "Simulate air movement so that people, doors, vents and engines push smoke around. In progress.",
+  "plan": "Use the same air in the alley, then add doors and vents.",
   "date": "2026-12-22",
   "time": "11:57",
-  "state": "open"
+  "state": "in work"
 }

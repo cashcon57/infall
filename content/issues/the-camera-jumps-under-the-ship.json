@@ -1,0 +1,12 @@
+{
+  "id": "the-camera-jumps-under-the-ship",
+  "category": "movement",
+  "priority": "medium",
+  "title": "The camera jumps when you run under the ship",
+  "wrong": "It moves 4.5 meters in a single frame.",
+  "seen": "Run under the parked ship.",
+  "plan": "The camera will pull in gradually. Written for build 6.",
+  "state": "in work",
+  "date": "2026-12-22",
+  "time": "21:43"
+}

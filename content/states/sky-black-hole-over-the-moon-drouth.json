@@ -1,0 +1,20 @@
+{
+  "id": "sky-black-hole-over-the-moon-drouth",
+  "system": "sky",
+  "title": "Black hole over the moon Drouth",
+  "kind": "engine",
+  "front": true,
+  "date": "2026-12-22",
+  "time": "22:08",
+  "picture": {
+    "name": "sky-black-hole-over-the-moon-drouth",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 3456,
+    "h": 2234
+  },
+  "alt": "The player stands on orange sand between a huge torn wreck and a truck-like ship. A black hole with a wide swirling disc fills the sky, and a pale star stands low on the right.",
+  "text": "The new black hole now stands in the game's sky, with light bent around it. The clouds are made from photographs, and the star sets after 25 minutes of play. Still to fix: behind clouds the star looks like a pale disc."
+}

@@ -1,0 +1,23 @@
+{
+  "id": "the-trader-s-face-is-too-dark",
+  "category": "graphics",
+  "priority": "high",
+  "title": "The trader's face is too dark",
+  "wrong": "The trader's face is about two stops darker than the wall behind it.",
+  "seen": "Talk to the trader at the landing pad.",
+  "plan": "A shaded work lamp in front of the counter. It is built and goes into build 6.",
+  "state": "in work",
+  "date": "2026-12-22",
+  "time": "22:01",
+  "picture": {
+    "name": "the-trader-s-face-is-too-dark",
+    "widths": [
+      960,
+      1200
+    ],
+    "w": 1200,
+    "h": 900
+  },
+  "kind": "engine",
+  "alt": "The trader, bald with wire glasses, a jacket and an apron, in front of shelves with boxes. The face is darker than the blue wall."
+}

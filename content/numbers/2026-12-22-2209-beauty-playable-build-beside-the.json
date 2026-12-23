@@ -1,0 +1,12 @@
+{
+  "id": "2026-12-22-2209-beauty-playable-build-beside-the",
+  "scene": "Playable build, beside the ship",
+  "mode": "Beauty",
+  "target": 30,
+  "ms": 33.4,
+  "size": "3456x2234",
+  "inner": 59,
+  "date": "2026-12-22",
+  "time": "22:09",
+  "text": "Build 5, standing beside the ship with nothing else running. The graphics chip is busy for 29.5 ms. No frame took longer than 60 ms."
+}

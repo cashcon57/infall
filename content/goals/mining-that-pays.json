@@ -1,8 +1,8 @@
 {
   "id": "mining-that-pays",
-  "state": "planned",
+  "state": "done",
   "title": "Mining",
-  "text": "Cut a rock open, follow the ore veins inside, collect the pieces and sell them.",
+  "text": "Cut a rock open, collect the pieces and sell them. In the game since build 4b, with iron.",
   "date": "2026-12-22",
   "time": "12:20",
   "system": "mining"
