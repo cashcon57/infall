@@ -6167,6 +6167,46 @@
    ],
    "date": "2026-12-23",
    "time": "13:21"
+  },
+  {
+   "id": "living-air-in-every-place",
+   "title": "Living air in every place",
+   "text": "Every place, indoors and outdoors, gets the full treatment: haze, dust, wind, weather, light in the air, damp, small motion and its own sound. It reacts to you.",
+   "state": "planned",
+   "system": "effects",
+   "order": 2,
+   "steps": [
+    {
+     "text": "The player's ship and the landing pad",
+     "done": false
+    },
+    {
+     "text": "The lagoon",
+     "done": false
+    },
+    {
+     "text": "The first camp",
+     "done": false
+    },
+    {
+     "text": "The wreck and the ship yard",
+     "done": false
+    },
+    {
+     "text": "All other places",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-23",
+     "time": "13:22",
+     "to": "planned",
+     "text": "Added."
+    }
+   ],
+   "date": "2026-12-23",
+   "time": "13:22"
   }
  ],
  "number": [
