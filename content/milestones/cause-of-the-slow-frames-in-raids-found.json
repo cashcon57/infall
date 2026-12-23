@@ -1,0 +1,7 @@
+{
+  "id": "cause-of-the-slow-frames-in-raids-found",
+  "date": "2026-12-23",
+  "time": "03:35",
+  "title": "Cause of the slow frames in raids found",
+  "text": "Dropped weapons landed on a type of rock with 260,000 triangles for the physics. Other rocks have 58,000 at most. Two rock types now use 12,000 for the physics and look the same as before."
+}

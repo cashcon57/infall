@@ -1,0 +1,12 @@
+{
+  "id": "cut-ore-sometimes-falls-through-the-ground",
+  "category": "physics",
+  "priority": "medium",
+  "state": "open",
+  "date": "2026-12-23",
+  "time": "03:35",
+  "title": "Cut ore sometimes falls through the ground",
+  "wrong": "Now and then a cut piece of rock drops through the ground and keeps falling. You lose the ore, and the game keeps calculating the piece.",
+  "seen": "Seen in automated tests of raids near the landing pad.",
+  "plan": "Find out why the pieces pass through the ground, and stop calculating pieces that are lost."
+}

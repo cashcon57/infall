@@ -1803,7 +1803,7 @@
    "title": "The first seconds after pressing Play stutter",
    "wrong": "In the first eight seconds the picture stalls 25 times for 60 to 270 ms. The first view also takes 26.7 ms of graphics time at the lowest inner resolution. The target is 25 ms.",
    "seen": "Press Play and look around.",
-   "plan": "Build 6 prepares more behind the title screen. Some stutter is left, mostly during the first raid. We are looking for what causes it.",
+   "plan": "Build 6 prepares more behind the title screen. The long frames during raids came from two rocks that were far too detailed for the physics. The fix is ready but not in a build yet.",
    "state": "in work",
    "date": "2026-12-22",
    "time": "22:09"
@@ -2097,6 +2097,18 @@
    "wrong": "In a test of build 7, a deadly hit to the upper body was counted as a hit to the left leg. The death screen then named the leg too.",
    "seen": "Seen in an automated test without graphics.",
    "plan": "The game probably drops the right body part when the hit is more than 6 cm away from the skin, and picks the nearest one instead. We will test this next."
+  },
+  {
+   "id": "cut-ore-sometimes-falls-through-the-ground",
+   "category": "physics",
+   "priority": "medium",
+   "state": "open",
+   "date": "2026-12-23",
+   "time": "03:35",
+   "title": "Cut ore sometimes falls through the ground",
+   "wrong": "Now and then a cut piece of rock drops through the ground and keeps falling. You lose the ore, and the game keeps calculating the piece.",
+   "seen": "Seen in automated tests of raids near the landing pad.",
+   "plan": "Find out why the pieces pass through the ground, and stop calculating pieces that are lost."
   }
  ],
  "goal": [
@@ -2627,12 +2639,12 @@
   {
    "id": "mining-crafting-upgrades-and-trading",
    "system": "mining",
-   "state": "planned",
+   "state": "in work",
    "front": true,
    "date": "2026-12-23",
    "time": "00:45",
    "title": "Mining, crafting, upgrades and trading",
-   "text": "Cutting rock stays as it is. Planned are a furnace in the ship, parts you make by hand, and blueprints you can find in wrecks, buy, or learn by taking devices apart. The cutter, suit, gun and ship get sockets for devices, and you can see each device on the model. Ports want different goods. Work on the rules has started, but nothing of this is playable yet."
+   "text": "Cutting rock stays as it is. Planned are a furnace in the ship, parts you make by hand, and blueprints you can find in wrecks, buy, or learn by taking devices apart. The cutter, suit, gun and ship get sockets for devices, and you can see each device on the model. Ports want different goods. The furnace and the workbench run in a test without graphics, but nothing of this is in a build yet."
   },
   {
    "id": "derelict-ships-you-can-repair-and-a-yard-that-se",
@@ -3134,7 +3146,14 @@
    "date": "2026-12-23",
    "time": "03:12",
    "title": "Test copy of build 7 is packed",
-   "text": "It passes 19 of 19 checks in the automated playthrough without graphics, including saving and loading. In one of five test runs the first raid had many long frames, and we are looking for the cause. It replaces build 6 only after somebody has looked at it on screen."
+   "text": "It passes 19 of 19 checks in the automated playthrough without graphics, including saving and loading. In one of five test runs the first raid had many long frames. It replaces build 6 only after somebody has looked at it on screen."
+  },
+  {
+   "id": "cause-of-the-slow-frames-in-raids-found",
+   "date": "2026-12-23",
+   "time": "03:35",
+   "title": "Cause of the slow frames in raids found",
+   "text": "Dropped weapons landed on a type of rock with 260,000 triangles for the physics. Other rocks have 58,000 at most. Two rock types now use 12,000 for the physics and look the same as before."
   }
  ]
 }
