@@ -1201,6 +1201,44 @@
    },
    "alt": "The player walks up a metal ramp into a dim cargo hold with crates, a tire, gas bottles and ceiling lamps",
    "text": "From the test copy of build 7, which is not released yet. Crates, tools and other loose things lie around in the ship and slide when it moves. The hold is still quite dark."
+  },
+  {
+   "id": "land-the-moon-drouth-from-3-km-up",
+   "system": "land",
+   "kind": "engine",
+   "date": "2026-12-23",
+   "time": "07:43",
+   "title": "The moon Drouth from 3 km up",
+   "picture": {
+    "name": "land-the-moon-drouth-from-3-km-up",
+    "widths": [
+     960,
+     1280
+    ],
+    "w": 1280,
+    "h": 720
+   },
+   "alt": "The cargo ship descends toward a red desert with rows of mesas, craters and long bright ridges, seen from 3 kilometers up",
+   "text": "From the test copy of build 7, which is not released yet. The ship comes back from orbit and slows down in the thin air. You can land anywhere, or let the landing help bring you to the pad."
+  },
+  {
+   "id": "movement-walking-off-the-ship",
+   "system": "movement",
+   "kind": "engine",
+   "date": "2026-12-23",
+   "time": "07:43",
+   "title": "Walking off the ship",
+   "picture": {
+    "name": "movement-walking-off-the-ship",
+    "widths": [
+     960,
+     1280
+    ],
+    "w": 1280,
+    "h": 720
+   },
+   "alt": "The player with two tanks on the back walks down the ship's metal ramp toward a red plain under layered cliffs",
+   "text": "From the test copy of build 7, which is not released yet. The ship's stairs and ramp can be walked now: in a test with graphics, 18 of 18 ways up and down worked. Hands in first person still have to be checked."
   }
  ],
  "issue": [
@@ -1877,7 +1915,7 @@
    "title": "Beauty mode froze for 6.8 seconds",
    "wrong": "In the first playtest the picture stopped for 6.8 seconds, 24 seconds after Play. We have not seen this in the other two modes.",
    "seen": "Choose Beauty in the settings and start the game.",
-   "plan": "Build 6 prepares the ray tracing code behind the title screen. In the last test in Beauty mode the longest frame after Play took 0.7 seconds. Other test runs of this build still had single frames of 3.7 to 5.7 seconds while the Mac was busy. Their cause is unknown.",
+   "plan": "Build 6 prepares the ray tracing code behind the title screen. In one test of build 6 the longest frame after Play took 0.7 seconds, but other runs had single frames of 3.7 to 5.7 seconds, and we do not know why. In the first cold start of build 7 at full screen resolution no frame took longer than 0.25 seconds. We want to see more runs like this before we call it solved.",
    "state": "in work",
    "date": "2026-12-22",
    "time": "22:21"
@@ -1999,7 +2037,7 @@
    "title": "You cannot walk on the ship's stairs",
    "wrong": "You have to jump to get up or down the steps at the side door. An invisible box stands around the whole staircase.",
    "seen": "Walk up to the parked ship and try to enter by the side door.",
-   "plan": "In build 6 you can walk the ramp, the steps and the inner stairs, but you can still get stuck at an angle. The next version passed 1,260 automated walks on three kinds of ground and comes with build 7. If the ship lands on a steep slope, you may still get stuck next to the steps.",
+   "plan": "In build 6 you can walk the ramp, the steps and the inner stairs, but you can still get stuck at an angle. The version for build 7 passed 1,260 automated walks and 18 of 18 in a test with graphics. If the ship lands on a steep slope, you may still get stuck next to the steps.",
    "state": "in work",
    "date": "2026-12-22",
    "time": "22:44"

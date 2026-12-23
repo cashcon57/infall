@@ -1,0 +1,19 @@
+{
+  "id": "land-the-moon-drouth-from-3-km-up",
+  "system": "land",
+  "kind": "engine",
+  "date": "2026-12-23",
+  "time": "07:43",
+  "title": "The moon Drouth from 3 km up",
+  "picture": {
+    "name": "land-the-moon-drouth-from-3-km-up",
+    "widths": [
+      960,
+      1280
+    ],
+    "w": 1280,
+    "h": 720
+  },
+  "alt": "The cargo ship descends toward a red desert with rows of mesas, craters and long bright ridges, seen from 3 kilometers up",
+  "text": "From the test copy of build 7, which is not released yet. The ship comes back from orbit and slows down in the thin air. You can land anywhere, or let the landing help bring you to the pad."
+}
