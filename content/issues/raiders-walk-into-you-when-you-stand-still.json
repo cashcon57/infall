@@ -1,0 +1,12 @@
+{
+  "id": "raiders-walk-into-you-when-you-stand-still",
+  "category": "combat and controls",
+  "priority": "high",
+  "state": "open",
+  "date": "2026-12-23",
+  "time": "03:46",
+  "title": "Raiders walk into you when you stand still",
+  "wrong": "If you stand still in the first raid, the raiders come so close that they stand inside you. It also takes about 45 hits until you die.",
+  "seen": "Seen in an automated test of build 7 without graphics.",
+  "plan": "Raiders should keep their distance, and a player who stands in the open should be in more danger."
+}
