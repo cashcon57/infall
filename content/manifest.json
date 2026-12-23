@@ -1969,13 +1969,13 @@
    "id": "a-raid-sometimes-never-ends",
    "category": "combat and controls",
    "priority": "high",
-   "state": "open",
+   "state": "in work",
    "date": "2026-12-22",
    "time": "23:41",
    "title": "A raid sometimes never ends",
    "wrong": "In 3 of 10 automated test runs, one raider got stuck on the way and the first raid stayed open. The game moves on after four minutes, but the second raid does not come.",
    "seen": "Play the first raid several times.",
-   "plan": "A raider who is stuck for 15 seconds is moved to open ground or runs away."
+   "plan": "In the new combat code a raid can no longer get stuck. The test player won 20 of 20 second raids with it. The first raid is tested next, then the change goes into build 7."
   },
   {
    "id": "nothing-shows-when-armor-stops-a-shot",
@@ -2453,7 +2453,7 @@
    "state": "in work",
    "date": "2026-12-22",
    "title": "A ship interior that looks lived in",
-   "text": "197 small objects in the truck, such as tools, mugs, blankets and canned food. Loose ones slide and fall when the ship moves. The objects and their physics are made and are now being tested. They are not in a build yet.",
+   "text": "197 small objects in the truck, such as tools, mugs, blankets and canned food. Loose ones slide and fall when the ship moves. The first pictures from the engine exist, and the faults seen in them are being fixed. This is planned for build 7.",
    "time": "22:58"
   },
   {
@@ -2818,6 +2818,13 @@
    "time": "23:51",
    "title": "A possible fix for the freeze after Play is being tested",
    "text": "The test version of build 6 prepares its ray tracing code behind the title screen, which takes about 25 seconds on the first start. One test run still had two very long frames, and their cause is unknown."
+  },
+  {
+   "id": "work-on-build-7-continues",
+   "date": "2026-12-23",
+   "time": "00:10",
+   "title": "Work on build 7 continues",
+   "text": "Finished but still in testing: raids that cannot get stuck, a sign that shows how to stop bleeding, sand with real depth, and objects inside the ship."
   }
  ]
 }

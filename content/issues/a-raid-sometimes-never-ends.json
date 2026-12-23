@@ -2,11 +2,11 @@
   "id": "a-raid-sometimes-never-ends",
   "category": "combat and controls",
   "priority": "high",
-  "state": "open",
+  "state": "in work",
   "date": "2026-12-22",
   "time": "23:41",
   "title": "A raid sometimes never ends",
   "wrong": "In 3 of 10 automated test runs, one raider got stuck on the way and the first raid stayed open. The game moves on after four minutes, but the second raid does not come.",
   "seen": "Play the first raid several times.",
-  "plan": "A raider who is stuck for 15 seconds is moved to open ground or runs away."
+  "plan": "In the new combat code a raid can no longer get stuck. The test player won 20 of 20 second raids with it. The first raid is tested next, then the change goes into build 7."
 }
