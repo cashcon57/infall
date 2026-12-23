@@ -1,0 +1,9 @@
+{
+  "id": "underwater",
+  "system": "effects",
+  "state": "planned",
+  "title": "Underwater",
+  "text": "Colors fade with depth, light shafts move with the waves above, and sound is muffled. You can see the waterline across the lens when you dive or come up. The limit is 1.5 ms per frame.",
+  "date": "2026-12-23",
+  "time": "09:56"
+}

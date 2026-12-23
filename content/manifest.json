@@ -2351,7 +2351,7 @@
    "alt": "A dark iron furnace with even blotches all over its metal, next to wooden crates with a repeating grain",
    "wrong": "Many surfaces are calculated patterns. The iron of the new furnace has the same blotches everywhere, and the wood of the crates has an artificial grain.",
    "seen": "Look at the furnace, the crates and the ship up close. The furnace is only in a development version.",
-   "plan": "Every visible surface gets its color and relief from a scan of a real material, with wear on edges, bolts and handles. The furnace, the workbench and the racks have scanned metal now, but we have not seen them on screen yet. The crates and the ship are next.",
+   "plan": "Every visible surface gets its color and relief from a scan of a real material, with wear on edges, bolts and handles. The furnace has scanned metal in a development version now and looks clearly better in the first test images. The crates and the ship are next.",
    "date": "2026-12-23",
    "time": "09:20"
   }
@@ -2713,7 +2713,7 @@
    "id": "weather-that-arrives",
    "state": "planned",
    "title": "Weather",
-   "text": "You can see a storm coming from miles away. When it hits, wind and dust push around anything that is not tied down.",
+   "text": "A slow simulation of the air over each world produces wind, clouds, rain, snow and lightning. You can see a storm coming from miles away. When it hits, wind and dust push around anything that is not tied down, and it leaves wet or buried ground behind.",
    "date": "2026-12-22",
    "time": "12:20",
    "system": "effects",
@@ -2995,7 +2995,7 @@
    "system": "effects",
    "state": "planned",
    "title": "Water that reacts",
-   "text": "People, crates and bullets make waves. A ship flying low presses a dish into the water, blows foam and spray outward, and leaves a wake at least 300 meters long. The waves reach the shore and come back. The first place for it is the lagoon on Brine. The limit is 1.5 ms of extra time per frame.",
+   "text": "People, crates and bullets make waves, and breaking waves flow around bodies and push them. A ship flying low presses a dish into the water, blows foam and spray outward, and leaves a wake at least 300 meters long. The waves reach the shore and come back. The first place for it is the lagoon on Brine.",
    "date": "2026-12-23",
    "time": "09:40"
   },
@@ -3025,6 +3025,33 @@
    "text": "We use generators to propose land, plants and places, then keep, change or throw away each result by hand. The game generates nothing new while you play, and every player sees the same worlds. There will be a few large worlds instead of an endless number.",
    "date": "2026-12-23",
    "time": "09:47"
+  },
+  {
+   "id": "dust-under-ships",
+   "system": "effects",
+   "state": "planned",
+   "title": "Dust under ships",
+   "text": "A landing ship blows up a low ring of dust that grows into a thick roll. With the engines idling, a thin layer keeps moving, and after takeoff the ring breaks up and drifts with the wind. The color comes from the ground, and snow, ash and spray work the same way. This comes first of the new effects.",
+   "date": "2026-12-23",
+   "time": "09:56"
+  },
+  {
+   "id": "fire-that-spreads",
+   "system": "effects",
+   "state": "planned",
+   "title": "Fire that spreads",
+   "text": "Fire burns fuel, spreads to things that can burn and leans with the wind. Smoke gathers under ceilings, and rain puts the fire out. The limit is 2 ms per frame.",
+   "date": "2026-12-23",
+   "time": "09:56"
+  },
+  {
+   "id": "underwater",
+   "system": "effects",
+   "state": "planned",
+   "title": "Underwater",
+   "text": "Colors fade with depth, light shafts move with the waves above, and sound is muffled. You can see the waterline across the lens when you dive or come up. The limit is 1.5 ms per frame.",
+   "date": "2026-12-23",
+   "time": "09:56"
   }
  ],
  "number": [
