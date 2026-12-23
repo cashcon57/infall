@@ -262,7 +262,7 @@ def bars(rows):
 def table(ns, modes=False):
     ns = sorted(sorted(ns, key=lambda n: n.get("target", 0)), key=lambda n: (n["date"], n["time"]), reverse=True)
     rows = "".join(f'<tr><td>{day(n["date"])}, {clock(n["time"])}</td>{"<td>" + x(n.get("mode", "")) + "</td>" if modes else ""}<td class="n">{f1(n["ms"])}</td><td class="n">{1000 / n["ms"]:.0f}</td>'
-                   f'<td>{n["size"]}{", inner size " + format(n["inner"], "g") + " %" if n.get("inner") else ""}</td><td>{x(n["text"])}</td></tr>' for n in ns)
+                   f'<td>{n["size"]}{", inner size " + format(n["inner"], "g") + "%" if n.get("inner") else ""}</td><td>{x(n["text"])}</td></tr>' for n in ns)
     return (f'<h3>All measurements</h3><div class="scroll" tabindex="0" role="region" aria-label="Table of measurements"><table><thead><tr><th>When</th>{"<th>Mode</th>" if modes else ""}'
             f'<th class="n">ms</th><th class="n">fps</th><th>Size</th><th>What was measured</th></tr></thead><tbody>{rows}</tbody></table></div>')
 
@@ -272,7 +272,7 @@ def scene_modes(scene, ns):
     last = sorted({n["mode"]: n for n in ns}.values(), key=lambda n: n["target"])
     over = [(n, n["ms"] - 1000 / n["target"]) for n in last]
     late = [f'{n["mode"]} is {f1(gap)} ms over its target.' for n, gap in over if gap > 0.2]   # 0.2 ms is the jitter of a measurement
-    verdict = " ".join(late) or ("Each picture mode holds its target." if len(last) > 1 else f'{last[0]["mode"]} mode holds its target.')
+    verdict = " ".join(late) or ("Each graphics mode hits its target." if len(last) > 1 else f'{last[0]["mode"]} mode hits its target.')
     return f"""<section class="scene"><h2>{x(scene)}</h2><p class="lead">{x(verdict)}</p>
 <p class="axis">Milliseconds per frame, lower is better</p><ul class="parts">{bars([(f'{n["mode"]}, target {n["target"]} fps', n["ms"], False) for n in last])}</ul>
 {table(ns, True)}</section>"""
