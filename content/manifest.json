@@ -2550,7 +2550,7 @@
    "state": "in work",
    "date": "2026-12-22",
    "title": "A ship interior that looks lived in",
-   "text": "197 small objects in the truck, such as tools, mugs, blankets and canned food. Loose ones slide and fall when the ship moves, and at most ten move at once in flight. The first pictures from the engine exist, and the faults seen in them are being fixed. This is planned for build 7.",
+   "text": "197 small objects in the truck, such as tools, mugs, blankets and canned food. Loose ones slide and fall when the ship moves. They can still make the flight stutter, and a fix is being tested. The first pictures from the engine exist, and the faults seen in them are being fixed. This is planned for build 7.",
    "time": "22:58"
   },
   {
@@ -3071,8 +3071,8 @@
    "id": "stutter-in-flight-fixed-in-the-test-version-of-b",
    "date": "2026-12-23",
    "time": "02:02",
-   "title": "Stutter in flight fixed in the test version of build 7",
-   "text": "Loose objects in the ship had caused pauses of up to 1.2 seconds. Now only ten of them can move at once in flight. In the same test flight without graphics the longest frame was 44 ms."
+   "title": "A fix for the stutter in flight is being tested",
+   "text": "Loose objects in the ship cause pauses in the test version of build 7. With only ten of them moving at once, one test flight was smooth. A second one on a busy Mac still had long frames, and another cause was found: objects on the dashboard fell out of the ship over and over."
   },
   {
    "id": "screens-trade-and-sound-for-build-7-are-merged",
