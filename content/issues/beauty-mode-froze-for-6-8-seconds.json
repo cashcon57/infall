@@ -5,7 +5,7 @@
   "title": "Beauty mode froze for 6.8 seconds",
   "wrong": "In the first playtest the picture stopped for 6.8 seconds, 24 seconds after Play. We have not seen this in the other two modes.",
   "seen": "Choose Beauty in the settings and start the game.",
-  "plan": "Cause found: a large piece of ray tracing code was prepared only when it was first needed. The next build prepares it behind the title screen.",
+  "plan": "Cause found: a large piece of ray tracing code was prepared only when it was first needed. The test version of build 6 prepares it behind the title screen, and the freeze did not come back in the first test run. The very first start takes about 25 seconds longer for this.",
   "state": "in work",
   "date": "2026-12-22",
   "time": "22:21"

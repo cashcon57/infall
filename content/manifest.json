@@ -1792,7 +1792,7 @@
    "title": "Beauty mode froze for 6.8 seconds",
    "wrong": "In the first playtest the picture stopped for 6.8 seconds, 24 seconds after Play. We have not seen this in the other two modes.",
    "seen": "Choose Beauty in the settings and start the game.",
-   "plan": "Cause found: a large piece of ray tracing code was prepared only when it was first needed. The next build prepares it behind the title screen.",
+   "plan": "Cause found: a large piece of ray tracing code was prepared only when it was first needed. The test version of build 6 prepares it behind the title screen, and the freeze did not come back in the first test run. The very first start takes about 25 seconds longer for this.",
    "state": "in work",
    "date": "2026-12-22",
    "time": "22:21"
@@ -2453,7 +2453,7 @@
    "state": "in work",
    "date": "2026-12-22",
    "title": "A ship interior that looks lived in",
-   "text": "At least 120 small objects in the truck, such as tools, mugs, clothes and cargo straps. Loose ones slide and fall when the ship moves.",
+   "text": "197 small objects in the truck, such as tools, mugs, clothes and cargo straps. Loose ones slide and fall when the ship moves. The objects and their physics are made and are now being tested. They are not in a build yet.",
    "time": "22:58"
   },
   {
@@ -2804,6 +2804,20 @@
    "time": "23:43",
    "title": "The ship's stairs can be walked in the test version of build 6",
    "text": "The test player went up and down the ramp, the outside steps and the stairs inside on 18 routes without jumping."
+  },
+  {
+   "id": "197-objects-made-for-the-inside-of-the-ship",
+   "date": "2026-12-22",
+   "time": "23:46",
+   "title": "197 objects made for the inside of the ship",
+   "text": "They are 76 different models, and the loose ones have physics. Test pictures come next."
+  },
+  {
+   "id": "the-freeze-after-play-is-gone-in-a-first-test",
+   "date": "2026-12-22",
+   "time": "23:51",
+   "title": "The freeze after Play is gone in a first test",
+   "text": "The test version of build 6 prepares its ray tracing code behind the title screen. This takes 25 seconds on the first start and less than a second after that."
   }
  ]
 }

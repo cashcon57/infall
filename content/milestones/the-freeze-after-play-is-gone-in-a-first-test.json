@@ -1,0 +1,7 @@
+{
+  "id": "the-freeze-after-play-is-gone-in-a-first-test",
+  "date": "2026-12-22",
+  "time": "23:51",
+  "title": "The freeze after Play is gone in a first test",
+  "text": "The test version of build 6 prepares its ray tracing code behind the title screen. This takes 25 seconds on the first start and less than a second after that."
+}
