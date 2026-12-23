@@ -1,0 +1,26 @@
+{
+  "id": "mining-the-furnace-pours",
+  "mark": "work",
+  "title": "The furnace pours",
+  "text": "Ore goes in, the arc melts it, steel runs into three moulds and comes out as bars. Pictures from the engine. It joins the project together with the new inventory. Still open: the skin on the liquid metal looks too even, and it needs more sparks.",
+  "alt": "White-hot steel running from a spout into the middle one of three moulds in front of the furnace door",
+  "picture": {
+    "name": "mining-the-furnace-pours",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1080
+  },
+  "shows": [
+    "mining-furnace-three-bars",
+    "mining-furnace-temperature-gauge"
+  ],
+  "date": "2026-12-23",
+  "time": "17:33",
+  "kind": "engine",
+  "system": "mining",
+  "card": "mining-crafting-upgrades-and-trading",
+  "where": "test"
+}

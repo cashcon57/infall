@@ -8059,6 +8059,76 @@
     "w": 1920,
     "h": 1200
    }
+  },
+  {
+   "id": "mining-furnace-temperature-gauge",
+   "mark": "none",
+   "title": "The temperature gauge of the furnace",
+   "text": "The gauge on the arc furnace, with its needle at zero. A picture from the engine.",
+   "alt": "A scratched yellow box with a round temperature gauge, a red button and a brass plate that reads Kildare and Sons, arc furnace",
+   "picture": {
+    "name": "mining-furnace-temperature-gauge",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1080
+   },
+   "date": "2026-12-23",
+   "time": "17:33",
+   "kind": "engine",
+   "system": "mining",
+   "card": "mining-crafting-upgrades-and-trading",
+   "where": "test"
+  },
+  {
+   "id": "mining-furnace-three-bars",
+   "mark": "none",
+   "title": "Bars out of the moulds",
+   "text": "Two warm steel bars on the grate beside the three empty moulds. A picture from the engine.",
+   "alt": "Three empty rusty moulds on a steel grate, with two warm steel bars lying in front of them",
+   "picture": {
+    "name": "mining-furnace-three-bars",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1080
+   },
+   "date": "2026-12-23",
+   "time": "17:33",
+   "kind": "engine",
+   "system": "mining",
+   "card": "mining-crafting-upgrades-and-trading",
+   "where": "test"
+  },
+  {
+   "id": "mining-the-furnace-pours",
+   "mark": "work",
+   "title": "The furnace pours",
+   "text": "Ore goes in, the arc melts it, steel runs into three moulds and comes out as bars. Pictures from the engine. It joins the project together with the new inventory. Still open: the skin on the liquid metal looks too even, and it needs more sparks.",
+   "alt": "White-hot steel running from a spout into the middle one of three moulds in front of the furnace door",
+   "picture": {
+    "name": "mining-the-furnace-pours",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1080
+   },
+   "shows": [
+    "mining-furnace-three-bars",
+    "mining-furnace-temperature-gauge"
+   ],
+   "date": "2026-12-23",
+   "time": "17:33",
+   "kind": "engine",
+   "system": "mining",
+   "card": "mining-crafting-upgrades-and-trading",
+   "where": "test"
   }
  ]
 }

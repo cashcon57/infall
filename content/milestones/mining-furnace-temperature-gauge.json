@@ -1,0 +1,22 @@
+{
+  "id": "mining-furnace-temperature-gauge",
+  "mark": "none",
+  "title": "The temperature gauge of the furnace",
+  "text": "The gauge on the arc furnace, with its needle at zero. A picture from the engine.",
+  "alt": "A scratched yellow box with a round temperature gauge, a red button and a brass plate that reads Kildare and Sons, arc furnace",
+  "picture": {
+    "name": "mining-furnace-temperature-gauge",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1080
+  },
+  "date": "2026-12-23",
+  "time": "17:33",
+  "kind": "engine",
+  "system": "mining",
+  "card": "mining-crafting-upgrades-and-trading",
+  "where": "test"
+}

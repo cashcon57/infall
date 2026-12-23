@@ -1,0 +1,22 @@
+{
+  "id": "mining-furnace-three-bars",
+  "mark": "none",
+  "title": "Bars out of the moulds",
+  "text": "Two warm steel bars on the grate beside the three empty moulds. A picture from the engine.",
+  "alt": "Three empty rusty moulds on a steel grate, with two warm steel bars lying in front of them",
+  "picture": {
+    "name": "mining-furnace-three-bars",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1080
+  },
+  "date": "2026-12-23",
+  "time": "17:33",
+  "kind": "engine",
+  "system": "mining",
+  "card": "mining-crafting-upgrades-and-trading",
+  "where": "test"
+}
