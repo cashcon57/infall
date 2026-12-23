@@ -3,5 +3,11 @@
   "time": "22:15",
   "date": "2026-12-22",
   "title": "First playtest",
-  "text": "Build 5, played on a MacBook with its trackpad. The biggest problems were bleeding, aiming and ammo. They are on the Issues page."
+  "text": "Build 5, played on a MacBook with its trackpad. The biggest problems were bleeding, aiming and ammo. They are on the Issues page.",
+  "mark": "new",
+  "system": "play",
+  "build": "5",
+  "shows": [
+    "nobody-has-played-the-movement-yet"
+  ]
 }

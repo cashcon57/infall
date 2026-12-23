@@ -3,5 +3,13 @@
   "date": "2026-12-23",
   "time": "01:11",
   "title": "Build 6 is ready to play",
-  "text": "In the last automated tests it started, flew to orbit, landed 4 meters from the pad and saved without a crash. Nobody has played it by hand yet."
+  "text": "In the last automated tests it started, flew to orbit, landed 4 meters from the pad and saved without a crash. Nobody has played it by hand yet.",
+  "mark": "new",
+  "system": "play",
+  "build": "6",
+  "release": true,
+  "shows": [
+    "play-build-6-fixes-from-the-first-playtest",
+    "build-6"
+  ]
 }

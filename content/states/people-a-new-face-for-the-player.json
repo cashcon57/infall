@@ -1,0 +1,19 @@
+{
+  "id": "people-a-new-face-for-the-player",
+  "system": "people",
+  "kind": "engine",
+  "title": "A new face for the player",
+  "date": "2026-12-23",
+  "time": "09:47",
+  "picture": {
+    "name": "people-a-new-face-for-the-player",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1080
+  },
+  "alt": "A man with a knit cap and welding goggles looks to the side in front of orange rock walls and sand",
+  "text": "The player gets a much more detailed face with stubble and small skin marks, and new work clothes. Still wrong: the skin glows too much in the sun, the eyes look dull and the goggles are blotchy. It is in a development version, not in a build yet."
+}

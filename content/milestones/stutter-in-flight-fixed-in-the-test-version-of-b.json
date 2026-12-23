@@ -3,5 +3,6 @@
   "date": "2026-12-23",
   "time": "02:02",
   "title": "A fix for the stutter in flight is being tested",
-  "text": "Loose objects in the ship cause pauses in the test version of build 7. With only ten of them moving at once, one test flight was smooth. A second one on a busy Mac still had long frames, and another cause was found: objects on the dashboard fell out of the ship over and over."
+  "text": "Loose objects in the ship cause pauses in the test version of build 7. With only ten of them moving at once, one test flight was smooth. A second one on a busy Mac still had long frames, and another cause was found: objects on the dashboard fell out of the ship over and over.",
+  "mark": "none"
 }

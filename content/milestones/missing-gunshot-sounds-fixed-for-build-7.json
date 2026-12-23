@@ -2,6 +2,9 @@
   "id": "missing-gunshot-sounds-fixed-for-build-7",
   "date": "2026-12-23",
   "time": "02:50",
-  "title": "Missing gunshot sounds fixed for build 7",
-  "text": "When many guns fired at once, the game dropped the newest shots. In a worst-case test only 8 of 96 shots could be heard. With the fix all 96 can be heard, and the oldest sound stops first."
+  "title": "Missing gunshot sounds",
+  "text": "When many guns fired at once, the game dropped the newest shots. In a worst-case test only 8 of 96 shots could be heard. With the fix all 96 can be heard, and the oldest sound stops first.",
+  "mark": "fixed",
+  "system": "sound",
+  "build": "7"
 }

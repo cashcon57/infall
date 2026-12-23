@@ -3,5 +3,19 @@
   "date": "2026-12-22",
   "time": "03:39",
   "title": "Version 0.1, playable prototype",
-  "text": "Made in Godot in one night, with streets, flight, combat and base building. Everything was rough."
+  "text": "Made in Godot in one night, with streets, flight, combat and base building. Everything was rough.",
+  "mark": "new",
+  "system": "play",
+  "where": "old",
+  "shows": [
+    "flight-launch-in-the-old-version",
+    "city-a-street-of-boxes",
+    "land-a-black-house-on-a-plain",
+    "sky-a-large-orange-ring",
+    "ships-a-fighter-made-of-simple-shapes",
+    "people-a-man-of-clay",
+    "wildlife-shaggy-animals-with-lamps",
+    "effects-a-storm-of-brown-balls",
+    "gore-blood-made-of-glass-beads"
+  ]
 }

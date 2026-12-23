@@ -10,5 +10,7 @@
   "date": "2026-12-22",
   "time": "22:37",
   "how": "In build 7 one short press from up to 3 meters away searches a body. It worked in 20 of 20 tests and in the test with graphics.",
-  "solved": "2026-12-23"
+  "solved": "2026-12-23",
+  "solved_time": "08:00",
+  "build": "7"
 }

@@ -3,5 +3,24 @@
   "date": "2026-12-22",
   "time": "22:06",
   "title": "Build 5",
-  "text": "The second playable version. The screenshots of the playable build on the Now page were taken in it."
+  "text": "The second playable version. You mine, trade, fight off two raids, fly to orbit and land again on the moon Drouth.",
+  "mark": "new",
+  "system": "play",
+  "build": "5",
+  "release": true,
+  "shows": [
+    "play-build-5-the-first-ten-minutes",
+    "mining-cut-iron-from-rocks",
+    "combat-raiders",
+    "trade-a-trader-who-buys-iron-and-sells-gear",
+    "people-a-raider-in-build-5",
+    "ships-the-player-ship-is-in-the-game",
+    "rooms-view-from-the-pilot-seat",
+    "flight-takeoff-orbit-and-landing",
+    "land-landing-pad-on-the-moon-drouth",
+    "movement-movement-in-the-playable-build",
+    "menus-pause-settings-and-saving",
+    "sound-first-sounds-voices-and-music",
+    "story-a-radio-voice-guides-the-first-evening"
+  ]
 }

@@ -3,5 +3,10 @@
   "date": "2026-12-22",
   "time": "11:49",
   "title": "Fog, steam and drizzle in the alley",
-  "text": "Also fixed the floating trash bags and the cut-off reflections."
+  "text": "The alley now has fog, rising steam and light rain.",
+  "mark": "new",
+  "system": "city",
+  "shows": [
+    "city-a-wet-alley-with-nine-minute-beds"
+  ]
 }

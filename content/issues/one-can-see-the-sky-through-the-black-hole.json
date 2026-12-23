@@ -10,5 +10,11 @@
   "time": "12:17",
   "state": "solved",
   "how": "The middle of the hole now stays dark, and only the haze in front of it is visible. See Black hole and sky.",
-  "solved": "2026-12-22"
+  "solved": "2026-12-22",
+  "solved_time": "22:35",
+  "build": "5",
+  "before": "sky-dusk-under-the-well",
+  "shows": [
+    "sky-black-hole-over-the-moon-drouth"
+  ]
 }

@@ -10,5 +10,7 @@
   "date": "2026-12-22",
   "time": "22:44",
   "how": "In build 7 the test player walks all ways up and down with the forward key only, 18 of 18 with graphics and 1,260 of 1,260 without. If the ship lands on a steep slope, you may still get stuck next to the steps.",
-  "solved": "2026-12-23"
+  "solved": "2026-12-23",
+  "solved_time": "08:00",
+  "build": "7"
 }

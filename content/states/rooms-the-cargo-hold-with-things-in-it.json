@@ -15,5 +15,9 @@
     "h": 720
   },
   "alt": "The player walks up a metal ramp into a dim cargo hold with crates, a tire, gas bottles and ceiling lamps",
-  "text": "Screenshot from the final test of build 7. Crates, tools and other loose things lie around in the ship and slide when it moves. The hold is still quite dark."
+  "text": "Screenshot from the final test of build 7. Crates, tools and other loose things lie around in the ship and slide when it moves. The hold is still quite dark.",
+  "build": "7",
+  "shows": [
+    "197-objects-made-for-the-inside-of-the-ship"
+  ]
 }

@@ -10,5 +10,7 @@
   "seen": "Stand on the landing pad in build 6 and do nothing.",
   "plan": "The game now keeps the wind and ground height for a few seconds instead of calculating them for every puff. The change is merged and comes with build 7. The time it saves still has to be measured on the landing pad.",
   "how": "The game keeps the wind and ground height for a few seconds instead of calculating them for every puff. All game logic together now takes 1.6 to 3.6 ms per frame in build 7.",
-  "solved": "2026-12-23"
+  "solved": "2026-12-23",
+  "solved_time": "08:00",
+  "build": "7"
 }

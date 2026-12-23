@@ -10,5 +10,7 @@
   "date": "2026-12-22",
   "time": "22:36",
   "how": "In build 6 you start with the Grinder. It fires 12 rounds a second and holds 60.",
-  "solved": "2026-12-23"
+  "solved": "2026-12-23",
+  "solved_time": "01:13",
+  "build": "6"
 }

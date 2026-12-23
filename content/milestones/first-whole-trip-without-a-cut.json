@@ -3,5 +3,13 @@
   "date": "2026-12-22",
   "time": "11:50",
   "title": "First full flight between planets",
-  "text": "Takeoff, orbit, second planet and landing in one 190-second flight without loading. Flown by autopilot in a placeholder ship."
+  "text": "Takeoff, orbit, second planet and landing in one 190-second flight without loading. Flown by autopilot in a placeholder ship.",
+  "mark": "new",
+  "system": "flight",
+  "shows": [
+    "flight-from-the-ground-to-orbit-without-a-cut",
+    "sky-the-well-from-space",
+    "land-the-view-from-the-seat",
+    "land-down-on-the-second-planet"
+  ]
 }

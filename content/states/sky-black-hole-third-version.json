@@ -16,5 +16,6 @@
   "text": "Rendered in Unreal. The inner disc is now white and gold, the outer gas orange with dark gaps, and the hole is black. The view is from low above the disc. Still to fix: a fine dot pattern in the bright gas, a few stars that show through it, and more lens glare. The drawing time in Unreal has not been measured yet; an early test outside the engine took 5.9 ms, down from 9.5.",
   "front": true,
   "time": "14:26",
-  "date": "2026-12-22"
+  "date": "2026-12-22",
+  "before": "sky-black-hole-second-version"
 }

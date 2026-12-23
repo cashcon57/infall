@@ -3,5 +3,6 @@
   "date": "2026-12-23",
   "time": "07:43",
   "title": "First look at the test copy of build 7",
-  "text": "Two automated runs with graphics passed all 19 steps, from the title screen to the first raid and from the ship to orbit and back. A frame took 25 ms on average at 1280x720. Build 7 is not released yet."
+  "text": "Two automated runs with graphics passed all 19 steps, from the title screen to the first raid and from the ship to orbit and back. A frame took 25 ms on average at 1280x720. Build 7 is not released yet.",
+  "mark": "none"
 }

@@ -619,7 +619,8 @@
    "date": "2026-12-22",
    "time": "12:20",
    "title": "No sound yet",
-   "text": "The new engine has no audio. The plan is music that reacts to the action, somewhere between orchestra and synthwave."
+   "text": "The new engine has no audio. The plan is music that reacts to the action, somewhere between orchestra and synthwave.",
+   "mark": "none"
   },
   {
    "id": "story-written-not-playable",
@@ -627,7 +628,8 @@
    "date": "2026-12-22",
    "time": "12:20",
    "title": "Story written, not playable yet",
-   "text": "Your mother fell toward a black hole 31 years ago, and her messages are still arriving. That is where the game starts. We are keeping the rest off this site."
+   "text": "Your mother fell toward a black hole 31 years ago, and her messages are still arriving. That is where the game starts. We are keeping the rest off this site.",
+   "mark": "none"
   },
   {
    "id": "sky-new-black-hole",
@@ -685,7 +687,8 @@
    "title": "Black hole, second version",
    "text": "The disc is more than three times wider and now has dust banks, lanes and torn clouds. The black dot to the left of the hole is a moon 110 km across. Still to fix: the center is too dark, stars show through dense gas, grain in the near clouds, and the drawing time has not been measured in Unreal yet.",
    "time": "13:57",
-   "date": "2026-12-22"
+   "date": "2026-12-22",
+   "before": "sky-new-black-hole"
   },
   {
    "id": "sky-black-hole-third-version",
@@ -705,7 +708,8 @@
    "text": "Rendered in Unreal. The inner disc is now white and gold, the outer gas orange with dark gaps, and the hole is black. The view is from low above the disc. Still to fix: a fine dot pattern in the bright gas, a few stars that show through it, and more lens glare. The drawing time in Unreal has not been measured yet; an early test outside the engine took 5.9 ms, down from 9.5.",
    "front": true,
    "time": "14:26",
-   "date": "2026-12-22"
+   "date": "2026-12-22",
+   "before": "sky-black-hole-second-version"
   },
   {
    "id": "ships-enough-rope-a-freighter-hung-from-cables",
@@ -802,7 +806,11 @@
    "text": "Rendered in Unreal from low above the disc. The dot pattern in the bright gas is gone, a fine soft grain remains at full size. Drawing it takes 7.1 ms per frame in this view and 0.5 ms when it is small in the sky.",
    "alt": "A black hole with a white and gold rim on the left, seen from low above a wide disc of orange and gold gas that sweeps toward the lower right in torn bands. Stars and a pale cloud in the black sky at the upper right.",
    "time": "15:30",
-   "date": "2026-12-22"
+   "date": "2026-12-22",
+   "before": "sky-black-hole-third-version",
+   "shows": [
+    "the-well-is-too-tidy"
+   ]
   },
   {
    "id": "rooms-a-ship-interior-made-of-screens",
@@ -1201,7 +1209,11 @@
     "h": 720
    },
    "alt": "The player walks up a metal ramp into a dim cargo hold with crates, a tire, gas bottles and ceiling lamps",
-   "text": "Screenshot from the final test of build 7. Crates, tools and other loose things lie around in the ship and slide when it moves. The hold is still quite dark."
+   "text": "Screenshot from the final test of build 7. Crates, tools and other loose things lie around in the ship and slide when it moves. The hold is still quite dark.",
+   "build": "7",
+   "shows": [
+    "197-objects-made-for-the-inside-of-the-ship"
+   ]
   },
   {
    "id": "land-the-moon-drouth-from-3-km-up",
@@ -1278,6 +1290,25 @@
    "text": "The cabin has a bunk, a table, a shelf with cans and a plant, and stairs to the deck above. Screenshot from the current development version. The corners are still dark.",
    "date": "2026-12-23",
    "time": "09:00"
+  },
+  {
+   "id": "people-a-new-face-for-the-player",
+   "system": "people",
+   "kind": "engine",
+   "title": "A new face for the player",
+   "date": "2026-12-23",
+   "time": "09:47",
+   "picture": {
+    "name": "people-a-new-face-for-the-player",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1080
+   },
+   "alt": "A man with a knit cap and welding goggles looks to the side in front of orange rock walls and sand",
+   "text": "The player gets a much more detailed face with stubble and small skin marks, and new work clothes. Still wrong: the skin glows too much in the sun, the eyes look dull and the goggles are blotchy. It is in a development version, not in a build yet."
   }
  ],
  "issue": [
@@ -1305,7 +1336,13 @@
    "time": "11:17",
    "state": "solved",
    "solved": "2026-12-22",
-   "how": "The engine was dropping weak and distant lamps too early. Changing its limits fixed it. Compare the alley at 11:17 and 11:44."
+   "how": "The engine was dropping weak and distant lamps too early. Changing its limits fixed it. Compare the alley at 11:17 and 11:44.",
+   "solved_time": "12:25",
+   "system": "city",
+   "before": "city-first-alley-in-the-new-engine",
+   "shows": [
+    "city-a-wet-alley-with-nine-minute-beds"
+   ]
   },
   {
    "id": "a-mannequin-orders-noodles",
@@ -1331,7 +1368,9 @@
    "time": "11:17",
    "state": "solved",
    "solved": "2026-12-22",
-   "how": "Objects are now dropped into place, and a test lists anything that still floats. Compare the alley at 11:17 and 11:44."
+   "how": "Objects are now dropped into place, and a test lists anything that still floats. Compare the alley at 11:17 and 11:44.",
+   "solved_time": "12:25",
+   "system": "city"
   },
   {
    "id": "engine-flames-look-like-beads-on-a-string",
@@ -1357,7 +1396,9 @@
    "time": "11:50",
    "state": "solved",
    "how": "The screenshots of build 5 are 3456 by 2234.",
-   "solved": "2026-12-22"
+   "solved": "2026-12-22",
+   "solved_time": "22:35",
+   "mark": "none"
   },
   {
    "id": "the-smoke-starts-above-the-fire",
@@ -1419,7 +1460,9 @@
    "time": "12:10",
    "state": "solved",
    "how": "In the playable build the cut piece falls and breaks, and the iron goes into your pack.",
-   "solved": "2026-12-22"
+   "solved": "2026-12-22",
+   "build": "4b",
+   "solved_time": "22:35"
   },
   {
    "id": "one-can-see-the-sky-through-the-black-hole",
@@ -1433,7 +1476,13 @@
    "time": "12:17",
    "state": "solved",
    "how": "The middle of the hole now stays dark, and only the haze in front of it is visible. See Black hole and sky.",
-   "solved": "2026-12-22"
+   "solved": "2026-12-22",
+   "solved_time": "22:35",
+   "build": "5",
+   "before": "sky-dusk-under-the-well",
+   "shows": [
+    "sky-black-hole-over-the-moon-drouth"
+   ]
   },
   {
    "id": "bodies-have-no-weight-in-the-new-engine",
@@ -1447,7 +1496,9 @@
    "time": "12:20",
    "state": "solved",
    "how": "Raiders stagger when they are hit. When they die, their muscles go limp and the body falls with physics.",
-   "solved": "2026-12-22"
+   "solved": "2026-12-22",
+   "build": "4b",
+   "solved_time": "22:35"
   },
   {
    "id": "building-several-people-at-once-can-crash-the-en",
@@ -1473,7 +1524,9 @@
    "time": "12:20",
    "state": "solved",
    "how": "The player, the trader and four raiders all wear different clothes.",
-   "solved": "2026-12-22"
+   "solved": "2026-12-22",
+   "build": "5",
+   "solved_time": "22:35"
   },
   {
    "id": "faces-cannot-move",
@@ -1535,7 +1588,8 @@
    "time": "12:20",
    "state": "solved",
    "how": "Since build 4b, the player and the raiders get wounds where they are hit, and they bleed.",
-   "solved": "2026-12-22"
+   "solved": "2026-12-22",
+   "solved_time": "22:35"
   },
   {
    "id": "nobody-has-played-the-movement-yet",
@@ -1549,7 +1603,8 @@
    "time": "12:20",
    "state": "solved",
    "how": "First playtest on December 22, in build 5, with keyboard and trackpad.",
-   "solved": "2026-12-22"
+   "solved": "2026-12-22",
+   "solved_time": "22:35"
   },
   {
    "id": "nothing-makes-a-sound",
@@ -1563,7 +1618,9 @@
    "time": "12:20",
    "state": "solved",
    "how": "The playable build has footsteps, wind, engines, guns, voices and music.",
-   "solved": "2026-12-22"
+   "solved": "2026-12-22",
+   "build": "4b",
+   "solved_time": "22:35"
   },
   {
    "id": "one-picture-for-each-kind-of-wound",
@@ -1601,7 +1658,9 @@
    "time": "12:20",
    "state": "solved",
    "how": "The player ship has a cab with gauges, a display, wipers and a windshield. See Interiors.",
-   "solved": "2026-12-22"
+   "solved": "2026-12-22",
+   "build": "5",
+   "solved_time": "22:35"
   },
   {
    "id": "the-fog-is-an-even-veil",
@@ -1627,7 +1686,8 @@
    "time": "12:20",
    "state": "solved",
    "how": "The truck was chosen and is in the game since build 4b. You can walk through it, sit at the controls and fly it.",
-   "solved": "2026-12-22"
+   "solved": "2026-12-22",
+   "solved_time": "22:20"
   },
   {
    "id": "the-streets-are-empty",
@@ -1677,7 +1737,8 @@
    "time": "12:20",
    "state": "solved",
    "how": "Rebuilt. The disc now has uneven strands, dust lanes and dark gaps.",
-   "solved": "2026-12-22"
+   "solved": "2026-12-22",
+   "solved_time": "22:35"
   },
   {
    "id": "there-is-no-game-in-the-new-engine",
@@ -1691,7 +1752,8 @@
    "time": "12:20",
    "state": "solved",
    "how": "Build 4b (21:27) was the first playable version. It covers mining, fighting, trading and a flight to orbit on one moon.",
-   "solved": "2026-12-22"
+   "solved": "2026-12-22",
+   "solved_time": "22:20"
   },
   {
    "id": "torn-skin-looks-like-small-tongues",
@@ -1765,7 +1827,8 @@
    "date": "2026-12-22",
    "state": "solved",
    "how": "That cache is now off, so rays that leave the screen find light again. On the street the average difference to the reference render fell from 14.1 to 11.0 out of 255. The screenshots on this site are being taken again.",
-   "solved": "2026-12-22"
+   "solved": "2026-12-22",
+   "solved_time": "15:53"
   },
   {
    "id": "coats-of-dead-raiders-stand-up",
@@ -1801,7 +1864,9 @@
    "kind": "engine",
    "alt": "A black sky full of evenly spread white dots above the blue edge of the moon.",
    "how": "Build 6 has far fewer stars, and they differ in brightness.",
-   "solved": "2026-12-23"
+   "solved": "2026-12-23",
+   "solved_time": "01:13",
+   "build": "6"
   },
   {
    "id": "no-hands-in-first-person-view",
@@ -1886,7 +1951,9 @@
    "kind": "engine",
    "alt": "The trader, bald with wire glasses, a jacket and an apron, in front of shelves with boxes. The face is darker than the blue wall.",
    "how": "A shaded lamp over the counter lights the face in build 6.",
-   "solved": "2026-12-23"
+   "solved": "2026-12-23",
+   "solved_time": "01:13",
+   "build": "6"
   },
   {
    "id": "the-cargo-hold-is-too-dark",
@@ -1995,7 +2062,9 @@
    "date": "2026-12-22",
    "time": "22:26",
    "how": "Build 7 lists every gun with its ammo when a fight starts.",
-   "solved": "2026-12-23"
+   "solved": "2026-12-23",
+   "solved_time": "08:00",
+   "build": "7"
   },
   {
    "id": "raiders-hardly-show-blood",
@@ -2032,7 +2101,11 @@
    },
    "alt": "Tire tracks in orange sand, shown twice side by side: deep with dark shadows on the left, flat and pale on the right",
    "how": "In build 7 ripples, tire tracks and footprints have depth and shadows of their own. The picture shows build 7 on the left and the same ground with the relief turned off on the right.",
-   "solved": "2026-12-23"
+   "solved": "2026-12-23",
+   "solved_time": "08:56",
+   "build": "7",
+   "system": "land",
+   "after": true
   },
   {
    "id": "the-starting-gun-is-too-slow",
@@ -2046,7 +2119,9 @@
    "date": "2026-12-22",
    "time": "22:36",
    "how": "In build 6 you start with the Grinder. It fires 12 rounds a second and holds 60.",
-   "solved": "2026-12-23"
+   "solved": "2026-12-23",
+   "solved_time": "01:13",
+   "build": "6"
   },
   {
    "id": "bodies-are-hard-to-search",
@@ -2060,7 +2135,9 @@
    "date": "2026-12-22",
    "time": "22:37",
    "how": "In build 7 one short press from up to 3 meters away searches a body. It worked in 20 of 20 tests and in the test with graphics.",
-   "solved": "2026-12-23"
+   "solved": "2026-12-23",
+   "solved_time": "08:00",
+   "build": "7"
   },
   {
    "id": "skin-lacks-detail",
@@ -2098,7 +2175,9 @@
    "date": "2026-12-22",
    "time": "22:44",
    "how": "In build 7 the test player walks all ways up and down with the forward key only, 18 of 18 with graphics and 1,260 of 1,260 without. If the ship lands on a steep slope, you may still get stuck next to the steps.",
-   "solved": "2026-12-23"
+   "solved": "2026-12-23",
+   "solved_time": "08:00",
+   "build": "7"
   },
   {
    "id": "the-ship-sounds-harsh",
@@ -2232,7 +2311,9 @@
    "seen": "Stand on the landing pad in build 6 and do nothing.",
    "plan": "The game now keeps the wind and ground height for a few seconds instead of calculating them for every puff. The change is merged and comes with build 7. The time it saves still has to be measured on the landing pad.",
    "how": "The game keeps the wind and ground height for a few seconds instead of calculating them for every puff. All game logic together now takes 1.6 to 3.6 ms per frame in build 7.",
-   "solved": "2026-12-23"
+   "solved": "2026-12-23",
+   "solved_time": "08:00",
+   "build": "7"
   },
   {
    "id": "a-hit-can-count-for-the-wrong-part-of-the-body",
@@ -2282,7 +2363,9 @@
    "seen": "Found in an automated test of build 7 without graphics.",
    "plan": "The first gun is now in the player's hands from the start. The change is in the main version but not in a build yet.",
    "how": "In build 7 the player holds the first gun from the start.",
-   "solved": "2026-12-23"
+   "solved": "2026-12-23",
+   "solved_time": "08:00",
+   "build": "7"
   },
   {
    "id": "build-7-is-slower-than-build-6",
@@ -2632,7 +2715,9 @@
    "text": "Cut a rock open, collect the pieces and sell them. In the game since build 4b, with iron.",
    "date": "2026-12-22",
    "time": "12:20",
-   "system": "mining"
+   "system": "mining",
+   "done": "2026-12-22",
+   "done_time": "21:27"
   },
   {
    "id": "motherships",
@@ -2826,7 +2911,9 @@
    "date": "2026-12-22",
    "title": "Build 6",
    "text": "A first gun with 60 rounds, slower bleeding, new blood, stairs you can walk, a reworked ship sound, fewer and more varied stars, more light in the ship and the wreck, hands in first-person view, and aiming with the Option key. Not everything in it has been checked by a player yet.",
-   "time": "22:35"
+   "time": "22:35",
+   "done": "2026-12-23",
+   "done_time": "01:11"
   },
   {
    "id": "difficulty-levels-and-aim-help",
@@ -2835,7 +2922,10 @@
    "date": "2026-12-22",
    "title": "Difficulty levels and aim help",
    "text": "Easy, Normal and Brutal in the settings. Aim help is strong on a controller, light on a mouse or trackpad, and can be turned off. In tests an unsteady player hit with 10 percent of shots without help, 17 percent with light help and 39 percent with full help. Both are in build 7. Nobody has tried them by hand yet.",
-   "time": "22:35"
+   "time": "22:35",
+   "done": "2026-12-23",
+   "done_time": "08:00",
+   "build": "7"
   },
   {
    "id": "a-ship-interior-that-looks-lived-in",
@@ -2952,7 +3042,9 @@
    "date": "2026-12-23",
    "time": "01:17",
    "title": "Build 7",
-   "text": "A new damage and bleeding system, new gun handling with aim help, a lived-in ship, clearer screens, a scanner with four places to visit, and ground with more relief. Not everything in it has been checked by a player yet."
+   "text": "A new damage and bleeding system, new gun handling with aim help, a lived-in ship, clearer screens, a scanner with four places to visit, and ground with more relief. Not everything in it has been checked by a player yet.",
+   "done": "2026-12-23",
+   "done_time": "08:00"
   },
   {
    "id": "new-clothes-for-the-player",
@@ -3217,427 +3309,631 @@
    "date": "2026-12-22",
    "time": "03:39",
    "title": "Version 0.1, playable prototype",
-   "text": "Made in Godot in one night, with streets, flight, combat and base building. Everything was rough."
+   "text": "Made in Godot in one night, with streets, flight, combat and base building. Everything was rough.",
+   "mark": "new",
+   "system": "play",
+   "where": "old",
+   "shows": [
+    "flight-launch-in-the-old-version",
+    "city-a-street-of-boxes",
+    "land-a-black-house-on-a-plain",
+    "sky-a-large-orange-ring",
+    "ships-a-fighter-made-of-simple-shapes",
+    "people-a-man-of-clay",
+    "wildlife-shaggy-animals-with-lamps",
+    "effects-a-storm-of-brown-balls",
+    "gore-blood-made-of-glass-beads"
+   ]
   },
   {
    "id": "the-decision-for-unreal-engine-5-9",
    "date": "2026-12-22",
    "time": "09:12",
    "title": "Switched to Unreal Engine 5.9",
-   "text": "The Godot version is frozen. We started over in Unreal to get realistic graphics."
+   "text": "The Godot version is frozen. We started over in Unreal to get realistic graphics.",
+   "mark": "none"
   },
   {
    "id": "first-day-in-the-new-engine",
    "date": "2026-12-22",
    "time": "10:18",
    "title": "Unreal project started",
-   "text": "Project setup, build tools and first plans."
+   "text": "Project setup, build tools and first plans.",
+   "mark": "none"
   },
   {
    "id": "a-law-for-many-star-systems",
    "date": "2026-12-22",
    "time": "10:54",
    "title": "Rules for generated star systems",
-   "text": "One set of rules for everything that is generated, so that a hundred systems stay consistent."
+   "text": "One set of rules for everything that is generated, so that a hundred systems stay consistent.",
+   "mark": "none"
   },
   {
    "id": "a-target-40-pictures-a-second",
    "date": "2026-12-22",
    "time": "11:11",
    "title": "Performance target: 40 fps",
-   "text": "Plus a 30 fps quality mode and a 60 fps performance mode."
+   "text": "Plus a 30 fps quality mode and a 60 fps performance mode.",
+   "mark": "none"
   },
   {
    "id": "the-first-good-face",
    "date": "2026-12-22",
    "time": "11:16",
    "title": "First realistic face",
-   "text": "A stock MetaHuman under a single lamp, blended from 40 frames."
+   "text": "A stock MetaHuman under a single lamp, blended from 40 frames.",
+   "mark": "new",
+   "system": "people",
+   "shows": [
+    "people-a-face-that-has-slept-badly",
+    "people-one-raw-frame"
+   ]
   },
   {
    "id": "the-parts-agree-on-how-they-talk-to-each-other",
    "date": "2026-12-22",
    "time": "11:44",
    "title": "Shared code interfaces finished",
-   "text": "All 19 tests pass. Several game systems can now be built in parallel."
+   "text": "All 19 tests pass. Several game systems can now be built in parallel.",
+   "mark": "none"
   },
   {
    "id": "the-alley-gets-weather",
    "date": "2026-12-22",
    "time": "11:49",
    "title": "Fog, steam and drizzle in the alley",
-   "text": "Also fixed the floating trash bags and the cut-off reflections."
+   "text": "The alley now has fog, rising steam and light rain.",
+   "mark": "new",
+   "system": "city",
+   "shows": [
+    "city-a-wet-alley-with-nine-minute-beds"
+   ]
   },
   {
    "id": "first-whole-trip-without-a-cut",
    "date": "2026-12-22",
    "time": "11:50",
    "title": "First full flight between planets",
-   "text": "Takeoff, orbit, second planet and landing in one 190-second flight without loading. Flown by autopilot in a placeholder ship."
+   "text": "Takeoff, orbit, second planet and landing in one 190-second flight without loading. Flown by autopilot in a placeholder ship.",
+   "mark": "new",
+   "system": "flight",
+   "shows": [
+    "flight-from-the-ground-to-orbit-without-a-cut",
+    "sky-the-well-from-space",
+    "land-the-view-from-the-seat",
+    "land-down-on-the-second-planet"
+   ]
   },
   {
    "id": "first-honest-frame-time",
    "date": "2026-12-22",
    "time": "12:00",
    "title": "First performance measurement",
-   "text": "The alley takes 31.0 ms per frame. The target is 25 ms."
+   "text": "The alley takes 31.0 ms per frame. The target is 25 ms.",
+   "mark": "work",
+   "system": "performance"
   },
   {
    "id": "shipyards-on-paper",
    "date": "2026-12-22",
    "time": "12:09",
    "title": "Ship brands designed",
-   "text": "Manufacturers with their own styles, modular parts and shared physical rules. On paper only."
+   "text": "Manufacturers with their own styles, modular parts and shared physical rules. On paper only.",
+   "mark": "none"
   },
   {
    "id": "a-body-runs",
    "date": "2026-12-22",
    "time": "12:18",
    "title": "First movement test",
-   "text": "A scripted figure runs, climbs stairs, jumps and lands."
+   "text": "A scripted figure runs, climbs stairs, jumps and lands.",
+   "mark": "new",
+   "system": "movement",
+   "shows": [
+    "movement-a-body-leaps-off-a-platform"
+   ]
   },
   {
    "id": "a-market-for-ships-on-paper",
    "time": "12:22",
    "title": "Ship market designed",
    "text": "Leading brands, cheaper copies, and used ships with defects from earlier owners. On paper only.",
-   "date": "2026-12-22"
+   "date": "2026-12-22",
+   "mark": "none"
   },
   {
    "id": "new-black-hole",
    "date": "2026-12-22",
    "time": "13:11",
    "title": "New black hole",
-   "text": "Rebuilt from scratch in Unreal. The disc is a real volume, and light bends around the hole."
+   "text": "Rebuilt from scratch in Unreal. The disc is a real volume, and light bends around the hole.",
+   "mark": "better",
+   "system": "sky",
+   "shows": [
+    "sky-new-black-hole"
+   ],
+   "before": "sky-the-well-from-space"
   },
   {
    "id": "bodies-that-stagger-and-fall",
    "date": "2026-12-22",
    "time": "15:14",
    "title": "Bodies that stagger and fall",
-   "text": "Feet stay planted, a push makes the body stagger, and a hard push makes it fall with physics. 22 automatic tests pass."
+   "text": "Feet stay planted, a push makes the body stagger, and a hard push makes it fall with physics. 22 automatic tests pass.",
+   "mark": "new",
+   "system": "movement"
   },
   {
    "id": "about-twenty-ships-by-seven-makers",
    "date": "2026-12-22",
    "time": "15:30",
    "title": "About twenty ships by seven makers",
-   "text": "Blender models, from small homes to a 275-meter destroyer."
+   "text": "Blender models, from small homes to a 275-meter destroyer.",
+   "mark": "new",
+   "system": "ships",
+   "where": "render",
+   "shows": [
+    "ships-verdict-a-gunship-by-kestrel-arsenal",
+    "ships-kestrel-arsenal-eight-warships-at-one-scal",
+    "ships-enough-rope-a-freighter-hung-from-cables",
+    "ships-ships-to-live-in-by-three-makers"
+   ]
   },
   {
    "id": "missing-bounced-light-fixed",
    "date": "2026-12-22",
    "time": "15:47",
    "title": "Missing bounced light fixed",
-   "text": "Light now also bounces from surfaces outside the view. Earlier frame times were measured without it."
+   "text": "Light now also bounces from surfaces outside the view. Earlier frame times were measured without it.",
+   "mark": "fixed",
+   "system": "graphics",
+   "shows": [
+    "bounced-light-was-missing"
+   ]
   },
   {
    "id": "a-robot-that-plays-the-game",
    "date": "2026-12-22",
    "time": "19:34",
    "title": "A robot that plays the game",
-   "text": "It runs through the whole playable scene to test new versions."
+   "text": "It runs through the whole playable scene to test new versions.",
+   "mark": "new",
+   "system": "tools"
   },
   {
    "id": "first-playable-scene-in-unreal",
    "date": "2026-12-22",
    "time": "19:53",
    "title": "First playable scene in Unreal",
-   "text": "The ground, sky, guns, raiders, trader, rocks, ship and menus run together in one scene."
+   "text": "The ground, sky, guns, raiders, trader, rocks, ship and menus run together in one scene.",
+   "mark": "new",
+   "system": "play"
   },
   {
    "id": "trailer-opening-first-version",
    "date": "2026-12-22",
    "time": "20:55",
    "title": "Trailer opening, first version",
-   "text": "Rendered in Blender."
+   "text": "Rendered in Blender.",
+   "mark": "new",
+   "system": "trailer",
+   "where": "trailer"
   },
   {
    "id": "first-playable-version-build-4b",
    "date": "2026-12-22",
    "time": "21:27",
    "title": "First playable version (build 4b)",
-   "text": "About ten minutes of play on the moon Drouth, from the title screen to a flight into orbit and a landing."
+   "text": "About ten minutes of play on the moon Drouth, from the title screen to a flight into orbit and a landing.",
+   "mark": "new",
+   "system": "play",
+   "build": "4b",
+   "release": true,
+   "shows": [
+    "there-is-no-game-in-the-new-engine",
+    "mining-that-pays",
+    "no-wound-has-been-in-the-new-engine",
+    "the-player-s-ship-is-a-placeholder"
+   ]
   },
   {
    "id": "build-5",
    "date": "2026-12-22",
    "time": "22:06",
    "title": "Build 5",
-   "text": "The second playable version. The screenshots of the playable build on the Now page were taken in it."
+   "text": "The second playable version. You mine, trade, fight off two raids, fly to orbit and land again on the moon Drouth.",
+   "mark": "new",
+   "system": "play",
+   "build": "5",
+   "release": true,
+   "shows": [
+    "play-build-5-the-first-ten-minutes",
+    "mining-cut-iron-from-rocks",
+    "combat-raiders",
+    "trade-a-trader-who-buys-iron-and-sells-gear",
+    "people-a-raider-in-build-5",
+    "ships-the-player-ship-is-in-the-game",
+    "rooms-view-from-the-pilot-seat",
+    "flight-takeoff-orbit-and-landing",
+    "land-landing-pad-on-the-moon-drouth",
+    "movement-movement-in-the-playable-build",
+    "menus-pause-settings-and-saving",
+    "sound-first-sounds-voices-and-music",
+    "story-a-radio-voice-guides-the-first-evening"
+   ]
   },
   {
    "id": "all-three-picture-modes-hit-their-target",
    "time": "22:09",
    "date": "2026-12-22",
    "title": "All three graphics modes hit their target",
-   "text": "Beauty runs at 30 fps, Balanced at 40 and Fast at 60, measured beside the ship in build 5."
+   "text": "Beauty runs at 30 fps, Balanced at 40 and Fast at 60, measured beside the ship in build 5.",
+   "mark": "better",
+   "system": "performance",
+   "build": "5"
   },
   {
    "id": "trailer-opening-second-version",
    "time": "22:09",
    "date": "2026-12-22",
    "title": "Trailer opening, second version",
-   "text": "19 seconds, rendered in Blender."
+   "text": "19 seconds, rendered in Blender.",
+   "mark": "better",
+   "system": "trailer",
+   "where": "trailer",
+   "shows": [
+    "trailer-trailer-opening-19-seconds"
+   ]
   },
   {
    "id": "first-playtest",
    "time": "22:15",
    "date": "2026-12-22",
    "title": "First playtest",
-   "text": "Build 5, played on a MacBook with its trackpad. The biggest problems were bleeding, aiming and ammo. They are on the Issues page."
+   "text": "Build 5, played on a MacBook with its trackpad. The biggest problems were bleeding, aiming and ammo. They are on the Issues page.",
+   "mark": "new",
+   "system": "play",
+   "build": "5",
+   "shows": [
+    "nobody-has-played-the-movement-yet"
+   ]
   },
   {
    "id": "build-5-played-from-the-title-to-orbit-and-back",
    "time": "22:44",
    "date": "2026-12-22",
    "title": "Build 5 played from the title to orbit and back",
-   "text": "The first complete playthrough: mining, trading, both raids, the flight to orbit and the landing. The problems found on the way are on the Issues page."
+   "text": "The first complete playthrough: mining, trading, both raids, the flight to orbit and the landing. The problems found on the way are on the Issues page.",
+   "mark": "none"
   },
   {
    "id": "causes-found-for-four-problems",
    "date": "2026-12-22",
    "time": "23:28",
    "title": "Causes found for four problems",
-   "text": "The ship's stairs had an invisible box around them. The ground flicker comes from a filter in the lamp lighting. Some shots arrived before their sound. The 7-second freeze came from graphics code that was prepared too late. The fixes are in progress."
+   "text": "The ship's stairs had an invisible box around them. The ground flicker comes from a filter in the lamp lighting. Some shots arrived before their sound. The 7-second freeze came from graphics code that was prepared too late. The fixes are in progress.",
+   "mark": "none"
   },
   {
    "id": "work-started-on-a-second-world-and-on-things-to",
    "date": "2026-12-22",
    "time": "23:30",
    "title": "Work started on a second world and on things to do after the landing",
-   "text": "The second world is called Brine. Both are at the top of the Next page."
+   "text": "The second world is called Brine. Both are at the top of the Next page.",
+   "mark": "none"
   },
   {
    "id": "first-tests-of-the-next-build",
    "date": "2026-12-22",
    "time": "23:35",
    "title": "First tests of the next build",
-   "text": "Blood is still too weak from 10 meters on. The new starting gun does the same damage at 10 and at 30 meters, but nothing shows when armor stops a shot."
+   "text": "Blood is still too weak from 10 meters on. The new starting gun does the same damage at 10 and at 30 meters, but nothing shows when armor stops a shot.",
+   "mark": "none"
   },
   {
    "id": "automated-playthrough-passes-17-of-19-checks",
    "date": "2026-12-22",
    "time": "23:41",
    "title": "Automated playthrough passes 17 of 19 checks",
-   "text": "The test player now runs from the title to the landing in 90 seconds. Two checks failed: searching a body and walking up the steps at the ship's side door."
+   "text": "The test player now runs from the title to the landing in 90 seconds. Two checks failed: searching a body and walking up the steps at the ship's side door.",
+   "mark": "work",
+   "system": "tools"
   },
   {
    "id": "the-ship-s-stairs-can-be-walked-in-the-test-vers",
    "date": "2026-12-22",
    "time": "23:43",
    "title": "The ship's stairs can be walked in the test version of build 6",
-   "text": "The test player went up and down the ramp, the outside steps and the stairs inside on 18 routes without jumping."
+   "text": "The test player went up and down the ramp, the outside steps and the stairs inside on 18 routes without jumping.",
+   "mark": "none"
   },
   {
    "id": "197-objects-made-for-the-inside-of-the-ship",
    "date": "2026-12-22",
    "time": "23:46",
    "title": "197 objects made for the inside of the ship",
-   "text": "They use 73 different models, and the loose ones have physics. Test pictures come next."
+   "text": "They use 73 different models, and the loose ones have physics. Test pictures come next.",
+   "mark": "none"
   },
   {
    "id": "a-possible-fix-for-the-freeze-after-play-is-bein",
    "date": "2026-12-22",
    "time": "23:51",
    "title": "A possible fix for the freeze after Play is being tested",
-   "text": "The test version of build 6 prepares its ray tracing code behind the title screen, which takes about 25 seconds on the first start. One test run still had two very long frames, and their cause is unknown."
+   "text": "The test version of build 6 prepares its ray tracing code behind the title screen, which takes about 25 seconds on the first start. One test run still had two very long frames, and their cause is unknown.",
+   "mark": "none"
   },
   {
    "id": "work-on-build-7-continues",
    "date": "2026-12-23",
    "time": "00:10",
    "title": "Work on build 7 continues",
-   "text": "Finished but still in testing: raids that cannot get stuck, a sign that shows how to stop bleeding, sand with real depth, and objects inside the ship."
+   "text": "Finished but still in testing: raids that cannot get stuck, a sign that shows how to stop bleeding, sand with real depth, and objects inside the ship.",
+   "mark": "none"
   },
   {
    "id": "cause-of-the-harsh-ship-sound-measured",
    "date": "2026-12-23",
    "time": "00:18",
    "title": "Cause of the harsh ship sound measured",
-   "text": "Engine, hum and wind were ringing in a small steel box that the game used as the cab. With the fix, the cab in flight measures about 15 dB quieter and the ringing tones are gone. It comes with build 6. Nobody has listened to it yet."
+   "text": "Engine, hum and wind were ringing in a small steel box that the game used as the cab. With the fix, the cab in flight measures about 15 dB quieter and the ringing tones are gone. It comes with build 6. Nobody has listened to it yet.",
+   "mark": "work",
+   "system": "sound"
   },
   {
    "id": "first-automated-playthrough-with-a-controller",
    "date": "2026-12-23",
    "time": "00:23",
    "title": "First automated playthrough with a controller",
-   "text": "The test player used only controller input and got from the title to orbit and back. 16 of 19 checks passed. Searching a body, the ship's steps and the second raid failed. The fixes for the search and the raid passed their own tests and are not merged yet."
+   "text": "The test player used only controller input and got from the title to orbit and back. 16 of 19 checks passed. Searching a body, the ship's steps and the second raid failed. The fixes for the search and the raid passed their own tests and are not merged yet.",
+   "mark": "work",
+   "system": "tools"
   },
   {
    "id": "test-runs-jammed-the-graphics-card",
    "date": "2026-12-23",
    "time": "00:27",
    "title": "Test runs jammed the graphics card",
-   "text": "Two film renders and two test games ran at the same time, and the development Mac had to be reset. Since then only one graphics job runs at a time, and a watchdog ends our jobs when the graphics card does not respond for ten seconds."
+   "text": "Two film renders and two test games ran at the same time, and the development Mac had to be reset. Since then only one graphics job runs at a time, and a watchdog ends our jobs when the graphics card does not respond for ten seconds.",
+   "mark": "none"
   },
   {
    "id": "fix-for-the-ship-s-stairs-passes-all-126-test-ro",
    "date": "2026-12-23",
    "time": "00:39",
    "title": "Fix for the ship's stairs passes all 126 test routes",
-   "text": "The test player walked the ramp, the outside steps and the inner stairs without jumping, also at an angle and on sloping ground. The fix is planned for build 7."
+   "text": "The test player walked the ramp, the outside steps and the inner stairs without jumping, also at an angle and on sloping ground. The fix is planned for build 7.",
+   "mark": "none"
   },
   {
    "id": "plan-for-the-core-loop-is-written",
    "date": "2026-12-23",
    "time": "00:45",
    "title": "Plan for the core loop is written",
-   "text": "It covers mining, crafting, upgrades and trading. It is at the top of the Next page."
+   "text": "It covers mining, crafting, upgrades and trading. It is at the top of the Next page.",
+   "mark": "none"
   },
   {
    "id": "trailer-preview-goes-through-the-whole-wreck",
    "date": "2026-12-23",
    "time": "00:52",
    "title": "Trailer preview goes through the whole wreck",
-   "text": "The preview is 23 seconds long and ends inside the airlock. Rendering has stopped there, because the look of the whole trailer will be redone."
+   "text": "The preview is 23 seconds long and ends inside the airlock. Rendering has stopped there, because the look of the whole trailer will be redone.",
+   "mark": "better",
+   "system": "trailer",
+   "where": "trailer",
+   "shows": [
+    "trailer-trailer-opening-third-version-preview"
+   ]
   },
   {
    "id": "changes-for-build-7-pass-18-of-19-checks-togethe",
    "date": "2026-12-23",
    "time": "01:03",
    "title": "Changes for build 7 pass 18 of 19 checks together",
-   "text": "An automated playthrough without graphics won the first raid in 31 seconds, searched a body with one tap, used the ship's stairs, flew to orbit, landed 4 meters from the pad and saved. The failed check was the respawn, which took 3.6 seconds instead of 3.5."
+   "text": "An automated playthrough without graphics won the first raid in 31 seconds, searched a body with one tap, used the ship's stairs, flew to orbit, landed 4 meters from the pad and saved. The failed check was the respawn, which took 3.6 seconds instead of 3.5.",
+   "mark": "none"
   },
   {
    "id": "build-6-is-ready-to-play",
    "date": "2026-12-23",
    "time": "01:11",
    "title": "Build 6 is ready to play",
-   "text": "In the last automated tests it started, flew to orbit, landed 4 meters from the pad and saved without a crash. Nobody has played it by hand yet."
+   "text": "In the last automated tests it started, flew to orbit, landed 4 meters from the pad and saved without a crash. Nobody has played it by hand yet.",
+   "mark": "new",
+   "system": "play",
+   "build": "6",
+   "release": true,
+   "shows": [
+    "play-build-6-fixes-from-the-first-playtest",
+    "build-6"
+   ]
   },
   {
    "id": "the-game-can-be-played-through-with-only-a-contr",
    "date": "2026-12-23",
    "time": "01:17",
    "title": "The game can be played through with only a controller",
-   "text": "In an automated test of the changes for build 7, without graphics, all 19 checks passed with controller input: mining, trading, two raids, takeoff, landing and saving. The test player aimed much better than a person in the second raid, so it says little about the difficulty."
+   "text": "In an automated test without graphics, all 19 checks passed with controller input: mining, trading, two raids, takeoff, landing and saving. The test player aimed much better than a person in the second raid, so it says little about the difficulty.",
+   "mark": "new",
+   "system": "menus",
+   "build": "7"
   },
   {
    "id": "new-gun-and-raid-rules-pass-their-tests",
    "date": "2026-12-23",
    "time": "01:42",
    "title": "New gun and raid rules pass their tests",
-   "text": "The test player won 20 of 20 first raids with an unsteady hand and needed about 40 rounds each time. All shots that hit the player could be heard first. The changes go into build 7."
+   "text": "The test player won 20 of 20 first raids with an unsteady hand and needed about 40 rounds each time. All shots that hit the player could be heard first.",
+   "mark": "better",
+   "system": "combat",
+   "build": "7"
   },
   {
    "id": "first-parts-of-build-7-are-merged",
    "date": "2026-12-23",
    "time": "01:49",
    "title": "First parts of build 7 are merged",
-   "text": "Guns, raider behavior, wounds, dust and smoke, the ground and a faster start are in the main version now. Build 7 is not out yet."
+   "text": "Guns, raider behavior, wounds, dust and smoke, the ground and a faster start are in the main version now. Build 7 is not out yet.",
+   "mark": "none"
   },
   {
    "id": "stutter-in-flight-fixed-in-the-test-version-of-b",
    "date": "2026-12-23",
    "time": "02:02",
    "title": "A fix for the stutter in flight is being tested",
-   "text": "Loose objects in the ship cause pauses in the test version of build 7. With only ten of them moving at once, one test flight was smooth. A second one on a busy Mac still had long frames, and another cause was found: objects on the dashboard fell out of the ship over and over."
+   "text": "Loose objects in the ship cause pauses in the test version of build 7. With only ten of them moving at once, one test flight was smooth. A second one on a busy Mac still had long frames, and another cause was found: objects on the dashboard fell out of the ship over and over.",
+   "mark": "none"
   },
   {
    "id": "screens-trade-and-sound-for-build-7-are-merged",
    "date": "2026-12-23",
    "time": "02:09",
    "title": "Screens, trade and sound for build 7 are merged",
-   "text": "All changes together passed 19 of 19 checks in the automated controller playthrough without graphics. Three smaller tests of walking and the ship still failed at this point."
+   "text": "All changes together passed 19 of 19 checks in the automated controller playthrough without graphics. Three smaller tests of walking and the ship still failed at this point.",
+   "mark": "none"
   },
   {
    "id": "scanner-four-places-to-visit-and-a-cargo-hold-ar",
    "date": "2026-12-23",
    "time": "02:20",
    "title": "Scanner, four places to visit and a cargo hold are merged",
-   "text": "One press of the scanner shows what is around you, with name and distance. From the ship it finds places many kilometers away. All 14 trade tests pass, and it comes with build 7. There are no pictures yet."
+   "text": "One press of the scanner shows what is around you, with name and distance. From the ship it finds places many kilometers away. All 14 trade tests pass, and it comes with build 7. There are no pictures yet.",
+   "mark": "none"
   },
   {
    "id": "first-derelict-ship-can-be-repaired-in-a-test",
    "date": "2026-12-23",
    "time": "02:24",
    "title": "First derelict ship can be repaired in a test",
-   "text": "An automated player went in, patched two holes, replaced a pump, repaired the controls, flew the ship and landed it again. This ran without graphics. The ship has no models in the engine yet and is planned for build 8."
+   "text": "An automated player went in, patched two holes, replaced a pump, repaired the controls, flew the ship and landed it again. This ran without graphics, and the ship had no models in the engine at that point. It is planned for build 8.",
+   "mark": "new",
+   "system": "ships",
+   "where": "test"
   },
   {
    "id": "all-parts-of-build-7-are-merged",
    "date": "2026-12-23",
    "time": "02:28",
    "title": "All parts of build 7 are merged",
-   "text": "The player and the ship are in the main version now, including the new stairs and the objects inside the ship. The new flight passed two test runs without stutter. Next we look at everything on screen, then build 7 gets packed."
+   "text": "The player and the ship are in the main version now, including the new stairs and the objects inside the ship. The new flight passed two test runs without stutter. Next we look at everything on screen, then build 7 gets packed.",
+   "mark": "none"
   },
   {
    "id": "missing-gunshot-sounds-fixed-for-build-7",
    "date": "2026-12-23",
    "time": "02:50",
-   "title": "Missing gunshot sounds fixed for build 7",
-   "text": "When many guns fired at once, the game dropped the newest shots. In a worst-case test only 8 of 96 shots could be heard. With the fix all 96 can be heard, and the oldest sound stops first."
+   "title": "Missing gunshot sounds",
+   "text": "When many guns fired at once, the game dropped the newest shots. In a worst-case test only 8 of 96 shots could be heard. With the fix all 96 can be heard, and the oldest sound stops first.",
+   "mark": "fixed",
+   "system": "sound",
+   "build": "7"
   },
   {
    "id": "build-7-is-ready-to-be-packed",
    "date": "2026-12-23",
    "time": "03:00",
    "title": "Build 7 is ready to be packed",
-   "text": "The final version of the code passes 19 of 19 checks with a controller and with keyboard and mouse. These tests ran without graphics. Nobody has looked at the complete version on screen yet."
+   "text": "The final version of the code passes 19 of 19 checks with a controller and with keyboard and mouse. These tests ran without graphics. Nobody has looked at the complete version on screen yet.",
+   "mark": "none"
   },
   {
    "id": "test-copy-of-build-7-is-packed",
    "date": "2026-12-23",
    "time": "03:12",
    "title": "Test copy of build 7 is packed",
-   "text": "It passes 19 of 19 checks in the automated playthrough without graphics, including saving and loading. In one of five test runs the first raid had many long frames."
+   "text": "It passes 19 of 19 checks in the automated playthrough without graphics, including saving and loading. In one of five test runs the first raid had many long frames.",
+   "mark": "none"
   },
   {
    "id": "cause-of-the-slow-frames-in-raids-found",
    "date": "2026-12-23",
    "time": "03:35",
    "title": "Cause of the slow frames in raids found",
-   "text": "Dropped weapons landed on a type of rock with 260,000 triangles for the physics. Other rocks have 58,000 at most. Two rock types now use 12,000 for the physics and look the same as before."
+   "text": "Dropped weapons landed on a type of rock with 260,000 triangles for the physics. Other rocks have 58,000 at most. Two rock types now use 12,000 for the physics and look the same as before.",
+   "mark": "none"
   },
   {
    "id": "second-test-copy-of-build-7-runs-raids-without-s",
    "date": "2026-12-23",
    "time": "03:52",
-   "title": "Second test copy of build 7 runs raids without slow frames",
-   "text": "The rocks that slowed down the physics are replaced. In 24 automated raids without graphics there were no slow frames. It passes 19 of 19 checks again. Next are the first tests with graphics."
+   "title": "Raids without slow frames",
+   "text": "Dropped weapons landed on rocks that were far too detailed for the physics. Those rocks are replaced and look the same as before. In 24 automated raids without graphics there were no slow frames.",
+   "mark": "fixed",
+   "system": "performance",
+   "build": "7"
   },
   {
    "id": "player-clothes-with-moving-fabric-are-ready-to-i",
    "date": "2026-12-23",
    "time": "05:41",
-   "title": "Player clothes with moving fabric are ready to import",
-   "text": "The jacket and pants can move with the body and the wind. Both tests in the engine pass, but nobody has seen the clothes on screen in the game yet. They are planned for build 8."
+   "title": "Player clothes with moving fabric",
+   "text": "The jacket and pants can move with the body and the wind. Both tests in the engine pass. They are planned for build 8, and nobody has seen them move in the game yet.",
+   "mark": "new",
+   "system": "people",
+   "where": "test",
+   "shows": [
+    "new-clothes-for-the-player",
+    "clothes-that-move"
+   ]
   },
   {
    "id": "first-look-at-the-test-copy-of-build-7",
    "date": "2026-12-23",
    "time": "07:43",
    "title": "First look at the test copy of build 7",
-   "text": "Two automated runs with graphics passed all 19 steps, from the title screen to the first raid and from the ship to orbit and back. A frame took 25 ms on average at 1280x720. Build 7 is not released yet."
+   "text": "Two automated runs with graphics passed all 19 steps, from the title screen to the first raid and from the ship to orbit and back. A frame took 25 ms on average at 1280x720. Build 7 is not released yet.",
+   "mark": "none"
   },
   {
    "id": "build-7-is-ready-to-play",
    "title": "Build 7 is ready to play",
    "text": "It has new wounds and blood, new gun handling with aim help, difficulty levels, a scanner, four places to visit, a cargo hold and a ship full of loose things. Its automated test runs with graphics passed. It runs 1 to 3 ms per frame slower than build 6, and nobody has played it by hand yet.",
    "date": "2026-12-23",
-   "time": "08:00"
+   "time": "08:00",
+   "mark": "new",
+   "system": "play",
+   "build": "7",
+   "release": true,
+   "shows": [
+    "play-build-7-scanner-new-combat-and-a-lived-in-s",
+    "flight-takeoff-in-build-7",
+    "land-the-moon-drouth-from-3-km-up",
+    "movement-walking-off-the-ship",
+    "build-7",
+    "scanner-four-places-to-visit-and-a-cargo-hold-ar"
+   ]
   },
   {
    "id": "first-pictures-of-the-furnace-and-the-workbench",
    "title": "First pictures of the furnace and the workbench",
    "text": "Both stand in the cargo hold, and the furnace pours glowing metal into molds. The surfaces of the furnace and the crates are not good enough and will be replaced. Both are planned for build 8.",
    "date": "2026-12-23",
-   "time": "09:00"
+   "time": "09:00",
+   "mark": "new",
+   "system": "mining"
   },
   {
    "id": "raiders-keep-fighting-when-you-stand-still",
    "title": "Raiders keep fighting when you stand still",
    "text": "In a test without graphics, raiders stayed at least 6 meters away and no longer got stuck on the way. The death screen also named the right body part in all 616 checks. Both fixes are for the next build.",
    "date": "2026-12-23",
-   "time": "09:25"
+   "time": "09:25",
+   "mark": "fixed",
+   "system": "combat"
   },
   {
    "id": "first-pictures-of-the-derelict-ship",
    "title": "First pictures of the derelict ship",
    "text": "The ship you will find and repair is on screen for the first time, in a development version. It looks good from outside at a distance, but the rooms are far too dark and the hull needs better surfaces.",
    "date": "2026-12-23",
-   "time": "09:45"
+   "time": "09:45",
+   "mark": "new",
+   "system": "ships",
+   "shows": [
+    "derelict-ships-you-can-repair-and-a-yard-that-se"
+   ]
   }
  ]
 }

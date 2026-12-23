@@ -3,5 +3,6 @@
   "date": "2026-12-22",
   "time": "11:44",
   "title": "Shared code interfaces finished",
-  "text": "All 19 tests pass. Several game systems can now be built in parallel."
+  "text": "All 19 tests pass. Several game systems can now be built in parallel.",
+  "mark": "none"
 }

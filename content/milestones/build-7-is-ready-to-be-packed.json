@@ -3,5 +3,6 @@
   "date": "2026-12-23",
   "time": "03:00",
   "title": "Build 7 is ready to be packed",
-  "text": "The final version of the code passes 19 of 19 checks with a controller and with keyboard and mouse. These tests ran without graphics. Nobody has looked at the complete version on screen yet."
+  "text": "The final version of the code passes 19 of 19 checks with a controller and with keyboard and mouse. These tests ran without graphics. Nobody has looked at the complete version on screen yet.",
+  "mark": "none"
 }

@@ -2,6 +2,9 @@
   "id": "second-test-copy-of-build-7-runs-raids-without-s",
   "date": "2026-12-23",
   "time": "03:52",
-  "title": "Second test copy of build 7 runs raids without slow frames",
-  "text": "The rocks that slowed down the physics are replaced. In 24 automated raids without graphics there were no slow frames. It passes 19 of 19 checks again. Next are the first tests with graphics."
+  "title": "Raids without slow frames",
+  "text": "Dropped weapons landed on rocks that were far too detailed for the physics. Those rocks are replaced and look the same as before. In 24 automated raids without graphics there were no slow frames.",
+  "mark": "fixed",
+  "system": "performance",
+  "build": "7"
 }

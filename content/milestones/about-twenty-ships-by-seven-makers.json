@@ -3,5 +3,14 @@
   "date": "2026-12-22",
   "time": "15:30",
   "title": "About twenty ships by seven makers",
-  "text": "Blender models, from small homes to a 275-meter destroyer."
+  "text": "Blender models, from small homes to a 275-meter destroyer.",
+  "mark": "new",
+  "system": "ships",
+  "where": "render",
+  "shows": [
+    "ships-verdict-a-gunship-by-kestrel-arsenal",
+    "ships-kestrel-arsenal-eight-warships-at-one-scal",
+    "ships-enough-rope-a-freighter-hung-from-cables",
+    "ships-ships-to-live-in-by-three-makers"
+  ]
 }

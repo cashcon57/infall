@@ -3,5 +3,10 @@
   "date": "2026-12-22",
   "time": "15:47",
   "title": "Missing bounced light fixed",
-  "text": "Light now also bounces from surfaces outside the view. Earlier frame times were measured without it."
+  "text": "Light now also bounces from surfaces outside the view. Earlier frame times were measured without it.",
+  "mark": "fixed",
+  "system": "graphics",
+  "shows": [
+    "bounced-light-was-missing"
+  ]
 }

@@ -10,5 +10,7 @@
   "date": "2026-12-22",
   "time": "22:26",
   "how": "Build 7 lists every gun with its ammo when a fight starts.",
-  "solved": "2026-12-23"
+  "solved": "2026-12-23",
+  "solved_time": "08:00",
+  "build": "7"
 }

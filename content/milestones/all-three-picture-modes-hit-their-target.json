@@ -3,5 +3,8 @@
   "time": "22:09",
   "date": "2026-12-22",
   "title": "All three graphics modes hit their target",
-  "text": "Beauty runs at 30 fps, Balanced at 40 and Fast at 60, measured beside the ship in build 5."
+  "text": "Beauty runs at 30 fps, Balanced at 40 and Fast at 60, measured beside the ship in build 5.",
+  "mark": "better",
+  "system": "performance",
+  "build": "5"
 }

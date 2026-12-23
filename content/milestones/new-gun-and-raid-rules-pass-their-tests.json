@@ -3,5 +3,8 @@
   "date": "2026-12-23",
   "time": "01:42",
   "title": "New gun and raid rules pass their tests",
-  "text": "The test player won 20 of 20 first raids with an unsteady hand and needed about 40 rounds each time. All shots that hit the player could be heard first. The changes go into build 7."
+  "text": "The test player won 20 of 20 first raids with an unsteady hand and needed about 40 rounds each time. All shots that hit the player could be heard first.",
+  "mark": "better",
+  "system": "combat",
+  "build": "7"
 }

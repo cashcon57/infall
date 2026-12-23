@@ -20,5 +20,7 @@
   "kind": "engine",
   "alt": "A black sky full of evenly spread white dots above the blue edge of the moon.",
   "how": "Build 6 has far fewer stars, and they differ in brightness.",
-  "solved": "2026-12-23"
+  "solved": "2026-12-23",
+  "solved_time": "01:13",
+  "build": "6"
 }

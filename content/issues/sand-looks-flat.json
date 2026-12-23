@@ -21,5 +21,9 @@
   },
   "alt": "Tire tracks in orange sand, shown twice side by side: deep with dark shadows on the left, flat and pale on the right",
   "how": "In build 7 ripples, tire tracks and footprints have depth and shadows of their own. The picture shows build 7 on the left and the same ground with the relief turned off on the right.",
-  "solved": "2026-12-23"
+  "solved": "2026-12-23",
+  "solved_time": "08:56",
+  "build": "7",
+  "system": "land",
+  "after": true
 }
