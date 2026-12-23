@@ -6701,9 +6701,31 @@
    "alt": "Front view of a dark flying robot: a tall narrow body with a glowing orange eye, two engines on arms at each side and curved blades outside"
   },
   {
+   "id": "first-preview-of-the-system-map",
+   "date": "2026-12-23",
+   "kind": "mockup",
+   "where": "render",
+   "mark": "new",
+   "system": "menus",
+   "card": "system-view",
+   "time": "11:52",
+   "title": "First preview of the system map",
+   "text": "All six worlds on their orbits around the black hole, with a course between two of them. It looked too flat and was redone.",
+   "picture": {
+    "name": "first-preview-of-the-system-map",
+    "widths": [
+     960,
+     1728
+    ],
+    "w": 1728,
+    "h": 1117
+   },
+   "alt": "Map of a planetary system from above: a black hole with an orange disc in the middle, six worlds with names and distances on thin orbit lines, a yellow course between two of them"
+  },
+  {
    "id": "dust-under-the-landing-ship",
    "title": "Dust under the landing ship",
-   "text": "Each engine jet pushes up a ring of dust. The rings merge into a cloud that hides the ship and breaks up after takeoff. The clip was recorded in the engine with the old light. This is a test version, not a build, and the cost per frame has not been measured yet.",
+   "text": "Each engine jet pushes up a ring of dust. The dust shades itself and the ground, flows around the hull and stays out of the cargo hold. Still wrong: it has no shape close to the camera, thin edges show comb-like lines, and some grains are too bright. This is a test version with the old light, not a build, and the cost per frame has not been measured yet.",
    "date": "2026-12-23",
    "time": "12:08",
    "kind": "engine",
@@ -6729,6 +6751,78 @@
     "h": 720
    },
    "alt": "The ship from above, close over red sand; its engine jets throw up two rings of orange dust that have merged into one thick cloud"
+  },
+  {
+   "id": "map-from-a-diving-camera",
+   "date": "2026-12-23",
+   "kind": "mockup",
+   "where": "render",
+   "mark": "new",
+   "system": "menus",
+   "card": "system-view",
+   "time": "12:21",
+   "title": "Map from a diving camera",
+   "text": "Third of three views to choose from.",
+   "picture": {
+    "name": "map-from-a-diving-camera",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1200
+   },
+   "alt": "Tilted map view from above the disc, with the black hole on the left and the world Harrow large at the lower right"
+  },
+  {
+   "id": "map-from-the-edge-of-the-disc",
+   "date": "2026-12-23",
+   "kind": "mockup",
+   "where": "render",
+   "mark": "new",
+   "system": "menus",
+   "card": "system-view",
+   "time": "12:21",
+   "title": "Map from the edge of the disc",
+   "text": "Second of three views to choose from.",
+   "picture": {
+    "name": "map-from-the-edge-of-the-disc",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1200
+   },
+   "alt": "Map view with the world Lamp large on the left and the black hole with its bright ring large on the right"
+  },
+  {
+   "id": "three-new-views-for-the-system-map",
+   "date": "2026-12-23",
+   "kind": "mockup",
+   "where": "render",
+   "mark": "better",
+   "system": "menus",
+   "card": "system-view",
+   "time": "12:21",
+   "title": "Three new views for the system map",
+   "text": "The camera is now low and close: the chosen world is large in front, distant worlds are small, and the black hole stands behind them. These are previews made outside the engine. One of the three will be picked.",
+   "before": "first-preview-of-the-system-map",
+   "shows": [
+    "map-from-the-edge-of-the-disc",
+    "map-from-a-diving-camera",
+    "system-view"
+   ],
+   "picture": {
+    "name": "three-new-views-for-the-system-map",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1200
+   },
+   "alt": "Map view from low above the disc: the ocean world Brine large in front on the left, the black hole with its bright ring behind, four other worlds with names and distances, and a yellow course across the sky"
   }
  ]
 }

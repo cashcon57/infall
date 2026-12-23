@@ -1,0 +1,22 @@
+{
+  "id": "map-from-a-diving-camera",
+  "date": "2026-12-23",
+  "kind": "mockup",
+  "where": "render",
+  "mark": "new",
+  "system": "menus",
+  "card": "system-view",
+  "time": "12:21",
+  "title": "Map from a diving camera",
+  "text": "Third of three views to choose from.",
+  "picture": {
+    "name": "map-from-a-diving-camera",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1200
+  },
+  "alt": "Tilted map view from above the disc, with the black hole on the left and the world Harrow large at the lower right"
+}

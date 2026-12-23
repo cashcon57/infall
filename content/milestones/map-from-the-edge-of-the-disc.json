@@ -1,0 +1,22 @@
+{
+  "id": "map-from-the-edge-of-the-disc",
+  "date": "2026-12-23",
+  "kind": "mockup",
+  "where": "render",
+  "mark": "new",
+  "system": "menus",
+  "card": "system-view",
+  "time": "12:21",
+  "title": "Map from the edge of the disc",
+  "text": "Second of three views to choose from.",
+  "picture": {
+    "name": "map-from-the-edge-of-the-disc",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1200
+  },
+  "alt": "Map view with the world Lamp large on the left and the black hole with its bright ring large on the right"
+}

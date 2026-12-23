@@ -1,0 +1,22 @@
+{
+  "id": "first-preview-of-the-system-map",
+  "date": "2026-12-23",
+  "kind": "mockup",
+  "where": "render",
+  "mark": "new",
+  "system": "menus",
+  "card": "system-view",
+  "time": "11:52",
+  "title": "First preview of the system map",
+  "text": "All six worlds on their orbits around the black hole, with a course between two of them. It looked too flat and was redone.",
+  "picture": {
+    "name": "first-preview-of-the-system-map",
+    "widths": [
+      960,
+      1728
+    ],
+    "w": 1728,
+    "h": 1117
+  },
+  "alt": "Map of a planetary system from above: a black hole with an orange disc in the middle, six worlds with names and distances on thin orbit lines, a yellow course between two of them"
+}

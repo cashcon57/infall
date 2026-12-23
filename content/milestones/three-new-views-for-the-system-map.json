@@ -1,0 +1,28 @@
+{
+  "id": "three-new-views-for-the-system-map",
+  "date": "2026-12-23",
+  "kind": "mockup",
+  "where": "render",
+  "mark": "better",
+  "system": "menus",
+  "card": "system-view",
+  "time": "12:21",
+  "title": "Three new views for the system map",
+  "text": "The camera is now low and close: the chosen world is large in front, distant worlds are small, and the black hole stands behind them. These are previews made outside the engine. One of the three will be picked.",
+  "before": "first-preview-of-the-system-map",
+  "shows": [
+    "map-from-the-edge-of-the-disc",
+    "map-from-a-diving-camera",
+    "system-view"
+  ],
+  "picture": {
+    "name": "three-new-views-for-the-system-map",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1200
+  },
+  "alt": "Map view from low above the disc: the ocean world Brine large in front on the left, the black hole with its bright ring behind, four other worlds with names and distances, and a yellow course across the sky"
+}
