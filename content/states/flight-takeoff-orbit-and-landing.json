@@ -1,0 +1,19 @@
+{
+  "id": "flight-takeoff-orbit-and-landing",
+  "system": "flight",
+  "date": "2026-12-22",
+  "time": "22:06",
+  "kind": "engine",
+  "picture": {
+    "name": "flight-takeoff-orbit-and-landing",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1241
+  },
+  "title": "Takeoff, orbit and landing",
+  "text": "You lift off by hand, climb to orbit and land again anywhere on the moon, on your own or with landing help. This is 363 meters up, seen from behind the ship.",
+  "alt": "A boxy yellow ship with two upright engine pods seen from behind, hovering over a red desert with table mountains. A black hole with a wide orange disc fills the upper right of the sky. Display: 0 m/s, 363 m up."
+}

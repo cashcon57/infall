@@ -1,6 +1,10 @@
 {
  "systems": [
   {
+   "id": "play",
+   "name": "Playable build"
+  },
+  {
    "id": "city",
    "name": "Cities"
   },
@@ -27,6 +31,14 @@
   {
    "id": "mining",
    "name": "Mining"
+  },
+  {
+   "id": "combat",
+   "name": "Combat"
+  },
+  {
+   "id": "trade",
+   "name": "Trading"
   },
   {
    "id": "effects",
@@ -818,6 +830,159 @@
    "time": "15:53",
    "date": "2026-12-22",
    "front": true
+  },
+  {
+   "id": "combat-raiders",
+   "system": "combat",
+   "date": "2026-12-22",
+   "time": "22:06",
+   "kind": "engine",
+   "picture": {
+    "name": "combat-raiders",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1241
+   },
+   "title": "Raiders",
+   "text": "Two raiders attack at the wreck, and a second group of five comes later. They aim, use cover and stagger when they are hit.",
+   "alt": "Two raiders with long perforated guns on a dusty red plain. The near one wears a hood, round orange goggles and a long torn coat and looks into the camera. Display: Drive them off the wreck."
+  },
+  {
+   "id": "flight-takeoff-orbit-and-landing",
+   "system": "flight",
+   "date": "2026-12-22",
+   "time": "22:06",
+   "kind": "engine",
+   "picture": {
+    "name": "flight-takeoff-orbit-and-landing",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1241
+   },
+   "title": "Takeoff, orbit and landing",
+   "text": "You lift off by hand, climb to orbit and land again anywhere on the moon, on your own or with landing help. This is 363 meters up, seen from behind the ship.",
+   "alt": "A boxy yellow ship with two upright engine pods seen from behind, hovering over a red desert with table mountains. A black hole with a wide orange disc fills the upper right of the sky. Display: 0 m/s, 363 m up."
+  },
+  {
+   "id": "land-landing-pad-on-the-moon-drouth",
+   "system": "land",
+   "date": "2026-12-22",
+   "time": "22:06",
+   "kind": "engine",
+   "picture": {
+    "name": "land-landing-pad-on-the-moon-drouth",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 3456,
+    "h": 2234
+   },
+   "title": "Landing pad on the moon Drouth",
+   "text": "The place where the game starts: a trader's stall, a workbench, a radio mast and the wreck of a large ship between rock walls.",
+   "alt": "A person with a jetpack stands at a small stall with the sign ORE PARTS BOUGHT and a row of light bulbs. A tool board on the left, a lattice mast behind, a huge wreck and pale rock walls in evening light."
+  },
+  {
+   "id": "mining-cut-iron-from-rocks",
+   "system": "mining",
+   "date": "2026-12-22",
+   "time": "22:06",
+   "kind": "engine",
+   "picture": {
+    "name": "mining-cut-iron-from-rocks",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 3456,
+    "h": 2234
+   },
+   "title": "Cut iron from rocks",
+   "text": "The cutter beam splits the red rocks into pieces and the iron goes into your pack, which holds 60 units. The trader at the landing pad buys it.",
+   "alt": "A person with a jetpack stands before a rock with glowing cut edges, dust and scattered pieces. A black hole with an orange disc stands above a desert with table mountains. Display: +21 iron, pack 21 of 60."
+  },
+  {
+   "id": "play-build-5-the-first-ten-minutes",
+   "system": "play",
+   "date": "2026-12-22",
+   "time": "22:06",
+   "kind": "engine",
+   "picture": {
+    "name": "play-build-5-the-first-ten-minutes",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1241
+   },
+   "title": "Build 5: the first ten minutes",
+   "text": "The game can be played from the title screen to orbit and back. On the desert moon Drouth you walk, sprint and use a jetpack, cut iron from rocks, fight off two raids, sell the iron and buy gear. Then you board your ship, climb to orbit and land again. The screenshot is the title screen.",
+   "alt": "Title screen of INFALL. Large letters that get taller toward a black hole with an orange disc in a red evening sky. Below are a wrecked ship, a small lit stall, a person with a jetpack seen from behind and a parked truck-like ship. Menu: Play, Settings, Quit."
+  },
+  {
+   "id": "rooms-view-from-the-pilot-seat",
+   "system": "rooms",
+   "date": "2026-12-22",
+   "time": "22:06",
+   "kind": "engine",
+   "picture": {
+    "name": "rooms-view-from-the-pilot-seat",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1241
+   },
+   "title": "View from the pilot seat",
+   "text": "The cab of the player ship has gauges, a display, wipers and dust on the windshield. Speed, throttle and height are shown at the bottom of the screen.",
+   "alt": "View through a wide dusty windshield over a red desert with an open wreck, a pale cliff, a leaning slab and a black hole in the sky. Round gauges and a cyan display at the bottom. Prompts: hold Space to lift off, hold E to get up."
+  },
+  {
+   "id": "ships-the-player-ship-is-in-the-game",
+   "system": "ships",
+   "date": "2026-12-22",
+   "time": "22:06",
+   "kind": "engine",
+   "picture": {
+    "name": "ships-the-player-ship-is-in-the-game",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 3456,
+    "h": 2234
+   },
+   "title": "The player ship is in the game",
+   "text": "The truck-like ship from the earlier Blender renders stands on the landing pad. You can walk in, sit down at the controls and fly it.",
+   "alt": "The boxy yellow ship seen from behind on red sand, with a huge broken wreck, smoke and table mountains in front of it and a black hole in the sky. Prompts: hold Space to lift off, hold E to get up.",
+   "front": true
+  },
+  {
+   "id": "trade-a-trader-who-buys-iron-and-sells-gear",
+   "system": "trade",
+   "date": "2026-12-22",
+   "time": "22:06",
+   "kind": "engine",
+   "picture": {
+    "name": "trade-a-trader-who-buys-iron-and-sells-gear",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1241
+   },
+   "title": "A trader who buys iron and sells gear",
+   "text": "He pays in scrap. On this screen, 21 units of iron are worth 200 scrap, and gear costs between 120 and 200.",
+   "alt": "Trading screen named ORE BUYER over a view of a stall. A bald man with glasses and a leather apron stands behind the counter with lumps of ore. List: sell everything 21, plus 200, wide lens 120, steel plates 160, hip rack 180, second pump 200."
   }
  ],
  "issue": [
@@ -1147,7 +1312,9 @@
    "plan": "There are three candidates: a bush plane, a tug and a truck. Pick one and build it for the engine, including the interior.",
    "date": "2026-12-22",
    "time": "12:20",
-   "state": "open"
+   "state": "solved",
+   "how": "The truck was chosen and is in the game since build 4b. You can walk through it, sit at the controls and fly it.",
+   "solved": "2026-12-22"
   },
   {
    "id": "the-streets-are-empty",
@@ -1207,7 +1374,9 @@
    "plan": "One short playable sequence: wake up, walk through the street, board the ship, fly and land.",
    "date": "2026-12-22",
    "time": "12:20",
-   "state": "open"
+   "state": "solved",
+   "how": "Build 4b (21:27) was the first playable version. It covers mining, fighting, trading and a flight to orbit on one moon.",
+   "solved": "2026-12-22"
   },
   {
    "id": "torn-skin-looks-like-small-tongues",
@@ -1837,6 +2006,20 @@
    "title": "Ship market designed",
    "text": "Leading brands, cheaper copies, and used ships with defects from earlier owners. On paper only.",
    "date": "2026-12-22"
+  },
+  {
+   "id": "first-playable-version-build-4b",
+   "date": "2026-12-22",
+   "time": "21:27",
+   "title": "First playable version (build 4b)",
+   "text": "About ten minutes of play on the moon Drouth, from the title screen to a flight into orbit and a landing."
+  },
+  {
+   "id": "build-5",
+   "date": "2026-12-22",
+   "time": "22:06",
+   "title": "Build 5",
+   "text": "The second playable version. The screenshots of the playable build on the Now page were taken in it."
   }
  ]
 }

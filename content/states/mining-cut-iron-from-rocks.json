@@ -1,0 +1,19 @@
+{
+  "id": "mining-cut-iron-from-rocks",
+  "system": "mining",
+  "date": "2026-12-22",
+  "time": "22:06",
+  "kind": "engine",
+  "picture": {
+    "name": "mining-cut-iron-from-rocks",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 3456,
+    "h": 2234
+  },
+  "title": "Cut iron from rocks",
+  "text": "The cutter beam splits the red rocks into pieces and the iron goes into your pack, which holds 60 units. The trader at the landing pad buys it.",
+  "alt": "A person with a jetpack stands before a rock with glowing cut edges, dust and scattered pieces. A black hole with an orange disc stands above a desert with table mountains. Display: +21 iron, pack 21 of 60."
+}

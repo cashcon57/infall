@@ -1,0 +1,20 @@
+{
+  "id": "ships-the-player-ship-is-in-the-game",
+  "system": "ships",
+  "date": "2026-12-22",
+  "time": "22:06",
+  "kind": "engine",
+  "picture": {
+    "name": "ships-the-player-ship-is-in-the-game",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 3456,
+    "h": 2234
+  },
+  "title": "The player ship is in the game",
+  "text": "The truck-like ship from the earlier Blender renders stands on the landing pad. You can walk in, sit down at the controls and fly it.",
+  "alt": "The boxy yellow ship seen from behind on red sand, with a huge broken wreck, smoke and table mountains in front of it and a black hole in the sky. Prompts: hold Space to lift off, hold E to get up.",
+  "front": true
+}

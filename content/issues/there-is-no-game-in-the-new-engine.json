@@ -8,5 +8,7 @@
   "plan": "One short playable sequence: wake up, walk through the street, board the ship, fly and land.",
   "date": "2026-12-22",
   "time": "12:20",
-  "state": "open"
+  "state": "solved",
+  "how": "Build 4b (21:27) was the first playable version. It covers mining, fighting, trading and a flight to orbit on one moon.",
+  "solved": "2026-12-22"
 }

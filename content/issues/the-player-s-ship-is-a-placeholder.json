@@ -8,5 +8,7 @@
   "plan": "There are three candidates: a bush plane, a tug and a truck. Pick one and build it for the engine, including the interior.",
   "date": "2026-12-22",
   "time": "12:20",
-  "state": "open"
+  "state": "solved",
+  "how": "The truck was chosen and is in the game since build 4b. You can walk through it, sit at the controls and fly it.",
+  "solved": "2026-12-22"
 }
