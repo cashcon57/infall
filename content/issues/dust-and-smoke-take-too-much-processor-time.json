@@ -1,0 +1,12 @@
+{
+  "id": "dust-and-smoke-take-too-much-processor-time",
+  "category": "performance",
+  "priority": "high",
+  "state": "in work",
+  "date": "2026-12-23",
+  "time": "01:34",
+  "title": "Dust and smoke take too much processor time",
+  "wrong": "Every puff asks for the wind 60 times per second, and each time the game searches all marks on the ground. This costs about 7 ms per frame. A whole frame should take 25 ms.",
+  "seen": "Stand on the landing pad in build 6 and do nothing.",
+  "plan": "Keep the wind and ground height for a few seconds instead of calculating them for every puff."
+}

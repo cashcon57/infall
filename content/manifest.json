@@ -2072,7 +2072,19 @@
    "title": "The second raid is too hard",
    "wrong": "Five raiders attack at once. In the test of build 6 the player died once and fell to 5 percent health.",
    "seen": "Win the first raid in build 6 and stay near the wreck.",
-   "plan": "New rules for how raiders attack, difficulty levels and aim help come with build 7. In the newest test of these rules the raiders hardly fired at all in the second raid, so they need more tuning."
+   "plan": "New rules for how raiders attack, difficulty levels and aim help come with build 7. Automated tests with a player who aims less steadily will show how hard the second raid is then."
+  },
+  {
+   "id": "dust-and-smoke-take-too-much-processor-time",
+   "category": "performance",
+   "priority": "high",
+   "state": "in work",
+   "date": "2026-12-23",
+   "time": "01:34",
+   "title": "Dust and smoke take too much processor time",
+   "wrong": "Every puff asks for the wind 60 times per second, and each time the game searches all marks on the ground. This costs about 7 ms per frame. A whole frame should take 25 ms.",
+   "seen": "Stand on the landing pad in build 6 and do nothing.",
+   "plan": "Keep the wind and ground height for a few seconds instead of calculating them for every puff."
   }
  ],
  "goal": [
@@ -3039,7 +3051,7 @@
    "date": "2026-12-23",
    "time": "01:17",
    "title": "The game can be played through with only a controller",
-   "text": "In an automated test of the changes for build 7, without graphics, all 19 checks passed with controller input: mining, trading, two raids, takeoff, landing and saving. In the same tests the raiders hardly fired in the second raid."
+   "text": "In an automated test of the changes for build 7, without graphics, all 19 checks passed with controller input: mining, trading, two raids, takeoff, landing and saving. The test player aimed much better than a person in the second raid, so it says little about the difficulty."
   }
  ]
 }
