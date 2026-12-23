@@ -1,0 +1,12 @@
+{
+  "id": "skin-lacks-detail",
+  "category": "people and animation",
+  "priority": "medium",
+  "title": "Skin lacks detail",
+  "wrong": "The skin of the characters shows too little fine detail.",
+  "seen": "Look at a character up close.",
+  "plan": "Add finer skin detail for close views.",
+  "state": "open",
+  "date": "2026-12-22",
+  "time": "22:44"
+}

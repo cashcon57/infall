@@ -1715,6 +1715,114 @@
    "state": "in work",
    "date": "2026-12-22",
    "time": "22:26"
+  },
+  {
+   "id": "raiders-hardly-show-blood",
+   "category": "gore",
+   "priority": "critical",
+   "title": "Raiders hardly show any blood",
+   "wrong": "When you shoot a raider from a distance, you see almost no blood on the body or the ground. Shotgun pellets that arrive one at a time often leave no wound at all.",
+   "seen": "Shoot a raider from about 20 meters.",
+   "plan": "The missing pellet wounds are fixed in code but not tested yet. Blood stains will show from farther away, and raiders will wear lighter clothes.",
+   "state": "in work",
+   "date": "2026-12-22",
+   "time": "22:36"
+  },
+  {
+   "id": "sand-looks-flat",
+   "category": "graphics",
+   "priority": "high",
+   "title": "Sand looks flat",
+   "wrong": "Ripples and footprints are only shading, so the ground looks two-dimensional.",
+   "seen": "Look at the ground near your feet.",
+   "plan": "Ripples with real depth and their own shadows, dented footprints, and sand piled up against rocks and walls.",
+   "state": "open",
+   "date": "2026-12-22",
+   "time": "22:36"
+  },
+  {
+   "id": "the-starting-gun-is-too-slow",
+   "category": "combat and controls",
+   "priority": "high",
+   "title": "The starting gun is too slow",
+   "wrong": "The first gun fires a shot or two and then has to be reloaded. That is hard to use while aiming is still imprecise.",
+   "seen": "Fight the first two raiders with the Doorknocker.",
+   "plan": "Start with the Grinder, which fires 12 rounds a second. The change is written but not in a build yet.",
+   "state": "in work",
+   "date": "2026-12-22",
+   "time": "22:36"
+  },
+  {
+   "id": "bodies-are-hard-to-search",
+   "category": "combat and controls",
+   "priority": "medium",
+   "title": "Bodies are hard to search",
+   "wrong": "The prompt to search a dead raider often does not appear, even when you stand next to the body.",
+   "seen": "Win a raid and try to search a raider.",
+   "plan": "A short key press from farther away, and ammo that is picked up when you walk past.",
+   "state": "in work",
+   "date": "2026-12-22",
+   "time": "22:37"
+  },
+  {
+   "id": "skin-lacks-detail",
+   "category": "people and animation",
+   "priority": "medium",
+   "title": "Skin lacks detail",
+   "wrong": "The skin of the characters shows too little fine detail.",
+   "seen": "Look at a character up close.",
+   "plan": "Add finer skin detail for close views.",
+   "state": "open",
+   "date": "2026-12-22",
+   "time": "22:44"
+  },
+  {
+   "id": "the-ground-flickers-on-quick-turns",
+   "category": "graphics",
+   "priority": "medium",
+   "title": "The ground flickers on quick turns",
+   "wrong": "Shadows on the ground briefly look as if they reset when the camera turns fast.",
+   "seen": "Turn the camera quickly on the moon.",
+   "plan": "Film a fast turn, find which part of the lighting starts over, and keep it when only the camera moves.",
+   "state": "open",
+   "date": "2026-12-22",
+   "time": "22:44"
+  },
+  {
+   "id": "the-ship-s-stairs-cannot-be-walked",
+   "category": "movement",
+   "priority": "high",
+   "title": "You cannot walk on the ship's stairs",
+   "wrong": "You have to jump to get up or down the steps.",
+   "seen": "Walk up to the parked ship and try to enter.",
+   "plan": "A smooth slope for the body under the visible steps, with the feet placed on the steps. It will be tested by walking, jogging and sprinting.",
+   "state": "open",
+   "date": "2026-12-22",
+   "time": "22:44"
+  },
+  {
+   "id": "the-ship-sounds-harsh",
+   "category": "sound",
+   "priority": "high",
+   "title": "The ship sounds harsh",
+   "wrong": "In flight the ship sounds like grinding metal.",
+   "seen": "Fly the ship and listen inside the cab.",
+   "plan": "A deep, soft engine sound that follows the throttle, clean cabin air, and creaks only under real load.",
+   "state": "open",
+   "date": "2026-12-22",
+   "time": "22:44"
+  },
+  {
+   "id": "weather-gets-into-the-ship",
+   "category": "atmosphere",
+   "priority": "medium",
+   "title": "Weather particles inside the ship",
+   "wrong": "Particles from outside drift through the ship's interior.",
+   "seen": "Stand inside the ship while the wind is blowing.",
+   "plan": "No weather under a roof, including the hull of a moving ship.",
+   "state": "open",
+   "date": "2026-12-22",
+   "time": "22:44"
   }
  ],
  "goal": [
@@ -2352,6 +2460,13 @@
    "date": "2026-12-22",
    "title": "First playtest",
    "text": "Build 5, played on a MacBook with its trackpad. The biggest problems were bleeding, aiming and ammo. They are on the Issues page."
+  },
+  {
+   "id": "build-5-played-from-the-title-to-orbit-and-back",
+   "time": "22:44",
+   "date": "2026-12-22",
+   "title": "Build 5 played from the title to orbit and back",
+   "text": "The first complete playthrough: mining, trading, both raids, the flight to orbit and the landing. The problems found on the way are on the Issues page."
   }
  ]
 }

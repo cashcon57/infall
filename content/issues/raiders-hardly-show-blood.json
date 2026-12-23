@@ -1,0 +1,12 @@
+{
+  "id": "raiders-hardly-show-blood",
+  "category": "gore",
+  "priority": "critical",
+  "title": "Raiders hardly show any blood",
+  "wrong": "When you shoot a raider from a distance, you see almost no blood on the body or the ground. Shotgun pellets that arrive one at a time often leave no wound at all.",
+  "seen": "Shoot a raider from about 20 meters.",
+  "plan": "The missing pellet wounds are fixed in code but not tested yet. Blood stains will show from farther away, and raiders will wear lighter clothes.",
+  "state": "in work",
+  "date": "2026-12-22",
+  "time": "22:36"
+}

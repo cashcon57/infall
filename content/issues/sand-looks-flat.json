@@ -1,0 +1,12 @@
+{
+  "id": "sand-looks-flat",
+  "category": "graphics",
+  "priority": "high",
+  "title": "Sand looks flat",
+  "wrong": "Ripples and footprints are only shading, so the ground looks two-dimensional.",
+  "seen": "Look at the ground near your feet.",
+  "plan": "Ripples with real depth and their own shadows, dented footprints, and sand piled up against rocks and walls.",
+  "state": "open",
+  "date": "2026-12-22",
+  "time": "22:36"
+}
