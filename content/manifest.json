@@ -1816,7 +1816,7 @@
    "title": "New players bleed to death in the first raid",
    "wrong": "In the first playtest the player died twice in the first raid, both times from bleeding. The first time the hits took 22 percent of the health and the bleeding 64 percent. The second time the raid was already won.",
    "seen": "Get grazed at the head or neck and do not use a bandage.",
-   "plan": "In the new code a graze stops bleeding by itself after 40 seconds, and nobody bleeds to death within 60 seconds of the last hit. A large sign shows that you are bleeding and how to stop it.",
+   "plan": "A graze stops bleeding by itself after 40 seconds, and after a won raid bleeding stops at a quarter of your health. The first raid comes 25 seconds after your first sale; in build 5 it comes 14 seconds after the first iron. A large sign shows that you are bleeding and how to stop it. None of this is in a build yet.",
    "state": "in work",
    "date": "2026-12-22",
    "time": "22:25"
@@ -1864,7 +1864,7 @@
    "title": "The starting gun is too slow",
    "wrong": "The first gun fires a shot or two and then has to be reloaded. That is hard to use while aiming is still imprecise.",
    "seen": "Fight the first two raiders with the Doorknocker.",
-   "plan": "Start with the Grinder, which fires 12 rounds a second. In a test its damage at 30 meters was far too low, so that is being changed too.",
+   "plan": "Start with the Grinder, which fires 12 rounds a second.",
    "state": "in work",
    "date": "2026-12-22",
    "time": "22:36"
@@ -1910,9 +1910,9 @@
    "category": "movement",
    "priority": "high",
    "title": "You cannot walk on the ship's stairs",
-   "wrong": "You have to jump to get up or down the steps. An invisible box stands around the whole staircase.",
-   "seen": "Walk up to the parked ship and try to enter.",
-   "plan": "Remove the box and put a smooth slope under the visible steps, with the feet placed on the steps. A robot tests it by walking, jogging and sprinting.",
+   "wrong": "You have to jump to get up or down the steps at the side door. An invisible box stands around the whole staircase.",
+   "seen": "Walk up to the parked ship and try to enter by the side door.",
+   "plan": "A smooth slope under the visible steps instead of the box. It is in the test version of build 6, where an automated walk over the ramp, the outside steps and the stairs inside worked on all 18 routes.",
    "state": "in work",
    "date": "2026-12-22",
    "time": "22:44"
@@ -1964,6 +1964,30 @@
    "wrong": "A raider's shot is faster than its own sound. At 23 meters it arrives 35 ms earlier, so a deadly hit seems to come out of nowhere.",
    "seen": "Get shot by a raider from about 20 meters.",
    "plan": "Raiders' shots fly at 300 meters per second at most, so you hear them first. The change is written but not in a build yet."
+  },
+  {
+   "id": "a-raid-sometimes-never-ends",
+   "category": "combat and controls",
+   "priority": "high",
+   "state": "open",
+   "date": "2026-12-22",
+   "time": "23:41",
+   "title": "A raid sometimes never ends",
+   "wrong": "In 3 of 10 automated test runs, one raider got stuck on the way and the first raid stayed open. The game moves on after four minutes, but the second raid does not come.",
+   "seen": "Play the first raid several times.",
+   "plan": "A raider who is stuck for 15 seconds is moved to open ground or runs away."
+  },
+  {
+   "id": "nothing-shows-when-armor-stops-a-shot",
+   "category": "combat and controls",
+   "priority": "high",
+   "state": "in work",
+   "date": "2026-12-22",
+   "time": "23:42",
+   "title": "Nothing shows when armor stops a shot",
+   "wrong": "Raiders in armor take 4 points of damage per hit instead of 15, and nothing tells you why. One of them needs about 35 rounds from the Grinder.",
+   "seen": "Shoot a raider who wears armor plates in the chest.",
+   "plan": "Sparks and a metal sound where a plate stops the shot, and no blood there. Plates come loose after five or six hits. Head, arms, legs and back stay unprotected."
   }
  ],
  "goal": [
@@ -2765,7 +2789,21 @@
    "date": "2026-12-22",
    "time": "23:35",
    "title": "First tests of the next build",
-   "text": "Blood is still too weak from 10 meters on, and the new starting gun does too little damage at 30 meters. Both are being changed."
+   "text": "Blood is still too weak from 10 meters on. The new starting gun does the same damage at 10 and at 30 meters, but nothing shows when armor stops a shot."
+  },
+  {
+   "id": "automated-playthrough-passes-17-of-19-checks",
+   "date": "2026-12-22",
+   "time": "23:41",
+   "title": "Automated playthrough passes 17 of 19 checks",
+   "text": "The test player now runs from the title to the landing in 90 seconds. Two checks failed: searching a body and walking up the steps at the ship's side door."
+  },
+  {
+   "id": "the-ship-s-stairs-can-be-walked-in-the-test-vers",
+   "date": "2026-12-22",
+   "time": "23:43",
+   "title": "The ship's stairs can be walked in the test version of build 6",
+   "text": "The test player went up and down the ramp, the outside steps and the stairs inside on 18 routes without jumping."
   }
  ]
 }

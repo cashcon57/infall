@@ -3,9 +3,9 @@
   "category": "movement",
   "priority": "high",
   "title": "You cannot walk on the ship's stairs",
-  "wrong": "You have to jump to get up or down the steps. An invisible box stands around the whole staircase.",
-  "seen": "Walk up to the parked ship and try to enter.",
-  "plan": "Remove the box and put a smooth slope under the visible steps, with the feet placed on the steps. A robot tests it by walking, jogging and sprinting.",
+  "wrong": "You have to jump to get up or down the steps at the side door. An invisible box stands around the whole staircase.",
+  "seen": "Walk up to the parked ship and try to enter by the side door.",
+  "plan": "A smooth slope under the visible steps instead of the box. It is in the test version of build 6, where an automated walk over the ramp, the outside steps and the stairs inside worked on all 18 routes.",
   "state": "in work",
   "date": "2026-12-22",
   "time": "22:44"
