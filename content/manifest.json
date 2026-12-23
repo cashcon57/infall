@@ -4223,45 +4223,6 @@
    "time": "09:47"
   },
   {
-   "id": "fire-that-spreads",
-   "title": "Fire that spreads",
-   "text": "Fire burns fuel, spreads to things that can burn and leans with the wind. Smoke gathers under ceilings, and rain puts the fire out. The limit is 2 ms per frame.",
-   "state": "planned",
-   "system": "effects",
-   "order": 2,
-   "needs": [
-    "dust-under-ships"
-   ],
-   "steps": [
-    {
-     "text": "Plan for fuel, heat and spread",
-     "done": true
-    },
-    {
-     "text": "Rules tested outside the engine",
-     "done": false
-    },
-    {
-     "text": "Flames and smoke in the engine",
-     "done": false
-    },
-    {
-     "text": "At most 2 ms per frame",
-     "done": false
-    }
-   ],
-   "history": [
-    {
-     "date": "2026-12-23",
-     "time": "09:56",
-     "to": "planned",
-     "text": "Added."
-    }
-   ],
-   "date": "2026-12-23",
-   "time": "09:56"
-  },
-  {
    "id": "underwater",
    "title": "Underwater",
    "text": "Colors fade with depth, light shafts move with the waves above, and sound is muffled. You can see the waterline across the lens when you dive or come up. The limit is 1.5 ms per frame.",
@@ -4404,42 +4365,6 @@
    ],
    "date": "2026-12-23",
    "time": "10:02"
-  },
-  {
-   "id": "weather-that-arrives",
-   "title": "Weather",
-   "text": "A slow simulation of the air over each world produces wind, clouds, rain, snow and lightning. You can see a storm coming from miles away. When it hits, wind and dust push around anything that is not tied down, and it leaves wet or buried ground behind.",
-   "state": "in work",
-   "system": "effects",
-   "order": 2,
-   "kind": "old",
-   "alt": "A wall of brown dust balls rolls over a plain, old version.",
-   "made": "Screenshot from the old Godot version. The brown balls were supposed to be dust.",
-   "history": [
-    {
-     "date": "2026-12-22",
-     "time": "12:20",
-     "to": "planned",
-     "text": "Added."
-    },
-    {
-     "date": "2026-12-23",
-     "time": "10:02",
-     "to": "in work",
-     "text": "Work started."
-    }
-   ],
-   "date": "2026-12-23",
-   "time": "10:02",
-   "picture": {
-    "name": "weather-that-arrives",
-    "widths": [
-     960,
-     1920
-    ],
-    "w": 1920,
-    "h": 1080
-   }
   },
   {
    "id": "easier-flying-with-more-weight",
@@ -4705,8 +4630,8 @@
   },
   {
    "id": "a-device-that-heals-wounds",
-   "title": "A device that heals wounds",
-   "text": "A handheld tool replaces bandages. It rebuilds bone, muscle and skin while you watch, from the inside out. A graze takes under a second, a deep wound several seconds in which you are open to attack. It uses up cartridges that you make or buy.",
+   "title": "A handheld tool that heals wounds",
+   "text": "A handheld tool replaces bandages. It closes small wounds completely in one to four seconds, layer by layer. Deep wounds are only held shut with a pale, half clear skin, so you can fight on in worse shape until you reach your ship. It hurts, and it uses up cartridges.",
    "state": "in work",
    "system": "gore",
    "order": 1,
@@ -4924,6 +4849,156 @@
     ],
     "w": 1400,
     "h": 860
+   }
+  },
+  {
+   "id": "a-table-that-rebuilds-the-body",
+   "title": "A table in the ship that rebuilds the body",
+   "text": "Six jointed arms in the ship repair what the handheld tool can only hold shut: organs, burns and lost limbs. They build new flesh strand by strand in 15 to 40 seconds, and you are awake for it.",
+   "state": "planned",
+   "system": "gore",
+   "order": 2,
+   "needs": [
+    "a-device-that-heals-wounds"
+   ],
+   "steps": [
+    {
+     "text": "A forearm rebuilt in a test render",
+     "done": false
+    },
+    {
+     "text": "An open belly rebuilt in a test render",
+     "done": false
+    },
+    {
+     "text": "The table in the ship",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-23",
+     "time": "10:58",
+     "to": "planned",
+     "text": "Added."
+    }
+   ],
+   "date": "2026-12-23",
+   "time": "10:58"
+  },
+  {
+   "id": "faint-scars-after-healing",
+   "title": "Faint scars after healing",
+   "text": "Healed skin is whole again. As a later test, a faint scar could stay where a deep wound was.",
+   "state": "idea",
+   "system": "gore",
+   "order": 3,
+   "history": [
+    {
+     "date": "2026-12-23",
+     "time": "10:58",
+     "to": "idea",
+     "text": "Added."
+    }
+   ],
+   "date": "2026-12-23",
+   "time": "10:58"
+  },
+  {
+   "id": "fire-that-spreads",
+   "title": "Fire that spreads",
+   "text": "Fire burns fuel, spreads to things that can burn and leans with the wind. Smoke gathers under ceilings, and rain puts the fire out. The limit is 2 ms per frame.",
+   "state": "planned",
+   "system": "effects",
+   "order": 2,
+   "needs": [
+    "dust-under-ships"
+   ],
+   "steps": [
+    {
+     "text": "Plan for fuel, heat and spread",
+     "done": true
+    },
+    {
+     "text": "Rules tested outside the engine",
+     "done": true
+    },
+    {
+     "text": "Flames and smoke in the engine",
+     "done": false
+    },
+    {
+     "text": "At most 2 ms per frame",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-23",
+     "time": "09:56",
+     "to": "planned",
+     "text": "Added."
+    },
+    {
+     "date": "2026-12-23",
+     "time": "10:58",
+     "to": "planned",
+     "text": "Done: Rules tested outside the engine."
+    }
+   ],
+   "date": "2026-12-23",
+   "time": "10:58"
+  },
+  {
+   "id": "weather-that-arrives",
+   "title": "Weather",
+   "text": "A slow simulation of the air over each world produces wind, clouds, rain, snow and lightning. You can see a storm coming from miles away. When it hits, wind and dust push around anything that is not tied down, and it leaves wet or buried ground behind.",
+   "state": "in work",
+   "system": "effects",
+   "order": 2,
+   "kind": "old",
+   "alt": "A wall of brown dust balls rolls over a plain, old version.",
+   "made": "Screenshot from the old Godot version. The brown balls were supposed to be dust.",
+   "steps": [
+    {
+     "text": "Air, clouds and rain simulated outside the engine",
+     "done": true
+    },
+    {
+     "text": "Weather in the engine",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-22",
+     "time": "12:20",
+     "to": "planned",
+     "text": "Added."
+    },
+    {
+     "date": "2026-12-23",
+     "time": "10:02",
+     "to": "in work",
+     "text": "Work started."
+    },
+    {
+     "date": "2026-12-23",
+     "time": "10:58",
+     "to": "in work",
+     "text": "Done: Air, clouds and rain simulated outside the engine."
+    }
+   ],
+   "date": "2026-12-23",
+   "time": "10:58",
+   "picture": {
+    "name": "weather-that-arrives",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1080
    }
   }
  ],

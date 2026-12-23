@@ -8,6 +8,16 @@
   "kind": "old",
   "alt": "A wall of brown dust balls rolls over a plain, old version.",
   "made": "Screenshot from the old Godot version. The brown balls were supposed to be dust.",
+  "steps": [
+    {
+      "text": "Air, clouds and rain simulated outside the engine",
+      "done": true
+    },
+    {
+      "text": "Weather in the engine",
+      "done": false
+    }
+  ],
   "history": [
     {
       "date": "2026-12-22",
@@ -20,10 +30,16 @@
       "time": "10:02",
       "to": "in work",
       "text": "Work started."
+    },
+    {
+      "date": "2026-12-23",
+      "time": "10:58",
+      "to": "in work",
+      "text": "Done: Air, clouds and rain simulated outside the engine."
     }
   ],
   "date": "2026-12-23",
-  "time": "10:02",
+  "time": "10:58",
   "picture": {
     "name": "weather-that-arrives",
     "widths": [

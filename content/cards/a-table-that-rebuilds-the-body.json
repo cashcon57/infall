@@ -1,0 +1,35 @@
+{
+  "id": "a-table-that-rebuilds-the-body",
+  "title": "A table in the ship that rebuilds the body",
+  "text": "Six jointed arms in the ship repair what the handheld tool can only hold shut: organs, burns and lost limbs. They build new flesh strand by strand in 15 to 40 seconds, and you are awake for it.",
+  "state": "planned",
+  "system": "gore",
+  "order": 2,
+  "needs": [
+    "a-device-that-heals-wounds"
+  ],
+  "steps": [
+    {
+      "text": "A forearm rebuilt in a test render",
+      "done": false
+    },
+    {
+      "text": "An open belly rebuilt in a test render",
+      "done": false
+    },
+    {
+      "text": "The table in the ship",
+      "done": false
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-23",
+      "time": "10:58",
+      "to": "planned",
+      "text": "Added."
+    }
+  ],
+  "date": "2026-12-23",
+  "time": "10:58"
+}

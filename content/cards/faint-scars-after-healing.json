@@ -1,0 +1,18 @@
+{
+  "id": "faint-scars-after-healing",
+  "title": "Faint scars after healing",
+  "text": "Healed skin is whole again. As a later test, a faint scar could stay where a deep wound was.",
+  "state": "idea",
+  "system": "gore",
+  "order": 3,
+  "history": [
+    {
+      "date": "2026-12-23",
+      "time": "10:58",
+      "to": "idea",
+      "text": "Added."
+    }
+  ],
+  "date": "2026-12-23",
+  "time": "10:58"
+}

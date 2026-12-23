@@ -1,7 +1,7 @@
 {
   "id": "a-device-that-heals-wounds",
-  "title": "A device that heals wounds",
-  "text": "A handheld tool replaces bandages. It rebuilds bone, muscle and skin while you watch, from the inside out. A graze takes under a second, a deep wound several seconds in which you are open to attack. It uses up cartridges that you make or buy.",
+  "title": "A handheld tool that heals wounds",
+  "text": "A handheld tool replaces bandages. It closes small wounds completely in one to four seconds, layer by layer. Deep wounds are only held shut with a pale, half clear skin, so you can fight on in worse shape until you reach your ship. It hurts, and it uses up cartridges.",
   "state": "in work",
   "system": "gore",
   "order": 1,
