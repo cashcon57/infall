@@ -15,7 +15,7 @@ ISSUE_STATES = ("open", "in work", "solved")
 GOAL_STATES = ("idea", "planned", "in work", "done")
 FOLDERS = {"state": "states", "issue": "issues", "goal": "goals", "number": "numbers", "milestone": "milestones"}
 FIELDS = {  # needed, allowed besides
-    "state": ({"system", "title", "text", "date", "time"}, {"kind", "picture", "alt", "sensitive", "front"}),
+    "state": ({"system", "title", "text", "date", "time"}, {"kind", "picture", "alt", "sensitive", "front", "video"}),
     "issue": ({"category", "priority", "title", "wrong", "seen", "plan", "state", "date", "time"}, {"solved", "how", "picture", "alt", "kind", "sensitive"}),
     "goal": ({"title", "text", "state", "date", "time"}, {"system", "kind", "picture", "alt", "made", "sensitive"}),
     "number": ({"scene", "ms", "size", "text", "date", "time"}, {"inner", "parts", "mode", "target"}),
@@ -167,7 +167,9 @@ def check_entry(root, kind, e, where=None):
             raise Stop(f"{where} has a picture, so it needs --kind: {', '.join(KINDS)}.")
     elif e.get("kind"):
         raise Stop(f"{where} has a kind but no picture. Leave --kind out: the page then says \"No picture yet\".")
-    refuse_private(json.dumps({k: v for k, v in e.items() if k != "picture"}, ensure_ascii=False), where)
+    if e.get("video") and (not e.get("picture") or e.get("sensitive")):
+        raise Stop(f"{where} has a video, so it needs --picture as its still frame, and it cannot be sensitive.")
+    refuse_private(json.dumps({k: v for k, v in e.items() if k not in ("picture", "video")}, ensure_ascii=False), where)
     hit = [s for f in ("title", "text", "wrong", "seen", "plan", "how", "alt") for s in shingles(e.get(f, "")) if s in quoted()]
     if hit:
         raise Stop(f"{where} repeats quoted words from the design papers (\"{hit[0]}\"). Say it in other words.")
@@ -201,6 +203,10 @@ def check_all(root):
                     if not (root / "pics" / v).is_file():
                         raise Stop(f"{FOLDERS[kind]}/{e['id']}: the picture pics/{v} is missing.")
                     used.add(v)
+    clips = {f"{e['video']['name']}.mp4" for e in data["state"] if e.get("video")}
+    there = {f.name for f in (root / "clips").glob("*")}
+    if clips != there:
+        raise Stop(f"clips/ and the entries do not match: {', '.join(sorted(clips ^ there))}.")
     for f in (root / "pics").glob("*"):
         if f.name not in used:
             raise Stop(f"pics/{f.name} belongs to no entry.")
@@ -250,6 +256,23 @@ def make_picture(root, source, name, crop=None, sensitive=False):
         big = root / "pics" / f"{name}-{widths[0]}.webp"
         run("magick", big, "-resize", "24x", "-blur", "0x2", "-modulate", "55,45", "-strip", "-quality", "60", root / "pics" / f"{name}-veil.webp")
     return {"name": name, "widths": widths, "w": w, "h": h}
+
+
+def make_video(root, source, name):
+    """A small web copy without sound and without metadata."""
+    src = pathlib.Path(source).expanduser()
+    if not src.is_file():
+        raise Stop(f"There is no video at {source}.")
+    if float(run("ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", src).stdout) > 120:
+        raise Stop(f"{src.name} is longer than two minutes.")
+    out = root / "clips" / f"{name}.mp4"
+    out.parent.mkdir(exist_ok=True)
+    run("nice", "-n", "15", "ffmpeg", "-v", "error", "-y", "-i", src, "-map", "0:v:0", "-an", "-map_metadata", "-1", "-map_chapters", "-1",
+        "-vf", "scale='min(1280,iw)':-2", "-c:v", "libx264", "-threads", "2", "-preset", "medium", "-crf", "25", "-pix_fmt", "yuv420p", "-movflags", "+faststart", out)
+    if out.stat().st_size > 20_000_000:
+        raise Stop(f"{src.name} is still {out.stat().st_size / 1e6:.0f} MB as a web copy, at most 20 fit.")
+    w, h = run("ffprobe", "-v", "error", "-show_entries", "stream=width,height", "-of", "csv=p=0", out).stdout.strip().split(",")[:2]
+    return {"name": name, "w": int(w), "h": int(h)}
 
 
 # ---------------------------------------------------------------- publishing
@@ -369,6 +392,8 @@ def add(root, kind, raw):
     check_entry(root, kind, e)
     if e.get("picture"):
         e["picture"] = make_picture(root, e["picture"], e["id"], raw.get("crop"), e.get("sensitive"))
+    if e.get("video"):
+        e["video"] = make_video(root, e["video"], e["id"])
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(e, indent=2, ensure_ascii=False) + "\n")
     return e
@@ -395,6 +420,8 @@ def edit(root, ident, changes, only=None):
             for f in (root / "pics").glob(f"{ident}-*.webp"):
                 if f.name not in [f"{ident}-{w}.webp" for w in v["widths"]] + [f"{ident}-veil.webp"]:
                     f.unlink()
+        elif k == "video":
+            v = make_video(root, v, ident) if v else (root / "clips" / f"{ident}.mp4").unlink(missing_ok=True)
         elif k in ("sensitive", "front"):
             v = str(v).lower() in ("yes", "true", "1")
             if k == "sensitive" and v != bool(e.get(k)):
@@ -412,6 +439,7 @@ def edit(root, ident, changes, only=None):
 def remove(root, ident):
     kind, path = find(root, ident)
     p = json.loads(path.read_text()).get("picture")
+    (root / "clips" / f"{ident}.mp4").unlink(missing_ok=True)
     if p:
         for v in [*p["widths"], "veil"]:
             (root / "pics" / f"{p['name']}-{v}.webp").unlink(missing_ok=True)
@@ -505,6 +533,7 @@ def main():
     s.add_argument("--system", required=True, help=ids)
     s.add_argument("--title", required=True), s.add_argument("--text", required=True)
     s.add_argument("--front", action="store_true", help="show this one under Now even if a newer or a more real picture exists")
+    s.add_argument("--video", help="a clip up to two minutes. The web copy has no sound; --picture is its still frame")
     s = cmd("issue", "Something is wrong", True)
     s.add_argument("--category", required=True, help=", ".join(CATEGORIES))
     s.add_argument("--priority", required=True, help=", ".join(PRIORITIES))

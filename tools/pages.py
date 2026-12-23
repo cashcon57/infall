@@ -48,6 +48,10 @@ def figure(e, sizes, eager=False):
     s = e.get("sensitive")
     inner = img(e, sizes, eager)
     inner = f'<div class="pic">{inner}{veil(big(e))}</div>' if s else f'<a class="pic" href="{big(e)}">{inner}</a>'
+    if e.get("video"):
+        v = e["video"]
+        inner = (f'<video controls muted playsinline preload="none" width="{v["w"]}" height="{v["h"]}" poster="{big(e)}" aria-label="{x(e["alt"])}">'
+                 f'<source src="clips/{v["name"]}.mp4" type="video/mp4"></video>')
     p = e["picture"]
     limit = f' style="max-width:{int(p["w"] * 1.3)}px"' if p["w"] < 1400 else f' style="--ratio:{p["w"] / p["h"]:.3f}"' if eager else ""
     return f'<figure{" class=sensitive" if s else ""}{limit}>{tag(e["kind"])}{inner}</figure>'

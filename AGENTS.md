@@ -7,6 +7,7 @@ If it prints `STOPPED: ...`, nothing was changed, and the sentence says why. Add
 ## How a system looks now (the state before it moves to "Then and now")
     tools/showcase.sh state --system ships --kind mockup --picture front.jpg --title "The tug, second candidate" --alt "A worn yellow tug-like spaceship with tires and bumpers on desert ground" --text "Built to push much heavier ships, with bumpers and tires along the hull. Blender render."
 `--kind`: `engine` only for a real picture out of Unreal, `mockup` for Blender, `goal`, `old` for Godot. `--alt` says what one really sees.
+`--video clip.mp4` adds a clip (published without sound; `--picture` is its still frame).
 `--front` shows it under "Now" although a newer or more real one exists. `--sensitive` for gore. `--crop 900x600+100+50` cuts.
 
 ## Something is wrong, in work, solved
@@ -18,12 +19,13 @@ If it prints `STOPPED: ...`, nothing was changed, and the sentence says why. Add
     tools/showcase.sh goal --state planned --system ships --title "A second-hand ship with a past" --text "Cheap, sixty years old, and somebody has painted over something."
     tools/showcase.sh milestone --time 12:22 --title "A market for ships, on paper" --text "Leaders invent, followers copy it cheaper and a little worse."
     tools/showcase.sh number --scene "The alley at night" --ms 28.4 --size 3456x2234 --inner 50 --text "Same place, cheaper reflections" --parts "Reflections=3.9, Lamps=5.5"
-Write a scene in the same words each time, then its points join up in one chart.
+With `--mode Beauty --target 30` the picture modes of a scene stand side by side. Write a scene in the same words each time, then its points join up in one chart.
 
 ## Change, remove, many at once
     tools/showcase.sh edit rubbish-that-behaves-like-rubbish 'text=Kick a trash bag and it sags and spills.' state=done
     tools/showcase.sh remove some-id
-    tools/showcase.sh batch entries.jsonl      # one JSON object per line, with "add": "issue" and the fields above
+    tools/showcase.sh batch entries.jsonl      # one JSON object per line, "add": state, issue, goal, number, milestone, system, edit, solve or remove
+    tools/showcase.sh system trailer --name "Trailer" --after play      # adds, renames or moves an area
 
 ## Rules
 Look at each picture at full size first. Only what is visible or measured counts as done. No plot, no names of people, no private paths, no pictures from other games. Style: see "How to write" below. Times are US Central.
