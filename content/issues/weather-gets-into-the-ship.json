@@ -5,7 +5,7 @@
   "title": "Weather particles inside the ship",
   "wrong": "Particles from outside drift through the ship's interior.",
   "seen": "Stand inside the ship while the wind is blowing.",
-  "plan": "No weather in rooms and under roofs, including the hull of a moving ship. The change is written for build 7 and passed its tests, but nobody has seen it in the game yet.",
+  "plan": "No weather in rooms and under roofs, including the hull of a moving ship. In a test without graphics no outside particles were left inside the ship in flight. Dust still came through the walls of the trader's hut, and a fix for that is ready. Nobody has seen the change on screen yet.",
   "state": "in work",
   "date": "2026-12-22",
   "time": "22:44"
