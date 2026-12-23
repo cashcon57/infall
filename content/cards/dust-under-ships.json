@@ -2,9 +2,11 @@
   "id": "dust-under-ships",
   "title": "Dust under ships",
   "text": "A landing ship blows up a low ring of dust that grows into a thick roll. With the engines idling, a thin layer keeps moving, and after takeoff the ring breaks up and drifts with the wind. The color comes from the ground, and snow, ash and spray work the same way. This comes first of the new effects.",
-  "state": "in work",
+  "state": "testing",
   "system": "effects",
   "order": 1,
+  "kind": "engine",
+  "alt": "The ship from above, close over red sand; its engine jets throw up two rings of orange dust that have merged into one thick cloud",
   "steps": [
     {
       "text": "Two methods compared, simulation chosen",
@@ -16,7 +18,7 @@
     },
     {
       "text": "In the engine under a real ship",
-      "done": false
+      "done": true
     },
     {
       "text": "Idling and takeoff",
@@ -39,8 +41,32 @@
       "time": "10:02",
       "to": "in work",
       "text": "Work started."
+    },
+    {
+      "date": "2026-12-23",
+      "time": "12:09",
+      "to": "in work",
+      "text": "Done: In the engine under a real ship."
+    },
+    {
+      "date": "2026-12-23",
+      "time": "12:09",
+      "to": "testing",
+      "text": "Seen in the engine under the real ship: landing and takeoff."
     }
   ],
   "date": "2026-12-23",
-  "time": "10:02"
+  "time": "12:09",
+  "picture": {
+    "name": "dust-under-ships",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1080
+  },
+  "look": "de5744201094",
+  "shown": "2026-12-23",
+  "shown_time": "12:10"
 }
