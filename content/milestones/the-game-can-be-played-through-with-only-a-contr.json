@@ -1,0 +1,7 @@
+{
+  "id": "the-game-can-be-played-through-with-only-a-contr",
+  "date": "2026-12-23",
+  "time": "01:17",
+  "title": "The game can be played through with only a controller",
+  "text": "In an automated test of the changes for build 7, without graphics, all 19 checks passed with controller input: mining, trading, two raids, takeoff, landing and saving. In the same tests the raiders hardly fired in the second raid."
+}

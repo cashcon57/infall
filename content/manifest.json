@@ -2000,7 +2000,7 @@
    "title": "Clothes look like clay",
    "wrong": "The clothes of the player and the raiders look molded. The folds are too shallow, the fabric pattern is too fine to see, and there are no hems or seams.",
    "seen": "Look at the player or a raider up close.",
-   "plan": "New clothes made from sewing patterns, with simulated folds and scanned fabrics. The player's outfit comes first."
+   "plan": "New clothes made from sewing patterns, with simulated folds and scanned fabrics. The first version of the player's outfit exists in Blender. Its straps still float above the jacket, so it does not go into the game yet."
   },
   {
    "id": "you-get-hit-before-you-hear-the-shot",
@@ -2638,6 +2638,26 @@
    "time": "01:17",
    "title": "Build 7",
    "text": "A new damage and bleeding system, new gun handling with aim help, a lived-in ship, clearer screens, and ground with real relief."
+  },
+  {
+   "id": "new-clothes-for-the-player",
+   "system": "people",
+   "state": "in work",
+   "kind": "mockup",
+   "date": "2026-12-23",
+   "time": "01:20",
+   "title": "New clothes for the player",
+   "picture": {
+    "name": "new-clothes-for-the-player",
+    "widths": [
+     860
+    ],
+    "w": 860,
+    "h": 500
+   },
+   "made": "Blender render in neutral light.",
+   "alt": "Close view of a worn blue denim sleeve with a stitched cuff and a brown leather work glove.",
+   "text": "Jacket, pants, gloves, belt and cap are made from sewing patterns, and the folds are simulated on the body. They are not in the game yet. The shoulder straps still stand off the back and have to be fixed first."
   }
  ],
  "number": [
@@ -3004,6 +3024,13 @@
    "time": "01:11",
    "title": "Build 6 is ready to play",
    "text": "In the last automated tests it started, flew to orbit, landed 4 meters from the pad and saved without a crash. Nobody has played it by hand yet."
+  },
+  {
+   "id": "the-game-can-be-played-through-with-only-a-contr",
+   "date": "2026-12-23",
+   "time": "01:17",
+   "title": "The game can be played through with only a controller",
+   "text": "In an automated test of the changes for build 7, without graphics, all 19 checks passed with controller input: mining, trading, two raids, takeoff, landing and saving. In the same tests the raiders hardly fired in the second raid."
   }
  ]
 }
