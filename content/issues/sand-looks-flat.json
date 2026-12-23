@@ -5,8 +5,8 @@
   "title": "Sand looks flat",
   "wrong": "Ripples and footprints are only shading, so the ground looks two-dimensional.",
   "seen": "Look at the ground near your feet.",
-  "plan": "Ripples with real depth and their own shadows, dented footprints, and sand piled up against rocks and walls.",
-  "state": "open",
+  "plan": "Ripples with real depth and their own shadows, dented footprints, and sand piled up against rocks and walls. The filter behind the ground flicker also makes the sand look flatter, so that fix helps here too.",
+  "state": "in work",
   "date": "2026-12-22",
   "time": "22:36"
 }

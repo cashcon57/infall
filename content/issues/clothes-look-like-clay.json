@@ -1,0 +1,12 @@
+{
+  "id": "clothes-look-like-clay",
+  "category": "people and animation",
+  "priority": "high",
+  "state": "in work",
+  "date": "2026-12-22",
+  "time": "22:57",
+  "title": "Clothes look like clay",
+  "wrong": "The raiders' coats and hoods look molded. The folds are too shallow, the fabric pattern is too fine to see, and there are no seams or frayed edges.",
+  "seen": "Stand next to a raider.",
+  "plan": "New clothes for the first raider, with folds from a cloth simulation, coarser fabric, hems and loose threads."
+}

@@ -1792,7 +1792,7 @@
    "title": "Beauty mode froze for 6.8 seconds",
    "wrong": "In the first playtest the picture stopped for 6.8 seconds, 24 seconds after Play. We have not seen this in the other two modes.",
    "seen": "Choose Beauty in the settings and start the game.",
-   "plan": "We suspect the glass of the ship's cab, which needs an extra reflection step in this mode. That step will be turned off or prepared earlier.",
+   "plan": "Cause found: a large piece of ray tracing code was prepared only when it was first needed. The next build prepares it behind the title screen.",
    "state": "in work",
    "date": "2026-12-22",
    "time": "22:21"
@@ -1816,7 +1816,7 @@
    "title": "New players bleed to death in the first raid",
    "wrong": "In the first playtest the player died twice in the first raid, both times from bleeding. The first time the hits took 22 percent of the health and the bleeding 64 percent. The second time the raid was already won.",
    "seen": "Get grazed at the head or neck and do not use a bandage.",
-   "plan": "Grazes will bleed far less in the next build. After that comes a large bandage prompt, and nobody bleeds to death once a raid is over.",
+   "plan": "In the new code a graze stops bleeding by itself after 40 seconds, and nobody bleeds to death within 60 seconds of the last hit. A large sign shows that you are bleeding and how to stop it.",
    "state": "in work",
    "date": "2026-12-22",
    "time": "22:25"
@@ -1852,8 +1852,8 @@
    "title": "Sand looks flat",
    "wrong": "Ripples and footprints are only shading, so the ground looks two-dimensional.",
    "seen": "Look at the ground near your feet.",
-   "plan": "Ripples with real depth and their own shadows, dented footprints, and sand piled up against rocks and walls.",
-   "state": "open",
+   "plan": "Ripples with real depth and their own shadows, dented footprints, and sand piled up against rocks and walls. The filter behind the ground flicker also makes the sand look flatter, so that fix helps here too.",
+   "state": "in work",
    "date": "2026-12-22",
    "time": "22:36"
   },
@@ -1889,7 +1889,7 @@
    "wrong": "The skin of the characters shows too little fine detail.",
    "seen": "Look at a character up close.",
    "plan": "Add finer skin detail for close views.",
-   "state": "open",
+   "state": "in work",
    "date": "2026-12-22",
    "time": "22:44"
   },
@@ -1898,10 +1898,10 @@
    "category": "graphics",
    "priority": "medium",
    "title": "The ground flickers on quick turns",
-   "wrong": "Shadows on the ground briefly look as if they reset when the camera turns fast.",
+   "wrong": "When the camera turns fast, the small shadows on the ground disappear for 12 to 16 frames. A filter in the lamp lighting smears light over them.",
    "seen": "Turn the camera quickly on the moon.",
-   "plan": "Film a fast turn, find which part of the lighting starts over, and keep it when only the camera moves.",
-   "state": "open",
+   "plan": "Weaken that filter. In a filmed test the shadows were back after two to three frames.",
+   "state": "in work",
    "date": "2026-12-22",
    "time": "22:44"
   },
@@ -1910,10 +1910,10 @@
    "category": "movement",
    "priority": "high",
    "title": "You cannot walk on the ship's stairs",
-   "wrong": "You have to jump to get up or down the steps.",
+   "wrong": "You have to jump to get up or down the steps. An invisible box stands around the whole staircase.",
    "seen": "Walk up to the parked ship and try to enter.",
-   "plan": "A smooth slope for the body under the visible steps, with the feet placed on the steps. It will be tested by walking, jogging and sprinting.",
-   "state": "open",
+   "plan": "Remove the box and put a smooth slope under the visible steps, with the feet placed on the steps. A robot tests it by walking, jogging and sprinting.",
+   "state": "in work",
    "date": "2026-12-22",
    "time": "22:44"
   },
@@ -1925,7 +1925,7 @@
    "wrong": "In flight the ship sounds like grinding metal.",
    "seen": "Fly the ship and listen inside the cab.",
    "plan": "A deep, soft engine sound that follows the throttle, clean cabin air, and creaks only under real load.",
-   "state": "open",
+   "state": "in work",
    "date": "2026-12-22",
    "time": "22:44"
   },
@@ -1937,9 +1937,33 @@
    "wrong": "Particles from outside drift through the ship's interior.",
    "seen": "Stand inside the ship while the wind is blowing.",
    "plan": "No weather under a roof, including the hull of a moving ship.",
-   "state": "open",
+   "state": "in work",
    "date": "2026-12-22",
    "time": "22:44"
+  },
+  {
+   "id": "clothes-look-like-clay",
+   "category": "people and animation",
+   "priority": "high",
+   "state": "in work",
+   "date": "2026-12-22",
+   "time": "22:57",
+   "title": "Clothes look like clay",
+   "wrong": "The raiders' coats and hoods look molded. The folds are too shallow, the fabric pattern is too fine to see, and there are no seams or frayed edges.",
+   "seen": "Stand next to a raider.",
+   "plan": "New clothes for the first raider, with folds from a cloth simulation, coarser fabric, hems and loose threads."
+  },
+  {
+   "id": "you-get-hit-before-you-hear-the-shot",
+   "category": "combat and controls",
+   "priority": "high",
+   "state": "in work",
+   "date": "2026-12-22",
+   "time": "23:03",
+   "title": "You get hit before you hear the shot",
+   "wrong": "A raider's shot is faster than its own sound. At 23 meters it arrives 35 ms earlier, so a deadly hit seems to come out of nowhere.",
+   "seen": "Get shot by a raider from about 20 meters.",
+   "plan": "Raiders' shots fly at 300 meters per second at most, so you hear them first. The change is written but not in a build yet."
   }
  ],
  "goal": [
@@ -2402,7 +2426,7 @@
   {
    "id": "a-ship-interior-that-looks-lived-in",
    "system": "rooms",
-   "state": "planned",
+   "state": "in work",
    "date": "2026-12-22",
    "title": "A ship interior that looks lived in",
    "text": "At least 120 small objects in the truck, such as tools, mugs, clothes and cargo straps. Loose ones slide and fall when the ship moves.",
@@ -2423,8 +2447,50 @@
    "state": "in work",
    "date": "2026-12-22",
    "title": "Trailer, part two",
-   "text": "The camera continues through the wreck and into the valley. About half of the wreck flight is rendered.",
-   "time": "22:58"
+   "text": "The camera continues through the wreck and into the valley. About three quarters of the wreck flight is rendered.",
+   "time": "22:58",
+   "kind": "mockup",
+   "picture": {
+    "name": "trailer-through-the-wreck-into-the-valley",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1080
+   },
+   "alt": "A torn hole in a hallway wall with hanging cables and flying sheets of paper, and behind it a wood-paneled corridor with warm light.",
+   "made": "Frame from the trailer, rendered in Blender."
+  },
+  {
+   "id": "fixes-from-the-first-full-playthrough",
+   "system": "play",
+   "state": "in work",
+   "front": true,
+   "date": "2026-12-22",
+   "time": "23:28",
+   "title": "Fixes from the first full playthrough",
+   "text": "Guns with more rounds, aim help for trackpad and controller, a new damage and bleeding system, visible blood on raiders, better faces and clothes, sand with depth, softer ship sounds, stairs you can walk on, more objects inside the ship, and bodies that are easier to search."
+  },
+  {
+   "id": "a-second-world-brine",
+   "system": "land",
+   "state": "in work",
+   "front": true,
+   "date": "2026-12-22",
+   "time": "23:29",
+   "title": "A second world: Brine",
+   "text": "A lagoon with limestone towers and the black hole on the horizon. There is no image of it yet."
+  },
+  {
+   "id": "things-to-do-after-the-landing",
+   "system": "play",
+   "state": "in work",
+   "front": true,
+   "date": "2026-12-22",
+   "time": "23:30",
+   "title": "Things to do after the landing",
+   "text": "Scan the area, fly to places worth visiting, fill the cargo hold, take jobs, and buy gear that opens up new places. In build 5 there is little to do once you have landed again."
   }
  ],
  "number": [
@@ -2590,6 +2656,55 @@
    "date": "2026-12-22"
   },
   {
+   "id": "new-black-hole",
+   "date": "2026-12-22",
+   "time": "13:11",
+   "title": "New black hole",
+   "text": "Rebuilt from scratch in Unreal. The disc is a real volume, and light bends around the hole."
+  },
+  {
+   "id": "bodies-that-stagger-and-fall",
+   "date": "2026-12-22",
+   "time": "15:14",
+   "title": "Bodies that stagger and fall",
+   "text": "Feet stay planted, a push makes the body stagger, and a hard push makes it fall with physics. 22 automatic tests pass."
+  },
+  {
+   "id": "about-twenty-ships-by-seven-makers",
+   "date": "2026-12-22",
+   "time": "15:30",
+   "title": "About twenty ships by seven makers",
+   "text": "Blender models, from small homes to a 275-meter destroyer."
+  },
+  {
+   "id": "missing-bounced-light-fixed",
+   "date": "2026-12-22",
+   "time": "15:47",
+   "title": "Missing bounced light fixed",
+   "text": "Light now also bounces from surfaces outside the view. Earlier frame times were measured without it."
+  },
+  {
+   "id": "a-robot-that-plays-the-game",
+   "date": "2026-12-22",
+   "time": "19:34",
+   "title": "A robot that plays the game",
+   "text": "It runs through the whole playable scene to test new versions."
+  },
+  {
+   "id": "first-playable-scene-in-unreal",
+   "date": "2026-12-22",
+   "time": "19:53",
+   "title": "First playable scene in Unreal",
+   "text": "The ground, sky, guns, raiders, trader, rocks, ship and menus run together in one scene."
+  },
+  {
+   "id": "trailer-opening-first-version",
+   "date": "2026-12-22",
+   "time": "20:55",
+   "title": "Trailer opening, first version",
+   "text": "Rendered in Blender."
+  },
+  {
    "id": "first-playable-version-build-4b",
    "date": "2026-12-22",
    "time": "21:27",
@@ -2630,6 +2745,20 @@
    "date": "2026-12-22",
    "title": "Build 5 played from the title to orbit and back",
    "text": "The first complete playthrough: mining, trading, both raids, the flight to orbit and the landing. The problems found on the way are on the Issues page."
+  },
+  {
+   "id": "causes-found-for-four-problems",
+   "date": "2026-12-22",
+   "time": "23:28",
+   "title": "Causes found for four problems",
+   "text": "The ship's stairs had an invisible box around them. The ground flicker comes from a filter in the lamp lighting. Some shots arrived before their sound. The 7-second freeze came from graphics code that was prepared too late. The fixes are in progress."
+  },
+  {
+   "id": "work-started-on-a-second-world-and-on-things-to",
+   "date": "2026-12-22",
+   "time": "23:30",
+   "title": "Work started on a second world and on things to do after the landing",
+   "text": "The second world is called Brine. Both are at the top of the Next page."
   }
  ]
 }

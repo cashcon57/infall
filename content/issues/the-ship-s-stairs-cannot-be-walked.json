@@ -3,10 +3,10 @@
   "category": "movement",
   "priority": "high",
   "title": "You cannot walk on the ship's stairs",
-  "wrong": "You have to jump to get up or down the steps.",
+  "wrong": "You have to jump to get up or down the steps. An invisible box stands around the whole staircase.",
   "seen": "Walk up to the parked ship and try to enter.",
-  "plan": "A smooth slope for the body under the visible steps, with the feet placed on the steps. It will be tested by walking, jogging and sprinting.",
-  "state": "open",
+  "plan": "Remove the box and put a smooth slope under the visible steps, with the feet placed on the steps. A robot tests it by walking, jogging and sprinting.",
+  "state": "in work",
   "date": "2026-12-22",
   "time": "22:44"
 }

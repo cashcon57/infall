@@ -4,6 +4,18 @@
   "state": "in work",
   "date": "2026-12-22",
   "title": "Trailer, part two",
-  "text": "The camera continues through the wreck and into the valley. About half of the wreck flight is rendered.",
-  "time": "22:58"
+  "text": "The camera continues through the wreck and into the valley. About three quarters of the wreck flight is rendered.",
+  "time": "22:58",
+  "kind": "mockup",
+  "picture": {
+    "name": "trailer-through-the-wreck-into-the-valley",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1080
+  },
+  "alt": "A torn hole in a hallway wall with hanging cables and flying sheets of paper, and behind it a wood-paneled corridor with warm light.",
+  "made": "Frame from the trailer, rendered in Blender."
 }

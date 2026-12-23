@@ -3,10 +3,10 @@
   "category": "graphics",
   "priority": "medium",
   "title": "The ground flickers on quick turns",
-  "wrong": "Shadows on the ground briefly look as if they reset when the camera turns fast.",
+  "wrong": "When the camera turns fast, the small shadows on the ground disappear for 12 to 16 frames. A filter in the lamp lighting smears light over them.",
   "seen": "Turn the camera quickly on the moon.",
-  "plan": "Film a fast turn, find which part of the lighting starts over, and keep it when only the camera moves.",
-  "state": "open",
+  "plan": "Weaken that filter. In a filmed test the shadows were back after two to three frames.",
+  "state": "in work",
   "date": "2026-12-22",
   "time": "22:44"
 }
