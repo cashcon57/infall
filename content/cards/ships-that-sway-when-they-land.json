@@ -2,7 +2,7 @@
   "id": "ships-that-sway-when-they-land",
   "title": "Ships that sway when they land",
   "text": "A heavy ship leans and drifts a little while its engines balance it. It touches down on one or two legs first, sinks into them, rocks and settles. Cranes, hoses, lamps and loose cargo swing along. Steering stays as easy as before. Today the ship is too stiff: in our measurement it leans by at most 0.13 degrees, and all four legs touch the ground within 0.02 seconds.",
-  "state": "planned",
+  "state": "in work",
   "system": "flight",
   "order": 1,
   "steps": [
@@ -39,8 +39,20 @@
       "time": "12:39",
       "to": "planned",
       "text": "Done: Measure how much the ship moves today."
+    },
+    {
+      "date": "2026-12-23",
+      "time": "12:48",
+      "to": "in work",
+      "text": "Measured and simulated. Next: in the engine."
+    },
+    {
+      "date": "2026-12-23",
+      "time": "12:48",
+      "to": "in work",
+      "text": "Done: Measure how much the ship moves today."
     }
   ],
   "date": "2026-12-23",
-  "time": "12:39"
+  "time": "12:48"
 }
