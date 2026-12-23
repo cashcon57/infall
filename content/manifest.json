@@ -2354,6 +2354,18 @@
    "plan": "Every visible surface gets its color and relief from a scan of a real material, with wear on edges, bolts and handles. The furnace has scanned metal in a development version now and looks clearly better in the first test images. The crates and the ship are next.",
    "date": "2026-12-23",
    "time": "09:20"
+  },
+  {
+   "id": "the-body-jerks-when-you-step-off-a-ledge",
+   "category": "movement",
+   "priority": "medium",
+   "state": "in work",
+   "title": "The body jerks when you step off a ledge",
+   "wrong": "After a step down from a ledge, the hips of the character move to the new height within one single frame.",
+   "seen": "Walk off a low ledge and watch your character from behind.",
+   "plan": "The cause is found and a fix works in a calculation. Next we test it in the engine.",
+   "date": "2026-12-23",
+   "time": "10:04"
   }
  ],
  "goal": [
