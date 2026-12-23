@@ -1163,6 +1163,44 @@
    },
    "alt": "Seen from behind, a scavenger with two gas tanks and tools on the back stands on red sand in front of tall banded cliffs in low orange light.",
    "text": "Better: the first gun holds 60 rounds, bleeding is slower, the stairs of the ship can be walked, and the ground no longer redraws after quick turns. It did not crash in ten test starts. The long freeze after Play did not come back in the last test, but the first start now loads for about 40 seconds. The ship's sound was reworked, and nobody has heard it yet. Still bad: blood from a distance, hits on armor, searching bodies, the second raid, and some stutter in the first raid."
+  },
+  {
+   "id": "flight-takeoff-in-build-7",
+   "system": "flight",
+   "kind": "engine",
+   "date": "2026-12-23",
+   "time": "07:39",
+   "title": "Takeoff in build 7",
+   "picture": {
+    "name": "flight-takeoff-in-build-7",
+    "widths": [
+     960,
+     1280
+    ],
+    "w": 1280,
+    "h": 720
+   },
+   "alt": "Yellow cargo ship seen from behind, 45 meters above an orange desert with mesas, under a huge black hole in a cloudy sky",
+   "text": "From the test copy of build 7, which is not released yet. The ship climbs to orbit at 25 ms per frame on average, measured at 1280x720. You take off by hand and can land anywhere on the moon."
+  },
+  {
+   "id": "rooms-the-cargo-hold-with-things-in-it",
+   "system": "rooms",
+   "kind": "engine",
+   "date": "2026-12-23",
+   "time": "07:39",
+   "title": "The cargo hold with things in it",
+   "picture": {
+    "name": "rooms-the-cargo-hold-with-things-in-it",
+    "widths": [
+     960,
+     1280
+    ],
+    "w": 1280,
+    "h": 720
+   },
+   "alt": "The player walks up a metal ramp into a dim cargo hold with crates, a tire, gas bottles and ceiling lamps",
+   "text": "From the test copy of build 7, which is not released yet. Crates, tools and other loose things lie around in the ship and slide when it moves. The hold is still quite dark."
   }
  ],
  "issue": [
@@ -1273,12 +1311,12 @@
    "category": "performance",
    "priority": "medium",
    "title": "Flight and fights have not been measured",
-   "wrong": "We have frame times for the alley and for the start of the playable build. There are none for flight, orbit or a raid.",
+   "wrong": "Until now we only had frame times for the alley and for the start of the playable build. In the first tests of build 7 a frame takes 25 ms on average in the first raid and on the way to orbit, at 1280x720. Single frames still take up to 145 ms.",
    "seen": "See the Numbers page.",
-   "plan": "A fixed benchmark for every scene, repeated after each big change.",
+   "plan": "Measure the same scenes at full screen resolution and repeat this after each big change.",
    "date": "2026-12-22",
    "time": "12:00",
-   "state": "open"
+   "state": "in work"
   },
   {
    "id": "the-street-misses-its-target-by-6-ms",
@@ -3204,6 +3242,13 @@
    "time": "05:41",
    "title": "Player clothes with moving fabric are ready to import",
    "text": "The jacket and pants can move with the body and the wind. Both tests in the engine pass, but nobody has seen the clothes on screen in the game yet. They are planned for build 8."
+  },
+  {
+   "id": "first-look-at-the-test-copy-of-build-7",
+   "date": "2026-12-23",
+   "time": "07:43",
+   "title": "First look at the test copy of build 7",
+   "text": "Two automated runs with graphics passed all 19 steps, from the title screen to the first raid and from the ship to orbit and back. A frame took 25 ms on average at 1280x720. Build 7 is not released yet."
   }
  ]
 }

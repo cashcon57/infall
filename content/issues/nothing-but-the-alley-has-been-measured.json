@@ -3,10 +3,10 @@
   "category": "performance",
   "priority": "medium",
   "title": "Flight and fights have not been measured",
-  "wrong": "We have frame times for the alley and for the start of the playable build. There are none for flight, orbit or a raid.",
+  "wrong": "Until now we only had frame times for the alley and for the start of the playable build. In the first tests of build 7 a frame takes 25 ms on average in the first raid and on the way to orbit, at 1280x720. Single frames still take up to 145 ms.",
   "seen": "See the Numbers page.",
-  "plan": "A fixed benchmark for every scene, repeated after each big change.",
+  "plan": "Measure the same scenes at full screen resolution and repeat this after each big change.",
   "date": "2026-12-22",
   "time": "12:00",
-  "state": "open"
+  "state": "in work"
 }
