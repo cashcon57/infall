@@ -1,0 +1,26 @@
+{
+  "id": "close-ups-of-the-upgraded-cutter-and-the-furnace",
+  "date": "2026-12-23",
+  "kind": "engine",
+  "where": "test",
+  "system": "mining",
+  "card": "mining-crafting-upgrades-and-trading",
+  "title": "Close-ups of the upgraded cutter and the furnace",
+  "text": "The cutter carries two coils and a large lens at once. The furnace has a gauge, a chain and molds with worn, scanned metal. Still wrong: the gloves look like bark, and two numbers on the gauge overlap its label. This is a test version, not a build.",
+  "time": "12:54",
+  "mark": "better",
+  "picture": {
+    "name": "close-ups-of-the-upgraded-cutter-and-the-furnace",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1080
+  },
+  "alt": "Close view of a yellow handheld cutter with two copper coils on top and a large lens in a copper and brass mount, held by brown gloves with a bark-like surface",
+  "shows": [
+    "gauge-of-the-furnace",
+    "molds-of-the-furnace"
+  ]
+}

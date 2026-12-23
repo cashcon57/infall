@@ -1,0 +1,22 @@
+{
+  "id": "molds-of-the-furnace",
+  "date": "2026-12-23",
+  "kind": "engine",
+  "where": "test",
+  "system": "mining",
+  "card": "mining-crafting-upgrades-and-trading",
+  "title": "Molds of the furnace",
+  "text": "Three molds on a steel rack under the spout, still empty.",
+  "time": "12:53",
+  "mark": "none",
+  "picture": {
+    "name": "molds-of-the-furnace",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1080
+  },
+  "alt": "Three empty iron molds with worn paint on a steel rack below a stone spout, with a tread plate floor behind"
+}

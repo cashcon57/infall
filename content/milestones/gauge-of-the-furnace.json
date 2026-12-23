@@ -1,0 +1,22 @@
+{
+  "id": "gauge-of-the-furnace",
+  "date": "2026-12-23",
+  "kind": "engine",
+  "where": "test",
+  "system": "mining",
+  "card": "mining-crafting-upgrades-and-trading",
+  "title": "Gauge of the furnace",
+  "text": "Temperature gauge, name plate and chain on the front of the furnace. Two numbers on the gauge overlap its label.",
+  "time": "12:53",
+  "mark": "none",
+  "picture": {
+    "name": "gauge-of-the-furnace",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1080
+  },
+  "alt": "Round temperature gauge with a red needle on a scratched yellow metal box, a red button and a copper name plate below it, a steel chain on the right"
+}

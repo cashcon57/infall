@@ -7131,6 +7131,87 @@
     "h": 888
    },
    "alt": "Six steps of a deep forearm wound closing: open wound with bone, white threads across the muscle, pale new muscle, white foam at the edges, a white mesh, and closed skin"
+  },
+  {
+   "id": "muffled-sound-without-air",
+   "date": "2026-12-23",
+   "title": "Muffled sound without air",
+   "text": "Without air, shots, hits and engines now sound dull and low, and your own breath and suit sound close. The change is gradual as the air gets thinner. Before, you heard nothing at all. It runs in a test and is planned for build 8. There is no audio on this site yet.",
+   "time": "12:52",
+   "mark": "new",
+   "where": "test",
+   "system": "sound",
+   "card": "muffled-sound-without-air"
+  },
+  {
+   "id": "gauge-of-the-furnace",
+   "date": "2026-12-23",
+   "kind": "engine",
+   "where": "test",
+   "system": "mining",
+   "card": "mining-crafting-upgrades-and-trading",
+   "title": "Gauge of the furnace",
+   "text": "Temperature gauge, name plate and chain on the front of the furnace. Two numbers on the gauge overlap its label.",
+   "time": "12:53",
+   "mark": "none",
+   "picture": {
+    "name": "gauge-of-the-furnace",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1080
+   },
+   "alt": "Round temperature gauge with a red needle on a scratched yellow metal box, a red button and a copper name plate below it, a steel chain on the right"
+  },
+  {
+   "id": "molds-of-the-furnace",
+   "date": "2026-12-23",
+   "kind": "engine",
+   "where": "test",
+   "system": "mining",
+   "card": "mining-crafting-upgrades-and-trading",
+   "title": "Molds of the furnace",
+   "text": "Three molds on a steel rack under the spout, still empty.",
+   "time": "12:53",
+   "mark": "none",
+   "picture": {
+    "name": "molds-of-the-furnace",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1080
+   },
+   "alt": "Three empty iron molds with worn paint on a steel rack below a stone spout, with a tread plate floor behind"
+  },
+  {
+   "id": "close-ups-of-the-upgraded-cutter-and-the-furnace",
+   "date": "2026-12-23",
+   "kind": "engine",
+   "where": "test",
+   "system": "mining",
+   "card": "mining-crafting-upgrades-and-trading",
+   "title": "Close-ups of the upgraded cutter and the furnace",
+   "text": "The cutter carries two coils and a large lens at once. The furnace has a gauge, a chain and molds with worn, scanned metal. Still wrong: the gloves look like bark, and two numbers on the gauge overlap its label. This is a test version, not a build.",
+   "time": "12:54",
+   "mark": "better",
+   "picture": {
+    "name": "close-ups-of-the-upgraded-cutter-and-the-furnace",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1080
+   },
+   "alt": "Close view of a yellow handheld cutter with two copper coils on top and a large lens in a copper and brass mount, held by brown gloves with a bark-like surface",
+   "shows": [
+    "gauge-of-the-furnace",
+    "molds-of-the-furnace"
+   ]
   }
  ]
 }
