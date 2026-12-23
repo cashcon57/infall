@@ -1,14 +1,14 @@
 {
   "id": "volumetric-clouds-everywhere",
   "title": "Volumetric clouds everywhere",
-  "text": "On every world with air, clouds will be real volumes that you can fly into, through and out of at the top. They cast shadows on land and sea and show up in the water's reflection. The limit is 3 ms per frame on the ground and 4 ms inside a cloud.",
+  "text": "On every world with air, clouds will be real volumes that you can fly into, through and out of at the top. They cast shadows on land and sea and show up in the water's reflection. The engine's own clouds cost about 11 ms per frame in our measurement, which is far too much. The new ones may cost 3.5 ms in total.",
   "state": "in work",
   "system": "sky",
   "order": 1,
   "steps": [
     {
       "text": "Cost of the engine's own clouds measured",
-      "done": false
+      "done": true
     },
     {
       "text": "New clouds over the first world",
@@ -23,7 +23,7 @@
       "done": false
     },
     {
-      "text": "At most 3 ms per frame on the ground",
+      "text": "At most 3.5 ms per frame in total, 2 ms in Fast",
       "done": false
     }
   ],
@@ -39,8 +39,14 @@
       "time": "10:02",
       "to": "in work",
       "text": "Work started."
+    },
+    {
+      "date": "2026-12-23",
+      "time": "11:31",
+      "to": "in work",
+      "text": "Done: Cost of the engine's own clouds measured."
     }
   ],
   "date": "2026-12-23",
-  "time": "10:02"
+  "time": "11:31"
 }

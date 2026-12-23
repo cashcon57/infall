@@ -4297,52 +4297,6 @@
    "time": "10:02"
   },
   {
-   "id": "volumetric-clouds-everywhere",
-   "title": "Volumetric clouds everywhere",
-   "text": "On every world with air, clouds will be real volumes that you can fly into, through and out of at the top. They cast shadows on land and sea and show up in the water's reflection. The limit is 3 ms per frame on the ground and 4 ms inside a cloud.",
-   "state": "in work",
-   "system": "sky",
-   "order": 1,
-   "steps": [
-    {
-     "text": "Cost of the engine's own clouds measured",
-     "done": false
-    },
-    {
-     "text": "New clouds over the first world",
-     "done": false
-    },
-    {
-     "text": "Shadows on land and sea, and the mirror in the water",
-     "done": false
-    },
-    {
-     "text": "Flying in and out of them",
-     "done": false
-    },
-    {
-     "text": "At most 3 ms per frame on the ground",
-     "done": false
-    }
-   ],
-   "history": [
-    {
-     "date": "2026-12-23",
-     "time": "09:40",
-     "to": "planned",
-     "text": "Added."
-    },
-    {
-     "date": "2026-12-23",
-     "time": "10:02",
-     "to": "in work",
-     "text": "Work started."
-    }
-   ],
-   "date": "2026-12-23",
-   "time": "10:02"
-  },
-  {
    "id": "water-that-reacts",
    "title": "Water that reacts",
    "text": "People, crates and bullets make waves, and breaking waves flow around bodies and push them. A ship flying low presses a dish into the water, blows foam and spray outward, and leaves a wake at least 300 meters long. The waves reach the shore and come back. The first place for it is the lagoon on Brine.",
@@ -5451,6 +5405,58 @@
    ],
    "date": "2026-12-23",
    "time": "11:18"
+  },
+  {
+   "id": "volumetric-clouds-everywhere",
+   "title": "Volumetric clouds everywhere",
+   "text": "On every world with air, clouds will be real volumes that you can fly into, through and out of at the top. They cast shadows on land and sea and show up in the water's reflection. The engine's own clouds cost about 11 ms per frame in our measurement, which is far too much. The new ones may cost 3.5 ms in total.",
+   "state": "in work",
+   "system": "sky",
+   "order": 1,
+   "steps": [
+    {
+     "text": "Cost of the engine's own clouds measured",
+     "done": true
+    },
+    {
+     "text": "New clouds over the first world",
+     "done": false
+    },
+    {
+     "text": "Shadows on land and sea, and the mirror in the water",
+     "done": false
+    },
+    {
+     "text": "Flying in and out of them",
+     "done": false
+    },
+    {
+     "text": "At most 3.5 ms per frame in total, 2 ms in Fast",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-23",
+     "time": "09:40",
+     "to": "planned",
+     "text": "Added."
+    },
+    {
+     "date": "2026-12-23",
+     "time": "10:02",
+     "to": "in work",
+     "text": "Work started."
+    },
+    {
+     "date": "2026-12-23",
+     "time": "11:31",
+     "to": "in work",
+     "text": "Done: Cost of the engine's own clouds measured."
+    }
+   ],
+   "date": "2026-12-23",
+   "time": "11:31"
   }
  ],
  "number": [
