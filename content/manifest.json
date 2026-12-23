@@ -8037,6 +8037,28 @@
    "text": "The star map opens with a flight through dust and the asteroid belt. Pre-rendered with the map's own code, not yet running in the game.",
    "time": "17:00",
    "date": "2026-12-23"
+  },
+  {
+   "id": "ship-new-surfaces-in-project",
+   "mark": "work",
+   "date": "2026-12-23",
+   "time": "17:03",
+   "title": "New surfaces on the player's ship",
+   "text": "Hull and rooms now use scanned metal, paint and fabric instead of generated patterns. In the project since 5:03 PM, part of the next version. Still to come: some round parts are built inside out and get repaired next.",
+   "alt": "A cargo hold with beige and green walls, pipes, cables, ceiling lamps, a barrel, wooden and painted steel crates and a large tire",
+   "kind": "engine",
+   "system": "rooms",
+   "card": "scanned-surfaces-everywhere",
+   "where": "test",
+   "picture": {
+    "name": "ship-new-surfaces-in-project",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1200
+   }
   }
  ]
 }
