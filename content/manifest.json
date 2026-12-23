@@ -2727,7 +2727,19 @@
    "date": "2026-12-23",
    "time": "01:24",
    "title": "Clothes that move",
-   "text": "Jackets and pants react to walking, turning, wind and gravity while you play. The player's outfit is ready and passes its first tests in the engine. We have not seen it on screen or measured what it costs yet."
+   "text": "Jackets and pants react to walking, turning, wind and gravity while you play. The player's outfit is ready and passes its first tests. The fabric still crumples under raised arms and forms a small spike at the elbow in a sprint. It is not in the game yet, and we have not measured what it costs.",
+   "kind": "mockup",
+   "picture": {
+    "name": "clothes-that-move",
+    "widths": [
+     960,
+     1400
+    ],
+    "w": 1400,
+    "h": 1080
+   },
+   "alt": "A running gray mannequin in a blue work jacket, brown pants, leather gloves, boots and a belt with pouches",
+   "made": "Movement simulated in Unreal, rendered outside of it on a gray fitting body."
   }
  ],
  "number": [
