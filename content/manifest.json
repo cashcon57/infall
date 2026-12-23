@@ -4415,7 +4415,7 @@
   {
    "id": "weapon-changes-with-real-arm-movement",
    "title": "Weapon changes with real arm movement",
-   "text": "The hand reaches for the grip, closes, and only then draws the weapon. Shoulder and upper body move along, and heavy guns take longer than pistols. You can still run, jump and change your mind during the movement.",
+   "text": "The hand reaches for the grip, closes, and only then draws the weapon. Shoulder and upper body move along, and heavy guns take longer than pistols. You can still run, jump and change your mind during the movement. In a fight, adrenaline makes changes 30 percent faster: a change of 1.1 seconds becomes 0.85. Enemies follow the same rule.",
    "state": "in work",
    "system": "combat",
    "order": 1,
@@ -4434,6 +4434,10 @@
     },
     {
      "text": "In a playable build",
+     "done": false
+    },
+    {
+     "text": "Faster changes in a fight",
      "done": false
     }
    ],
