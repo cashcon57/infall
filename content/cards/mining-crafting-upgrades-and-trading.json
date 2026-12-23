@@ -1,13 +1,13 @@
 {
   "id": "mining-crafting-upgrades-and-trading",
   "title": "Crafting and upgrades",
-  "text": "This is about what you do with the ore you bring home. Cutting rock stays as it is. A furnace in the ship melts the ore, and you make parts by hand. Blueprints are found in wrecks, bought, or learned by taking devices apart. The cutter, suit, gun and ship get sockets for devices, and you can see each device on the model. The picture shows a new lens on the cutter in a test version. The gloves still look like bark. Nothing of this is in a build yet.",
+  "text": "This is about what you do with the ore you bring home. Cutting rock stays as it is. A furnace in the ship melts the ore, and you make parts by hand. Blueprints are found in wrecks, bought, or learned by taking devices apart. The cutter, suit, gun and ship get sockets for devices, and you can see each device on the model. The picture shows the furnace pouring steel in the engine. It joins the project together with the new inventory. Still open: the skin on the liquid metal looks too even, and it needs more sparks. Nothing of this is in a build yet.",
   "state": "testing",
   "system": "mining",
   "build": "8",
   "order": 1,
   "kind": "engine",
-  "alt": "A yellow handheld cutter with a large copper and brass lens at the front, held by brown gloves with a rough, bark-like surface",
+  "alt": "White-hot steel running from a spout into the middle one of three moulds in front of the furnace door",
   "steps": [
     {
       "text": "Furnace and workbench in the ship",
@@ -71,7 +71,7 @@
     "w": 1920,
     "h": 1080
   },
-  "look": "a8d8c69a31e6",
+  "look": "df65360bf16a",
   "shown": "2026-12-23",
-  "shown_time": "11:16"
+  "shown_time": "17:33"
 }
