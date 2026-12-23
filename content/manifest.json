@@ -2012,7 +2012,7 @@
    "title": "You get hit before you hear the shot",
    "wrong": "A raider's shot is faster than its own sound. At 23 meters it arrives 35 ms earlier, so a deadly hit seems to come out of nowhere.",
    "seen": "Get shot by a raider from about 20 meters.",
-   "plan": "Raiders' shots fly at 300 meters per second at most, so you hear them first. The change is written but not in a build yet."
+   "plan": "Raiders' shots fly at 300 meters per second at most, so you hear them first. We also found a second cause: at low health a filter muffles all sounds, including the last shot. Gunshots and hits will skip that filter. Both changes are planned for build 7."
   },
   {
    "id": "a-raid-sometimes-never-ends",
@@ -2658,6 +2658,15 @@
    "made": "Blender render in neutral light.",
    "alt": "Close view of a worn blue denim sleeve with a stitched cuff and a brown leather work glove.",
    "text": "Jacket, pants, gloves, belt and cap are made from sewing patterns, and the folds are simulated on the body. They are not in the game yet. The shoulder straps still stand off the back and have to be fixed first."
+  },
+  {
+   "id": "clothes-that-move",
+   "system": "people",
+   "state": "planned",
+   "date": "2026-12-23",
+   "time": "01:24",
+   "title": "Clothes that move",
+   "text": "Jackets, pants and hanging straps react to the body, the wind, the jetpack and the engines of a ship. Full simulation is planned for the player and the four nearest people. The player's jacket and pants come first."
   }
  ],
  "number": [
