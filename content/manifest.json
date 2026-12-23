@@ -8129,6 +8129,76 @@
    "system": "mining",
    "card": "mining-crafting-upgrades-and-trading",
    "where": "test"
+  },
+  {
+   "id": "ships-new-hull",
+   "mark": "work",
+   "title": "New hull for the player's ship",
+   "text": "The ship gets a curved hull, 45.7 metres long, with a crane on its back and a hold that people can walk into. These are renders of the finished model, not the game. Next it goes into the engine and learns to land.",
+   "alt": "The dark outline of the new ship with its crane on a sand plain, under the bright disc around the black hole",
+   "picture": {
+    "name": "ships-new-hull",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 2553,
+    "h": 1436
+   },
+   "shows": [
+    "ships-new-hull-front",
+    "ships-new-hull-hold"
+   ],
+   "date": "2026-12-23",
+   "time": "17:42",
+   "kind": "mockup",
+   "system": "ships",
+   "card": "a-better-shape-for-your-ship",
+   "where": "render"
+  },
+  {
+   "id": "ships-new-hull-front",
+   "mark": "none",
+   "title": "The new hull from the front",
+   "text": "A render of the finished model, not the game.",
+   "alt": "A yellow ship with a glass cockpit, a large engine, a crane arm and the name Second Mortgage, standing on red sand with two people in suits",
+   "picture": {
+    "name": "ships-new-hull-front",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 2553,
+    "h": 1436
+   },
+   "date": "2026-12-23",
+   "time": "17:42",
+   "kind": "mockup",
+   "system": "ships",
+   "card": "a-better-shape-for-your-ship",
+   "where": "render"
+  },
+  {
+   "id": "ships-new-hull-hold",
+   "mark": "none",
+   "title": "The hold of the new hull",
+   "text": "A render of the finished model, not the game.",
+   "alt": "The back of the yellow ship, open, with a ramp up into a lit hold, and the crane holding a crate",
+   "picture": {
+    "name": "ships-new-hull-hold",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 2553,
+    "h": 1436
+   },
+   "date": "2026-12-23",
+   "time": "17:42",
+   "kind": "mockup",
+   "system": "ships",
+   "card": "a-better-shape-for-your-ship",
+   "where": "render"
   }
  ]
 }

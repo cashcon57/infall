@@ -1,0 +1,26 @@
+{
+  "id": "ships-new-hull",
+  "mark": "work",
+  "title": "New hull for the player's ship",
+  "text": "The ship gets a curved hull, 45.7 metres long, with a crane on its back and a hold that people can walk into. These are renders of the finished model, not the game. Next it goes into the engine and learns to land.",
+  "alt": "The dark outline of the new ship with its crane on a sand plain, under the bright disc around the black hole",
+  "picture": {
+    "name": "ships-new-hull",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 2553,
+    "h": 1436
+  },
+  "shows": [
+    "ships-new-hull-front",
+    "ships-new-hull-hold"
+  ],
+  "date": "2026-12-23",
+  "time": "17:42",
+  "kind": "mockup",
+  "system": "ships",
+  "card": "a-better-shape-for-your-ship",
+  "where": "render"
+}

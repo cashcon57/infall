@@ -1,0 +1,22 @@
+{
+  "id": "ships-new-hull-hold",
+  "mark": "none",
+  "title": "The hold of the new hull",
+  "text": "A render of the finished model, not the game.",
+  "alt": "The back of the yellow ship, open, with a ramp up into a lit hold, and the crane holding a crate",
+  "picture": {
+    "name": "ships-new-hull-hold",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 2553,
+    "h": 1436
+  },
+  "date": "2026-12-23",
+  "time": "17:42",
+  "kind": "mockup",
+  "system": "ships",
+  "card": "a-better-shape-for-your-ship",
+  "where": "render"
+}

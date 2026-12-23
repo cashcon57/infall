@@ -1,0 +1,22 @@
+{
+  "id": "ships-new-hull-front",
+  "mark": "none",
+  "title": "The new hull from the front",
+  "text": "A render of the finished model, not the game.",
+  "alt": "A yellow ship with a glass cockpit, a large engine, a crane arm and the name Second Mortgage, standing on red sand with two people in suits",
+  "picture": {
+    "name": "ships-new-hull-front",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 2553,
+    "h": 1436
+  },
+  "date": "2026-12-23",
+  "time": "17:42",
+  "kind": "mockup",
+  "system": "ships",
+  "card": "a-better-shape-for-your-ship",
+  "where": "render"
+}
