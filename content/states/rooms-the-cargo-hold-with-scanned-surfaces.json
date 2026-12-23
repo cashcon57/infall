@@ -19,5 +19,9 @@
   "kind": "engine",
   "where": "test",
   "mark": "better",
-  "card": "scanned-surfaces-everywhere"
+  "card": "scanned-surfaces-everywhere",
+  "shows": [
+    "ships-the-player-ship-with-scanned-paint-and-met",
+    "scanned-surfaces-everywhere"
+  ]
 }
