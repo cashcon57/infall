@@ -1961,7 +1961,7 @@
    "title": "You cannot walk on the ship's stairs",
    "wrong": "You have to jump to get up or down the steps at the side door. An invisible box stands around the whole staircase.",
    "seen": "Walk up to the parked ship and try to enter by the side door.",
-   "plan": "In build 6 you can walk the ramp, the steps and the inner stairs, but you can still get stuck at an angle. The next version passed all 126 routes of an automated test and comes with build 7.",
+   "plan": "In build 6 you can walk the ramp, the steps and the inner stairs, but you can still get stuck at an angle. The next version passed 1,260 automated walks on three kinds of ground and comes with build 7. If the ship lands on a steep slope, you may still get stuck next to the steps.",
    "state": "in work",
    "date": "2026-12-22",
    "time": "22:44"
@@ -2012,7 +2012,7 @@
    "title": "You get hit before you hear the shot",
    "wrong": "A raider's shot is faster than its own sound. At 23 meters it arrives 35 ms earlier, so a deadly hit seems to come out of nowhere.",
    "seen": "Get shot by a raider from about 20 meters.",
-   "plan": "Raiders' shots now fly at 300 meters per second at most. In a test, all 19 shots that hit the player were heard 17 to 52 ms before the hit. Gunshots will also skip the filter that muffles sounds at low health. A third likely cause was found: when too many shots play at once, the game drops the newest one. The fix is being tested. All of this is planned for build 7."
+   "plan": "Raiders' shots now fly at 300 meters per second at most. In a test, all 19 shots that hit the player were heard 17 to 52 ms before the hit. Gunshots will also skip the filter that muffles sounds at low health. When many guns fired at once, the game dropped the newest shots, and that is fixed too. All of this is planned for build 7 and still has to be checked in a full raid."
   },
   {
    "id": "a-raid-sometimes-never-ends",
@@ -3101,6 +3101,13 @@
    "time": "02:28",
    "title": "All parts of build 7 are merged",
    "text": "The player and the ship are in the main version now, including the new stairs and the objects inside the ship. The new flight passed two test runs without stutter. Next we look at everything on screen, then build 7 gets packed."
+  },
+  {
+   "id": "missing-gunshot-sounds-fixed-for-build-7",
+   "date": "2026-12-23",
+   "time": "02:50",
+   "title": "Missing gunshot sounds fixed for build 7",
+   "text": "When many guns fired at once, the game dropped the newest shots. In a worst-case test only 8 of 96 shots could be heard. With the fix all 96 can be heard, and the oldest sound stops first."
   }
  ]
 }
