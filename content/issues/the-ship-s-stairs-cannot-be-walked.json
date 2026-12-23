@@ -5,7 +5,7 @@
   "title": "You cannot walk on the ship's stairs",
   "wrong": "You have to jump to get up or down the steps at the side door. An invisible box stands around the whole staircase.",
   "seen": "Walk up to the parked ship and try to enter by the side door.",
-  "plan": "A smooth slope under the visible steps instead of the box. It is in the test version of build 6, where an automated walk over the ramp, the outside steps and the stairs inside worked on all 18 routes.",
+  "plan": "A smooth slope under the visible steps instead of the box. It is in the test version of build 6 and worked on 39 of 42 routes in the latest automated test. If you walk up to the steps at an angle, you can still get stuck on an invisible rail. A correction for that is written.",
   "state": "in work",
   "date": "2026-12-22",
   "time": "22:44"

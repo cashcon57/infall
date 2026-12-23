@@ -1,0 +1,7 @@
+{
+  "id": "a-possible-fix-for-the-freeze-after-play-is-bein",
+  "date": "2026-12-22",
+  "time": "23:51",
+  "title": "A possible fix for the freeze after Play is being tested",
+  "text": "The test version of build 6 prepares its ray tracing code behind the title screen, which takes about 25 seconds on the first start. One test run still had two very long frames, and their cause is unknown."
+}
