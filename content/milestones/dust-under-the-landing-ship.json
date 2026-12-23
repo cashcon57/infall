@@ -1,0 +1,30 @@
+{
+  "id": "dust-under-the-landing-ship",
+  "title": "Dust under the landing ship",
+  "text": "Each engine jet pushes up a ring of dust. The rings merge into a cloud that hides the ship and breaks up after takeoff. The clip was recorded in the engine with the old light. This is a test version, not a build, and the cost per frame has not been measured yet.",
+  "date": "2026-12-23",
+  "time": "12:08",
+  "kind": "engine",
+  "where": "test",
+  "mark": "new",
+  "system": "effects",
+  "card": "dust-under-ships",
+  "shows": [
+    "dust-under-ships"
+  ],
+  "picture": {
+    "name": "dust-under-the-landing-ship",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1080
+  },
+  "video": {
+    "name": "dust-under-the-landing-ship",
+    "w": 1280,
+    "h": 720
+  },
+  "alt": "The ship from above, close over red sand; its engine jets throw up two rings of orange dust that have merged into one thick cloud"
+}
