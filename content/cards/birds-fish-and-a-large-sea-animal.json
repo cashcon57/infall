@@ -1,12 +1,34 @@
 {
   "id": "birds-fish-and-a-large-sea-animal",
-  "title": "Birds, fish and a large sea animal",
-  "text": "Life for the lagoon on Brine. Until the animals look right, the lagoon stays without them.",
-  "state": "idea",
+  "title": "Life under water that makes its own light",
+  "text": "Animals in every sea, many of them glowing at dusk, in caves and in deep water. By day you see schools of fish and grazers in the shallows. At night the water sparks wherever something moves, so you can see a hunter coming and it can see you. Each glow means something: alarm, bait, courtship or poison. One very large, calm animal lives in each sea. The lagoon on Brine comes first, with birds above it.",
+  "state": "planned",
   "system": "wildlife",
-  "order": 3,
+  "order": 2,
   "needs": [
     "a-second-world-brine"
+  ],
+  "steps": [
+    {
+      "text": "Water that sparks when touched, at the lagoon by night",
+      "done": false
+    },
+    {
+      "text": "A school of fish",
+      "done": false
+    },
+    {
+      "text": "Glowing jellies as large as a table",
+      "done": false
+    },
+    {
+      "text": "One very large animal",
+      "done": false
+    },
+    {
+      "text": "Life under the ice of Pale",
+      "done": false
+    }
   ],
   "history": [
     {
@@ -14,8 +36,14 @@
       "time": "23:30",
       "to": "idea",
       "text": "Added."
+    },
+    {
+      "date": "2026-12-23",
+      "time": "12:05",
+      "to": "planned",
+      "text": "Planned, with the glowing water at the lagoon first."
     }
   ],
-  "date": "2026-12-22",
-  "time": "23:30"
+  "date": "2026-12-23",
+  "time": "12:05"
 }

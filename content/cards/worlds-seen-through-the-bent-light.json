@@ -1,0 +1,43 @@
+{
+  "id": "worlds-seen-through-the-bent-light",
+  "title": "Worlds seen through the bent light",
+  "text": "When another world passes behind the black hole, its light bends around it. You see the world swell to a large arc, and in exact line to a ring around the hole. According to our calculation, this works at the distances in our system. While it lasts you can see storms and city lights of a distant world with your own eyes, and the map tells you when it happens. The world only looks closer; the flight stays just as long.",
+  "state": "planned",
+  "system": "sky",
+  "order": 3,
+  "needs": [
+    "system-view"
+  ],
+  "steps": [
+    {
+      "text": "Bent worlds in the view from space",
+      "done": false
+    },
+    {
+      "text": "The same on the map",
+      "done": false
+    },
+    {
+      "text": "The same from the ground",
+      "done": false
+    },
+    {
+      "text": "Worlds that move on their orbits",
+      "done": false
+    },
+    {
+      "text": "Dates of the next event on the map",
+      "done": false
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-23",
+      "time": "12:05",
+      "to": "planned",
+      "text": "Added."
+    }
+  ],
+  "date": "2026-12-23",
+  "time": "12:05"
+}

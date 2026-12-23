@@ -3653,27 +3653,6 @@
    "time": "23:30"
   },
   {
-   "id": "birds-fish-and-a-large-sea-animal",
-   "title": "Birds, fish and a large sea animal",
-   "text": "Life for the lagoon on Brine. Until the animals look right, the lagoon stays without them.",
-   "state": "idea",
-   "system": "wildlife",
-   "order": 3,
-   "needs": [
-    "a-second-world-brine"
-   ],
-   "history": [
-    {
-     "date": "2026-12-22",
-     "time": "23:30",
-     "to": "idea",
-     "text": "Added."
-    }
-   ],
-   "date": "2026-12-22",
-   "time": "23:30"
-  },
-  {
    "id": "jobs-at-the-counter-and-by-radio",
    "title": "Jobs at the counter and by radio",
    "text": "There are always three open jobs: bring a certain ore, open a wreck, clear a camp or find out what happened to somebody. Each one names a real place, and a finished job is replaced by a new one.",
@@ -4113,46 +4092,6 @@
     },
     {
      "text": "Opens without a stutter",
-     "done": false
-    }
-   ],
-   "history": [
-    {
-     "date": "2026-12-23",
-     "time": "09:45",
-     "to": "in work",
-     "text": "Added."
-    }
-   ],
-   "date": "2026-12-23",
-   "time": "09:45"
-  },
-  {
-   "id": "system-view",
-   "title": "System view",
-   "text": "A live view of the whole planetary system, from the black hole down to a single landing place. It shows your course, prices, news and places nobody has explored yet.",
-   "state": "in work",
-   "system": "menus",
-   "order": 2,
-   "steps": [
-    {
-     "text": "Code for orbits and course compiles",
-     "done": true
-    },
-    {
-     "text": "First run in the engine",
-     "done": false
-    },
-    {
-     "text": "One frame of tabs with the inventory",
-     "done": false
-    },
-    {
-     "text": "A small projector in the cabin and on the dashboard",
-     "done": false
-    },
-    {
-     "text": "Course you set on the chart helps the ship",
      "done": false
     }
    ],
@@ -5644,6 +5583,162 @@
    "look": "e04f9cb0d909",
    "shown": "2026-12-23",
    "shown_time": "11:55"
+  },
+  {
+   "id": "birds-fish-and-a-large-sea-animal",
+   "title": "Life under water that makes its own light",
+   "text": "Animals in every sea, many of them glowing at dusk, in caves and in deep water. By day you see schools of fish and grazers in the shallows. At night the water sparks wherever something moves, so you can see a hunter coming and it can see you. Each glow means something: alarm, bait, courtship or poison. One very large, calm animal lives in each sea. The lagoon on Brine comes first, with birds above it.",
+   "state": "planned",
+   "system": "wildlife",
+   "order": 2,
+   "needs": [
+    "a-second-world-brine"
+   ],
+   "steps": [
+    {
+     "text": "Water that sparks when touched, at the lagoon by night",
+     "done": false
+    },
+    {
+     "text": "A school of fish",
+     "done": false
+    },
+    {
+     "text": "Glowing jellies as large as a table",
+     "done": false
+    },
+    {
+     "text": "One very large animal",
+     "done": false
+    },
+    {
+     "text": "Life under the ice of Pale",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-22",
+     "time": "23:30",
+     "to": "idea",
+     "text": "Added."
+    },
+    {
+     "date": "2026-12-23",
+     "time": "12:05",
+     "to": "planned",
+     "text": "Planned, with the glowing water at the lagoon first."
+    }
+   ],
+   "date": "2026-12-23",
+   "time": "12:05"
+  },
+  {
+   "id": "system-view",
+   "title": "System view",
+   "text": "A live view of the whole planetary system, from the black hole down to a single landing place. It shows your course, prices, news and places nobody has explored yet. The first preview looked too flat, so the map gets a low, close camera: near worlds huge, far ones small, the black hole towering behind them. Three views are being made, and one will be picked.",
+   "state": "in work",
+   "system": "menus",
+   "order": 2,
+   "kind": "mockup",
+   "alt": "Map of a planetary system from above: a black hole with an orange disc in the middle, six worlds with names and distances on thin orbit lines, a yellow course between two of them",
+   "steps": [
+    {
+     "text": "Code for orbits and course compiles",
+     "done": true
+    },
+    {
+     "text": "Three views with strong depth to choose from",
+     "done": false
+    },
+    {
+     "text": "First run in the engine",
+     "done": false
+    },
+    {
+     "text": "One frame of tabs with the inventory",
+     "done": false
+    },
+    {
+     "text": "A small projector in the cabin and on the dashboard",
+     "done": false
+    },
+    {
+     "text": "Course you set on the chart helps the ship",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-23",
+     "time": "09:45",
+     "to": "in work",
+     "text": "Added."
+    },
+    {
+     "date": "2026-12-23",
+     "time": "12:05",
+     "to": "in work",
+     "text": "First preview, made outside the engine. It looks too flat and will be redone with more depth."
+    }
+   ],
+   "date": "2026-12-23",
+   "time": "12:05",
+   "picture": {
+    "name": "system-view",
+    "widths": [
+     960,
+     1728
+    ],
+    "w": 1728,
+    "h": 1117
+   },
+   "look": "001ce831da37",
+   "shown": "2026-12-23",
+   "shown_time": "12:05"
+  },
+  {
+   "id": "worlds-seen-through-the-bent-light",
+   "title": "Worlds seen through the bent light",
+   "text": "When another world passes behind the black hole, its light bends around it. You see the world swell to a large arc, and in exact line to a ring around the hole. According to our calculation, this works at the distances in our system. While it lasts you can see storms and city lights of a distant world with your own eyes, and the map tells you when it happens. The world only looks closer; the flight stays just as long.",
+   "state": "planned",
+   "system": "sky",
+   "order": 3,
+   "needs": [
+    "system-view"
+   ],
+   "steps": [
+    {
+     "text": "Bent worlds in the view from space",
+     "done": false
+    },
+    {
+     "text": "The same on the map",
+     "done": false
+    },
+    {
+     "text": "The same from the ground",
+     "done": false
+    },
+    {
+     "text": "Worlds that move on their orbits",
+     "done": false
+    },
+    {
+     "text": "Dates of the next event on the map",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-23",
+     "time": "12:05",
+     "to": "planned",
+     "text": "Added."
+    }
+   ],
+   "date": "2026-12-23",
+   "time": "12:05"
   }
  ],
  "number": [

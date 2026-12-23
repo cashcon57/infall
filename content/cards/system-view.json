@@ -1,14 +1,20 @@
 {
   "id": "system-view",
   "title": "System view",
-  "text": "A live view of the whole planetary system, from the black hole down to a single landing place. It shows your course, prices, news and places nobody has explored yet.",
+  "text": "A live view of the whole planetary system, from the black hole down to a single landing place. It shows your course, prices, news and places nobody has explored yet. The first preview looked too flat, so the map gets a low, close camera: near worlds huge, far ones small, the black hole towering behind them. Three views are being made, and one will be picked.",
   "state": "in work",
   "system": "menus",
   "order": 2,
+  "kind": "mockup",
+  "alt": "Map of a planetary system from above: a black hole with an orange disc in the middle, six worlds with names and distances on thin orbit lines, a yellow course between two of them",
   "steps": [
     {
       "text": "Code for orbits and course compiles",
       "done": true
+    },
+    {
+      "text": "Three views with strong depth to choose from",
+      "done": false
     },
     {
       "text": "First run in the engine",
@@ -33,8 +39,26 @@
       "time": "09:45",
       "to": "in work",
       "text": "Added."
+    },
+    {
+      "date": "2026-12-23",
+      "time": "12:05",
+      "to": "in work",
+      "text": "First preview, made outside the engine. It looks too flat and will be redone with more depth."
     }
   ],
   "date": "2026-12-23",
-  "time": "09:45"
+  "time": "12:05",
+  "picture": {
+    "name": "system-view",
+    "widths": [
+      960,
+      1728
+    ],
+    "w": 1728,
+    "h": 1117
+  },
+  "look": "001ce831da37",
+  "shown": "2026-12-23",
+  "shown_time": "12:05"
 }
