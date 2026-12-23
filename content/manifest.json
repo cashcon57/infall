@@ -6049,54 +6049,6 @@
    "time": "12:49"
   },
   {
-   "id": "muffled-sound-without-air",
-   "title": "Muffled sound without air",
-   "text": "In space and on worlds without air, sounds are dull and muffled instead of silent. Your own breath, the suit fan and knocks through your boots come closer.",
-   "state": "in work",
-   "system": "sound",
-   "order": 2,
-   "steps": [
-    {
-     "text": "One rule for every sound, with tests",
-     "done": true
-    },
-    {
-     "text": "Breath, suit fan and knocks through the boots",
-     "done": false
-    },
-    {
-     "text": "Tried by ear",
-     "done": false
-    },
-    {
-     "text": "In a playable build",
-     "done": false
-    }
-   ],
-   "history": [
-    {
-     "date": "2026-12-23",
-     "time": "10:39",
-     "to": "in work",
-     "text": "Work started."
-    },
-    {
-     "date": "2026-12-23",
-     "time": "12:53",
-     "to": "in work",
-     "text": "Done: Breath, suit fan and knocks through the boots."
-    },
-    {
-     "date": "2026-12-23",
-     "time": "12:58",
-     "to": "in work",
-     "text": "Open again: Breath, suit fan and knocks through the boots."
-    }
-   ],
-   "date": "2026-12-23",
-   "time": "12:58"
-  },
-  {
    "id": "people-with-a-story-of-their-own",
    "title": "People with a story of their own",
    "text": "Hand-made characters you meet again on every visit, each with their own face, clothes, voice and story. They want things that have nothing to do with you, and they remember what you did.",
@@ -6243,6 +6195,60 @@
    ],
    "date": "2026-12-23",
    "time": "13:27"
+  },
+  {
+   "id": "muffled-sound-without-air",
+   "title": "Muffled sound without air",
+   "text": "In space and on worlds without air, sounds are dull and muffled instead of silent. Your own breath, the suit fan and knocks through your boots come closer.",
+   "state": "in work",
+   "system": "sound",
+   "order": 2,
+   "steps": [
+    {
+     "text": "One rule for every sound, with tests",
+     "done": true
+    },
+    {
+     "text": "Breath, suit fan and knocks through the boots",
+     "done": true
+    },
+    {
+     "text": "Tried by ear",
+     "done": false
+    },
+    {
+     "text": "In a playable build",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-23",
+     "time": "10:39",
+     "to": "in work",
+     "text": "Work started."
+    },
+    {
+     "date": "2026-12-23",
+     "time": "12:53",
+     "to": "in work",
+     "text": "Done: Breath, suit fan and knocks through the boots."
+    },
+    {
+     "date": "2026-12-23",
+     "time": "12:58",
+     "to": "in work",
+     "text": "Open again: Breath, suit fan and knocks through the boots."
+    },
+    {
+     "date": "2026-12-23",
+     "time": "16:13",
+     "to": "in work",
+     "text": "Done: Breath, suit fan and knocks through the boots."
+    }
+   ],
+   "date": "2026-12-23",
+   "time": "16:13"
   }
  ],
  "number": [
