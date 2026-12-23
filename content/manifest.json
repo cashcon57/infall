@@ -5574,6 +5574,50 @@
    "look": "57c57a45bb7b",
    "shown": "2026-12-23",
    "shown_time": "11:35"
+  },
+  {
+   "id": "clothes-that-tear-when-hit",
+   "title": "Clothes that tear when hit",
+   "text": "A bullet leaves a frayed hole in the cloth. Holes close together join into a slit, slits become loose flaps that swing and stick to wet skin, and after enough hits a sleeve or half a coat hangs off or falls to the ground. Each fabric tears in its own way: denim along the thread, linen fast, leather hardly at all. This also happens to your own clothes, and a coat full of holes is worth nothing when you sell it.",
+   "state": "planned",
+   "system": "gore",
+   "order": 2,
+   "needs": [
+    "layered-wounds",
+    "clothes-that-move"
+   ],
+   "steps": [
+    {
+     "text": "One coat tearing in ten pictures, outside the engine",
+     "done": false
+    },
+    {
+     "text": "Holes and tears in the engine",
+     "done": false
+    },
+    {
+     "text": "Loose pieces that swing in the wind",
+     "done": false
+    },
+    {
+     "text": "Four torn people nearby at 0.4 ms per frame",
+     "done": false
+    },
+    {
+     "text": "Repairs with visible patches",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-23",
+     "time": "11:46",
+     "to": "planned",
+     "text": "Added."
+    }
+   ],
+   "date": "2026-12-23",
+   "time": "11:46"
   }
  ],
  "number": [
