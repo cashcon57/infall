@@ -1,6 +1,6 @@
 {
   "id": "weather-that-arrives",
-  "state": "planned",
+  "state": "in work",
   "title": "Weather",
   "text": "A slow simulation of the air over each world produces wind, clouds, rain, snow and lightning. You can see a storm coming from miles away. When it hits, wind and dust push around anything that is not tied down, and it leaves wet or buried ground behind.",
   "date": "2026-12-22",

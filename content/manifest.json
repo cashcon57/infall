@@ -2711,7 +2711,7 @@
   },
   {
    "id": "weather-that-arrives",
-   "state": "planned",
+   "state": "in work",
    "title": "Weather",
    "text": "A slow simulation of the air over each world produces wind, clouds, rain, snow and lightning. You can see a storm coming from miles away. When it hits, wind and dust push around anything that is not tied down, and it leaves wet or buried ground behind.",
    "date": "2026-12-22",
@@ -2914,7 +2914,7 @@
   {
    "id": "build-8",
    "system": "play",
-   "state": "planned",
+   "state": "in work",
    "front": true,
    "date": "2026-12-23",
    "time": "01:15",
@@ -2984,7 +2984,7 @@
   {
    "id": "volumetric-clouds-everywhere",
    "system": "sky",
-   "state": "planned",
+   "state": "in work",
    "title": "Volumetric clouds everywhere",
    "text": "On every world with air, clouds will be real volumes that you can fly into, through and out of at the top. They cast shadows on land and sea and show up in the water's reflection. The limit is 3 ms per frame on the ground and 4 ms inside a cloud.",
    "date": "2026-12-23",
@@ -2993,7 +2993,7 @@
   {
    "id": "water-that-reacts",
    "system": "effects",
-   "state": "planned",
+   "state": "in work",
    "title": "Water that reacts",
    "text": "People, crates and bullets make waves, and breaking waves flow around bodies and push them. A ship flying low presses a dish into the water, blows foam and spray outward, and leaves a wake at least 300 meters long. The waves reach the shore and come back. The first place for it is the lagoon on Brine.",
    "date": "2026-12-23",
@@ -3029,7 +3029,7 @@
   {
    "id": "dust-under-ships",
    "system": "effects",
-   "state": "planned",
+   "state": "in work",
    "title": "Dust under ships",
    "text": "A landing ship blows up a low ring of dust that grows into a thick roll. With the engines idling, a thin layer keeps moving, and after takeoff the ring breaks up and drifts with the wind. The color comes from the ground, and snow, ash and spray work the same way. This comes first of the new effects.",
    "date": "2026-12-23",
