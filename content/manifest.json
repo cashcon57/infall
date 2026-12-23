@@ -2550,7 +2550,7 @@
    "state": "in work",
    "date": "2026-12-22",
    "title": "A ship interior that looks lived in",
-   "text": "197 small objects in the truck, such as tools, mugs, blankets and canned food. Loose ones slide and fall when the ship moves. They can still make the flight stutter, and a fix is being tested. The first pictures from the engine exist, and the faults seen in them are being fixed. This is planned for build 7.",
+   "text": "197 small objects in the truck, such as tools, mugs, blankets and canned food. Loose ones slide and fall when the ship moves. They made the flight stutter at first, and two test flights with the fix were smooth. All of this is merged and comes with build 7. The latest version has not been checked on screen yet.",
    "time": "22:58"
   },
   {
@@ -2625,11 +2625,11 @@
   {
    "id": "derelict-ships-you-can-repair-and-a-yard-that-se",
    "system": "ships",
-   "state": "planned",
+   "state": "in work",
    "date": "2026-12-23",
    "time": "00:49",
    "title": "Derelict ships you can repair, and a yard that sells ships",
-   "text": "You find a dead ship, go in with a lamp and find out what broke. Repairs to power, seals, engine and controls bring it back, and then you can fly it or sell it. At the yard you can buy and sell ships and add parts to your own, such as engines, tanks and hold racks. Work is starting with one derelict and one yard. Nothing of this is in the game yet."
+   "text": "You find a dead ship, go in with a lamp and find out what broke. Repairs to power, seals, engine and controls bring it back, and then you can fly it or sell it. At the yard you can buy and sell ships and add parts to your own, such as engines, tanks and hold racks. The first derelict can be repaired and flown in a test without graphics. Nothing of this is in the game yet."
   },
   {
    "id": "build-8",
@@ -3087,6 +3087,20 @@
    "time": "02:20",
    "title": "Scanner, four places to visit and a cargo hold are merged",
    "text": "One press of the scanner shows what is around you, with name and distance. From the ship it finds places many kilometers away. All 14 trade tests pass, and it comes with build 7. There are no pictures yet."
+  },
+  {
+   "id": "first-derelict-ship-can-be-repaired-in-a-test",
+   "date": "2026-12-23",
+   "time": "02:24",
+   "title": "First derelict ship can be repaired in a test",
+   "text": "An automated player went in, patched two holes, replaced a pump, repaired the controls, flew the ship and landed it again. This ran without graphics. The ship has no models in the engine yet and is planned for build 8."
+  },
+  {
+   "id": "all-parts-of-build-7-are-merged",
+   "date": "2026-12-23",
+   "time": "02:28",
+   "title": "All parts of build 7 are merged",
+   "text": "The player and the ship are in the main version now, including the new stairs and the objects inside the ship. The new flight passed two test runs without stutter. Next we look at everything on screen, then build 7 gets packed."
   }
  ]
 }
