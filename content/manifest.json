@@ -6267,6 +6267,42 @@
    ],
    "date": "2026-12-23",
    "time": "13:22"
+  },
+  {
+   "id": "call-your-ship-from-anywhere",
+   "title": "Call your ship from anywhere",
+   "text": "One button and your ship comes to you in about ten seconds, for free. She really flies in, kicks up dust, and lands nearby or hovers with the ramp down. In a fight she can crush, scatter and be shot at.",
+   "state": "planned",
+   "system": "flight",
+   "order": 1,
+   "steps": [
+    {
+     "text": "Button answers and the ship arrives",
+     "done": false
+    },
+    {
+     "text": "Finds a safe place to land, or hovers",
+     "done": false
+    },
+    {
+     "text": "Calling her into a fight",
+     "done": false
+    },
+    {
+     "text": "Tested 200 times on five worlds",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-23",
+     "time": "13:27",
+     "to": "planned",
+     "text": "Added."
+    }
+   ],
+   "date": "2026-12-23",
+   "time": "13:27"
   }
  ],
  "number": [
