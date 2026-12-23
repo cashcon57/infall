@@ -1,0 +1,27 @@
+{
+  "id": "finished-model-of-the-flying-robot-enemy",
+  "date": "2026-12-23",
+  "kind": "mockup",
+  "where": "render",
+  "title": "Finished model of the flying robot enemy",
+  "text": "The machine now has separate armor plates with worn paint, and a battery, cables, an ammunition belt and engines underneath. This is a preview of the model, made in Blender. It is not in the game yet.",
+  "time": "12:50",
+  "mark": "better",
+  "system": "combat",
+  "card": "machines-that-come-apart",
+  "picture": {
+    "name": "finished-model-of-the-flying-robot-enemy",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 2000,
+    "h": 1240
+  },
+  "alt": "Finished flying robot from the front: a narrow dark body with an orange eye between folded plates, engines on two arms and curved blades outside",
+  "before": "first-model-of-a-flying-robot-enemy",
+  "shows": [
+    "machines-that-come-apart",
+    "flying-robot-with-the-armor-removed"
+  ]
+}

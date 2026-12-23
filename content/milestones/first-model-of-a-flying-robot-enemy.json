@@ -9,9 +9,7 @@
   "mark": "new",
   "system": "combat",
   "card": "machines-that-come-apart",
-  "shows": [
-    "machines-that-come-apart"
-  ],
+  "shows": [],
   "picture": {
     "name": "first-model-of-a-flying-robot-enemy",
     "widths": [

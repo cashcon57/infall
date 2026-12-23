@@ -1,0 +1,23 @@
+{
+  "id": "forearm-wound-from-small-to-severe",
+  "date": "2026-12-23",
+  "kind": "mockup",
+  "where": "render",
+  "title": "Forearm wound from small to severe",
+  "text": "Six of ten stages of a new wound, from a small hole to an open forearm with torn skin, fat, muscle and bone. This is a preview made in Blender, not in the game yet.",
+  "time": "12:51",
+  "mark": "new",
+  "system": "gore",
+  "card": "layered-wounds",
+  "sensitive": true,
+  "picture": {
+    "name": "forearm-wound-from-small-to-severe",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 2184,
+    "h": 888
+  },
+  "alt": "Six stages of a forearm wound, from a small bleeding hole to a large open wound with muscle and bone"
+}

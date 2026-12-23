@@ -1,0 +1,26 @@
+{
+  "id": "a-deep-wound-closes-layer-by-layer",
+  "date": "2026-12-23",
+  "kind": "mockup",
+  "where": "render",
+  "title": "A deep wound closes layer by layer",
+  "text": "Bone comes first, then muscle, fat and skin. White threads pull the muscle together, and a fine mesh carries the new skin. This is a preview of the healing tool, made in Blender. It is not in the game yet.",
+  "time": "12:52",
+  "mark": "new",
+  "system": "gore",
+  "card": "a-device-that-heals-wounds",
+  "shows": [
+    "a-device-that-heals-wounds"
+  ],
+  "sensitive": true,
+  "picture": {
+    "name": "a-deep-wound-closes-layer-by-layer",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 2184,
+    "h": 888
+  },
+  "alt": "Six steps of a deep forearm wound closing: open wound with bone, white threads across the muscle, pale new muscle, white foam at the edges, a white mesh, and closed skin"
+}

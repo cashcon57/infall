@@ -1,0 +1,22 @@
+{
+  "id": "flying-robot-with-the-armor-removed",
+  "date": "2026-12-23",
+  "kind": "mockup",
+  "where": "render",
+  "title": "Flying robot with the armor removed",
+  "text": "The same model without the plates on one side. You see the battery, the ammunition belt and one of the engines.",
+  "time": "12:49",
+  "mark": "none",
+  "system": "combat",
+  "card": "machines-that-come-apart",
+  "picture": {
+    "name": "flying-robot-with-the-armor-removed",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 2000,
+    "h": 1240
+  },
+  "alt": "Flying robot from the side without its armor on one side: an orange battery pack, orange cables, an ammunition belt and a bare metal engine with heat colors"
+}

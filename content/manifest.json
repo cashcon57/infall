@@ -6887,9 +6887,7 @@
    "mark": "new",
    "system": "combat",
    "card": "machines-that-come-apart",
-   "shows": [
-    "machines-that-come-apart"
-   ],
+   "shows": [],
    "picture": {
     "name": "first-model-of-a-flying-robot-enemy",
     "widths": [
@@ -7024,6 +7022,115 @@
     "h": 1200
    },
    "alt": "Map view from low above the disc: the ocean world Brine large in front on the left, the black hole with its bright ring behind, four other worlds with names and distances, and a yellow course across the sky"
+  },
+  {
+   "id": "ship-sways-when-it-lands",
+   "date": "2026-12-23",
+   "title": "Ship sways when it lands",
+   "text": "On the way down the ship leans by 1 to 2 degrees and swings back in about four seconds. Its legs touch the ground one after another instead of all at once. This works in our flight simulation, outside the engine. It is not in the game yet.",
+   "time": "12:48",
+   "mark": "better",
+   "where": "test",
+   "system": "flight",
+   "card": "ships-that-sway-when-they-land"
+  },
+  {
+   "id": "flying-robot-with-the-armor-removed",
+   "date": "2026-12-23",
+   "kind": "mockup",
+   "where": "render",
+   "title": "Flying robot with the armor removed",
+   "text": "The same model without the plates on one side. You see the battery, the ammunition belt and one of the engines.",
+   "time": "12:49",
+   "mark": "none",
+   "system": "combat",
+   "card": "machines-that-come-apart",
+   "picture": {
+    "name": "flying-robot-with-the-armor-removed",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 2000,
+    "h": 1240
+   },
+   "alt": "Flying robot from the side without its armor on one side: an orange battery pack, orange cables, an ammunition belt and a bare metal engine with heat colors"
+  },
+  {
+   "id": "finished-model-of-the-flying-robot-enemy",
+   "date": "2026-12-23",
+   "kind": "mockup",
+   "where": "render",
+   "title": "Finished model of the flying robot enemy",
+   "text": "The machine now has separate armor plates with worn paint, and a battery, cables, an ammunition belt and engines underneath. This is a preview of the model, made in Blender. It is not in the game yet.",
+   "time": "12:50",
+   "mark": "better",
+   "system": "combat",
+   "card": "machines-that-come-apart",
+   "picture": {
+    "name": "finished-model-of-the-flying-robot-enemy",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 2000,
+    "h": 1240
+   },
+   "alt": "Finished flying robot from the front: a narrow dark body with an orange eye between folded plates, engines on two arms and curved blades outside",
+   "before": "first-model-of-a-flying-robot-enemy",
+   "shows": [
+    "machines-that-come-apart",
+    "flying-robot-with-the-armor-removed"
+   ]
+  },
+  {
+   "id": "forearm-wound-from-small-to-severe",
+   "date": "2026-12-23",
+   "kind": "mockup",
+   "where": "render",
+   "title": "Forearm wound from small to severe",
+   "text": "Six of ten stages of a new wound, from a small hole to an open forearm with torn skin, fat, muscle and bone. This is a preview made in Blender, not in the game yet.",
+   "time": "12:51",
+   "mark": "new",
+   "system": "gore",
+   "card": "layered-wounds",
+   "sensitive": true,
+   "picture": {
+    "name": "forearm-wound-from-small-to-severe",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 2184,
+    "h": 888
+   },
+   "alt": "Six stages of a forearm wound, from a small bleeding hole to a large open wound with muscle and bone"
+  },
+  {
+   "id": "a-deep-wound-closes-layer-by-layer",
+   "date": "2026-12-23",
+   "kind": "mockup",
+   "where": "render",
+   "title": "A deep wound closes layer by layer",
+   "text": "Bone comes first, then muscle, fat and skin. White threads pull the muscle together, and a fine mesh carries the new skin. This is a preview of the healing tool, made in Blender. It is not in the game yet.",
+   "time": "12:52",
+   "mark": "new",
+   "system": "gore",
+   "card": "a-device-that-heals-wounds",
+   "shows": [
+    "a-device-that-heals-wounds"
+   ],
+   "sensitive": true,
+   "picture": {
+    "name": "a-deep-wound-closes-layer-by-layer",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 2184,
+    "h": 888
+   },
+   "alt": "Six steps of a deep forearm wound closing: open wound with bone, white threads across the muscle, pale new muscle, white foam at the edges, a white mesh, and closed skin"
   }
  ]
 }
