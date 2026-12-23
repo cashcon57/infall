@@ -1,7 +1,7 @@
 {
   "id": "shadows-under-the-black-hole",
   "title": "Shadows under the black hole",
-  "text": "The light of the black hole comes from a bright ring with a dark middle, so shadows look different from ours. In our light simulation, posts, wires, arms and legs throw two shadows with light between them, and the shadows turn red. In a dark room, a small hole in the roof throws a bright ring onto the floor. You only see this while the sun is down. Left in the picture: a plain round lamp as in the game today. Right: the real shape of the light.",
+  "text": "The light of the black hole comes from a bright ring with a dark middle, so shadows look different from ours. In our light simulation, posts, wires, arms and legs throw two shadows with light between them, and the shadows turn red. In a dark room, a small hole in the roof throws a bright ring onto the floor. In the game today a second star drowns this out; it will be removed. Left in the picture: a plain round lamp as in the game today. Right: the real shape of the light.",
   "state": "testing",
   "system": "sky",
   "order": 2,

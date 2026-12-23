@@ -1,7 +1,7 @@
 {
   "id": "many-star-systems",
   "title": "Many star systems",
-  "text": "Each system gets its own star, laws, economy and look. You travel between them without loading screens.",
+  "text": "Each system gets its own star or black hole, laws, economy and look. You travel between them without loading screens.",
   "state": "planned",
   "system": "sky",
   "order": 3,

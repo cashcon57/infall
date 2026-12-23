@@ -2978,7 +2978,7 @@
   {
    "id": "many-star-systems",
    "title": "Many star systems",
-   "text": "Each system gets its own star, laws, economy and look. You travel between them without loading screens.",
+   "text": "Each system gets its own star or black hole, laws, economy and look. You travel between them without loading screens.",
    "state": "planned",
    "system": "sky",
    "order": 3,
@@ -5171,7 +5171,7 @@
   {
    "id": "shadows-under-the-black-hole",
    "title": "Shadows under the black hole",
-   "text": "The light of the black hole comes from a bright ring with a dark middle, so shadows look different from ours. In our light simulation, posts, wires, arms and legs throw two shadows with light between them, and the shadows turn red. In a dark room, a small hole in the roof throws a bright ring onto the floor. You only see this while the sun is down. Left in the picture: a plain round lamp as in the game today. Right: the real shape of the light.",
+   "text": "The light of the black hole comes from a bright ring with a dark middle, so shadows look different from ours. In our light simulation, posts, wires, arms and legs throw two shadows with light between them, and the shadows turn red. In a dark room, a small hole in the roof throws a bright ring onto the floor. In the game today a second star drowns this out; it will be removed. Left in the picture: a plain round lamp as in the game today. Right: the real shape of the light.",
    "state": "testing",
    "system": "sky",
    "order": 2,
@@ -5435,7 +5435,7 @@
   {
    "id": "the-black-hole-lights-every-world",
    "title": "The black hole lights every world",
-   "text": "On every world with the black hole in its sky, it will be the brightest light outdoors. Ground, water, people and clouds take their light and shadows from it. The star becomes a small companion with at most a tenth of that light. There will be no hidden extra lamps to brighten a face or a cliff. Until now the star was 10 to 50 times brighter. The ocean world and the moon Drouth come first.",
+   "text": "The black hole was once the star of this system. On every world with it in view, it will be the only large light outdoors: ground, water, people and clouds take their light and shadows from it. The second star that stands in the sky today will be removed, and there will be no hidden lamps to brighten a face or a cliff. Until now that star was 10 to 50 times brighter than the black hole. The ocean world and the moon Drouth come first.",
    "state": "in work",
    "system": "sky",
    "order": 1,
@@ -5452,7 +5452,7 @@
      "done": false
     },
     {
-     "text": "Extra lamps taken out of outdoor scenes",
+     "text": "The second star and extra lamps removed",
      "done": false
     },
     {
