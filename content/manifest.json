@@ -2244,7 +2244,7 @@
    "title": "A hit can count for the wrong part of the body",
    "wrong": "In a test of build 7, a deadly hit to the upper body was counted as a hit to the left leg. The death screen then named the leg too. This fault is in the released build 7.",
    "seen": "Seen in an automated test without graphics.",
-   "plan": "The game probably drops the right body part when the hit is more than 6 cm away from the skin, and picks the nearest one instead. We will test this next."
+   "plan": "In the next version the game named the right body part in all 616 checks of a test without graphics. Before, 40 were wrong. It is not in a build yet."
   },
   {
    "id": "cut-ore-sometimes-falls-through-the-ground",
@@ -2262,13 +2262,13 @@
    "id": "raiders-walk-into-you-when-you-stand-still",
    "category": "combat and controls",
    "priority": "high",
-   "state": "open",
+   "state": "in work",
    "date": "2026-12-23",
    "time": "03:46",
    "title": "Raiders walk into you when you stand still",
    "wrong": "If you stand still in the first raid, some raiders come so close that they stand inside you, and it takes about 45 hits until you die. In another test two raiders got stuck on the way and left, and the raid ended without a fight.",
    "seen": "Seen in an automated test of build 7 without graphics.",
-   "plan": "Raiders should keep their distance, and a player who stands in the open should be in more danger."
+   "plan": "The next version is fixed in tests without graphics. In 9 of 9 raids against a player who stands still, both raiders fight and stay at least 6 meters away. It is not in a build yet."
   },
   {
    "id": "you-start-the-game-with-empty-hands",
@@ -2960,6 +2960,15 @@
    },
    "alt": "A running gray mannequin in a blue work jacket, brown pants, leather gloves, boots and a belt with pouches",
    "made": "Movement simulated in Unreal, rendered outside of it on a gray fitting body."
+  },
+  {
+   "id": "modeled-organs-with-physics",
+   "system": "gore",
+   "state": "in work",
+   "title": "Modeled organs with physics",
+   "text": "Organs will be separate models at the right size, weight and place, held the way they are in a real body. They will move like wet tissue, stick, leave trails and come to rest, and whatever falls out will be missing inside. A setting will control how much of it you see.",
+   "date": "2026-12-23",
+   "time": "09:27"
   }
  ],
  "number": [
@@ -3481,6 +3490,13 @@
    "text": "Both stand in the cargo hold, and the furnace pours glowing metal into molds. The surfaces of the furnace and the crates are not good enough and will be replaced. Both are planned for build 8.",
    "date": "2026-12-23",
    "time": "09:00"
+  },
+  {
+   "id": "raiders-keep-fighting-when-you-stand-still",
+   "title": "Raiders keep fighting when you stand still",
+   "text": "In a test without graphics, raiders stayed at least 6 meters away and no longer got stuck on the way. The death screen also named the right body part in all 616 checks. Both fixes are for the next build.",
+   "date": "2026-12-23",
+   "time": "09:25"
   }
  ]
 }

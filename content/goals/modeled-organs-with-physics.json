@@ -1,0 +1,9 @@
+{
+  "id": "modeled-organs-with-physics",
+  "system": "gore",
+  "state": "in work",
+  "title": "Modeled organs with physics",
+  "text": "Organs will be separate models at the right size, weight and place, held the way they are in a real body. They will move like wet tissue, stick, leave trails and come to rest, and whatever falls out will be missing inside. A setting will control how much of it you see.",
+  "date": "2026-12-23",
+  "time": "09:27"
+}
