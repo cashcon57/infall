@@ -7117,6 +7117,28 @@
    "card": "build-7"
   },
   {
+   "id": "sand-tracks-with-thick-black-edges",
+   "mark": "none",
+   "where": "test",
+   "system": "land",
+   "kind": "engine",
+   "picture": {
+    "name": "sand-tracks-with-thick-black-edges",
+    "widths": [
+     960,
+     1280
+    ],
+    "w": 1280,
+    "h": 720
+   },
+   "title": "Sand tracks with thick black edges",
+   "alt": "Two tire tracks with thick black edges and a line of footprints in red gravel, with the player standing between them",
+   "text": "The tracks and footprints as they are in build 7.",
+   "card": "sand-with-tracks-and-footprints",
+   "date": "2026-12-23",
+   "time": "08:00"
+  },
+  {
    "id": "first-pictures-of-the-furnace-and-the-workbench",
    "title": "A furnace and a workbench in the ship",
    "text": "Both stand in the cargo hold, and the furnace pours glowing metal into molds. The surfaces of the furnace and the crates are not good enough and will be replaced. Both are planned for build 8.",
@@ -7956,28 +7978,6 @@
    "date": "2026-12-23"
   },
   {
-   "id": "sand-tracks-with-thick-black-edges",
-   "mark": "none",
-   "where": "test",
-   "system": "land",
-   "kind": "engine",
-   "picture": {
-    "name": "sand-tracks-with-thick-black-edges",
-    "widths": [
-     960,
-     1280
-    ],
-    "w": 1280,
-    "h": 900
-   },
-   "title": "Sand tracks with thick black edges",
-   "alt": "Two tire tracks with thick black edges and a line of footprints in red gravel, with the player standing between them",
-   "text": "The tracks and footprints as they are in build 7.",
-   "card": "sand-with-tracks-and-footprints",
-   "time": "16:55",
-   "date": "2026-12-23"
-  },
-  {
    "id": "tire-tracks-and-footprints-in-sand",
    "title": "Tire tracks and footprints in sand",
    "mark": "better",
@@ -7991,14 +7991,14 @@
      1280
     ],
     "w": 1280,
-    "h": 900
+    "h": 720
    },
    "alt": "The same tire tracks with thin edges, a line of boot prints and fewer black pits in the gravel",
    "text": "The thick black edges are gone, footprints read as boots and there are fewer black pits in the gravel. Tested in the game; it goes into the next version if it costs no extra time. Still open: the ground jumps a little when the camera turns fast.",
    "before": "sand-tracks-with-thick-black-edges",
    "card": "sand-with-tracks-and-footprints",
-   "time": "16:55",
-   "date": "2026-12-23"
+   "date": "2026-12-23",
+   "time": "16:55"
   }
  ]
 }

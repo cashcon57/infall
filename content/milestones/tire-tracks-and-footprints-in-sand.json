@@ -12,12 +12,12 @@
       1280
     ],
     "w": 1280,
-    "h": 900
+    "h": 720
   },
   "alt": "The same tire tracks with thin edges, a line of boot prints and fewer black pits in the gravel",
   "text": "The thick black edges are gone, footprints read as boots and there are fewer black pits in the gravel. Tested in the game; it goes into the next version if it costs no extra time. Still open: the ground jumps a little when the camera turns fast.",
   "before": "sand-tracks-with-thick-black-edges",
   "card": "sand-with-tracks-and-footprints",
-  "time": "16:55",
-  "date": "2026-12-23"
+  "date": "2026-12-23",
+  "time": "16:55"
 }
