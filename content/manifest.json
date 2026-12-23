@@ -2000,7 +2000,7 @@
    "title": "Clothes look like clay",
    "wrong": "The clothes of the player and the raiders look molded. The folds are too shallow, the fabric pattern is too fine to see, and there are no hems or seams.",
    "seen": "Look at the player or a raider up close.",
-   "plan": "New clothes made from sewing patterns, with simulated folds and scanned fabrics. The first version of the player's outfit exists in Blender. Its straps still float above the jacket, so it does not go into the game yet."
+   "plan": "New clothes made from sewing patterns, with simulated folds and scanned fabrics. The player's outfit is finished in Blender, and its floating straps are removed. It is still being tested in motion and is planned for build 8."
   },
   {
    "id": "you-get-hit-before-you-hear-the-shot",
@@ -2662,14 +2662,15 @@
    "picture": {
     "name": "new-clothes-for-the-player",
     "widths": [
-     860
+     960,
+     1400
     ],
-    "w": 860,
-    "h": 500
+    "w": 1400,
+    "h": 860
    },
    "made": "Blender render in neutral light.",
-   "alt": "Close view of a worn blue denim sleeve with a stitched cuff and a brown leather work glove.",
-   "text": "Jacket, pants, gloves, belt and cap are made from sewing patterns, and the folds are simulated on the body. They are not in the game yet. The shoulder straps still stand off the back and have to be fixed first."
+   "alt": "Blender render of a worn blue denim jacket with stitched seams, metal buttons and a patched sleeve over a beige shirt",
+   "text": "Jacket, shirt, pants, gloves, belt and cap are made from sewing patterns, and the folds are simulated on the body. The shoulder straps that stood off the back are removed. The movement test is not finished, and the clothes are not in the game yet."
   },
   {
    "id": "clothes-that-move",
@@ -3121,7 +3122,7 @@
    "date": "2026-12-23",
    "time": "03:12",
    "title": "Test copy of build 7 is packed",
-   "text": "The tests on it run now, first without graphics. It replaces build 6 only after somebody has looked at it on screen."
+   "text": "It passes 19 of 19 checks in the automated playthrough without graphics, including saving and loading. In one of five test runs the first raid had many long frames, and we are looking for the cause. It replaces build 6 only after somebody has looked at it on screen."
   }
  ]
 }

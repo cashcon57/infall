@@ -8,5 +8,5 @@
   "title": "Clothes look like clay",
   "wrong": "The clothes of the player and the raiders look molded. The folds are too shallow, the fabric pattern is too fine to see, and there are no hems or seams.",
   "seen": "Look at the player or a raider up close.",
-  "plan": "New clothes made from sewing patterns, with simulated folds and scanned fabrics. The first version of the player's outfit exists in Blender. Its straps still float above the jacket, so it does not go into the game yet."
+  "plan": "New clothes made from sewing patterns, with simulated folds and scanned fabrics. The player's outfit is finished in Blender, and its floating straps are removed. It is still being tested in motion and is planned for build 8."
 }

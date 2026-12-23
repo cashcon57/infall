@@ -3,5 +3,5 @@
   "date": "2026-12-23",
   "time": "03:12",
   "title": "Test copy of build 7 is packed",
-  "text": "The tests on it run now, first without graphics. It replaces build 6 only after somebody has looked at it on screen."
+  "text": "It passes 19 of 19 checks in the automated playthrough without graphics, including saving and loading. In one of five test runs the first raid had many long frames, and we are looking for the cause. It replaces build 6 only after somebody has looked at it on screen."
 }
