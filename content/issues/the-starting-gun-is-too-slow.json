@@ -5,7 +5,7 @@
   "title": "The starting gun is too slow",
   "wrong": "The first gun fires a shot or two and then has to be reloaded. That is hard to use while aiming is still imprecise.",
   "seen": "Fight the first two raiders with the Doorknocker.",
-  "plan": "Start with the Grinder, which fires 12 rounds a second. The change is written but not in a build yet.",
+  "plan": "Start with the Grinder, which fires 12 rounds a second. In a test its damage at 30 meters was far too low, so that is being changed too.",
   "state": "in work",
   "date": "2026-12-22",
   "time": "22:36"

@@ -1,11 +1,11 @@
 {
   "id": "skin-lacks-detail",
   "category": "people and animation",
-  "priority": "medium",
-  "title": "Skin lacks detail",
-  "wrong": "The skin of the characters shows too little fine detail.",
+  "priority": "high",
+  "title": "Skin, eyes and hair look rough",
+  "wrong": "Skin shows too little fine detail, and eyes and hair do not look natural yet.",
   "seen": "Look at a character up close.",
-  "plan": "Add finer skin detail for close views.",
+  "plan": "Skin, eyes and hair of all characters are being reworked.",
   "state": "in work",
   "date": "2026-12-22",
   "time": "22:44"

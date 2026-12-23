@@ -1838,9 +1838,9 @@
    "category": "gore",
    "priority": "critical",
    "title": "Raiders hardly show any blood",
-   "wrong": "When you shoot a raider from a distance, you see almost no blood on the body or the ground. Shotgun pellets that arrive one at a time often leave no wound at all.",
-   "seen": "Shoot a raider from about 20 meters.",
-   "plan": "The missing pellet wounds are fixed in code but not tested yet. Blood stains will show from farther away, and raiders will wear lighter clothes.",
+   "wrong": "When you shoot a raider, you see almost no blood on the body or the ground. In a test of the next build, five hits from 10 meters left no mark on the clothes, and nothing was visible at 30 meters.",
+   "seen": "Shoot a raider from 10 meters or more.",
+   "plan": "A stain on the clothes at every hit, a puddle under the body within two seconds, and a spray you can see from 30 meters. Raiders will also wear lighter clothes.",
    "state": "in work",
    "date": "2026-12-22",
    "time": "22:36"
@@ -1864,7 +1864,7 @@
    "title": "The starting gun is too slow",
    "wrong": "The first gun fires a shot or two and then has to be reloaded. That is hard to use while aiming is still imprecise.",
    "seen": "Fight the first two raiders with the Doorknocker.",
-   "plan": "Start with the Grinder, which fires 12 rounds a second. The change is written but not in a build yet.",
+   "plan": "Start with the Grinder, which fires 12 rounds a second. In a test its damage at 30 meters was far too low, so that is being changed too.",
    "state": "in work",
    "date": "2026-12-22",
    "time": "22:36"
@@ -1884,11 +1884,11 @@
   {
    "id": "skin-lacks-detail",
    "category": "people and animation",
-   "priority": "medium",
-   "title": "Skin lacks detail",
-   "wrong": "The skin of the characters shows too little fine detail.",
+   "priority": "high",
+   "title": "Skin, eyes and hair look rough",
+   "wrong": "Skin shows too little fine detail, and eyes and hair do not look natural yet.",
    "seen": "Look at a character up close.",
-   "plan": "Add finer skin detail for close views.",
+   "plan": "Skin, eyes and hair of all characters are being reworked.",
    "state": "in work",
    "date": "2026-12-22",
    "time": "22:44"
@@ -1949,9 +1949,9 @@
    "date": "2026-12-22",
    "time": "22:57",
    "title": "Clothes look like clay",
-   "wrong": "The raiders' coats and hoods look molded. The folds are too shallow, the fabric pattern is too fine to see, and there are no seams or frayed edges.",
-   "seen": "Stand next to a raider.",
-   "plan": "New clothes for the first raider, with folds from a cloth simulation, coarser fabric, hems and loose threads."
+   "wrong": "The clothes of the player and the raiders look molded. The folds are too shallow, the fabric pattern is too fine to see, and there are no hems or seams.",
+   "seen": "Look at the player or a raider up close.",
+   "plan": "New clothes made from sewing patterns, with simulated folds and scanned fabrics. The player's outfit comes first."
   },
   {
    "id": "you-get-hit-before-you-hear-the-shot",
@@ -2001,7 +2001,7 @@
    "id": "a-ship-you-owe-money-for",
    "state": "in work",
    "title": "Your first ship, bought on credit",
-   "text": "You live in it, work out of it and still have payments to make. It has a cargo crane, a ramp and room to move around inside.",
+   "text": "You live in it, work out of it and still have payments to make. The truck is in the playable build, and you can walk in and fly it. There are no payments yet.",
    "date": "2026-12-22",
    "time": "12:20",
    "system": "ships",
@@ -2014,9 +2014,9 @@
     "w": 1920,
     "h": 1080
    },
-   "alt": "The worn yellow ship from behind on desert ground with its ramp open and a crane.",
+   "alt": "A worn yellow truck-like spaceship with an open cargo hold. A crane lifts a crate, and a person stands on the ramp.",
    "kind": "goal",
-   "made": "Blender render of the bush plane, one of three candidates."
+   "made": "Blender render of the truck."
   },
   {
    "id": "a-spaceport",
@@ -2038,9 +2038,9 @@
   },
   {
    "id": "animals-that-have-other-things-to-do",
-   "state": "idea",
+   "state": "planned",
    "title": "Wildlife",
-   "text": "Animals that graze, sleep, hunt and run away whether or not you are there. Some are friendly, some glow, some will kill you.",
+   "text": "Animals that graze, sleep, hunt and run away whether or not you are there. Some are friendly, some glow, some will kill you. The first one, a large shaggy grazer, walks around in a test scene in Unreal.",
    "date": "2026-12-22",
    "time": "12:20",
    "system": "wildlife",
@@ -2061,7 +2061,7 @@
    "id": "battles-between-hundreds-of-ships",
    "state": "planned",
    "title": "Fleet battles",
-   "text": "Hundreds of ships in one fight that you can watch from a distance or fly into.",
+   "text": "Hundreds of ships in one fight that you can watch from a distance or fly into. Orders, formations and losses for 600 ships exist as a test in Unreal, but not in the playable build.",
    "date": "2026-12-22",
    "time": "12:20",
    "system": "ships",
@@ -2759,6 +2759,13 @@
    "time": "23:30",
    "title": "Work started on a second world and on things to do after the landing",
    "text": "The second world is called Brine. Both are at the top of the Next page."
+  },
+  {
+   "id": "first-tests-of-the-next-build",
+   "date": "2026-12-22",
+   "time": "23:35",
+   "title": "First tests of the next build",
+   "text": "Blood is still too weak from 10 meters on, and the new starting gun does too little damage at 30 meters. Both are being changed."
   }
  ]
 }

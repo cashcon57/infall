@@ -2,7 +2,7 @@
   "id": "battles-between-hundreds-of-ships",
   "state": "planned",
   "title": "Fleet battles",
-  "text": "Hundreds of ships in one fight that you can watch from a distance or fly into.",
+  "text": "Hundreds of ships in one fight that you can watch from a distance or fly into. Orders, formations and losses for 600 ships exist as a test in Unreal, but not in the playable build.",
   "date": "2026-12-22",
   "time": "12:20",
   "system": "ships",
