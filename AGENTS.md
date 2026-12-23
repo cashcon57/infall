@@ -19,7 +19,8 @@ If it prints `STOPPED: ...`, nothing was changed, and the sentence says why. Add
     tools/showcase.sh goal --state planned --system ships --title "A second-hand ship with a past" --text "Cheap, sixty years old, and somebody has painted over something."
     tools/showcase.sh milestone --time 12:22 --title "A market for ships, on paper" --text "Leaders invent, followers copy it cheaper and a little worse."
     tools/showcase.sh number --scene "The alley at night" --ms 28.4 --size 3456x2234 --inner 50 --text "Same place, cheaper reflections" --parts "Reflections=3.9, Lamps=5.5"
-With `--mode Beauty --target 30` the picture modes of a scene stand side by side. Write a scene in the same words each time, then its points join up in one chart.
+With `--mode Beauty --target 30` the picture modes of a scene stand side by side. `goal --front` puts something at the top of "Next". The four newest milestones stand under "Latest" on the first page.
+Write a scene in the same words each time, then its points join up in one chart.
 
 ## Change, remove, many at once
     tools/showcase.sh edit rubbish-that-behaves-like-rubbish 'text=Kick a trash bag and it sags and spills.' state=done

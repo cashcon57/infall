@@ -12,11 +12,16 @@ x = html.escape
 
 def day(s, year=True):
     d = datetime.date.fromisoformat(s)
-    return f"{d.day} {d:%B}" + (f" {d.year}" if year else "")
+    return f"{d:%B} {d.day}" + (f", {d.year}" if year else "")
+
+
+def clock(t):
+    h, m = t.split(":")
+    return f"{int(h) % 12 or 12}:{m} {'AM' if int(h) < 12 else 'PM'}"
 
 
 def when(e):
-    return f'<time datetime="{e["date"]}T{e["time"]}">{day(e["date"])}, {e["time"]}</time>'
+    return f'<time datetime="{e["date"]}T{e["time"]}">{day(e["date"])}, {clock(e["time"])}</time>'
 
 
 def tag(kind, short=False):
@@ -141,7 +146,9 @@ def page_now(data, names, stamp):
 <div class="words"><p class="system">{names[i]}</p><h2>{x(s["title"])}</h2><p>{x(s["text"])}</p><p class="dim">{when(s)}</p>{more}</div>
 </article>"""
     none = "".join(f'<li id="{i}"><p class="system">{names[i]}</p><h3>{x(s["title"])}</h3><p>{x(s["text"])}</p><p class="nopic">No image yet</p></li>' for i, s in without)
-    body = block(hi, hero, True) + legend + "".join(block(i, s) for i, s in rest)
+    latest = "".join(f'<li><time datetime="{m["date"]}T{m["time"]}">{day(m["date"], False)}, {clock(m["time"])}</time><div><h3>{x(m["title"])}</h3><p>{x(m["text"])}</p></div></li>' for m in reversed(data["milestone"][-4:]))
+    latest = f'<section class="latest"><h2>Latest</h2><div><ol>{latest}</ol><p class="more"><a href="then.html#timeline">See the full timeline</a></p></div></section>'
+    body = latest + block(hi, hero, True) + legend + "".join(block(i, s) for i, s in rest)
     if none:
         body += f'<section class="without"><h2>No image yet</h2><ul>{none}</ul></section>'
     body += f'<p class="onward"><a href="issues.html">See {openi} open issues</a></p>'
@@ -166,12 +173,12 @@ def page_then(data, names, stamp):
 
         def info(s):
             return (f'data-src="pics/{s["picture"]["name"]}-{s["picture"]["widths"][0]}.webp" data-big="{big(s)}" data-alt="{x(s["alt"])}" '
-                    f'data-kind="{s["kind"]}" data-label="{KIND_SHORT[s["kind"]]}" data-title="{x(s["title"])}" data-text="{x(s["text"])}" data-when="{day(s["date"], False)}, {s["time"]}"')
+                    f'data-kind="{s["kind"]}" data-label="{KIND_SHORT[s["kind"]]}" data-title="{x(s["title"])}" data-text="{x(s["text"])}" data-when="{day(s["date"], False)}, {clock(s["time"])}"')
         strip = ""
         if len(states) > 2:
             strip = '<div class="strip" role="group" aria-label="Choose the older picture">' + "".join(
                 f'<button type="button" aria-pressed="{"true" if s is before else "false"}" {info(s)}>'
-                f'<span class="when">{day(s["date"], False)}, {s["time"]}</span><span class="what">{x(s["title"])}</span></button>' for s in states[:-1]) + "</div>"
+                f'<span class="when">{day(s["date"], False)}, {clock(s["time"])}</span><span class="what">{x(s["title"])}</span></button>' for s in states[:-1]) + "</div>"
         out.append(f"""<section class="compare" id="{i}">
 <h2>{name}</h2>
 <div class="slider{' sensitive' if sens else ''}" style="--ratio:{ratio:.4f}">
@@ -180,15 +187,15 @@ def page_then(data, names, stamp):
 <input type="range" min="0" max="100" value="50" step="1" aria-label="{name}: share of the older picture">
 <span class="grip" aria-hidden="true"></span>
 {veil(big(last)) if sens else ""}</div>
-<div class="pair"><div class="was"><p class="dim">Then, <span class="t-when">{day(before["date"], False)}, {before["time"]}</span></p><h3>{x(before["title"])}</h3><p class="t-text">{x(before["text"])}</p></div>
-<div class="is"><p class="dim">Now, {day(last["date"], False)}, {last["time"]}</p><h3>{x(last["title"])}</h3><p>{x(last["text"])}</p></div></div>
+<div class="pair"><div class="was"><p class="dim">Then, <span class="t-when">{day(before["date"], False)}, {clock(before["time"])}</span></p><h3>{x(before["title"])}</h3><p class="t-text">{x(before["text"])}</p></div>
+<div class="is"><p class="dim">Now, {day(last["date"], False)}, {clock(last["time"])}</p><h3>{x(last["title"])}</h3><p>{x(last["text"])}</p></div></div>
 {strip}</section>""")
     days = {}
     for m in data["milestone"]:
         days.setdefault(m["date"], []).append(m)
     line = ""
     for d in sorted(days, reverse=True):
-        items = "".join(f'<li><time datetime="{m["date"]}T{m["time"]}">{m["time"]}</time><div><h4>{x(m["title"])}</h4><p>{x(m["text"])}</p></div></li>' for m in reversed(days[d]))
+        items = "".join(f'<li><time datetime="{m["date"]}T{m["time"]}">{clock(m["time"])}</time><div><h4>{x(m["title"])}</h4><p>{x(m["text"])}</p></div></li>' for m in reversed(days[d]))
         line += f"<h3>{day(d)}</h3><ol reversed>{items}</ol>"
     body = f"""<header class="head"><h1>Then and now</h1><p class="lead">Drag the slider to compare. Older is on the left, newer on the right.</p>
 <p><a href="#timeline">Go to the timeline</a></p></header>
@@ -225,7 +232,8 @@ def page_issues(data, names, stamp):
 
 def page_next(data, names, stamp):
     order = {"in work": 0, "planned": 1, "idea": 2, "done": 3}
-    goals = sorted(data["goal"], key=lambda g: (bool(g.get("sensitive")), order[g["state"]]))
+    first = [g for g in reversed(data["goal"]) if g.get("front") and g["state"] != "done"]
+    goals = sorted((g for g in data["goal"] if g not in first), key=lambda g: (bool(g.get("sensitive")), order[g["state"]]))
     word = {"in work": "In progress", "planned": "Planned", "idea": "Idea", "done": "Done"}
 
     def text(g, h):
@@ -233,7 +241,10 @@ def page_next(data, names, stamp):
         return f'<p class="st g-{g["state"].replace(" ", "-")}">{word[g["state"]]}</p><{h}>{x(g["title"])}</{h}><p>{x(g["text"])}</p>{made}'
     pics = "".join(f'<article class="goal" id="{g["id"]}">{figure(g, "(min-width: 900px) 48vw, 100vw")}<div class="words">{text(g, "h2")}</div></article>' for g in goals if g.get("picture"))
     bare = "".join(f'<li id="{g["id"]}">{text(g, "h3")}<p class="nopic">No image yet</p></li>' for g in goals if not g.get("picture"))
+    top = "".join(f'<li id="{g["id"]}"><p class="st g-{g["state"].replace(" ", "-")}">{word[g["state"]]}</p><h3>{x(g["title"])}</h3><div><p>{x(g["text"])}</p>{figure(g, "(min-width: 900px) 48vw, 100vw") if g.get("picture") else ""}</div></li>' for g in first)
+    top = f'<section class="top"><h2>Top of the list</h2><ol>{top}</ol></section>' if first else ""
     body = f"""<header class="head"><h1>Next</h1><p class="lead">Planned features. The images show the direction, not the current game. Some are from the old Godot version.</p></header>
+{top}
 <div class="goals">{pics}</div>
 <section class="without"><h2>Planned, no image yet</h2><ul>{bare}</ul></section>"""
     return shell("next", "Next", body, "Planned features for INFALL.", stamp)
@@ -249,7 +260,7 @@ def bars(rows):
 
 
 def table(ns, modes=False):
-    rows = "".join(f'<tr><td>{day(n["date"])}, {n["time"]}</td>{"<td>" + x(n.get("mode", "")) + "</td>" if modes else ""}<td class="n">{f1(n["ms"])}</td><td class="n">{1000 / n["ms"]:.0f}</td>'
+    rows = "".join(f'<tr><td>{day(n["date"])}, {clock(n["time"])}</td>{"<td>" + x(n.get("mode", "")) + "</td>" if modes else ""}<td class="n">{f1(n["ms"])}</td><td class="n">{1000 / n["ms"]:.0f}</td>'
                    f'<td>{n["size"]}{", inner size " + format(n["inner"], "g") + " %" if n.get("inner") else ""}</td><td>{x(n["text"])}</td></tr>' for n in reversed(ns))
     return (f'<h3>All measurements</h3><div class="scroll" tabindex="0" role="region" aria-label="Table of measurements"><table><thead><tr><th>When</th>{"<th>Mode</th>" if modes else ""}'
             f'<th class="n">ms</th><th class="n">fps</th><th>Size</th><th>What was measured</th></tr></thead><tbody>{rows}</tbody></table></div>')
@@ -273,7 +284,7 @@ def scene_line(scene, ns):
     at = lambda k: 50 if len(ns) == 1 else 8 + 84 * k / (len(ns) - 1)
     lines = "".join(f'<div class="target{" goal" if t == 25.0 else ""}" style="bottom:{pct(t)}"><span><b>{f1(t)} ms</b> {a}, {b}</span></div>' for t, a, b in TARGETS)
     path = " ".join(f"{'M' if k == 0 else 'L'}{at(k):.2f} {100 - 100 * n['ms'] / top:.2f}" for k, n in enumerate(ns))
-    dots = "".join(f'<button type="button" class="dot{" last" if n is last else ""}" style="left:{at(k):.2f}%;bottom:{pct(n["ms"])}" aria-label="{f1(n["ms"])} milliseconds, {day(n["date"])}, {n["time"]}"><span class="tip"><b>{f1(n["ms"])} ms</b><span>{day(n["date"], False)}, {n["time"]}</span></span></button>' for k, n in enumerate(ns))
+    dots = "".join(f'<button type="button" class="dot{" last" if n is last else ""}" style="left:{at(k):.2f}%;bottom:{pct(n["ms"])}" aria-label="{f1(n["ms"])} milliseconds, {day(n["date"])}, {clock(n["time"])}"><span class="tip"><b>{f1(n["ms"])} ms</b><span>{day(n["date"], False)}, {clock(n["time"])}</span></span></button>' for k, n in enumerate(ns))
     gap = last["ms"] - 25.0
     verdict = f"{f1(gap)} ms over the 40 fps target." if gap > 0 else f"{f1(-gap)} ms under the 40 fps target."
     parts = ""
@@ -281,7 +292,7 @@ def scene_line(scene, ns):
     if split:
         rest = round(split["ms"] - sum(p["ms"] for p in split["parts"]), 1)
         rows = [(p["name"], p["ms"], False) for p in sorted(split["parts"], key=lambda p: -p["ms"])] + ([("Everything else", rest, True)] if rest > 0 else [])
-        parts = f'<h3>Where the {f1(split["ms"])} ms of {day(split["date"], False)}, {split["time"]} go</h3><ul class="parts">{bars(rows)}</ul>'
+        parts = f'<h3>Where the {f1(split["ms"])} ms of {day(split["date"], False)}, {clock(split["time"])} go</h3><ul class="parts">{bars(rows)}</ul>'
     single = '<p class="dim">Only one measurement so far.</p>' if len(ns) == 1 else ""
     return f"""<section class="scene"><h2>{x(scene)}</h2><p class="lead">{f1(last["ms"])} ms per frame. {verdict}</p>
 <div class="chart" role="group" aria-label="Milliseconds per frame, {x(scene)}. Lower is better"><p class="axis">Milliseconds per frame, lower is better</p><div class="plot">{lines}<div class="pts"><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="{path}" vector-effect="non-scaling-stroke"/></svg>{dots}</div></div></div>

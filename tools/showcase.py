@@ -17,7 +17,7 @@ FOLDERS = {"state": "states", "issue": "issues", "goal": "goals", "number": "num
 FIELDS = {  # needed, allowed besides
     "state": ({"system", "title", "text", "date", "time"}, {"kind", "picture", "alt", "sensitive", "front", "video"}),
     "issue": ({"category", "priority", "title", "wrong", "seen", "plan", "state", "date", "time"}, {"solved", "how", "picture", "alt", "kind", "sensitive"}),
-    "goal": ({"title", "text", "state", "date", "time"}, {"system", "kind", "picture", "alt", "made", "sensitive"}),
+    "goal": ({"title", "text", "state", "date", "time"}, {"system", "kind", "picture", "alt", "made", "sensitive", "front"}),
     "number": ({"scene", "ms", "size", "text", "date", "time"}, {"inner", "parts", "mode", "target"}),
     "milestone": ({"title", "text", "date", "time"}, set()),
 }
@@ -549,6 +549,7 @@ def main():
     s.add_argument("--title", required=True), s.add_argument("--text", required=True, help="what it should feel like")
     s.add_argument("--state", default="idea", help=", ".join(GOAL_STATES)), s.add_argument("--system", help=ids)
     s.add_argument("--made", help="how the picture was made, if that needs saying")
+    s.add_argument("--front", action="store_true", help="put it at the top of the Next page")
     s = cmd("number", "A measured frame time")
     s.add_argument("--scene", required=True, help="write the same scene in the same words, then the points join up")
     s.add_argument("--ms", required=True), s.add_argument("--size", required=True, help="3456x2234")
