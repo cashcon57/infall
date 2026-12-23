@@ -179,7 +179,11 @@ def log_rows(data):
             if mark == "none" or e["id"] in folded or (kind == "issue" and e["state"] != "solved"):
                 continue
             at = {"issue": ("solved", "solved_time"), "card": ("date", "time") if e.get("state") == "in the game" else ("shown", "shown_time")}.get(kind, ("date", "time"))
-            shots = [q for q in [e, *(every[i] for i in e.get("shows", []) if i in every)] if q.get("picture")]
+            shots, seen = [], set()
+            for q in [e, *(every[i] for i in e.get("shows", []) if i in every)]:      # the same picture only once
+                if q.get("picture") and (q.get("alt") or q["id"]) not in seen:
+                    shots.append(q)
+                    seen.add(q.get("alt") or q["id"])
             k = shots[0].get("kind") if shots else ""
             where = e.get("where") or ("game" if e.get("build") and (kind != "card" or e["state"] == "in the game") else {"mockup": "render", "old": "old"}.get(k, "test"))
             rows.append({"id": e["id"], "from": kind, "mark": mark, "area": e.get("system") or AREA_OF.get(e.get("category"), e.get("category", "tools")),
@@ -205,19 +209,18 @@ def page_progress(data, names, stamp):
     def media(r):
         if not r["shots"]:
             return ""
+        rest = lambda qs: '<div class="shots">' + "".join(shot(q, "(min-width: 900px) 20vw, 50vw", x(q["title"])) for q in qs) + "</div>" if qs else ""
         if r["before"] and r["before"].get("picture"):
             old, new = r["before"], r["shots"][0]
             half = "(min-width: 900px) 38vw, 100vw"
             return (f'<div class="twin">{shot(old, half, f"Before, {day(old['date'], False)}, {clock(old['time'])}")}'
-                    f'{shot(new, half, "After")}</div>')
+                    f'{shot(new, half, "After")}</div>{rest(r["shots"][1:])}')
         main, more = r["shots"][0], r["shots"][1:]
         if r["stale"] and more:      # the picture of an issue shows the fault, the first one it points to shows the result
             return (f'<div class="twin">{shot(main, "(min-width: 900px) 38vw, 100vw", "Before the fix")}'
                     f'{shot(more[0], "(min-width: 900px) 38vw, 100vw", "After")}</div>')
         out = shot(main, "(min-width: 900px) 60vw, 100vw", "Before the fix. There is no picture of the result yet." if r["stale"] else "")
-        if more:
-            out += '<div class="shots">' + "".join(shot(q, "(min-width: 900px) 20vw, 50vw", x(q["title"])) for q in more) + "</div>"
-        return out
+        return out + rest(more)
     days = {}
     for r in rows:
         days.setdefault(r["date"], []).append(r)

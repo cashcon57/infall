@@ -367,6 +367,9 @@ def make_picture(root, source, name, crop=None, sensitive=False):
         if x != w:
             cmd += ["-resize", x, 0]
         run(*cmd, src, "-o", root / "pics" / f"{name}-{x}.webp")
+    for f in (root / "pics").glob(f"{name}-*.webp"):      # sizes of an earlier picture with this name
+        if (n := re.fullmatch(re.escape(name) + r"-(\d+)\.webp", f.name)) and int(n[1]) not in widths:
+            f.unlink()
     if sensitive:
         big = root / "pics" / f"{name}-{widths[0]}.webp"
         run("magick", big, "-resize", "24x", "-blur", "0x2", "-modulate", "55,45", "-strip", "-quality", "60", root / "pics" / f"{name}-veil.webp")

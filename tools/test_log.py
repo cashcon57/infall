@@ -68,5 +68,33 @@ def taken_back():
     print("FAIL" if got else "ok  ", f"a card that is taken back is gone everywhere ({tied})", got or "")
 
 
+def pictures():
+    """A smaller picture under an old name leaves no old size behind; an entry shows its before, its after and what it folds in, each once."""
+    global failed
+    with tempfile.TemporaryDirectory() as t:
+        root = pathlib.Path(t) / "site"
+        shutil.copytree(HERE, root, ignore=shutil.ignore_patterns(".git"))
+        for n, size in (("wide", "1920x1080"), ("small", "1700x1000"), ("tall", "1200x1500")):
+            s.run("magick", "-size", size, "gradient:red-blue", pathlib.Path(t) / f"{n}.png")
+        s.make_picture(root, pathlib.Path(t) / "wide.png", "test-picture")
+        s.make_picture(root, pathlib.Path(t) / "small.png", "test-picture")
+        left = sorted(f.name for f in (root / "pics").glob("test-picture-*"))
+        ok = left == ["test-picture-1700.webp", "test-picture-960.webp"]
+        failed += not ok
+        print("ok  " if ok else "FAIL", "a smaller picture leaves no old size behind", "" if ok else left)
+        (root / "pics" / "test-picture-960.webp").unlink(), (root / "pics" / "test-picture-1700.webp").unlink()
+        P = dict(M, mark="new", system="ships", kind="engine", where="test")
+        for title, file, more in (("Log old", "wide", {}), ("Log side", "tall", {}), ("Log twin", "small", {"alt": "The new one"}), ("Log main", "small", {"alt": "The new one", "before": "log-old", "shows": ["log-side", "log-twin"]})):
+            s.add(root, "milestone", {**P, "title": title, "alt": title, "picture": str(pathlib.Path(t) / f"{file}.png"), **more})
+        s.build(root)
+        page = (root / "progress.html").read_text()
+        entry = page[page.index('id="log-main"'):].split("</li>")[0]
+        got = [n for n in ("log-old", "log-main", "log-side", "log-twin") if f"pics/{n}-960.webp" in entry]
+        ok = got == ["log-old", "log-main", "log-side"]
+        failed += not ok
+        print("ok  " if ok else "FAIL", "before, after and folded pictures, each once", "" if ok else got)
+
+
 taken_back()
+pictures()
 sys.exit(failed)
