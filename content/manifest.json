@@ -2012,7 +2012,7 @@
    "title": "You get hit before you hear the shot",
    "wrong": "A raider's shot is faster than its own sound. At 23 meters it arrives 35 ms earlier, so a deadly hit seems to come out of nowhere.",
    "seen": "Get shot by a raider from about 20 meters.",
-   "plan": "Raiders' shots now fly at 300 meters per second at most. In a test, all 19 shots that hit the player were heard 17 to 52 ms before the hit. Gunshots will also skip the filter that muffles sounds at low health. When many guns fired at once, the game dropped the newest shots, and that is fixed too. All of this is planned for build 7 and still has to be checked in a full raid."
+   "plan": "Raiders' shots now fly at 300 meters per second at most. Gunshots will also skip the filter that muffles sounds at low health. When many guns fired at once, the game dropped the newest shots, and that is fixed too. In a recording of both raids, every shot that hit the player could be heard before the hit. All of this comes with build 7."
   },
   {
    "id": "a-raid-sometimes-never-ends",
@@ -3108,6 +3108,13 @@
    "time": "02:50",
    "title": "Missing gunshot sounds fixed for build 7",
    "text": "When many guns fired at once, the game dropped the newest shots. In a worst-case test only 8 of 96 shots could be heard. With the fix all 96 can be heard, and the oldest sound stops first."
+  },
+  {
+   "id": "build-7-is-ready-to-be-packed",
+   "date": "2026-12-23",
+   "time": "03:00",
+   "title": "Build 7 is ready to be packed",
+   "text": "The final version of the code passes 19 of 19 checks with a controller and with keyboard and mouse. These tests ran without graphics. Nobody has looked at the complete version on screen yet."
   }
  ]
 }
