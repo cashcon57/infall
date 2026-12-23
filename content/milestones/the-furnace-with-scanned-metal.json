@@ -1,0 +1,22 @@
+{
+  "id": "the-furnace-with-scanned-metal",
+  "title": "The furnace with scanned metal",
+  "text": "The furnace pours metal into three molds, and its paint, rust and bricks now come from scans. Still wrong: the stream is plain white, without any change in heat or color. This is a test version, not a build.",
+  "picture": {
+    "name": "the-furnace-with-scanned-metal",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1080
+  },
+  "alt": "A white-hot stream of metal runs down a brick channel into the middle one of three molds, in front of a rusty furnace door with peeling paint",
+  "date": "2026-12-23",
+  "time": "11:11",
+  "kind": "engine",
+  "where": "test",
+  "mark": "better",
+  "system": "mining",
+  "card": "mining-crafting-upgrades-and-trading"
+}
