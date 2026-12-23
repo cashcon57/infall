@@ -1,0 +1,26 @@
+{
+  "id": "new-faces-for-the-player-and-the-trader",
+  "title": "New faces for the player and the trader",
+  "picture": {
+    "name": "new-faces-for-the-player-and-the-trader",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1080
+  },
+  "kind": "engine",
+  "alt": "Close view of a young man with stubble, a knit cap and round goggles pushed up on it, in front of orange rock walls and sand",
+  "text": "The player and the trader have new faces in a test version, not a build. Still wrong: the sideburn and the neck hair end in a hard edge, the ears are too smooth and white grains hang in the air.",
+  "mark": "better",
+  "where": "test",
+  "system": "people",
+  "card": "a-detailed-face-for-the-player",
+  "before": "people-a-new-face-for-the-player",
+  "shows": [
+    "people-the-trader-s-new-face"
+  ],
+  "time": "13:06",
+  "date": "2026-12-23"
+}
