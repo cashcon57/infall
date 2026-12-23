@@ -371,7 +371,7 @@ def page_roadmap(data, names, stamp):
 
 
 CHANGED = None      # when the list last changed, set by write()
-PAGES_DELAY = "about one to three minutes"
+PAGES_DELAY = "about a minute"
 
 
 def road_changed(data):

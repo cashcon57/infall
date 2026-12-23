@@ -39,4 +39,34 @@ case("shows something that does not exist", "no such entry", lambda r: s.add(r, 
 case("new picture past the log", "Progress page would not show it", lambda r: [issue])
 case("a right milestone", None, lambda r: s.add(r, "milestone", dict(M, mark="new", system="ships")) and [])
 case("a solved issue comes in by itself", None, lambda r: (s.deed_solve(r, {"id": issue, "how": "It works now."}), [] if issue in s.log_of(r) else [issue])[1])
+
+
+def taken_back():
+    """A card that other entries point to leaves the site whole: no page, no list and no link has it any more."""
+    global failed
+    with tempfile.TemporaryDirectory() as t:
+        root = pathlib.Path(t) / "site"
+        shutil.copytree(HERE, root, ignore=shutil.ignore_patterns(".git"))
+        cards = s.load(root)["card"]
+        tied = next(e["card"] for k in ("milestone", "issue", "state") for e in s.load(root)[k] if e.get("card"))
+        for c in cards:
+            c["needs"] = [i for i in c.get("needs", []) if i != tied]
+            if not c["needs"]:
+                del c["needs"]
+        title = next(c["title"] for c in cards if c["id"] == tied)
+        try:
+            s.put_cards(root, [c for c in cards if c["id"] != tied])
+            s.build(root)
+            left = [f.name for f in [*root.glob("*.html"), root / "roadmap.json"] if f"card={tied}\"" in f.read_text() or f"id=\"{tied}\"" in f.read_text()]
+            left += [f.name for f in root.glob("content/*/*.json") if f"\"{tied}\"" in f.read_text()]
+            if title in (root / "roadmap.html").read_text() and len(title) > 12:
+                left.append("title in roadmap.html")
+            got = f"still in {left}" if left else None
+        except s.Stop as e:
+            got = str(e)
+    failed += bool(got)
+    print("FAIL" if got else "ok  ", f"a card that is taken back is gone everywhere ({tied})", got or "")
+
+
+taken_back()
 sys.exit(failed)

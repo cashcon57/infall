@@ -249,6 +249,7 @@ def put_cards(root, cards):
         (folder / f"{c['id']}.json").write_text(json.dumps(c, indent=2, ensure_ascii=False) + "\n")
     for i in set(old) - ids:
         (folder / f"{i}.json").unlink()
+    let_go(root, set(old) - ids)
     keep = {f"{e[k]['name']}" for v in load(root).values() for e in v for k in ("picture", "video") if e.get(k)}
     for i, e in old.items():
         now_has = json.loads((folder / f"{i}.json").read_text()) if i in ids else {}
@@ -262,6 +263,25 @@ def put_cards(root, cards):
     if new != old:
         (root / "content" / "roadmap.json").write_text(json.dumps({"changed": t.strftime("%Y-%m-%dT%H:%M")}) + "\n")
     return loud
+
+
+def let_go(root, gone):
+    """Cards that were taken back: other entries stop pointing to them. Their own words stay, so it says which ones they are."""
+    for f in sorted((root / "content").glob("*/*.json")) if gone else []:
+        e = json.loads(f.read_text())
+        hit = {e.get("card"), e.get("before"), *e.get("shows", []), *(e.get("needs", []) if f.parent.name == "cards" else [])} & gone
+        if not hit:
+            continue
+        for k in ("card", "before"):
+            if e.get(k) in gone:
+                del e[k]
+        for k in ("shows", "needs"):
+            if k in e:
+                e[k] = [i for i in e[k] if i not in gone]
+                if not e[k]:
+                    del e[k]
+        f.write_text(json.dumps(e, indent=2, ensure_ascii=False) + "\n")
+        print(f"Note: \"{e['id']}\" was tied to {', '.join(sorted(hit))}, which is gone. Its own text is still public; read it: does it tell what shall be private now?")
 
 
 def load(root):
