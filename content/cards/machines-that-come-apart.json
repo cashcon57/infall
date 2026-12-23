@@ -1,12 +1,12 @@
 {
   "id": "machines-that-come-apart",
   "title": "Machines that come apart",
-  "text": "Robot enemies are built from plates, joints, legs, engines and sensors, and each part does something. Shoot off a leg and the machine stumbles and limps on; hit an engine and it spins or crashes. Fallen parts stay on the ground, and you can cut, carry and sell them. We start with a flying machine and a walker the size of a car. The picture shows the first model of the flying machine, made in Blender. It is not in the game yet.",
+  "text": "Robot enemies are built from plates, joints, legs, engines and sensors, and each part does something. Shoot off a leg and the machine stumbles and limps on; hit an engine and it spins or crashes. Fallen parts stay on the ground, and you can cut, carry and sell them. We start with a flying machine and a walker the size of a car. The model of the flying machine is finished in Blender. It is not in the game yet.",
   "state": "in work",
   "system": "combat",
   "order": 2,
   "kind": "mockup",
-  "alt": "A dark flying robot with a tall wedge-shaped body, one glowing orange eye and four engines on arms with curved blades",
+  "alt": "Dark flying robot seen at an angle: folded armor plates in front, an orange eye behind them, four engines on arms and two curved blades outside",
   "steps": [
     {
       "text": "Walking tested outside the engine",
@@ -27,6 +27,10 @@
     {
       "text": "Parts you can cut, carry and sell",
       "done": false
+    },
+    {
+      "text": "Finished model of the flying machine",
+      "done": true
     }
   ],
   "history": [
@@ -47,10 +51,16 @@
       "time": "11:55",
       "to": "in work",
       "text": "First model of the flying machine, a preview made in Blender."
+    },
+    {
+      "date": "2026-12-23",
+      "time": "12:49",
+      "to": "in work",
+      "text": "Done: Finished model of the flying machine."
     }
   ],
   "date": "2026-12-23",
-  "time": "11:55",
+  "time": "12:49",
   "picture": {
     "name": "machines-that-come-apart",
     "widths": [
@@ -60,7 +70,7 @@
     "w": 2000,
     "h": 1240
   },
-  "look": "e04f9cb0d909",
+  "look": "8f5928051751",
   "shown": "2026-12-23",
-  "shown_time": "11:55"
+  "shown_time": "12:50"
 }

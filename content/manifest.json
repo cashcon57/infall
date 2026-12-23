@@ -4497,49 +4497,6 @@
    "time": "10:39"
   },
   {
-   "id": "a-device-that-heals-wounds",
-   "title": "A handheld tool that heals wounds",
-   "text": "A handheld tool replaces bandages. It closes small wounds completely in one to four seconds, layer by layer. Deep wounds are only held shut with a pale, half clear skin, so you can fight on in worse shape until you reach your ship. It hurts, and it uses up cartridges.",
-   "state": "in work",
-   "system": "gore",
-   "order": 1,
-   "needs": [
-    "layered-wounds"
-   ],
-   "steps": [
-    {
-     "text": "Rules for closing a wound layer by layer written",
-     "done": true
-    },
-    {
-     "text": "A forearm wound closing in a test render",
-     "done": false
-    },
-    {
-     "text": "Deep wounds held shut",
-     "done": false
-    },
-    {
-     "text": "The tool in the hand",
-     "done": false
-    },
-    {
-     "text": "Cartridges to make and trade",
-     "done": false
-    }
-   ],
-   "history": [
-    {
-     "date": "2026-12-23",
-     "time": "10:47",
-     "to": "in work",
-     "text": "Work started."
-    }
-   ],
-   "date": "2026-12-23",
-   "time": "10:47"
-  },
-  {
    "id": "clothes-that-move",
    "title": "Clothes that move",
    "text": "Jackets and pants react to walking, turning, wind and gravity while you play. The player's outfit is ready and passes its first tests. The fabric still crumples under raised arms and forms a small spike at the elbow in a sprint. It is not in the game yet, and we have not measured what it costs.",
@@ -5478,72 +5435,6 @@
    "time": "11:46"
   },
   {
-   "id": "machines-that-come-apart",
-   "title": "Machines that come apart",
-   "text": "Robot enemies are built from plates, joints, legs, engines and sensors, and each part does something. Shoot off a leg and the machine stumbles and limps on; hit an engine and it spins or crashes. Fallen parts stay on the ground, and you can cut, carry and sell them. We start with a flying machine and a walker the size of a car. The picture shows the first model of the flying machine, made in Blender. It is not in the game yet.",
-   "state": "in work",
-   "system": "combat",
-   "order": 2,
-   "kind": "mockup",
-   "alt": "A dark flying robot with a tall wedge-shaped body, one glowing orange eye and four engines on arms with curved blades",
-   "steps": [
-    {
-     "text": "Walking tested outside the engine",
-     "done": true
-    },
-    {
-     "text": "A flying machine",
-     "done": false
-    },
-    {
-     "text": "A walker the size of a car",
-     "done": false
-    },
-    {
-     "text": "Parts that break off and change how it moves",
-     "done": false
-    },
-    {
-     "text": "Parts you can cut, carry and sell",
-     "done": false
-    }
-   ],
-   "history": [
-    {
-     "date": "2026-12-23",
-     "time": "10:21",
-     "to": "in work",
-     "text": "Added."
-    },
-    {
-     "date": "2026-12-23",
-     "time": "11:55",
-     "to": "in work",
-     "text": "Done: Walking tested outside the engine."
-    },
-    {
-     "date": "2026-12-23",
-     "time": "11:55",
-     "to": "in work",
-     "text": "First model of the flying machine, a preview made in Blender."
-    }
-   ],
-   "date": "2026-12-23",
-   "time": "11:55",
-   "picture": {
-    "name": "machines-that-come-apart",
-    "widths": [
-     960,
-     1920
-    ],
-    "w": 2000,
-    "h": 1240
-   },
-   "look": "e04f9cb0d909",
-   "shown": "2026-12-23",
-   "shown_time": "11:55"
-  },
-  {
    "id": "birds-fish-and-a-large-sea-animal",
    "title": "Life under water that makes its own light",
    "text": "Animals in every sea, many of them glowing at dusk, in caves and in deep water. By day you see schools of fish and grazers in the shallows. At night the water sparks wherever something moves, so you can see a hunter coming and it can see you. Each glow means something: alarm, bait, courtship or poison. One very large, calm animal lives in each sea. The lagoon on Brine comes first, with birds above it.",
@@ -5948,9 +5839,150 @@
    "time": "12:39"
   },
   {
+   "id": "a-device-that-heals-wounds",
+   "title": "A handheld tool that heals wounds",
+   "text": "A handheld tool replaces bandages. It closes small wounds completely in one to four seconds, layer by layer. Deep wounds are only held shut with a pale, half clear skin, so you can fight on in worse shape until you reach your ship. It hurts, and it uses up cartridges.",
+   "state": "in work",
+   "system": "gore",
+   "order": 1,
+   "kind": "mockup",
+   "alt": "Six steps of a deep forearm wound closing: open wound with bone, white threads across the muscle, pale new muscle, white foam at the edges, a white mesh, and closed skin",
+   "made": "Blender preview, not in the game yet.",
+   "sensitive": true,
+   "needs": [
+    "layered-wounds"
+   ],
+   "steps": [
+    {
+     "text": "Rules for closing a wound layer by layer written",
+     "done": true
+    },
+    {
+     "text": "A forearm wound closing in a test render",
+     "done": true
+    },
+    {
+     "text": "Deep wounds held shut",
+     "done": false
+    },
+    {
+     "text": "The tool in the hand",
+     "done": false
+    },
+    {
+     "text": "Cartridges to make and trade",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-23",
+     "time": "10:47",
+     "to": "in work",
+     "text": "Work started."
+    },
+    {
+     "date": "2026-12-23",
+     "time": "12:49",
+     "to": "in work",
+     "text": "Done: A forearm wound closing in a test render."
+    }
+   ],
+   "date": "2026-12-23",
+   "time": "12:49",
+   "picture": {
+    "name": "a-device-that-heals-wounds",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 2184,
+    "h": 888
+   },
+   "look": "ab8b0d2a39af",
+   "shown": "2026-12-23",
+   "shown_time": "12:50"
+  },
+  {
+   "id": "machines-that-come-apart",
+   "title": "Machines that come apart",
+   "text": "Robot enemies are built from plates, joints, legs, engines and sensors, and each part does something. Shoot off a leg and the machine stumbles and limps on; hit an engine and it spins or crashes. Fallen parts stay on the ground, and you can cut, carry and sell them. We start with a flying machine and a walker the size of a car. The model of the flying machine is finished in Blender. It is not in the game yet.",
+   "state": "in work",
+   "system": "combat",
+   "order": 2,
+   "kind": "mockup",
+   "alt": "Dark flying robot seen at an angle: folded armor plates in front, an orange eye behind them, four engines on arms and two curved blades outside",
+   "steps": [
+    {
+     "text": "Walking tested outside the engine",
+     "done": true
+    },
+    {
+     "text": "A flying machine",
+     "done": false
+    },
+    {
+     "text": "A walker the size of a car",
+     "done": false
+    },
+    {
+     "text": "Parts that break off and change how it moves",
+     "done": false
+    },
+    {
+     "text": "Parts you can cut, carry and sell",
+     "done": false
+    },
+    {
+     "text": "Finished model of the flying machine",
+     "done": true
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-23",
+     "time": "10:21",
+     "to": "in work",
+     "text": "Added."
+    },
+    {
+     "date": "2026-12-23",
+     "time": "11:55",
+     "to": "in work",
+     "text": "Done: Walking tested outside the engine."
+    },
+    {
+     "date": "2026-12-23",
+     "time": "11:55",
+     "to": "in work",
+     "text": "First model of the flying machine, a preview made in Blender."
+    },
+    {
+     "date": "2026-12-23",
+     "time": "12:49",
+     "to": "in work",
+     "text": "Done: Finished model of the flying machine."
+    }
+   ],
+   "date": "2026-12-23",
+   "time": "12:49",
+   "picture": {
+    "name": "machines-that-come-apart",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 2000,
+    "h": 1240
+   },
+   "look": "8f5928051751",
+   "shown": "2026-12-23",
+   "shown_time": "12:50"
+  },
+  {
    "id": "ships-that-sway-when-they-land",
    "title": "Ships that sway when they land",
-   "text": "A heavy ship leans and drifts a little while its engines balance it. It touches down on one or two legs first, sinks into them, rocks and settles. Cranes, hoses, lamps and loose cargo swing along. Steering stays as easy as before. Today the ship is too stiff: in our measurement it leans by at most 0.13 degrees, and all four legs touch the ground within 0.02 seconds.",
+   "text": "A heavy ship leans and drifts a little while its engines balance it. It touches down on one or two legs first, sinks into them, rocks and settles. Cranes, hoses, lamps and loose cargo swing along. Steering stays as easy as before. In our flight simulation the ship now leans by 1 to 2 degrees on the way down, and its legs touch the ground one after another. Before, it leaned by at most 0.13 degrees and all four legs touched within 0.02 seconds.",
    "state": "in work",
    "system": "flight",
    "order": 1,
@@ -5961,11 +5993,11 @@
     },
     {
      "text": "Late engines, wind and ground wash",
-     "done": false
+     "done": true
     },
     {
      "text": "Legs that touch one after another",
-     "done": false
+     "done": true
     },
     {
      "text": "Loose parts that swing along",
@@ -6000,10 +6032,22 @@
      "time": "12:48",
      "to": "in work",
      "text": "Done: Measure how much the ship moves today."
+    },
+    {
+     "date": "2026-12-23",
+     "time": "12:49",
+     "to": "in work",
+     "text": "Done: Late engines, wind and ground wash."
+    },
+    {
+     "date": "2026-12-23",
+     "time": "12:49",
+     "to": "in work",
+     "text": "Done: Legs that touch one after another."
     }
    ],
    "date": "2026-12-23",
-   "time": "12:48"
+   "time": "12:49"
   }
  ],
  "number": [

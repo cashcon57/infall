@@ -5,6 +5,10 @@
   "state": "in work",
   "system": "gore",
   "order": 1,
+  "kind": "mockup",
+  "alt": "Six steps of a deep forearm wound closing: open wound with bone, white threads across the muscle, pale new muscle, white foam at the edges, a white mesh, and closed skin",
+  "made": "Blender preview, not in the game yet.",
+  "sensitive": true,
   "needs": [
     "layered-wounds"
   ],
@@ -15,7 +19,7 @@
     },
     {
       "text": "A forearm wound closing in a test render",
-      "done": false
+      "done": true
     },
     {
       "text": "Deep wounds held shut",
@@ -36,8 +40,26 @@
       "time": "10:47",
       "to": "in work",
       "text": "Work started."
+    },
+    {
+      "date": "2026-12-23",
+      "time": "12:49",
+      "to": "in work",
+      "text": "Done: A forearm wound closing in a test render."
     }
   ],
   "date": "2026-12-23",
-  "time": "10:47"
+  "time": "12:49",
+  "picture": {
+    "name": "a-device-that-heals-wounds",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 2184,
+    "h": 888
+  },
+  "look": "ab8b0d2a39af",
+  "shown": "2026-12-23",
+  "shown_time": "12:50"
 }

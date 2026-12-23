@@ -1,7 +1,7 @@
 {
   "id": "ships-that-sway-when-they-land",
   "title": "Ships that sway when they land",
-  "text": "A heavy ship leans and drifts a little while its engines balance it. It touches down on one or two legs first, sinks into them, rocks and settles. Cranes, hoses, lamps and loose cargo swing along. Steering stays as easy as before. Today the ship is too stiff: in our measurement it leans by at most 0.13 degrees, and all four legs touch the ground within 0.02 seconds.",
+  "text": "A heavy ship leans and drifts a little while its engines balance it. It touches down on one or two legs first, sinks into them, rocks and settles. Cranes, hoses, lamps and loose cargo swing along. Steering stays as easy as before. In our flight simulation the ship now leans by 1 to 2 degrees on the way down, and its legs touch the ground one after another. Before, it leaned by at most 0.13 degrees and all four legs touched within 0.02 seconds.",
   "state": "in work",
   "system": "flight",
   "order": 1,
@@ -12,11 +12,11 @@
     },
     {
       "text": "Late engines, wind and ground wash",
-      "done": false
+      "done": true
     },
     {
       "text": "Legs that touch one after another",
-      "done": false
+      "done": true
     },
     {
       "text": "Loose parts that swing along",
@@ -51,8 +51,20 @@
       "time": "12:48",
       "to": "in work",
       "text": "Done: Measure how much the ship moves today."
+    },
+    {
+      "date": "2026-12-23",
+      "time": "12:49",
+      "to": "in work",
+      "text": "Done: Late engines, wind and ground wash."
+    },
+    {
+      "date": "2026-12-23",
+      "time": "12:49",
+      "to": "in work",
+      "text": "Done: Legs that touch one after another."
     }
   ],
   "date": "2026-12-23",
-  "time": "12:48"
+  "time": "12:49"
 }
