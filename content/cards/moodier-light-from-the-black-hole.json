@@ -1,0 +1,40 @@
+{
+  "id": "moodier-light-from-the-black-hole",
+  "title": "Moodier light from the black hole",
+  "text": "The black hole is the only sun. Its light will come in low and from the brighter side of the ring, with long shadows, stronger contrast and deep orange against blue-violet shade.",
+  "state": "in work",
+  "system": "sky",
+  "order": 1,
+  "steps": [
+    {
+      "text": "Brighter side of the ring as the main light",
+      "done": false
+    },
+    {
+      "text": "Black hole close to the horizon at the start",
+      "done": false
+    },
+    {
+      "text": "Less light in the shade",
+      "done": false
+    },
+    {
+      "text": "Three versions side by side",
+      "done": false
+    },
+    {
+      "text": "Faces checked in side light",
+      "done": false
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-23",
+      "time": "12:29",
+      "to": "in work",
+      "text": "Added."
+    }
+  ],
+  "date": "2026-12-23",
+  "time": "12:29"
+}

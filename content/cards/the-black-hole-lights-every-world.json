@@ -1,7 +1,7 @@
 {
   "id": "the-black-hole-lights-every-world",
   "title": "The black hole lights every world",
-  "text": "The black hole was once the star of this system. On every world with it in view, it will be the only large light outdoors: ground, water, people and clouds take their light and shadows from it. The second star that stands in the sky today will be removed, and there will be no hidden lamps to brighten a face or a cliff. Until now that star was 10 to 50 times brighter than the black hole. The ocean world and the moon Drouth come first.",
+  "text": "The black hole was once the star of this system. On every world with it in view, it will be the only large light outdoors: ground, water, people and clouds take their light and shadows from it. The second star that stands in the sky today will be removed, and there will be no hidden lamps to brighten a face or a cliff. Until now that star was 10 to 50 times brighter than the black hole. A first test on the moon Drouth looked flat next to the old light, so the new light gets more contrast: one bright side of the ring as a small strong lamp, long shadows and darker shade.",
   "state": "in work",
   "system": "sky",
   "order": 1,
@@ -11,6 +11,14 @@
   "steps": [
     {
       "text": "The black hole as the main light over the ocean world",
+      "done": false
+    },
+    {
+      "text": "First comparison with the old light",
+      "done": true
+    },
+    {
+      "text": "As much color and contrast as before",
       "done": false
     },
     {
