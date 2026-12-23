@@ -2527,6 +2527,16 @@
    "time": "23:30",
    "title": "Things to do after the landing",
    "text": "Scan the area, fly to places worth visiting, fill the cargo hold, take jobs, and buy gear that opens up new places. In build 5 there is little to do once you have landed again."
+  },
+  {
+   "id": "mining-crafting-upgrades-and-trading",
+   "system": "mining",
+   "state": "planned",
+   "front": true,
+   "date": "2026-12-23",
+   "time": "00:45",
+   "title": "Mining, crafting, upgrades and trading",
+   "text": "Cutting rock stays as it is. Planned are a furnace in the ship, parts you make by hand, and blueprints you find in wrecks. The cutter, suit, gun and ship get sockets for devices, and you can see each device on the model. Ports want different goods. Work on the rules has started, but nothing of this is playable yet."
   }
  ],
  "number": [
@@ -2865,6 +2875,13 @@
    "time": "00:39",
    "title": "Fix for the ship's stairs passes all 126 test routes",
    "text": "The test player walked the ramp, the outside steps and the inner stairs without jumping, also at an angle and on sloping ground. The fix is planned for build 7."
+  },
+  {
+   "id": "plan-for-the-core-loop-is-written",
+   "date": "2026-12-23",
+   "time": "00:45",
+   "title": "Plan for the core loop is written",
+   "text": "It covers mining, crafting, upgrades and trading. It is at the top of the Next page."
   }
  ]
 }
