@@ -8221,6 +8221,33 @@
    "system": "ships",
    "card": "a-better-shape-for-your-ship",
    "where": "render"
+  },
+  {
+   "id": "flight-ship-settles-on-its-legs",
+   "mark": "work",
+   "date": "2026-12-23",
+   "time": "17:58",
+   "title": "The ship settles on its legs",
+   "text": "The ship now settles on its legs when it lands: the feet touch one after the other, the hull nods and leans a little and comes to rest after about four seconds. Work in progress, shown in the engine with today's hull, not the new one, and without sound. Not in the playable build yet.",
+   "alt": "The yellow ship from behind, hovering low over a sand plain beside a wreck, with the black hole and its disc in the sky",
+   "kind": "engine",
+   "system": "flight",
+   "card": "ships-that-sway-when-they-land",
+   "where": "test",
+   "picture": {
+    "name": "flight-ship-settles-on-its-legs",
+    "widths": [
+     960,
+     1280
+    ],
+    "w": 1280,
+    "h": 720
+   },
+   "video": {
+    "name": "flight-ship-settles-on-its-legs",
+    "w": 1280,
+    "h": 720
+   }
   }
  ]
 }
