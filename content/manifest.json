@@ -6003,10 +6003,12 @@
   {
    "id": "ships-that-sway-when-they-land",
    "title": "Ships that sway when they land",
-   "text": "A heavy ship leans and drifts a little while its engines balance it. It touches down on one or two legs first, sinks into them, rocks and settles. Cranes, hoses, lamps and loose cargo swing along. Steering stays as easy as before. In our flight simulation the ship now leans by 1 to 2 degrees on the way down, and its legs touch the ground one after another. Before, it leaned by at most 0.13 degrees and all four legs touched within 0.02 seconds.",
+   "text": "A heavy ship leans and drifts a little while its engines balance it. It touches down on one or two legs first, sinks into them, rocks and settles. Cranes, hoses, lamps and loose cargo swing along. Steering stays as easy as before. In the engine the feet now touch one after the other, the hull nods and leans a little and comes to rest after about four seconds, shown so far with today's hull. It is not in the playable build yet.",
    "state": "in work",
    "system": "flight",
    "order": 1,
+   "kind": "engine",
+   "alt": "The yellow ship from behind, hovering low over a sand plain beside a wreck, with the black hole and its disc in the sky",
    "steps": [
     {
      "text": "Measure how much the ship moves today",
@@ -6068,7 +6070,19 @@
     }
    ],
    "date": "2026-12-23",
-   "time": "12:49"
+   "time": "12:49",
+   "picture": {
+    "name": "ships-that-sway-when-they-land",
+    "widths": [
+     960,
+     1280
+    ],
+    "w": 1280,
+    "h": 720
+   },
+   "look": "e8a4f5fe5918",
+   "shown": "2026-12-23",
+   "shown_time": "17:59"
   },
   {
    "id": "people-with-a-story-of-their-own",
