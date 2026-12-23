@@ -8,5 +8,5 @@
   "title": "A raid sometimes never ends",
   "wrong": "In 3 of 10 automated test runs, one raider got stuck on the way and the first raid stayed open. The game moves on after four minutes, but the second raid does not come.",
   "seen": "Play the first raid several times.",
-  "plan": "A fix is measured in tests: in 20 fights with poor aim the first raid now takes 43 seconds on average and 74 at most. It is not in a build yet."
+  "plan": "In 20 test fights with poor aim no raid dragged on (43 seconds on average, 74 at most). We are still proving why it happened in the first place."
 }

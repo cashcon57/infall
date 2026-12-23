@@ -2321,7 +2321,7 @@
    "title": "A raid sometimes never ends",
    "wrong": "In 3 of 10 automated test runs, one raider got stuck on the way and the first raid stayed open. The game moves on after four minutes, but the second raid does not come.",
    "seen": "Play the first raid several times.",
-   "plan": "A fix is measured in tests: in 20 fights with poor aim the first raid now takes 43 seconds on average and 74 at most. It is not in a build yet."
+   "plan": "In 20 test fights with poor aim no raid dragged on (43 seconds on average, 74 at most). We are still proving why it happened in the first place."
   },
   {
    "id": "nothing-shows-when-armor-stops-a-shot",
@@ -7913,12 +7913,12 @@
   },
   {
    "id": "first-raid-no-longer-drags-on-for-minutes",
-   "title": "First raid no longer drags on for minutes",
-   "mark": "fixed",
+   "title": "First raid dragging on for minutes",
+   "mark": "work",
    "where": "test",
    "system": "combat",
    "card": "raids",
-   "text": "The first raid could go on for over three minutes when an enemy lost sight of you. In 20 test fights with poor aim it now takes 43 seconds on average and 74 at most; this is not in a build yet.",
+   "text": "The first raid could go on for over three minutes when an enemy lost sight of you. In 20 test fights no raid dragged on (43 seconds on average, 74 at most). We are still proving why it happened in the first place.",
    "time": "16:17",
    "date": "2026-12-23"
   },

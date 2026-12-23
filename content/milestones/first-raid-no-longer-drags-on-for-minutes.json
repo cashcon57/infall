@@ -1,11 +1,11 @@
 {
   "id": "first-raid-no-longer-drags-on-for-minutes",
-  "title": "First raid no longer drags on for minutes",
-  "mark": "fixed",
+  "title": "First raid dragging on for minutes",
+  "mark": "work",
   "where": "test",
   "system": "combat",
   "card": "raids",
-  "text": "The first raid could go on for over three minutes when an enemy lost sight of you. In 20 test fights with poor aim it now takes 43 seconds on average and 74 at most; this is not in a build yet.",
+  "text": "The first raid could go on for over three minutes when an enemy lost sight of you. In 20 test fights no raid dragged on (43 seconds on average, 74 at most). We are still proving why it happened in the first place.",
   "time": "16:17",
   "date": "2026-12-23"
 }
