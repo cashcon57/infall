@@ -1,0 +1,24 @@
+{
+  "id": "trailer-trailer-opening-third-version-preview",
+  "system": "trailer",
+  "kind": "mockup",
+  "date": "2026-12-23",
+  "time": "00:52",
+  "title": "Trailer opening, third version (preview)",
+  "picture": {
+    "name": "trailer-trailer-opening-third-version-preview",
+    "widths": [
+      960,
+      1280
+    ],
+    "w": 1280,
+    "h": 720
+  },
+  "video": {
+    "name": "trailer-trailer-opening-third-version-preview",
+    "w": 1280,
+    "h": 720
+  },
+  "alt": "A long hallway with a wood-paneled ceiling and round lamps, warm lights along the floor and sheets of paper floating in the air.",
+  "text": "The camera now flies all the way through the wreck: a stairwell, a kitchen, cabins, a gym and a long hallway that ends at an airlock. Rendered in Blender from our own sets. This is not gameplay. The clip has no sound here, and about two seconds in the cabins are left out."
+}
