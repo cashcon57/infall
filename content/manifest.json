@@ -5865,46 +5865,6 @@
    "shown_time": "12:28"
   },
   {
-   "id": "ships-that-sway-when-they-land",
-   "title": "Ships that sway when they land",
-   "text": "A heavy ship leans and drifts a little while its engines balance it. It touches down on one or two legs first, sinks into them, rocks and settles. Cranes, hoses, lamps and loose cargo swing along. Steering stays as easy as before.",
-   "state": "planned",
-   "system": "flight",
-   "order": 1,
-   "steps": [
-    {
-     "text": "Measure how much the ship moves today",
-     "done": false
-    },
-    {
-     "text": "Late engines, wind and ground wash",
-     "done": false
-    },
-    {
-     "text": "Legs that touch one after another",
-     "done": false
-    },
-    {
-     "text": "Loose parts that swing along",
-     "done": false
-    },
-    {
-     "text": "Clip of a landing with the real flight",
-     "done": false
-    }
-   ],
-   "history": [
-    {
-     "date": "2026-12-23",
-     "time": "12:28",
-     "to": "planned",
-     "text": "Added."
-    }
-   ],
-   "date": "2026-12-23",
-   "time": "12:28"
-  },
-  {
    "id": "moodier-light-from-the-black-hole",
    "title": "Moodier light from the black hole",
    "text": "The black hole is the only sun. Its light will come in low and from the brighter side of the ring, with long shadows, stronger contrast and deep orange against blue-violet shade.",
@@ -5954,7 +5914,7 @@
    "steps": [
     {
      "text": "Three different outlines",
-     "done": false
+     "done": true
     },
     {
      "text": "Three finished pictures to choose from",
@@ -5975,10 +5935,62 @@
      "time": "12:31",
      "to": "in work",
      "text": "Added."
+    },
+    {
+     "date": "2026-12-23",
+     "time": "12:39",
+     "to": "in work",
+     "text": "Done: Three different outlines."
     }
    ],
    "date": "2026-12-23",
-   "time": "12:31"
+   "time": "12:39"
+  },
+  {
+   "id": "ships-that-sway-when-they-land",
+   "title": "Ships that sway when they land",
+   "text": "A heavy ship leans and drifts a little while its engines balance it. It touches down on one or two legs first, sinks into them, rocks and settles. Cranes, hoses, lamps and loose cargo swing along. Steering stays as easy as before. Today the ship is too stiff: in our measurement it leans by at most 0.13 degrees, and all four legs touch the ground within 0.02 seconds.",
+   "state": "planned",
+   "system": "flight",
+   "order": 1,
+   "steps": [
+    {
+     "text": "Measure how much the ship moves today",
+     "done": true
+    },
+    {
+     "text": "Late engines, wind and ground wash",
+     "done": false
+    },
+    {
+     "text": "Legs that touch one after another",
+     "done": false
+    },
+    {
+     "text": "Loose parts that swing along",
+     "done": false
+    },
+    {
+     "text": "Clip of a landing with the real flight",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-23",
+     "time": "12:28",
+     "to": "planned",
+     "text": "Added."
+    },
+    {
+     "date": "2026-12-23",
+     "time": "12:39",
+     "to": "planned",
+     "text": "Done: Measure how much the ship moves today."
+    }
+   ],
+   "date": "2026-12-23",
+   "time": "12:39"
   }
  ],
  "number": [

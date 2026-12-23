@@ -8,7 +8,7 @@
   "steps": [
     {
       "text": "Three different outlines",
-      "done": false
+      "done": true
     },
     {
       "text": "Three finished pictures to choose from",
@@ -29,8 +29,14 @@
       "time": "12:31",
       "to": "in work",
       "text": "Added."
+    },
+    {
+      "date": "2026-12-23",
+      "time": "12:39",
+      "to": "in work",
+      "text": "Done: Three different outlines."
     }
   ],
   "date": "2026-12-23",
-  "time": "12:31"
+  "time": "12:39"
 }
