@@ -5364,6 +5364,89 @@
    "look": "a8d8c69a31e6",
    "shown": "2026-12-23",
    "shown_time": "11:16"
+  },
+  {
+   "id": "a-printer-instead-of-the-workbench",
+   "title": "A printer instead of the workbench",
+   "text": "A machine with a glass front in your ship prints parts layer by layer from carbon and metal powder. You can watch it work or walk away. A plate takes about 3 seconds, a large device about 15. The furnace stays and turns ore into metal for it. Small things can be printed by hand, anywhere. The first version of crafting still uses the workbench.",
+   "state": "planned",
+   "system": "mining",
+   "order": 2,
+   "needs": [
+    "mining-crafting-upgrades-and-trading",
+    "carbon-from-plants"
+   ],
+   "steps": [
+    {
+     "text": "The printer as a model",
+     "done": false
+    },
+    {
+     "text": "Printing layer by layer in the engine",
+     "done": false
+    },
+    {
+     "text": "Small parts printed by hand",
+     "done": false
+    },
+    {
+     "text": "Better printers that print stronger parts",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-23",
+     "time": "11:18",
+     "to": "planned",
+     "text": "Added."
+    }
+   ],
+   "date": "2026-12-23",
+   "time": "11:18"
+  },
+  {
+   "id": "carbon-from-plants",
+   "title": "Carbon from plants",
+   "text": "Point the cutter at a plant or a whole tree and hold: it heats up, glows, and turns to vapor at once. You get carbon, plus a little of what that plant took from its soil, such as iron or water. A scorched ring stays behind, and in dry country the grass around it can catch fire. Plants grow back with time. Cutting rock stays as it is.",
+   "state": "planned",
+   "system": "mining",
+   "order": 2,
+   "needs": [
+    "mining-crafting-upgrades-and-trading"
+   ],
+   "steps": [
+    {
+     "text": "One tree turning to vapor in a test render",
+     "done": false
+    },
+    {
+     "text": "Carbon and other materials by kind of plant",
+     "done": false
+    },
+    {
+     "text": "The effect in the engine, at most 1 ms per frame",
+     "done": false
+    },
+    {
+     "text": "Fire in dry grass",
+     "done": false
+    },
+    {
+     "text": "Plants that grow back",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-23",
+     "time": "11:18",
+     "to": "planned",
+     "text": "Added."
+    }
+   ],
+   "date": "2026-12-23",
+   "time": "11:18"
   }
  ],
  "number": [

@@ -1,0 +1,43 @@
+{
+  "id": "carbon-from-plants",
+  "title": "Carbon from plants",
+  "text": "Point the cutter at a plant or a whole tree and hold: it heats up, glows, and turns to vapor at once. You get carbon, plus a little of what that plant took from its soil, such as iron or water. A scorched ring stays behind, and in dry country the grass around it can catch fire. Plants grow back with time. Cutting rock stays as it is.",
+  "state": "planned",
+  "system": "mining",
+  "order": 2,
+  "needs": [
+    "mining-crafting-upgrades-and-trading"
+  ],
+  "steps": [
+    {
+      "text": "One tree turning to vapor in a test render",
+      "done": false
+    },
+    {
+      "text": "Carbon and other materials by kind of plant",
+      "done": false
+    },
+    {
+      "text": "The effect in the engine, at most 1 ms per frame",
+      "done": false
+    },
+    {
+      "text": "Fire in dry grass",
+      "done": false
+    },
+    {
+      "text": "Plants that grow back",
+      "done": false
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-23",
+      "time": "11:18",
+      "to": "planned",
+      "text": "Added."
+    }
+  ],
+  "date": "2026-12-23",
+  "time": "11:18"
+}
