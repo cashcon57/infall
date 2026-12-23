@@ -1997,9 +1997,22 @@
    "wrong": "Ripples and footprints are only shading, so the ground looks two-dimensional.",
    "seen": "Look at the ground near your feet.",
    "plan": "Ripples with real depth and their own shadows, dented footprints, and sand piled up against rocks and walls. The filter behind the ground flicker also makes the sand look flatter, so that fix helps here too.",
-   "state": "in work",
+   "state": "solved",
    "date": "2026-12-22",
-   "time": "22:36"
+   "time": "22:36",
+   "kind": "engine",
+   "picture": {
+    "name": "sand-looks-flat",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 2000,
+    "h": 700
+   },
+   "alt": "Tire tracks in orange sand, shown twice side by side: deep with dark shadows on the left, flat and pale on the right",
+   "how": "In build 7 ripples, tire tracks and footprints have depth and shadows of their own. The picture shows build 7 on the left and the same ground with the relief turned off on the right.",
+   "solved": "2026-12-23"
   },
   {
    "id": "the-starting-gun-is-too-slow",
@@ -2259,7 +2272,7 @@
    "title": "Build 7 is slower than build 6",
    "wrong": "At 3456x2234, Balanced takes 27 to 28.5 ms per frame instead of 25 to 26, Beauty 34.7 instead of 33.3, and Fast 19.3 instead of 16.7. The graphics chip has about 3 ms more to do.",
    "seen": "Stand near the landing pad in build 7.",
-   "plan": "We measured both builds side by side. The ground costs 9.4 ms instead of 6.4, the sky 6.5 instead of 5.4, and the clouds 1.3 instead of 0.3. The new relief in the sand is the likely cause for the ground, and a test of that is running.",
+   "plan": "We measured both builds side by side. Most of it is the new relief in the ground, which costs 2 to 3.4 ms. The sky takes 1.1 ms more and the clouds 1 ms more. The relief stays, and we are making it cheaper.",
    "date": "2026-12-23",
    "time": "08:00"
   },

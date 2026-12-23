@@ -6,7 +6,20 @@
   "wrong": "Ripples and footprints are only shading, so the ground looks two-dimensional.",
   "seen": "Look at the ground near your feet.",
   "plan": "Ripples with real depth and their own shadows, dented footprints, and sand piled up against rocks and walls. The filter behind the ground flicker also makes the sand look flatter, so that fix helps here too.",
-  "state": "in work",
+  "state": "solved",
   "date": "2026-12-22",
-  "time": "22:36"
+  "time": "22:36",
+  "kind": "engine",
+  "picture": {
+    "name": "sand-looks-flat",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 2000,
+    "h": 700
+  },
+  "alt": "Tire tracks in orange sand, shown twice side by side: deep with dark shadows on the left, flat and pale on the right",
+  "how": "In build 7 ripples, tire tracks and footprints have depth and shadows of their own. The picture shows build 7 on the left and the same ground with the relief turned off on the right.",
+  "solved": "2026-12-23"
 }
