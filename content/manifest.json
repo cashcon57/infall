@@ -2565,7 +2565,7 @@
    "title": "Bullet holes stay hidden under clothes",
    "wrong": "The wound often opens on the body under the coat or the armor plate, so you see no hole where you hit.",
    "seen": "In 326 of 720 test shots at dressed characters the wound was under the clothing.",
-   "plan": "Open the wound at the outer layer first. With this change, 5 of 720 test shots are still hidden. On a bare test body some wounds now bulge outward, which has to be fixed before it goes in.",
+   "plan": "Open the wound at the outer layer first. With this change, 5 of 720 test shots are still hidden. Over a bent elbow the wound was 7 to 11 cm off; a fix for that is being tested.",
    "state": "in work",
    "date": "2026-12-23",
    "time": "11:41",
