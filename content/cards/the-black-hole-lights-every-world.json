@@ -1,0 +1,43 @@
+{
+  "id": "the-black-hole-lights-every-world",
+  "title": "The black hole lights every world",
+  "text": "On every world with the black hole in its sky, it will be the brightest light outdoors. Ground, water, people and clouds take their light and shadows from it. The star becomes a small companion with at most a tenth of that light. There will be no hidden extra lamps to brighten a face or a cliff. Until now the star was 10 to 50 times brighter. The ocean world and the moon Drouth come first.",
+  "state": "in work",
+  "system": "sky",
+  "order": 1,
+  "needs": [
+    "shadows-under-the-black-hole"
+  ],
+  "steps": [
+    {
+      "text": "The black hole as the main light over the ocean world",
+      "done": false
+    },
+    {
+      "text": "The same over Drouth",
+      "done": false
+    },
+    {
+      "text": "Extra lamps taken out of outdoor scenes",
+      "done": false
+    },
+    {
+      "text": "Clouds that let its light through",
+      "done": false
+    },
+    {
+      "text": "Every other world with the black hole in view",
+      "done": false
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-23",
+      "time": "11:35",
+      "to": "in work",
+      "text": "Work started."
+    }
+  ],
+  "date": "2026-12-23",
+  "time": "11:35"
+}

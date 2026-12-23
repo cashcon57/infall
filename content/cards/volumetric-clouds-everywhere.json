@@ -2,9 +2,11 @@
   "id": "volumetric-clouds-everywhere",
   "title": "Volumetric clouds everywhere",
   "text": "On every world with air, clouds will be real volumes that you can fly into, through and out of at the top. They cast shadows on land and sea and show up in the water's reflection. The engine's own clouds cost about 11 ms per frame in our measurement, which is far too much. The new ones may cost 3.5 ms in total.",
-  "state": "in work",
+  "state": "testing",
   "system": "sky",
   "order": 1,
+  "kind": "engine",
+  "alt": "View from high above a blue-green sea, with cloud towers along the horizon and the black hole with its orange disc above, mirrored in the water",
   "steps": [
     {
       "text": "Cost of the engine's own clouds measured",
@@ -12,7 +14,7 @@
     },
     {
       "text": "New clouds over the first world",
-      "done": false
+      "done": true
     },
     {
       "text": "Shadows on land and sea, and the mirror in the water",
@@ -45,8 +47,32 @@
       "time": "11:31",
       "to": "in work",
       "text": "Done: Cost of the engine's own clouds measured."
+    },
+    {
+      "date": "2026-12-23",
+      "time": "11:35",
+      "to": "in work",
+      "text": "Done: New clouds over the first world."
+    },
+    {
+      "date": "2026-12-23",
+      "time": "11:35",
+      "to": "testing",
+      "text": "First volume clouds seen in the engine, over the ocean world."
     }
   ],
   "date": "2026-12-23",
-  "time": "11:31"
+  "time": "11:35",
+  "picture": {
+    "name": "volumetric-clouds-everywhere",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1200
+  },
+  "look": "57c57a45bb7b",
+  "shown": "2026-12-23",
+  "shown_time": "11:35"
 }

@@ -5407,12 +5407,57 @@
    "time": "11:18"
   },
   {
-   "id": "volumetric-clouds-everywhere",
-   "title": "Volumetric clouds everywhere",
-   "text": "On every world with air, clouds will be real volumes that you can fly into, through and out of at the top. They cast shadows on land and sea and show up in the water's reflection. The engine's own clouds cost about 11 ms per frame in our measurement, which is far too much. The new ones may cost 3.5 ms in total.",
+   "id": "the-black-hole-lights-every-world",
+   "title": "The black hole lights every world",
+   "text": "On every world with the black hole in its sky, it will be the brightest light outdoors. Ground, water, people and clouds take their light and shadows from it. The star becomes a small companion with at most a tenth of that light. There will be no hidden extra lamps to brighten a face or a cliff. Until now the star was 10 to 50 times brighter. The ocean world and the moon Drouth come first.",
    "state": "in work",
    "system": "sky",
    "order": 1,
+   "needs": [
+    "shadows-under-the-black-hole"
+   ],
+   "steps": [
+    {
+     "text": "The black hole as the main light over the ocean world",
+     "done": false
+    },
+    {
+     "text": "The same over Drouth",
+     "done": false
+    },
+    {
+     "text": "Extra lamps taken out of outdoor scenes",
+     "done": false
+    },
+    {
+     "text": "Clouds that let its light through",
+     "done": false
+    },
+    {
+     "text": "Every other world with the black hole in view",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-23",
+     "time": "11:35",
+     "to": "in work",
+     "text": "Work started."
+    }
+   ],
+   "date": "2026-12-23",
+   "time": "11:35"
+  },
+  {
+   "id": "volumetric-clouds-everywhere",
+   "title": "Volumetric clouds everywhere",
+   "text": "On every world with air, clouds will be real volumes that you can fly into, through and out of at the top. They cast shadows on land and sea and show up in the water's reflection. The engine's own clouds cost about 11 ms per frame in our measurement, which is far too much. The new ones may cost 3.5 ms in total.",
+   "state": "testing",
+   "system": "sky",
+   "order": 1,
+   "kind": "engine",
+   "alt": "View from high above a blue-green sea, with cloud towers along the horizon and the black hole with its orange disc above, mirrored in the water",
    "steps": [
     {
      "text": "Cost of the engine's own clouds measured",
@@ -5420,7 +5465,7 @@
     },
     {
      "text": "New clouds over the first world",
-     "done": false
+     "done": true
     },
     {
      "text": "Shadows on land and sea, and the mirror in the water",
@@ -5453,10 +5498,34 @@
      "time": "11:31",
      "to": "in work",
      "text": "Done: Cost of the engine's own clouds measured."
+    },
+    {
+     "date": "2026-12-23",
+     "time": "11:35",
+     "to": "in work",
+     "text": "Done: New clouds over the first world."
+    },
+    {
+     "date": "2026-12-23",
+     "time": "11:35",
+     "to": "testing",
+     "text": "First volume clouds seen in the engine, over the ocean world."
     }
    ],
    "date": "2026-12-23",
-   "time": "11:31"
+   "time": "11:35",
+   "picture": {
+    "name": "volumetric-clouds-everywhere",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1200
+   },
+   "look": "57c57a45bb7b",
+   "shown": "2026-12-23",
+   "shown_time": "11:35"
   }
  ],
  "number": [
