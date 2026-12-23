@@ -2000,7 +2000,7 @@
    "title": "Clothes look like clay",
    "wrong": "The clothes of the player and the raiders look molded. The folds are too shallow, the fabric pattern is too fine to see, and there are no hems or seams.",
    "seen": "Look at the player or a raider up close.",
-   "plan": "New clothes made from sewing patterns, with simulated folds and scanned fabrics. The player's outfit is finished in Blender, and its floating straps are removed. It is still being tested in motion and is planned for build 8."
+   "plan": "New clothes made from sewing patterns, with simulated folds and scanned fabrics. The player's outfit is finished, and its floating straps are removed. It is planned for build 8. The raiders' new clothes come after that."
   },
   {
    "id": "you-get-hit-before-you-hear-the-shot",
@@ -2718,16 +2718,16 @@
    },
    "made": "Blender render in neutral light.",
    "alt": "Blender render of a worn blue denim jacket with stitched seams, metal buttons and a patched sleeve over a beige shirt",
-   "text": "Jacket, shirt, pants, gloves, belt and cap are made from sewing patterns, and the folds are simulated on the body. The shoulder straps that stood off the back are removed. The movement test is not finished, and the clothes are not in the game yet."
+   "text": "Jacket, shirt, pants, gloves, belt and cap are made from sewing patterns, and the folds are simulated on the body. The shoulder straps that stood off the back are removed. The outfit is ready to import but not in the game yet."
   },
   {
    "id": "clothes-that-move",
    "system": "people",
-   "state": "planned",
+   "state": "in work",
    "date": "2026-12-23",
    "time": "01:24",
    "title": "Clothes that move",
-   "text": "Jackets, pants and hanging straps react to the body, the wind, the jetpack and the engines of a ship. Full simulation is planned for the player and the four nearest people. The player's jacket and pants come first."
+   "text": "Jackets and pants react to walking, turning, wind and gravity while you play. The player's outfit is ready and passes its first tests in the engine. We have not seen it on screen or measured what it costs yet."
   }
  ],
  "number": [
@@ -3185,6 +3185,13 @@
    "time": "03:52",
    "title": "Second test copy of build 7 runs raids without slow frames",
    "text": "The rocks that slowed down the physics are replaced. In 24 automated raids without graphics there were no slow frames. It passes 19 of 19 checks again. Next are the first tests with graphics."
+  },
+  {
+   "id": "player-clothes-with-moving-fabric-are-ready-to-i",
+   "date": "2026-12-23",
+   "time": "05:41",
+   "title": "Player clothes with moving fabric are ready to import",
+   "text": "The jacket and pants can move with the body and the wind. Both tests in the engine pass, but nobody has seen the clothes on screen in the game yet. They are planned for build 8."
   }
  ]
 }
