@@ -3,7 +3,7 @@
   "category": "gore",
   "priority": "critical",
   "title": "Raiders hardly show any blood",
-  "wrong": "When you shoot a raider, you see almost no blood on the body or the ground. In a test of the next build, five hits from 10 meters left no mark on the clothes, and nothing was visible at 30 meters.",
+  "wrong": "When you shoot a raider, you see almost no blood on the body or the ground. In a test of build 6, five hits from 10 meters left no mark on the clothes, and nothing was visible at 30 meters.",
   "seen": "Shoot a raider from 10 meters or more.",
   "plan": "A stain on the clothes at every hit, a puddle under the body within two seconds, and a spray you can see from 30 meters. Raiders will also wear lighter clothes.",
   "state": "in work",

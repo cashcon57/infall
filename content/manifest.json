@@ -879,7 +879,7 @@
     "h": 2234
    },
    "alt": "The player from behind, with a jetpack, in front of a trader's stall at a landing pad.",
-   "text": "You can walk, sprint, slide, jump and use a jetpack, in third or first person. Known problems: the ship's stairs do not work, and first person shows no hands."
+   "text": "You can walk, sprint, slide, jump and use a jetpack, in third or first person. Since build 6 you can also walk up the ship's stairs, but you can still get stuck there at an angle. Hands in first person are new in build 6 and not checked yet."
   },
   {
    "id": "people-a-raider-in-build-5",
@@ -963,7 +963,7 @@
    "title": "Pause, settings and saving",
    "date": "2026-12-22",
    "time": "22:06",
-   "text": "The game saves by itself, and Continue puts you back where you were. Settings include the graphics mode, brightness and a less-gore option. The test player can play the first part with controller input only, but no person has tried a controller yet."
+   "text": "The game saves by itself, and Continue puts you back where you were. Settings include the graphics mode, brightness and a less-gore option. An automated test of the changes for build 7 played everything from the title to the save with controller input only. No person has tried a controller yet."
   },
   {
    "id": "mining-cut-iron-from-rocks",
@@ -1048,7 +1048,7 @@
    "title": "First sounds, voices and music",
    "date": "2026-12-22",
    "time": "22:06",
-   "text": "The playable build has footsteps, wind, engines, guns and spoken lines, plus music on the title screen and in fights. The voices come from an AI model and are not final. The ship still sounds harsh."
+   "text": "The playable build has footsteps, wind, engines, guns and spoken lines, plus music on the title screen and in fights. The voices come from an AI model and are not final. The harsh sound of the ship was reworked in build 6, but nobody has listened to it yet."
   },
   {
    "id": "story-a-radio-voice-guides-the-first-evening",
@@ -1095,7 +1095,7 @@
     "h": 2234
    },
    "alt": "The player stands on orange sand between a huge torn wreck and a truck-like ship. A black hole with a wide swirling disc fills the sky, and a pale star stands low on the right.",
-   "text": "The new black hole now stands in the game's sky, with light bent around it. The clouds are made from photographs, and the star sets after 25 minutes of play. Still to fix: behind clouds the star looks like a pale disc."
+   "text": "The new black hole now stands in the game's sky, with light bent around it. The clouds are made from photographs, and the star sets after 25 minutes of play. In build 5 the star looked like a pale disc behind clouds. Build 6 lets it shine through, and that still has to be judged."
   },
   {
    "id": "trailer-trailer-opening-19-seconds",
@@ -1885,7 +1885,7 @@
    "category": "gore",
    "priority": "critical",
    "title": "Raiders hardly show any blood",
-   "wrong": "When you shoot a raider, you see almost no blood on the body or the ground. In a test of the next build, five hits from 10 meters left no mark on the clothes, and nothing was visible at 30 meters.",
+   "wrong": "When you shoot a raider, you see almost no blood on the body or the ground. In a test of build 6, five hits from 10 meters left no mark on the clothes, and nothing was visible at 30 meters.",
    "seen": "Shoot a raider from 10 meters or more.",
    "plan": "A stain on the clothes at every hit, a puddle under the body within two seconds, and a spray you can see from 30 meters. Raiders will also wear lighter clothes.",
    "state": "in work",

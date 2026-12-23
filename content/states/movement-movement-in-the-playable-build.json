@@ -15,5 +15,5 @@
     "h": 2234
   },
   "alt": "The player from behind, with a jetpack, in front of a trader's stall at a landing pad.",
-  "text": "You can walk, sprint, slide, jump and use a jetpack, in third or first person. Known problems: the ship's stairs do not work, and first person shows no hands."
+  "text": "You can walk, sprint, slide, jump and use a jetpack, in third or first person. Since build 6 you can also walk up the ship's stairs, but you can still get stuck there at an angle. Hands in first person are new in build 6 and not checked yet."
 }
