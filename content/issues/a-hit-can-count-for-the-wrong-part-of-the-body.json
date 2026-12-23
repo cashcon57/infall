@@ -1,0 +1,12 @@
+{
+  "id": "a-hit-can-count-for-the-wrong-part-of-the-body",
+  "category": "gore",
+  "priority": "high",
+  "state": "in work",
+  "date": "2026-12-23",
+  "time": "03:32",
+  "title": "A hit can count for the wrong part of the body",
+  "wrong": "In a test of build 7, a deadly hit to the upper body was counted as a hit to the left leg. The death screen then named the leg too.",
+  "seen": "Seen in an automated test without graphics.",
+  "plan": "The game probably drops the right body part when the hit is more than 6 cm away from the skin, and picks the nearest one instead. We will test this next."
+}

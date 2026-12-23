@@ -2085,6 +2085,18 @@
    "wrong": "Every puff asks for the wind 60 times per second, and each time the game searches all marks on the ground. This costs about 7 ms per frame. A whole frame should take 25 ms.",
    "seen": "Stand on the landing pad in build 6 and do nothing.",
    "plan": "The game now keeps the wind and ground height for a few seconds instead of calculating them for every puff. The change is merged and comes with build 7. The time it saves still has to be measured on the landing pad."
+  },
+  {
+   "id": "a-hit-can-count-for-the-wrong-part-of-the-body",
+   "category": "gore",
+   "priority": "high",
+   "state": "in work",
+   "date": "2026-12-23",
+   "time": "03:32",
+   "title": "A hit can count for the wrong part of the body",
+   "wrong": "In a test of build 7, a deadly hit to the upper body was counted as a hit to the left leg. The death screen then named the leg too.",
+   "seen": "Seen in an automated test without graphics.",
+   "plan": "The game probably drops the right body part when the hit is more than 6 cm away from the skin, and picks the nearest one instead. We will test this next."
   }
  ],
  "goal": [
