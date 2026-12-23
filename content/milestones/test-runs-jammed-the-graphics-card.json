@@ -1,0 +1,7 @@
+{
+  "id": "test-runs-jammed-the-graphics-card",
+  "date": "2026-12-23",
+  "time": "00:27",
+  "title": "Test runs jammed the graphics card",
+  "text": "Two film renders and two test games ran at the same time, and the development Mac had to be reset. Since then only one graphics job runs at a time, and a watchdog ends our jobs when the graphics card does not respond for ten seconds."
+}

@@ -1924,7 +1924,7 @@
    "title": "The ship sounds harsh",
    "wrong": "In flight the ship sounds like grinding metal.",
    "seen": "Fly the ship and listen inside the cab.",
-   "plan": "Being investigated. The cause is not proven yet. The goal is a deep, soft engine sound that follows the throttle, clean cabin air, and creaks only under real load.",
+   "plan": "The cause is measured: engine, hum and wind rang in a steel box of one meter that the game used as the cab. The fix takes them out of the box and makes the cab about 15 dB quieter in flight. It comes with build 6, and nobody has listened to it yet.",
    "state": "in work",
    "date": "2026-12-22",
    "time": "22:44"
@@ -1988,6 +1988,18 @@
    "wrong": "Raiders in armor take 4 points of damage per hit instead of 15, and nothing tells you why. One of them needs about 35 rounds from the Grinder.",
    "seen": "Shoot a raider who wears armor plates in the chest.",
    "plan": "Sparks and a metal sound where a plate stops the shot, and no blood there. Plates come loose after five or six hits. Head, arms, legs and back stay unprotected."
+  },
+  {
+   "id": "our-test-runs-can-jam-the-graphics-card",
+   "category": "tools",
+   "priority": "high",
+   "state": "in work",
+   "date": "2026-12-23",
+   "time": "00:27",
+   "title": "Our test runs can jam the graphics card",
+   "wrong": "Two renders and two test games ran at once. The graphics card stopped drawing for more than three minutes, and the development Mac had to be reset.",
+   "seen": "On the development Mac on December 23. This does not come from playing the game.",
+   "plan": "Only one graphics job runs at a time now, and a watchdog ends our jobs after ten seconds without a response. The issue stays here until this has held for a while."
   }
  ],
  "goal": [
@@ -2827,11 +2839,25 @@
    "text": "Finished but still in testing: raids that cannot get stuck, a sign that shows how to stop bleeding, sand with real depth, and objects inside the ship."
   },
   {
+   "id": "cause-of-the-harsh-ship-sound-measured",
+   "date": "2026-12-23",
+   "time": "00:18",
+   "title": "Cause of the harsh ship sound measured",
+   "text": "Engine, hum and wind were ringing in a small steel box that the game used as the cab. With the fix, the cab in flight measures about 15 dB quieter and the ringing tones are gone. It comes with build 6. Nobody has listened to it yet."
+  },
+  {
    "id": "first-automated-playthrough-with-a-controller",
    "date": "2026-12-23",
    "time": "00:23",
    "title": "First automated playthrough with a controller",
    "text": "The test player used only controller input and got from the title to orbit and back. 16 of 19 checks passed. Searching a body, the ship's steps and the second raid failed. The fixes for the search and the raid passed their own tests and are not merged yet."
+  },
+  {
+   "id": "test-runs-jammed-the-graphics-card",
+   "date": "2026-12-23",
+   "time": "00:27",
+   "title": "Test runs jammed the graphics card",
+   "text": "Two film renders and two test games ran at the same time, and the development Mac had to be reset. Since then only one graphics job runs at a time, and a watchdog ends our jobs when the graphics card does not respond for ten seconds."
   }
  ]
 }

@@ -1,0 +1,12 @@
+{
+  "id": "our-test-runs-can-jam-the-graphics-card",
+  "category": "tools",
+  "priority": "high",
+  "state": "in work",
+  "date": "2026-12-23",
+  "time": "00:27",
+  "title": "Our test runs can jam the graphics card",
+  "wrong": "Two renders and two test games ran at once. The graphics card stopped drawing for more than three minutes, and the development Mac had to be reset.",
+  "seen": "On the development Mac on December 23. This does not come from playing the game.",
+  "plan": "Only one graphics job runs at a time now, and a watchdog ends our jobs after ten seconds without a response. The issue stays here until this has held for a while."
+}
