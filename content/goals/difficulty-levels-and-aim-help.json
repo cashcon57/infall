@@ -1,9 +1,9 @@
 {
   "id": "difficulty-levels-and-aim-help",
   "system": "combat",
-  "state": "in work",
+  "state": "done",
   "date": "2026-12-22",
   "title": "Difficulty levels and aim help",
-  "text": "Easy, Normal and Brutal in the settings. Aim help is strong on a controller, light on a mouse or trackpad, and can be turned off. In tests an unsteady player hit with 10 percent of shots without help, 17 percent with light help and 39 percent with full help. Planned for build 7.",
+  "text": "Easy, Normal and Brutal in the settings. Aim help is strong on a controller, light on a mouse or trackpad, and can be turned off. In tests an unsteady player hit with 10 percent of shots without help, 17 percent with light help and 39 percent with full help. Both are in build 7. Nobody has tried them by hand yet.",
   "time": "22:35"
 }

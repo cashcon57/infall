@@ -1978,7 +1978,7 @@
    "title": "New players bleed to death in the first raid",
    "wrong": "In the first playtest the player died twice in the first raid, both times from bleeding. The first time the hits took 22 percent of the health and the bleeding 64 percent. The second time the raid was already won.",
    "seen": "Get grazed at the head or neck and do not use a bandage.",
-   "plan": "In build 6 neck hits bleed far less, bleeding no longer kills after a won raid, and the first raid comes only after the first sale. In an automated test the player lived for 60 seconds without a bandage. A large bleeding sign follows in build 7. The issue stays open until a new player has tried it.",
+   "plan": "Since build 6 neck hits bleed far less, bleeding no longer kills after a won raid, and the first raid comes only after the first sale. In an automated test the player lived for 60 seconds without a bandage. Build 7 shows a large sign when you bleed. The issue stays open until a new player has tried it.",
    "state": "in work",
    "date": "2026-12-22",
    "time": "22:25"
@@ -2831,10 +2831,10 @@
   {
    "id": "difficulty-levels-and-aim-help",
    "system": "combat",
-   "state": "in work",
+   "state": "done",
    "date": "2026-12-22",
    "title": "Difficulty levels and aim help",
-   "text": "Easy, Normal and Brutal in the settings. Aim help is strong on a controller, light on a mouse or trackpad, and can be turned off. In tests an unsteady player hit with 10 percent of shots without help, 17 percent with light help and 39 percent with full help. Planned for build 7.",
+   "text": "Easy, Normal and Brutal in the settings. Aim help is strong on a controller, light on a mouse or trackpad, and can be turned off. In tests an unsteady player hit with 10 percent of shots without help, 17 percent with light help and 39 percent with full help. Both are in build 7. Nobody has tried them by hand yet.",
    "time": "22:35"
   },
   {
@@ -3085,6 +3085,24 @@
    "text": "Let go of the controls and the ship flies level and straight. The nose starts and ends a turn softly, the hull leans into curves, and a full hold makes the ship slower. Boost gets one button, and a faster drive for trips between planets charges for one to two seconds and goes where the nose points. Climbing will push less hard: at most 6 g instead of about 12.",
    "date": "2026-12-23",
    "time": "10:17"
+  },
+  {
+   "id": "bullet-impacts-that-show-what-was-hit",
+   "system": "combat",
+   "state": "planned",
+   "title": "Bullet impacts that show what was hit",
+   "text": "Each material gets its own sparks, dust or splinters, its own sound and a hole or dent that stays. Guns recoil and settle with more weight.",
+   "date": "2026-12-23",
+   "time": "10:21"
+  },
+  {
+   "id": "machines-that-come-apart",
+   "system": "combat",
+   "state": "in work",
+   "title": "Machines that come apart",
+   "text": "Robot enemies are built from plates, joints, legs, engines and sensors, and each part does something. Shoot off a leg and the machine stumbles and limps on; hit an engine and it spins or crashes. Fallen parts stay on the ground, and you can cut, carry and sell them. We start with a flying machine and a walker the size of a car. Design has started, and there is nothing to show yet.",
+   "date": "2026-12-23",
+   "time": "10:21"
   }
  ],
  "number": [
