@@ -1,0 +1,22 @@
+{
+  "id": "ships-the-player-ship-with-scanned-paint-and-met",
+  "system": "ships",
+  "title": "The player ship with scanned paint and metal",
+  "text": "Yellow and gray paint, rust and bare steel come from scans of real surfaces. The picture is from a test scene with an empty red floor. Not in a build yet.",
+  "picture": {
+    "name": "ships-the-player-ship-with-scanned-paint-and-met",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1200
+  },
+  "alt": "A yellow truck-like ship with a large round engine, a crane, a blue door and metal stairs stands on a flat red floor under a cloudy sky",
+  "date": "2026-12-23",
+  "time": "10:58",
+  "kind": "engine",
+  "where": "test",
+  "mark": "better",
+  "card": "scanned-surfaces-everywhere"
+}

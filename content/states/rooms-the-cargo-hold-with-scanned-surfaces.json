@@ -1,0 +1,23 @@
+{
+  "id": "rooms-the-cargo-hold-with-scanned-surfaces",
+  "system": "rooms",
+  "title": "The cargo hold with scanned surfaces",
+  "text": "Walls, floor, crates and barrels now use materials scanned from real surfaces. This is a test version, not a build. The older picture is from build 7, taken from another spot and in other light, so the brightness cannot be compared. The rust spots on the walls still repeat.",
+  "picture": {
+    "name": "rooms-the-cargo-hold-with-scanned-surfaces",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1200
+  },
+  "alt": "A cargo hold with rust-spotted beige walls, a tread plate floor, wooden and steel crates, a peeling barrel, a tire and cables",
+  "before": "rooms-the-cargo-hold-with-things-in-it",
+  "date": "2026-12-23",
+  "time": "10:58",
+  "kind": "engine",
+  "where": "test",
+  "mark": "better",
+  "card": "scanned-surfaces-everywhere"
+}

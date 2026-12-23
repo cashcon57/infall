@@ -1318,6 +1318,51 @@
    "alt": "A man with a knit cap and welding goggles looks to the side in front of orange rock walls and sand",
    "text": "The player gets a much more detailed face with stubble and small skin marks, and new work clothes. Still wrong: the skin glows too much in the sun, the eyes look dull and the goggles are blotchy. It is in a development version, not in a build yet.",
    "card": "a-detailed-face-for-the-player"
+  },
+  {
+   "id": "rooms-the-cargo-hold-with-scanned-surfaces",
+   "system": "rooms",
+   "title": "The cargo hold with scanned surfaces",
+   "text": "Walls, floor, crates and barrels now use materials scanned from real surfaces. This is a test version, not a build. The older picture is from build 7, taken from another spot and in other light, so the brightness cannot be compared. The rust spots on the walls still repeat.",
+   "picture": {
+    "name": "rooms-the-cargo-hold-with-scanned-surfaces",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1200
+   },
+   "alt": "A cargo hold with rust-spotted beige walls, a tread plate floor, wooden and steel crates, a peeling barrel, a tire and cables",
+   "before": "rooms-the-cargo-hold-with-things-in-it",
+   "date": "2026-12-23",
+   "time": "10:58",
+   "kind": "engine",
+   "where": "test",
+   "mark": "better",
+   "card": "scanned-surfaces-everywhere"
+  },
+  {
+   "id": "ships-the-player-ship-with-scanned-paint-and-met",
+   "system": "ships",
+   "title": "The player ship with scanned paint and metal",
+   "text": "Yellow and gray paint, rust and bare steel come from scans of real surfaces. The picture is from a test scene with an empty red floor. Not in a build yet.",
+   "picture": {
+    "name": "ships-the-player-ship-with-scanned-paint-and-met",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1200
+   },
+   "alt": "A yellow truck-like ship with a large round engine, a crane, a blue door and metal stairs stands on a flat red floor under a cloudy sky",
+   "date": "2026-12-23",
+   "time": "10:58",
+   "kind": "engine",
+   "where": "test",
+   "mark": "better",
+   "card": "scanned-surfaces-everywhere"
   }
  ],
  "issue": [
@@ -2448,7 +2493,7 @@
    "alt": "A dark iron furnace with even blotches all over its metal, next to wooden crates with a repeating grain",
    "wrong": "Many surfaces are calculated patterns. The iron of the new furnace has the same blotches everywhere, and the wood of the crates has an artificial grain.",
    "seen": "Look at the furnace, the crates and the ship up close. The furnace is only in a development version.",
-   "plan": "Every visible surface gets its color and relief from a scan of a real material, with wear on edges, bolts and handles. The furnace has scanned metal in a development version now and looks clearly better in the first test images. The crates and the ship are next.",
+   "plan": "Every visible surface gets its color and relief from a scan of a real material, with wear on edges, bolts and handles. The player ship has this in a test version now. The furnace, the crates and the guns are next. On the walls of the hold the rust spots still repeat.",
    "date": "2026-12-23",
    "time": "09:20",
    "card": "scanned-surfaces-everywhere"
