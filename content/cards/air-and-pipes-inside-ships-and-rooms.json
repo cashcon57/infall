@@ -1,0 +1,36 @@
+{
+  "id": "air-and-pipes-inside-ships-and-rooms",
+  "title": "Air and pipes inside ships and rooms",
+  "text": "A faint haze hangs in rooms where it belongs, and drifts with the ventilation. Pipes, ducts and cables run from a real source to a real outlet. Later you can shoot a pipe, close a valve or stop a fan.",
+  "state": "planned",
+  "system": "rooms",
+  "order": 2,
+  "steps": [
+    {
+      "text": "Faint haze and dust in the light of lamps",
+      "done": false
+    },
+    {
+      "text": "Six systems planned for the player's ship",
+      "done": false
+    },
+    {
+      "text": "Pipes, ducts and vents placed",
+      "done": false
+    },
+    {
+      "text": "Leaks, valves and fans that work",
+      "done": false
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-23",
+      "time": "13:21",
+      "to": "planned",
+      "text": "Added."
+    }
+  ],
+  "date": "2026-12-23",
+  "time": "13:21"
+}
