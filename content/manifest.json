@@ -2024,7 +2024,7 @@
    "title": "A raid sometimes never ends",
    "wrong": "In 3 of 10 automated test runs, one raider got stuck on the way and the first raid stayed open. The game moves on after four minutes, but the second raid does not come.",
    "seen": "Play the first raid several times.",
-   "plan": "The new combat code has a rule against stuck raiders. In the latest tests with it, the player won 20 of 20 first raids and 20 of 20 second raids. The change is merged and comes with build 7."
+   "plan": "In build 7 a stuck raider gives up and leaves, so the raid ends. When the test player fights, 20 of 20 first raids and 20 of 20 second raids are won. When the player only stands there, raiders still get stuck on the way, and the raid can end without a shot. The routes need more work."
   },
   {
    "id": "nothing-shows-when-armor-stops-a-shot",
