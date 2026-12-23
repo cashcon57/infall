@@ -1,7 +1,7 @@
 {
   "id": "a-detailed-face-for-the-player",
   "title": "A detailed face for the player",
-  "text": "A new face with stubble and fine skin detail for the player, and later for the trader and the raiders. The skin still glows too much in the sun and the eyes look dull.",
+  "text": "The player and the trader have new faces with stubble and fine skin detail; the raiders come later. Still wrong: the sideburn and neck hair end in a hard edge and the ears are too smooth.",
   "state": "in work",
   "system": "people",
   "build": "8",
@@ -25,6 +25,10 @@
     },
     {
       "text": "In a playable build",
+      "done": false
+    },
+    {
+      "text": "Peach fuzz that catches the light at the edge of the face",
       "done": false
     }
   ],
