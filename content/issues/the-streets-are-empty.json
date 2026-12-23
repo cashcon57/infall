@@ -3,9 +3,9 @@
   "category": "people and animation",
   "priority": "critical",
   "title": "No people in the streets",
-  "wrong": "There is no crowd yet, and we have not measured how many people the Mac can handle.",
+  "wrong": "There is no crowd yet. In a first test the Mac drew 300 people at once, but moving bodies came out misshapen, and the time per frame has not been measured.",
   "seen": "The only figure in the alley is a mannequin.",
-  "plan": "Build a crowd system that gets cheaper with distance, measure it, then set the crowd size.",
+  "plan": "Fix the misshapen bodies, measure the cost, then build a crowd system that gets cheaper with distance.",
   "date": "2026-12-22",
   "time": "12:20",
   "state": "open"

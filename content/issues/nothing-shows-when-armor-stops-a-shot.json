@@ -8,5 +8,5 @@
   "title": "Nothing shows when armor stops a shot",
   "wrong": "Raiders in armor take 4 points of damage per hit instead of 15, and nothing tells you why. One of them needs about 35 rounds from the Grinder.",
   "seen": "Shoot a raider who wears armor plates in the chest.",
-  "plan": "Sparks and a metal sound where a plate stops the shot, and no blood there. Plates come loose after five or six hits. Head, arms, legs and back stay unprotected."
+  "plan": "Sparks and a metal sound where a plate stops the shot, and no blood there. In a test, holes in a plate now have a dent and torn metal around them. Plates come loose after five or six hits. Head, arms, legs and back stay unprotected."
 }

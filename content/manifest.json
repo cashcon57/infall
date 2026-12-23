@@ -1754,9 +1754,9 @@
    "category": "people and animation",
    "priority": "critical",
    "title": "No people in the streets",
-   "wrong": "There is no crowd yet, and we have not measured how many people the Mac can handle.",
+   "wrong": "There is no crowd yet. In a first test the Mac drew 300 people at once, but moving bodies came out misshapen, and the time per frame has not been measured.",
    "seen": "The only figure in the alley is a mannequin.",
-   "plan": "Build a crowd system that gets cheaper with distance, measure it, then set the crowd size.",
+   "plan": "Fix the misshapen bodies, measure the cost, then build a crowd system that gets cheaper with distance.",
    "date": "2026-12-22",
    "time": "12:20",
    "state": "open"
@@ -1972,7 +1972,7 @@
    "title": "Blood looks like a bright red ball",
    "wrong": "A hit throws one bright red clump through the air for about half a second. There is no spray, and the sand and the clothes stay clean.",
    "seen": "Shoot a raider from about five meters in build 5.",
-   "plan": "Build 7 has single drops, stains and a pool under the body, and the blood is darker. Up close the drops and the pool look like thick scales instead of liquid. That is next.",
+   "plan": "Build 7 has single drops, stains and a pool under the body, and the blood is darker, but up close the drops and the pool look like thick scales. In a new test the blood in the air tears into threads and drops and is gone within half a second. That is not in a build yet.",
    "state": "in work",
    "date": "2026-12-22",
    "time": "22:01",
@@ -2058,10 +2058,11 @@
    "title": "Landing kicks up almost no dust",
    "wrong": "The engines blow on loose sand and very little of it moves. In the build before, the dust looked like orange cotton balls.",
    "seen": "Land the ship on sand.",
-   "plan": "A low, torn sheet of dust that spreads along the ground and is gone a few seconds after the engines stop.",
+   "plan": "A simulated cloud of dust from each engine jet. It runs in the engine under the real ship in a test, and its faults close to the camera are being fixed. It is not in a build yet.",
    "state": "in work",
    "date": "2026-12-22",
-   "time": "22:13"
+   "time": "22:13",
+   "card": "dust-under-ships"
   },
   {
    "id": "the-wreck-is-almost-black-inside",
@@ -2312,7 +2313,7 @@
    "title": "Nothing shows when armor stops a shot",
    "wrong": "Raiders in armor take 4 points of damage per hit instead of 15, and nothing tells you why. One of them needs about 35 rounds from the Grinder.",
    "seen": "Shoot a raider who wears armor plates in the chest.",
-   "plan": "Sparks and a metal sound where a plate stops the shot, and no blood there. Plates come loose after five or six hits. Head, arms, legs and back stay unprotected."
+   "plan": "Sparks and a metal sound where a plate stops the shot, and no blood there. In a test, holes in a plate now have a dent and torn metal around them. Plates come loose after five or six hits. Head, arms, legs and back stay unprotected."
   },
   {
    "id": "our-test-runs-can-jam-the-graphics-card",
@@ -2498,7 +2499,7 @@
    "alt": "A dark iron furnace with even blotches all over its metal, next to wooden crates with a repeating grain",
    "wrong": "Many surfaces are calculated patterns. The iron of the new furnace has the same blotches everywhere, and the wood of the crates has an artificial grain.",
    "seen": "Look at the furnace, the crates and the ship up close. The furnace is only in a development version.",
-   "plan": "Every visible surface gets its color and relief from a scan of a real material, with wear on edges, bolts and handles. The player ship has this in a test version now. The furnace, the crates and the guns are next. On the walls of the hold the rust spots still repeat.",
+   "plan": "Every visible surface gets its color and relief from a scan of a real material, with wear on edges, bolts and handles. The player ship, the furnace, the crates and the cutter have this in a test version. The guns are next. On the walls of the hold the rust spots still repeat.",
    "date": "2026-12-23",
    "time": "09:20",
    "card": "scanned-surfaces-everywhere"
