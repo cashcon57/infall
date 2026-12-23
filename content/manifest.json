@@ -1143,7 +1143,7 @@
     "h": 720
    },
    "alt": "A long hallway with a wood-paneled ceiling and round lamps, warm lights along the floor and sheets of paper floating in the air.",
-   "text": "The camera now flies all the way through the wreck: a stairwell, a kitchen, cabins, a gym and a long hallway that ends at an airlock. Rendered in Blender from our own sets. This is not gameplay. The clip has no sound here, and about two seconds in the cabins are left out."
+   "text": "Work in progress. The camera flies all the way through the wreck: a stairwell, a kitchen, cabins, a gym and a long hallway that ends at an airlock. The look is not good enough yet and will be redone, starting with one shot. Rendered in Blender from our own sets, not gameplay. The clip has no sound here, and about two seconds in the cabins are left out."
   }
  ],
  "issue": [
@@ -2024,6 +2024,18 @@
    "wrong": "Two renders and two test games ran at once. The graphics card stopped drawing for more than three minutes, and the development Mac had to be reset.",
    "seen": "On the development Mac on December 23. This does not come from playing the game.",
    "plan": "Only one graphics job runs at a time now, and a watchdog ends our jobs after ten seconds without a response. The issue stays here until this has held for a while."
+  },
+  {
+   "id": "the-trailer-does-not-look-detailed-enough",
+   "category": "graphics",
+   "priority": "critical",
+   "state": "in work",
+   "date": "2026-12-23",
+   "time": "01:00",
+   "title": "The trailer does not look detailed enough",
+   "wrong": "Models, materials and light in all trailer renders are too rough. This goes for the third version as well.",
+   "seen": "Surfaces look flat up close, and the camera stays too far away from the things it should show.",
+   "plan": "One shot is rebuilt first, at 1920x1080, with a closer camera, slowed time, new light and new bodies. The rest of the film will then be redone in that look."
   }
  ],
  "goal": [
@@ -2498,7 +2510,7 @@
    "state": "planned",
    "date": "2026-12-22",
    "title": "The full trailer",
-   "text": "75 seconds long, rendered in Blender from our own sets.",
+   "text": "75 seconds long, rendered in Blender from our own sets. The look is being reworked first, and there is no date yet.",
    "time": "22:58"
   },
   {
@@ -2507,7 +2519,7 @@
    "state": "in work",
    "date": "2026-12-22",
    "title": "Trailer, part two",
-   "text": "The camera continues through the wreck and into the valley. The flight through the wreck is rendered up to the airlock. The valley is next.",
+   "text": "The camera continues through the wreck and into the valley. A preview of the wreck exists. Before the valley is rendered, one shot is rebuilt with more detail, and the rest will follow in that look.",
    "time": "22:58",
    "kind": "mockup",
    "picture": {
@@ -2922,7 +2934,7 @@
    "date": "2026-12-23",
    "time": "00:52",
    "title": "Trailer preview goes through the whole wreck",
-   "text": "The preview is 23 seconds long and ends inside the airlock. The valley behind it is still being rendered."
+   "text": "The preview is 23 seconds long and ends inside the airlock. Rendering has stopped there, because the look of the whole trailer will be redone."
   }
  ]
 }
