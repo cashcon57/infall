@@ -10,6 +10,24 @@
     "mining-crafting-upgrades-and-trading",
     "derelict-ships-you-can-repair-and-a-yard-that-se"
   ],
+  "steps": [
+    {
+      "text": "Every part of it passes its tests",
+      "done": false
+    },
+    {
+      "text": "All parts together in one version",
+      "done": false
+    },
+    {
+      "text": "An automated player plays all goals, with pictures",
+      "done": false
+    },
+    {
+      "text": "Packed and started as an app",
+      "done": false
+    }
+  ],
   "history": [
     {
       "date": "2026-12-23",

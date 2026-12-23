@@ -10,7 +10,15 @@
   ],
   "steps": [
     {
-      "text": "Wounds that can close layer by layer",
+      "text": "Rules for closing a wound layer by layer written",
+      "done": true
+    },
+    {
+      "text": "A forearm wound closing in a test render",
+      "done": false
+    },
+    {
+      "text": "Deep wounds held shut",
       "done": false
     },
     {

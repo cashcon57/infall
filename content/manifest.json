@@ -2576,7 +2576,15 @@
      "done": true
     },
     {
+     "text": "A price and a debt at the start",
+     "done": false
+    },
+    {
      "text": "Payments",
+     "done": false
+    },
+    {
+     "text": "What happens when you do not pay",
      "done": false
     }
    ],
@@ -3001,6 +3009,10 @@
      "done": true
     },
     {
+     "text": "Softer landings from a jump",
+     "done": false
+    },
+    {
      "text": "Climbing",
      "done": false
     },
@@ -3373,86 +3385,6 @@
    "time": "22:06"
   },
   {
-   "id": "a-score-that-follows-you",
-   "title": "Music that reacts to the game",
-   "text": "Orchestra and synths in layers, mixed with small sounds taken from the game itself. The mix changes when you hide, run, fight or drift near the black hole. So far there is music on the title screen and in fights.",
-   "state": "in work",
-   "system": "sound",
-   "order": 2,
-   "steps": [
-    {
-     "text": "Music on the title screen and in fights",
-     "done": true
-    },
-    {
-     "text": "One piece in layers that stay on the beat",
-     "done": false
-    },
-    {
-     "text": "Layers that follow danger, speed and calm",
-     "done": false
-    },
-    {
-     "text": "Small sounds cut from the game itself",
-     "done": false
-    }
-   ],
-   "history": [
-    {
-     "date": "2026-12-22",
-     "time": "12:20",
-     "to": "planned",
-     "text": "Added."
-    },
-    {
-     "date": "2026-12-22",
-     "time": "22:35",
-     "to": "in work",
-     "text": "Work started."
-    }
-   ],
-   "date": "2026-12-22",
-   "time": "22:35"
-  },
-  {
-   "id": "trade-law-and-debts",
-   "title": "Trade, law and debt",
-   "text": "Prices follow supply and demand. You can trade, smuggle or steal, and the police respond. So far there is one trader who buys iron and sells gear.",
-   "state": "in work",
-   "system": "trade",
-   "order": 3,
-   "steps": [
-    {
-     "text": "One trader who buys iron and sells gear",
-     "done": true
-    },
-    {
-     "text": "Prices that follow supply and demand",
-     "done": false
-    },
-    {
-     "text": "Smuggling and police",
-     "done": false
-    }
-   ],
-   "history": [
-    {
-     "date": "2026-12-22",
-     "time": "12:20",
-     "to": "planned",
-     "text": "Added."
-    },
-    {
-     "date": "2026-12-22",
-     "time": "22:35",
-     "to": "in work",
-     "text": "Work started."
-    }
-   ],
-   "date": "2026-12-22",
-   "time": "22:35"
-  },
-  {
    "id": "colony-ships-with-an-outdoors-inside",
    "title": "Colony ships with an outdoors inside",
    "text": "Ships several kilometers long that people live on for generations. Inside: fields with crops, an artificial sky with day and night, scheduled rain, homes, shops, restaurants, a gym, a pool and a spa. You can walk through all of it, and a hull breach or power failure affects all of it too. A first valley exists as a trailer set in Blender.",
@@ -3560,7 +3492,7 @@
   {
    "id": "fixes-from-the-first-full-playthrough",
    "title": "Fixes from the first full playthrough",
-   "text": "Guns with more rounds, aim help for trackpad and controller, a new damage and bleeding system, visible blood on raiders, better faces and clothes, sand with depth, softer ship sounds, stairs you can walk on, more objects inside the ship, and bodies that are easier to search.",
+   "text": "Most problems found in the first full playthrough are fixed in build 7: guns with more rounds, aim help, a new damage and bleeding system, stairs you can walk on, sand with depth, more objects in the ship and bodies that are easier to search. Four things are left: better faces, better clothes, blood you can clearly see on raiders, and a check of the ship sounds by ear.",
    "state": "in work",
    "system": "play",
    "build": "8",
@@ -3587,7 +3519,7 @@
      "done": true
     },
     {
-     "text": "Better faces",
+     "text": "Better faces and clothes",
      "done": false
     },
     {
@@ -3595,7 +3527,7 @@
      "done": false
     },
     {
-     "text": "A check of the ship sound by ear",
+     "text": "A check of the ship sounds by ear",
      "done": false
     }
    ],
@@ -3714,8 +3646,8 @@
   },
   {
    "id": "things-to-do-after-the-landing",
-   "title": "Things to do after the landing",
-   "text": "Build 7 has a scanner, four places between 0.5 and 7 km from the landing pad, each with something different to cut or carry home, and a cargo hold that takes four full packs. The trader buys straight from the hold and pays less if you bring too much of one ore. Jobs and more gear are planned for build 8. A second ship will be something to save up for. By our calculation it takes about two and a half hours of play.",
+   "title": "Places and jobs after the landing",
+   "text": "This is about where you go and why. Build 7 has a scanner and four places between 0.5 and 7 km from the landing pad, each with something different to cut or carry home. Jobs from the trader come next, then more places, and gear that lets you into places you cannot reach at first. A second ship is something to save up for. By our calculation it takes about two and a half hours of play.",
    "state": "in work",
    "system": "play",
    "build": "8",
@@ -3727,10 +3659,6 @@
     },
     {
      "text": "Four places to visit",
-     "done": true
-    },
-    {
-     "text": "Cargo hold",
      "done": true
     },
     {
@@ -3923,8 +3851,8 @@
   },
   {
    "id": "mining-crafting-upgrades-and-trading",
-   "title": "Mining, crafting, upgrades and trading",
-   "text": "Cutting rock stays as it is. Planned are a furnace in the ship, parts you make by hand, and blueprints you can find in wrecks, buy, or learn by taking devices apart. The cutter, suit, gun and ship get sockets for devices, and you can see each device on the model. Ports want different goods. The furnace and the workbench stand in a development version. Nothing of this is in a build yet.",
+   "title": "Crafting and upgrades",
+   "text": "This is about what you do with the ore you bring home. Cutting rock stays as it is. A furnace in the ship melts the ore, and you make parts by hand. Blueprints are found in wrecks, bought, or learned by taking devices apart. The cutter, suit, gun and ship get sockets for devices, and you can see each device on the model. The furnace and the workbench stand in a development version. Nothing of this is in a build yet.",
    "state": "in work",
    "system": "mining",
    "build": "8",
@@ -4119,48 +4047,34 @@
    "time": "08:00"
   },
   {
-   "id": "scanned-surfaces-everywhere",
-   "title": "Scanned surfaces everywhere",
-   "text": "Metal, wood and fabric that were calculated by formula look fake up close. We are replacing them with materials scanned from real surfaces, starting with the ship, the furnace and the crates.",
-   "state": "in work",
-   "system": "rooms",
-   "order": 1,
-   "steps": [
-    {
-     "text": "Scanned materials chosen",
-     "done": true
-    },
-    {
-     "text": "Furnace and crates",
-     "done": false
-    },
-    {
-     "text": "The player's ship",
-     "done": false
-    },
-    {
-     "text": "The derelict ship",
-     "done": false
-    }
-   ],
-   "history": [
-    {
-     "date": "2026-12-23",
-     "time": "09:20",
-     "to": "in work",
-     "text": "Work started."
-    }
-   ],
-   "date": "2026-12-23",
-   "time": "09:20"
-  },
-  {
    "id": "modeled-organs-with-physics",
    "title": "Modeled organs with physics",
    "text": "Organs will be separate models at the right size, weight and place, held the way they are in a real body. They will move like wet tissue, stick, leave trails and come to rest, and whatever falls out will be missing inside. A setting will control how much of it you see.",
    "state": "in work",
    "system": "gore",
    "order": 1,
+   "steps": [
+    {
+     "text": "First renders at rest and sliding out",
+     "done": true
+    },
+    {
+     "text": "Wetter surfaces and better color",
+     "done": false
+    },
+    {
+     "text": "Held in place inside the body",
+     "done": false
+    },
+    {
+     "text": "A belly wound in the engine",
+     "done": false
+    },
+    {
+     "text": "A setting for how much you see",
+     "done": false
+    }
+   ],
    "history": [
     {
      "date": "2026-12-23",
@@ -4179,6 +4093,28 @@
    "state": "in work",
    "system": "menus",
    "order": 1,
+   "steps": [
+    {
+     "text": "Rules for clothes and slots",
+     "done": true
+    },
+    {
+     "text": "Saving what you wear and carry",
+     "done": true
+    },
+    {
+     "text": "The page itself in the engine",
+     "done": false
+    },
+    {
+     "text": "Clothes that come off on the character",
+     "done": false
+    },
+    {
+     "text": "Opens without a stutter",
+     "done": false
+    }
+   ],
    "history": [
     {
      "date": "2026-12-23",
@@ -4197,6 +4133,28 @@
    "state": "in work",
    "system": "menus",
    "order": 2,
+   "steps": [
+    {
+     "text": "Code for orbits and course compiles",
+     "done": true
+    },
+    {
+     "text": "First run in the engine",
+     "done": false
+    },
+    {
+     "text": "One frame of tabs with the inventory",
+     "done": false
+    },
+    {
+     "text": "A small projector in the cabin and on the dashboard",
+     "done": false
+    },
+    {
+     "text": "Course you set on the chart helps the ship",
+     "done": false
+    }
+   ],
    "history": [
     {
      "date": "2026-12-23",
@@ -4300,6 +4258,24 @@
     "mining-crafting-upgrades-and-trading",
     "derelict-ships-you-can-repair-and-a-yard-that-se"
    ],
+   "steps": [
+    {
+     "text": "Every part of it passes its tests",
+     "done": false
+    },
+    {
+     "text": "All parts together in one version",
+     "done": false
+    },
+    {
+     "text": "An automated player plays all goals, with pictures",
+     "done": false
+    },
+    {
+     "text": "Packed and started as an app",
+     "done": false
+    }
+   ],
    "history": [
     {
      "date": "2026-12-23",
@@ -4370,6 +4346,28 @@
    "state": "in work",
    "system": "sky",
    "order": 1,
+   "steps": [
+    {
+     "text": "Cost of the engine's own clouds measured",
+     "done": false
+    },
+    {
+     "text": "New clouds over the first world",
+     "done": false
+    },
+    {
+     "text": "Shadows on land and sea, and the mirror in the water",
+     "done": false
+    },
+    {
+     "text": "Flying in and out of them",
+     "done": false
+    },
+    {
+     "text": "At most 3 ms per frame on the ground",
+     "done": false
+    }
+   ],
    "history": [
     {
      "date": "2026-12-23",
@@ -4394,6 +4392,28 @@
    "state": "in work",
    "system": "effects",
    "order": 1,
+   "steps": [
+    {
+     "text": "A map of the shore that waves bounce off",
+     "done": true
+    },
+    {
+     "text": "First pictures with people and crates in it",
+     "done": false
+    },
+    {
+     "text": "A ship that presses a dish into the water",
+     "done": false
+    },
+    {
+     "text": "Spray and foam",
+     "done": false
+    },
+    {
+     "text": "A wake at least 300 meters long",
+     "done": false
+    }
+   ],
    "history": [
     {
      "date": "2026-12-23",
@@ -4526,6 +4546,10 @@
      "done": false
     },
     {
+     "text": "Parts that break off and change how it moves",
+     "done": false
+    },
+    {
      "text": "Parts you can cut, carry and sell",
      "done": false
     }
@@ -4603,38 +4627,6 @@
    "time": "10:31"
   },
   {
-   "id": "shadows-under-the-black-hole",
-   "title": "Shadows under the black hole",
-   "text": "The glowing disc is a wide band with a dark middle, so shadows get one sharp and one soft edge, and light through leaves falls as small bright rings. First we check with a reference image whether this is visible at the real size of the disc.",
-   "state": "planned",
-   "system": "sky",
-   "order": 3,
-   "steps": [
-    {
-     "text": "Reference image outside the engine",
-     "done": false
-    },
-    {
-     "text": "Several lights along the disc",
-     "done": false
-    },
-    {
-     "text": "Light patterns under trees and grids",
-     "done": false
-    }
-   ],
-   "history": [
-    {
-     "date": "2026-12-23",
-     "time": "10:36",
-     "to": "planned",
-     "text": "Added."
-    }
-   ],
-   "date": "2026-12-23",
-   "time": "10:36"
-  },
-  {
    "id": "suits-that-lose-air",
    "title": "Suits that lose air",
    "text": "A hit in a gap lets the air out of the suit in a white jet. People search for the hole, press a hand on it and try to patch it in time. Some make it, some do not. The same can happen to you, with a warning and time to patch.",
@@ -4662,6 +4654,24 @@
    "state": "in work",
    "system": "sound",
    "order": 2,
+   "steps": [
+    {
+     "text": "One rule for every sound, with tests",
+     "done": true
+    },
+    {
+     "text": "Breath, suit fan and knocks through the boots",
+     "done": false
+    },
+    {
+     "text": "Tried by ear",
+     "done": false
+    },
+    {
+     "text": "In a playable build",
+     "done": false
+    }
+   ],
    "history": [
     {
      "date": "2026-12-23",
@@ -4685,7 +4695,15 @@
    ],
    "steps": [
     {
-     "text": "Wounds that can close layer by layer",
+     "text": "Rules for closing a wound layer by layer written",
+     "done": true
+    },
+    {
+     "text": "A forearm wound closing in a test render",
+     "done": false
+    },
+    {
+     "text": "Deep wounds held shut",
      "done": false
     },
     {
@@ -5012,6 +5030,18 @@
     {
      "text": "Weather in the engine",
      "done": false
+    },
+    {
+     "text": "Rain only under real clouds",
+     "done": false
+    },
+    {
+     "text": "Wind that pushes loose things",
+     "done": false
+    },
+    {
+     "text": "Wet and buried ground",
+     "done": false
     }
    ],
    "history": [
@@ -5045,6 +5075,261 @@
     "w": 1920,
     "h": 1080
    }
+  },
+  {
+   "id": "a-score-that-follows-you",
+   "title": "Music that reacts to the game",
+   "text": "Orchestra and synths in layers, mixed with small sounds taken from the game itself. The mix changes when you hide, run, fight or drift near the black hole. So far there is music on the title screen and in fights.",
+   "state": "planned",
+   "system": "sound",
+   "order": 2,
+   "steps": [
+    {
+     "text": "Music on the title screen and in fights",
+     "done": true
+    },
+    {
+     "text": "One piece in layers that stay on the beat",
+     "done": false
+    },
+    {
+     "text": "Layers that follow danger, speed and calm",
+     "done": false
+    },
+    {
+     "text": "Small sounds cut from the game itself",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-22",
+     "time": "12:20",
+     "to": "planned",
+     "text": "Added."
+    },
+    {
+     "date": "2026-12-22",
+     "time": "22:35",
+     "to": "in work",
+     "text": "Work started."
+    },
+    {
+     "date": "2026-12-23",
+     "time": "11:05",
+     "to": "planned",
+     "text": "Back to planned: nobody is working on it at the moment."
+    }
+   ],
+   "date": "2026-12-23",
+   "time": "11:05"
+  },
+  {
+   "id": "dying-and-waking-up-in-your-ship",
+   "title": "Dying and waking up in your ship",
+   "text": "When you die, a machine in your ship builds you a new body, and you wake up while it is still working. It is graphic and it hurts. Everything you carried stays on the old body until you fetch it. So does the skill progress you made since you last entered your ship: scanning the chip in the old body takes 5 to 10 seconds. The machine always prints a crude gun with a few strong shots, enough to win one fight and take a better weapon. Ordinary enemies stay dead.",
+   "state": "planned",
+   "system": "play",
+   "order": 1,
+   "needs": [
+    "a-table-that-rebuilds-the-body"
+   ],
+   "steps": [
+    {
+     "text": "Rules for the body, the items and the chip",
+     "done": false
+    },
+    {
+     "text": "Skills saved when you enter the ship",
+     "done": false
+    },
+    {
+     "text": "The new body being built, in test renders",
+     "done": false
+    },
+    {
+     "text": "The printed gun",
+     "done": false
+    },
+    {
+     "text": "50 deaths in an automated test without losing anything",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-23",
+     "time": "11:05",
+     "to": "planned",
+     "text": "Added."
+    }
+   ],
+   "date": "2026-12-23",
+   "time": "11:05"
+  },
+  {
+   "id": "scanned-surfaces-everywhere",
+   "title": "Scanned surfaces everywhere",
+   "text": "Metal, wood and fabric that were calculated by formula look fake up close. We are replacing them with materials scanned from real surfaces. The player ship has them in a test version: painted steel, rust, tread plate, wood and barrels. The rust spots on the walls of the hold still repeat. Not in a build yet.",
+   "state": "testing",
+   "system": "rooms",
+   "order": 1,
+   "kind": "engine",
+   "alt": "A blue steel door with a hand wheel, a porthole and peeling paint, between riveted gray plates and a scratched yellow hull",
+   "steps": [
+    {
+     "text": "Scanned materials chosen",
+     "done": true
+    },
+    {
+     "text": "The player ship in the engine",
+     "done": true
+    },
+    {
+     "text": "Less repetition on the walls",
+     "done": false
+    },
+    {
+     "text": "Furnace, crates and guns",
+     "done": false
+    },
+    {
+     "text": "The derelict ship",
+     "done": false
+    },
+    {
+     "text": "In a playable build",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-23",
+     "time": "09:20",
+     "to": "in work",
+     "text": "Work started."
+    },
+    {
+     "date": "2026-12-23",
+     "time": "11:05",
+     "to": "testing",
+     "text": "The player ship has scanned surfaces in a test version, seen in the engine."
+    }
+   ],
+   "date": "2026-12-23",
+   "time": "11:05",
+   "picture": {
+    "name": "scanned-surfaces-everywhere",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1200
+   },
+   "look": "a1ab55bb79d5",
+   "shown": "2026-12-23",
+   "shown_time": "11:06"
+  },
+  {
+   "id": "shadows-under-the-black-hole",
+   "title": "Shadows under the black hole",
+   "text": "The light of the black hole comes from a bright ring with a dark middle, so shadows look different from ours. In our light simulation, posts, wires, arms and legs throw two shadows with light between them, and the shadows turn red. In a dark room, a small hole in the roof throws a bright ring onto the floor. You only see this while the sun is down. Left in the picture: a plain round lamp as in the game today. Right: the real shape of the light.",
+   "state": "testing",
+   "system": "sky",
+   "order": 2,
+   "kind": "mockup",
+   "alt": "Six panels of a light simulation. Left, a dummy with one blurred shadow and plain spots of light. Right, the same dummy with double reddish shadows and bright rings of light on a dark floor",
+   "steps": [
+    {
+     "text": "Light simulation outside the engine",
+     "done": true
+    },
+    {
+     "text": "Three lamps instead of one in the engine",
+     "done": false
+    },
+    {
+     "text": "Rings of light in the derelict ship",
+     "done": false
+    },
+    {
+     "text": "At most 1 ms more per frame, measured",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-23",
+     "time": "10:36",
+     "to": "planned",
+     "text": "Added."
+    },
+    {
+     "date": "2026-12-23",
+     "time": "11:05",
+     "to": "testing",
+     "text": "A light simulation outside the engine shows double shadows and rings of light."
+    }
+   ],
+   "date": "2026-12-23",
+   "time": "11:05",
+   "picture": {
+    "name": "shadows-under-the-black-hole",
+    "widths": [
+     960,
+     1544
+    ],
+    "w": 1544,
+    "h": 1470
+   },
+   "look": "d5c57179e23a",
+   "shown": "2026-12-23",
+   "shown_time": "11:06"
+  },
+  {
+   "id": "trade-law-and-debts",
+   "title": "Trade, law and debt",
+   "text": "Prices follow supply and demand. You can trade, smuggle or steal, and the police respond. So far there is one trader who buys iron and sells gear.",
+   "state": "planned",
+   "system": "trade",
+   "order": 3,
+   "steps": [
+    {
+     "text": "One trader who buys iron and sells gear",
+     "done": true
+    },
+    {
+     "text": "Prices that follow supply and demand",
+     "done": false
+    },
+    {
+     "text": "Smuggling and police",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-22",
+     "time": "12:20",
+     "to": "planned",
+     "text": "Added."
+    },
+    {
+     "date": "2026-12-22",
+     "time": "22:35",
+     "to": "in work",
+     "text": "Work started."
+    },
+    {
+     "date": "2026-12-23",
+     "time": "11:05",
+     "to": "planned",
+     "text": "Back to planned: nobody is working on it at the moment."
+    }
+   ],
+   "date": "2026-12-23",
+   "time": "11:05"
   }
  ],
  "number": [

@@ -5,6 +5,28 @@
   "state": "in work",
   "system": "effects",
   "order": 1,
+  "steps": [
+    {
+      "text": "A map of the shore that waves bounce off",
+      "done": true
+    },
+    {
+      "text": "First pictures with people and crates in it",
+      "done": false
+    },
+    {
+      "text": "A ship that presses a dish into the water",
+      "done": false
+    },
+    {
+      "text": "Spray and foam",
+      "done": false
+    },
+    {
+      "text": "A wake at least 300 meters long",
+      "done": false
+    }
+  ],
   "history": [
     {
       "date": "2026-12-23",

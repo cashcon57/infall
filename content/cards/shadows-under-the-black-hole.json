@@ -1,21 +1,27 @@
 {
   "id": "shadows-under-the-black-hole",
   "title": "Shadows under the black hole",
-  "text": "The glowing disc is a wide band with a dark middle, so shadows get one sharp and one soft edge, and light through leaves falls as small bright rings. First we check with a reference image whether this is visible at the real size of the disc.",
-  "state": "planned",
+  "text": "The light of the black hole comes from a bright ring with a dark middle, so shadows look different from ours. In our light simulation, posts, wires, arms and legs throw two shadows with light between them, and the shadows turn red. In a dark room, a small hole in the roof throws a bright ring onto the floor. You only see this while the sun is down. Left in the picture: a plain round lamp as in the game today. Right: the real shape of the light.",
+  "state": "testing",
   "system": "sky",
-  "order": 3,
+  "order": 2,
+  "kind": "mockup",
+  "alt": "Six panels of a light simulation. Left, a dummy with one blurred shadow and plain spots of light. Right, the same dummy with double reddish shadows and bright rings of light on a dark floor",
   "steps": [
     {
-      "text": "Reference image outside the engine",
+      "text": "Light simulation outside the engine",
+      "done": true
+    },
+    {
+      "text": "Three lamps instead of one in the engine",
       "done": false
     },
     {
-      "text": "Several lights along the disc",
+      "text": "Rings of light in the derelict ship",
       "done": false
     },
     {
-      "text": "Light patterns under trees and grids",
+      "text": "At most 1 ms more per frame, measured",
       "done": false
     }
   ],
@@ -25,8 +31,26 @@
       "time": "10:36",
       "to": "planned",
       "text": "Added."
+    },
+    {
+      "date": "2026-12-23",
+      "time": "11:05",
+      "to": "testing",
+      "text": "A light simulation outside the engine shows double shadows and rings of light."
     }
   ],
   "date": "2026-12-23",
-  "time": "10:36"
+  "time": "11:05",
+  "picture": {
+    "name": "shadows-under-the-black-hole",
+    "widths": [
+      960,
+      1544
+    ],
+    "w": 1544,
+    "h": 1470
+  },
+  "look": "d5c57179e23a",
+  "shown": "2026-12-23",
+  "shown_time": "11:06"
 }

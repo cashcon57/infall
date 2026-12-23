@@ -1,0 +1,43 @@
+{
+  "id": "dying-and-waking-up-in-your-ship",
+  "title": "Dying and waking up in your ship",
+  "text": "When you die, a machine in your ship builds you a new body, and you wake up while it is still working. It is graphic and it hurts. Everything you carried stays on the old body until you fetch it. So does the skill progress you made since you last entered your ship: scanning the chip in the old body takes 5 to 10 seconds. The machine always prints a crude gun with a few strong shots, enough to win one fight and take a better weapon. Ordinary enemies stay dead.",
+  "state": "planned",
+  "system": "play",
+  "order": 1,
+  "needs": [
+    "a-table-that-rebuilds-the-body"
+  ],
+  "steps": [
+    {
+      "text": "Rules for the body, the items and the chip",
+      "done": false
+    },
+    {
+      "text": "Skills saved when you enter the ship",
+      "done": false
+    },
+    {
+      "text": "The new body being built, in test renders",
+      "done": false
+    },
+    {
+      "text": "The printed gun",
+      "done": false
+    },
+    {
+      "text": "50 deaths in an automated test without losing anything",
+      "done": false
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-23",
+      "time": "11:05",
+      "to": "planned",
+      "text": "Added."
+    }
+  ],
+  "date": "2026-12-23",
+  "time": "11:05"
+}

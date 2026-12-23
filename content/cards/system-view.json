@@ -5,6 +5,28 @@
   "state": "in work",
   "system": "menus",
   "order": 2,
+  "steps": [
+    {
+      "text": "Code for orbits and course compiles",
+      "done": true
+    },
+    {
+      "text": "First run in the engine",
+      "done": false
+    },
+    {
+      "text": "One frame of tabs with the inventory",
+      "done": false
+    },
+    {
+      "text": "A small projector in the cabin and on the dashboard",
+      "done": false
+    },
+    {
+      "text": "Course you set on the chart helps the ship",
+      "done": false
+    }
+  ],
   "history": [
     {
       "date": "2026-12-23",

@@ -5,6 +5,28 @@
   "state": "in work",
   "system": "gore",
   "order": 1,
+  "steps": [
+    {
+      "text": "First renders at rest and sliding out",
+      "done": true
+    },
+    {
+      "text": "Wetter surfaces and better color",
+      "done": false
+    },
+    {
+      "text": "Held in place inside the body",
+      "done": false
+    },
+    {
+      "text": "A belly wound in the engine",
+      "done": false
+    },
+    {
+      "text": "A setting for how much you see",
+      "done": false
+    }
+  ],
   "history": [
     {
       "date": "2026-12-23",

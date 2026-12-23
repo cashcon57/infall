@@ -1,25 +1,35 @@
 {
   "id": "scanned-surfaces-everywhere",
   "title": "Scanned surfaces everywhere",
-  "text": "Metal, wood and fabric that were calculated by formula look fake up close. We are replacing them with materials scanned from real surfaces, starting with the ship, the furnace and the crates.",
-  "state": "in work",
+  "text": "Metal, wood and fabric that were calculated by formula look fake up close. We are replacing them with materials scanned from real surfaces. The player ship has them in a test version: painted steel, rust, tread plate, wood and barrels. The rust spots on the walls of the hold still repeat. Not in a build yet.",
+  "state": "testing",
   "system": "rooms",
   "order": 1,
+  "kind": "engine",
+  "alt": "A blue steel door with a hand wheel, a porthole and peeling paint, between riveted gray plates and a scratched yellow hull",
   "steps": [
     {
       "text": "Scanned materials chosen",
       "done": true
     },
     {
-      "text": "Furnace and crates",
+      "text": "The player ship in the engine",
+      "done": true
+    },
+    {
+      "text": "Less repetition on the walls",
       "done": false
     },
     {
-      "text": "The player's ship",
+      "text": "Furnace, crates and guns",
       "done": false
     },
     {
       "text": "The derelict ship",
+      "done": false
+    },
+    {
+      "text": "In a playable build",
       "done": false
     }
   ],
@@ -29,8 +39,26 @@
       "time": "09:20",
       "to": "in work",
       "text": "Work started."
+    },
+    {
+      "date": "2026-12-23",
+      "time": "11:05",
+      "to": "testing",
+      "text": "The player ship has scanned surfaces in a test version, seen in the engine."
     }
   ],
   "date": "2026-12-23",
-  "time": "09:20"
+  "time": "11:05",
+  "picture": {
+    "name": "scanned-surfaces-everywhere",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1200
+  },
+  "look": "a1ab55bb79d5",
+  "shown": "2026-12-23",
+  "shown_time": "11:06"
 }

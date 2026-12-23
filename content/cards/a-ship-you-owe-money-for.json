@@ -18,7 +18,15 @@
       "done": true
     },
     {
+      "text": "A price and a debt at the start",
+      "done": false
+    },
+    {
       "text": "Payments",
+      "done": false
+    },
+    {
+      "text": "What happens when you do not pay",
       "done": false
     }
   ],

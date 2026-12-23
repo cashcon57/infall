@@ -5,6 +5,24 @@
   "state": "in work",
   "system": "sound",
   "order": 2,
+  "steps": [
+    {
+      "text": "One rule for every sound, with tests",
+      "done": true
+    },
+    {
+      "text": "Breath, suit fan and knocks through the boots",
+      "done": false
+    },
+    {
+      "text": "Tried by ear",
+      "done": false
+    },
+    {
+      "text": "In a playable build",
+      "done": false
+    }
+  ],
   "history": [
     {
       "date": "2026-12-23",

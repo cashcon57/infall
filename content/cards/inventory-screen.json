@@ -5,6 +5,28 @@
   "state": "in work",
   "system": "menus",
   "order": 1,
+  "steps": [
+    {
+      "text": "Rules for clothes and slots",
+      "done": true
+    },
+    {
+      "text": "Saving what you wear and carry",
+      "done": true
+    },
+    {
+      "text": "The page itself in the engine",
+      "done": false
+    },
+    {
+      "text": "Clothes that come off on the character",
+      "done": false
+    },
+    {
+      "text": "Opens without a stutter",
+      "done": false
+    }
+  ],
   "history": [
     {
       "date": "2026-12-23",

@@ -1,7 +1,7 @@
 {
   "id": "fixes-from-the-first-full-playthrough",
   "title": "Fixes from the first full playthrough",
-  "text": "Guns with more rounds, aim help for trackpad and controller, a new damage and bleeding system, visible blood on raiders, better faces and clothes, sand with depth, softer ship sounds, stairs you can walk on, more objects inside the ship, and bodies that are easier to search.",
+  "text": "Most problems found in the first full playthrough are fixed in build 7: guns with more rounds, aim help, a new damage and bleeding system, stairs you can walk on, sand with depth, more objects in the ship and bodies that are easier to search. Four things are left: better faces, better clothes, blood you can clearly see on raiders, and a check of the ship sounds by ear.",
   "state": "in work",
   "system": "play",
   "build": "8",
@@ -28,7 +28,7 @@
       "done": true
     },
     {
-      "text": "Better faces",
+      "text": "Better faces and clothes",
       "done": false
     },
     {
@@ -36,7 +36,7 @@
       "done": false
     },
     {
-      "text": "A check of the ship sound by ear",
+      "text": "A check of the ship sounds by ear",
       "done": false
     }
   ],

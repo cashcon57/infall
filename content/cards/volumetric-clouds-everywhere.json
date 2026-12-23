@@ -5,6 +5,28 @@
   "state": "in work",
   "system": "sky",
   "order": 1,
+  "steps": [
+    {
+      "text": "Cost of the engine's own clouds measured",
+      "done": false
+    },
+    {
+      "text": "New clouds over the first world",
+      "done": false
+    },
+    {
+      "text": "Shadows on land and sea, and the mirror in the water",
+      "done": false
+    },
+    {
+      "text": "Flying in and out of them",
+      "done": false
+    },
+    {
+      "text": "At most 3 ms per frame on the ground",
+      "done": false
+    }
+  ],
   "history": [
     {
       "date": "2026-12-23",

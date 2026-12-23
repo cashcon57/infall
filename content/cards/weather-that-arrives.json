@@ -16,6 +16,18 @@
     {
       "text": "Weather in the engine",
       "done": false
+    },
+    {
+      "text": "Rain only under real clouds",
+      "done": false
+    },
+    {
+      "text": "Wind that pushes loose things",
+      "done": false
+    },
+    {
+      "text": "Wet and buried ground",
+      "done": false
     }
   ],
   "history": [
