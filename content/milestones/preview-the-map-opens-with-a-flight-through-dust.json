@@ -1,0 +1,27 @@
+{
+  "id": "preview-the-map-opens-with-a-flight-through-dust",
+  "title": "Preview: the map opens with a flight through dust",
+  "picture": {
+    "name": "preview-the-map-opens-with-a-flight-through-dust",
+    "widths": [
+      960,
+      1280
+    ],
+    "w": 1280,
+    "h": 800
+  },
+  "video": {
+    "name": "preview-the-map-opens-with-a-flight-through-dust",
+    "w": 640,
+    "h": 400
+  },
+  "kind": "mockup",
+  "alt": "A system map seen from above the disc, with the black hole, named worlds with distances and an asteroid belt",
+  "text": "A preview of the camera flying through dust and rocks until the whole system is in view. Made outside the engine, not in the game yet.",
+  "mark": "new",
+  "where": "render",
+  "system": "menus",
+  "card": "system-view",
+  "time": "13:34",
+  "date": "2026-12-23"
+}

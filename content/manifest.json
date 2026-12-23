@@ -7565,6 +7565,60 @@
    ],
    "time": "13:24",
    "date": "2026-12-23"
+  },
+  {
+   "id": "preview-the-camera-flies-to-a-chosen-world",
+   "title": "Preview: the camera flies to a chosen world",
+   "picture": {
+    "name": "preview-the-camera-flies-to-a-chosen-world",
+    "widths": [
+     960,
+     1280
+    ],
+    "w": 1280,
+    "h": 800
+   },
+   "video": {
+    "name": "preview-the-camera-flies-to-a-chosen-world",
+    "w": 640,
+    "h": 400
+   },
+   "kind": "mockup",
+   "alt": "A system map with a water world large in front on the left, the black hole with its bright ring behind, an asteroid belt and a yellow course line",
+   "text": "A preview of the map camera flying to a world you pick. Made outside the engine, not in the game yet.",
+   "mark": "new",
+   "where": "render",
+   "system": "menus",
+   "card": "system-view",
+   "time": "13:34",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "preview-the-map-opens-with-a-flight-through-dust",
+   "title": "Preview: the map opens with a flight through dust",
+   "picture": {
+    "name": "preview-the-map-opens-with-a-flight-through-dust",
+    "widths": [
+     960,
+     1280
+    ],
+    "w": 1280,
+    "h": 800
+   },
+   "video": {
+    "name": "preview-the-map-opens-with-a-flight-through-dust",
+    "w": 640,
+    "h": 400
+   },
+   "kind": "mockup",
+   "alt": "A system map seen from above the disc, with the black hole, named worlds with distances and an asteroid belt",
+   "text": "A preview of the camera flying through dust and rocks until the whole system is in view. Made outside the engine, not in the game yet.",
+   "mark": "new",
+   "where": "render",
+   "system": "menus",
+   "card": "system-view",
+   "time": "13:34",
+   "date": "2026-12-23"
   }
  ]
 }
