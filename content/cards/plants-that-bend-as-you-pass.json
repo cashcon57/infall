@@ -1,0 +1,36 @@
+{
+  "id": "plants-that-bend-as-you-pass",
+  "title": "Plants that bend as you pass",
+  "text": "Bushes and small trees give way when somebody walks through them, and lie down under a landing ship or a blast.",
+  "state": "planned",
+  "system": "effects",
+  "order": 3,
+  "steps": [
+    {
+      "text": "One bush, one person walking through it, with the cost",
+      "done": false
+    },
+    {
+      "text": "The landing ship and a blast",
+      "done": false
+    },
+    {
+      "text": "Plants of the first world",
+      "done": false
+    },
+    {
+      "text": "In the game",
+      "done": false
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-23",
+      "time": "16:15",
+      "to": "planned",
+      "text": "Added."
+    }
+  ],
+  "date": "2026-12-23",
+  "time": "16:15"
+}

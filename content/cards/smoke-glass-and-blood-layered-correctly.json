@@ -1,0 +1,28 @@
+{
+  "id": "smoke-glass-and-blood-layered-correctly",
+  "title": "Smoke, glass and blood layered correctly",
+  "text": "When smoke, glass and drops lie in front of each other, each is drawn in its true place instead of popping to the front.",
+  "state": "planned",
+  "system": "effects",
+  "order": 3,
+  "steps": [
+    {
+      "text": "Same picture with and without, with the cost",
+      "done": false
+    },
+    {
+      "text": "In the game if it is worth it",
+      "done": false
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-23",
+      "time": "16:15",
+      "to": "planned",
+      "text": "Added."
+    }
+  ],
+  "date": "2026-12-23",
+  "time": "16:15"
+}
