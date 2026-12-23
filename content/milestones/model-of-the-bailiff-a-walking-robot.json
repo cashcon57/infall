@@ -1,0 +1,22 @@
+{
+  "id": "model-of-the-bailiff-a-walking-robot",
+  "title": "Model of the Bailiff, a walking robot",
+  "picture": {
+    "name": "model-of-the-bailiff-a-walking-robot",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 2000,
+    "h": 2480
+  },
+  "kind": "mockup",
+  "alt": "A black armored robot in two poses: folded flat on the ground, and standing on four legs with a rotary gun on its back and large jaws in front",
+  "text": "A preview render of a robot enemy, asleep and awake, made in Blender. The small lettering on its plate is not clean yet. It is not in the game yet.",
+  "mark": "new",
+  "where": "render",
+  "system": "combat",
+  "card": "machines-that-come-apart",
+  "time": "13:24",
+  "date": "2026-12-23"
+}

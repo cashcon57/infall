@@ -1,0 +1,20 @@
+{
+  "id": "rooms-the-cabin-with-scanned-surfaces",
+  "system": "rooms",
+  "kind": "engine",
+  "picture": {
+    "name": "rooms-the-cabin-with-scanned-surfaces",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1200
+  },
+  "title": "The cabin with scanned surfaces",
+  "alt": "A ship cabin with a workbench, tools on the wall, a table with mugs and food, ceiling lamps, a gas bottle, fuel cans and a jacket on a hook",
+  "text": "A test scene, not a build.",
+  "card": "scanned-surfaces-everywhere",
+  "time": "13:24",
+  "date": "2026-12-23"
+}

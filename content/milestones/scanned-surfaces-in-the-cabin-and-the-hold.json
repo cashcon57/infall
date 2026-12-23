@@ -1,0 +1,27 @@
+{
+  "id": "scanned-surfaces-in-the-cabin-and-the-hold",
+  "title": "Scanned surfaces in the cabin and the hold",
+  "picture": {
+    "name": "scanned-surfaces-in-the-cabin-and-the-hold",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1200
+  },
+  "kind": "engine",
+  "alt": "A cargo hold with beige and green walls, pipes, cables, ceiling lamps, a barrel, wooden and painted steel crates and a large tire",
+  "text": "New pictures of the cargo hold, the cabin, a door and strapped crates with materials scanned from real surfaces. Still wrong: letters are torn on the hull and on one crate, the fuel cans look blotchy and the jacket is stiff. This is a test scene with a plain test sky, not a build.",
+  "mark": "better",
+  "where": "test",
+  "system": "rooms",
+  "card": "scanned-surfaces-everywhere",
+  "shows": [
+    "rooms-the-cabin-with-scanned-surfaces",
+    "rooms-a-ship-door-with-scanned-surfaces",
+    "rooms-strapped-crates-with-scanned-surfaces"
+  ],
+  "time": "13:24",
+  "date": "2026-12-23"
+}

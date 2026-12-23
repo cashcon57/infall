@@ -1387,6 +1387,66 @@
    "card": "a-detailed-face-for-the-player",
    "time": "13:06",
    "date": "2026-12-23"
+  },
+  {
+   "id": "rooms-a-ship-door-with-scanned-surfaces",
+   "system": "rooms",
+   "kind": "engine",
+   "picture": {
+    "name": "rooms-a-ship-door-with-scanned-surfaces",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1200
+   },
+   "title": "A ship door with scanned surfaces",
+   "alt": "A blue steel door with a round window, a locking wheel and the words NOT A TOY, between riveted panels and a yellow hull part",
+   "text": "A test scene, not a build.",
+   "card": "scanned-surfaces-everywhere",
+   "time": "13:24",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rooms-strapped-crates-with-scanned-surfaces",
+   "system": "rooms",
+   "kind": "engine",
+   "picture": {
+    "name": "rooms-strapped-crates-with-scanned-surfaces",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1200
+   },
+   "title": "Strapped crates with scanned surfaces",
+   "alt": "Two stacked wooden crates held by straps beside an open hatch, with a plain orange test sky outside",
+   "text": "A test scene, not a build.",
+   "card": "scanned-surfaces-everywhere",
+   "time": "13:24",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rooms-the-cabin-with-scanned-surfaces",
+   "system": "rooms",
+   "kind": "engine",
+   "picture": {
+    "name": "rooms-the-cabin-with-scanned-surfaces",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1200
+   },
+   "title": "The cabin with scanned surfaces",
+   "alt": "A ship cabin with a workbench, tools on the wall, a table with mugs and food, ceiling lamps, a gas bottle, fuel cans and a jacket on a hook",
+   "text": "A test scene, not a build.",
+   "card": "scanned-surfaces-everywhere",
+   "time": "13:24",
+   "date": "2026-12-23"
   }
  ],
  "issue": [
@@ -7396,6 +7456,55 @@
     "people-the-trader-s-new-face"
    ],
    "time": "13:06",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "model-of-the-bailiff-a-walking-robot",
+   "title": "Model of the Bailiff, a walking robot",
+   "picture": {
+    "name": "model-of-the-bailiff-a-walking-robot",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 2000,
+    "h": 2480
+   },
+   "kind": "mockup",
+   "alt": "A black armored robot in two poses: folded flat on the ground, and standing on four legs with a rotary gun on its back and large jaws in front",
+   "text": "A preview render of a robot enemy, asleep and awake, made in Blender. The small lettering on its plate is not clean yet. It is not in the game yet.",
+   "mark": "new",
+   "where": "render",
+   "system": "combat",
+   "card": "machines-that-come-apart",
+   "time": "13:24",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "scanned-surfaces-in-the-cabin-and-the-hold",
+   "title": "Scanned surfaces in the cabin and the hold",
+   "picture": {
+    "name": "scanned-surfaces-in-the-cabin-and-the-hold",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1200
+   },
+   "kind": "engine",
+   "alt": "A cargo hold with beige and green walls, pipes, cables, ceiling lamps, a barrel, wooden and painted steel crates and a large tire",
+   "text": "New pictures of the cargo hold, the cabin, a door and strapped crates with materials scanned from real surfaces. Still wrong: letters are torn on the hull and on one crate, the fuel cans look blotchy and the jacket is stiff. This is a test scene with a plain test sky, not a build.",
+   "mark": "better",
+   "where": "test",
+   "system": "rooms",
+   "card": "scanned-surfaces-everywhere",
+   "shows": [
+    "rooms-the-cabin-with-scanned-surfaces",
+    "rooms-a-ship-door-with-scanned-surfaces",
+    "rooms-strapped-crates-with-scanned-surfaces"
+   ],
+   "time": "13:24",
    "date": "2026-12-23"
   }
  ]
