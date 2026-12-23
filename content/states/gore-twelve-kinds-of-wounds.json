@@ -14,7 +14,7 @@
     "h": 1800
   },
   "title": "Twelve wound types",
-  "text": "Each weapon type leaves a different wound. This is a Blender test sheet and not in the engine yet.",
+  "text": "Each weapon type leaves a different wound. This is a Blender test sheet. In the playable build, wounds appear where a shot hits and bleed until you use a bandage, but they do not look like this yet.",
   "alt": "Twelve different wound types on a flat sheet of skin.",
   "sensitive": true
 }

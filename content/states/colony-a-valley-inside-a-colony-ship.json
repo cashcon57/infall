@@ -1,0 +1,19 @@
+{
+  "id": "colony-a-valley-inside-a-colony-ship",
+  "system": "colony",
+  "title": "A valley inside a colony ship",
+  "date": "2026-12-22",
+  "time": "21:54",
+  "kind": "mockup",
+  "picture": {
+    "name": "colony-a-valley-inside-a-colony-ship",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1080
+  },
+  "alt": "A bright valley inside a ship: people on a white path, sunflowers, a lake with sailboats, green terraced towers and large ribs across an artificial sky.",
+  "text": "A set for the trailer, with a lake, fields, homes and an artificial sky. Rendered in Blender and still in progress. It is not in the game."
+}

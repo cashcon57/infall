@@ -1,0 +1,24 @@
+{
+  "id": "trailer-trailer-opening-19-seconds",
+  "system": "trailer",
+  "title": "Trailer opening, 19 seconds",
+  "date": "2026-12-22",
+  "time": "22:09",
+  "kind": "mockup",
+  "picture": {
+    "name": "trailer-trailer-opening-19-seconds",
+    "widths": [
+      960,
+      1280
+    ],
+    "w": 1280,
+    "h": 720
+  },
+  "video": {
+    "name": "trailer-trailer-opening-19-seconds",
+    "w": 1280,
+    "h": 720
+  },
+  "alt": "A huge damaged colony ship with lit windows flies toward a black hole with a glowing orange disc.",
+  "text": "One shot along a damaged colony ship and into the hole in its hull. Rendered in Blender from our own sets, second version. This is not gameplay, and the clip has no sound here."
+}

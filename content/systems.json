@@ -1,9 +1,11 @@
 [
   {"id": "play", "name": "Playable build"},
+  {"id": "trailer", "name": "Trailer"},
   {"id": "city", "name": "Cities"},
   {"id": "sky", "name": "Black hole and sky"},
   {"id": "flight", "name": "Flight"},
   {"id": "ships", "name": "Ships"},
+  {"id": "colony", "name": "Colony ships"},
   {"id": "people", "name": "People"},
   {"id": "land", "name": "Planets"},
   {"id": "mining", "name": "Mining"},
@@ -14,6 +16,7 @@
   {"id": "gore", "name": "Gore"},
   {"id": "wildlife", "name": "Wildlife"},
   {"id": "movement", "name": "Movement"},
+  {"id": "menus", "name": "Menus and saving"},
   {"id": "sound", "name": "Sound"},
   {"id": "story", "name": "Story"}
 ]

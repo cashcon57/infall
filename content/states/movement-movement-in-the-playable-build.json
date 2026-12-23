@@ -1,0 +1,19 @@
+{
+  "id": "movement-movement-in-the-playable-build",
+  "system": "movement",
+  "title": "Movement in the playable build",
+  "date": "2026-12-22",
+  "time": "21:56",
+  "kind": "engine",
+  "picture": {
+    "name": "movement-movement-in-the-playable-build",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 3456,
+    "h": 2234
+  },
+  "alt": "The player from behind, with a jetpack, in front of a trader's stall at a landing pad.",
+  "text": "You can walk, sprint, slide, jump and use a jetpack, in third or first person. Known problems: the ship's stairs do not work, and first person shows no hands."
+}
