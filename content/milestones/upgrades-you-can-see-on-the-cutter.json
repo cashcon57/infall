@@ -18,5 +18,8 @@
   "where": "test",
   "mark": "better",
   "system": "mining",
-  "card": "mining-crafting-upgrades-and-trading"
+  "card": "mining-crafting-upgrades-and-trading",
+  "shows": [
+    "mining-crafting-upgrades-and-trading"
+  ]
 }
