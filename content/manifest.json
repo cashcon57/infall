@@ -3065,7 +3065,7 @@
    "date": "2026-12-23",
    "time": "01:49",
    "title": "First parts of build 7 are merged",
-   "text": "Guns, raider behavior, wounds, dust and smoke, the ground and a faster start are in the main version now. The ship, player, trade and screens are still missing. Build 7 is not out yet."
+   "text": "Guns, raider behavior, wounds, dust and smoke, the ground and a faster start are in the main version now. Build 7 is not out yet."
   },
   {
    "id": "stutter-in-flight-fixed-in-the-test-version-of-b",
@@ -3073,6 +3073,13 @@
    "time": "02:02",
    "title": "Stutter in flight fixed in the test version of build 7",
    "text": "Loose objects in the ship had caused pauses of up to 1.2 seconds. Now only ten of them can move at once in flight. In the same test flight without graphics the longest frame was 44 ms."
+  },
+  {
+   "id": "screens-trade-and-sound-for-build-7-are-merged",
+   "date": "2026-12-23",
+   "time": "02:09",
+   "title": "Screens, trade and sound for build 7 are merged",
+   "text": "The player and the ship are still missing. All changes together pass 19 of 19 checks in the automated controller playthrough without graphics. Three smaller tests of walking and the ship still fail, and nobody has looked at the new version on screen yet."
   }
  ]
 }
