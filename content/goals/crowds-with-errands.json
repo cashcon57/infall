@@ -2,7 +2,7 @@
   "id": "crowds-with-errands",
   "state": "planned",
   "title": "Crowds",
-  "text": "People walking to work, shopping and waiting in line. They step around you and run when shooting starts.",
+  "text": "People walking to work, shopping and waiting in line. They step around you and run when shooting starts. The target is 1,000 people in view for at most 3 ms on the graphics chip. After build 8 we compare our own crowd system with the one that comes with Unreal and keep the faster one.",
   "date": "2026-12-22",
   "time": "12:20",
   "system": "people"

@@ -2177,7 +2177,7 @@
    "title": "A raid sometimes never ends",
    "wrong": "In 3 of 10 automated test runs, one raider got stuck on the way and the first raid stayed open. The game moves on after four minutes, but the second raid does not come.",
    "seen": "Play the first raid several times.",
-   "plan": "In build 7 a stuck raider gives up and leaves, so the raid ends. When the test player fights, 20 of 20 first raids and 20 of 20 second raids are won. When the player only stands there, raiders still get stuck on the way, and the raid can end without a shot. The routes need more work."
+   "plan": "In build 7 a stuck raider gives up and leaves. A new test with a test player who plays like a beginner still found one raid out of 15 that never ended, and one raider who started inside a rock. Both are being fixed."
   },
   {
    "id": "nothing-shows-when-armor-stops-a-shot",
@@ -2519,7 +2519,7 @@
    "id": "crowds-with-errands",
    "state": "planned",
    "title": "Crowds",
-   "text": "People walking to work, shopping and waiting in line. They step around you and run when shooting starts.",
+   "text": "People walking to work, shopping and waiting in line. They step around you and run when shooting starts. The target is 1,000 people in view for at most 3 ms on the graphics chip. After build 8 we compare our own crowd system with the one that comes with Unreal and keep the faster one.",
    "date": "2026-12-22",
    "time": "12:20",
    "system": "people"
