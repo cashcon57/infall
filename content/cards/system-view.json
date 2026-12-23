@@ -18,7 +18,7 @@
     },
     {
       "text": "First run in the engine",
-      "done": false
+      "done": true
     },
     {
       "text": "One frame of tabs with the inventory",
@@ -45,10 +45,16 @@
       "time": "12:05",
       "to": "in work",
       "text": "First preview, made outside the engine. It looks too flat and will be redone with more depth."
+    },
+    {
+      "date": "2026-12-23",
+      "time": "12:06",
+      "to": "in work",
+      "text": "Done: First run in the engine."
     }
   ],
   "date": "2026-12-23",
-  "time": "12:05",
+  "time": "12:06",
   "picture": {
     "name": "system-view",
     "widths": [

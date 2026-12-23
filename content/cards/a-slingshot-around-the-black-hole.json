@@ -1,0 +1,36 @@
+{
+  "id": "a-slingshot-around-the-black-hole",
+  "title": "A slingshot around the black hole",
+  "text": "A fast way across the system: you dive toward the black hole, fly close around it by hand and fire the boost at the lowest point. The closer you pass and the better your timing, the faster you come out, but the ship gets hotter. A bad pass sends you somewhere else and does not kill you at once. Real physics supports this: the same burn gives far more speed deep in the fall. This is an idea and has not been decided.",
+  "state": "idea",
+  "system": "flight",
+  "order": 3,
+  "needs": [
+    "easier-flying-with-more-weight",
+    "system-view"
+  ],
+  "steps": [
+    {
+      "text": "The ride alone, 30 seconds, with the real black hole",
+      "done": false
+    },
+    {
+      "text": "Heat and damage when you pass too close",
+      "done": false
+    },
+    {
+      "text": "Routes on the map that bend around the black hole",
+      "done": false
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-23",
+      "time": "12:06",
+      "to": "idea",
+      "text": "Added."
+    }
+  ],
+  "date": "2026-12-23",
+  "time": "12:06"
+}
