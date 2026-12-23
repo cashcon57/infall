@@ -1,10 +1,21 @@
 {
   "id": "black-ground-near-the-player-in-the-new-sand-rel",
+  "date": "2026-12-23",
+  "time": "16:09",
   "title": "Black ground near the player in the new sand relief",
   "mark": "work",
-  "where": "unseen",
+  "where": "test",
   "system": "land",
-  "text": "In the new sand relief, the ground within 22 m of the player drew black. The cause is found and a cure is written, but it has not been seen in a picture yet.",
-  "time": "16:09",
-  "date": "2026-12-23"
+  "kind": "engine",
+  "picture": {
+    "name": "black-ground-near-the-player-in-the-new-sand-rel",
+    "widths": [
+      960,
+      1280
+    ],
+    "w": 1280,
+    "h": 720
+  },
+  "alt": "Red gravel ground with two tire tracks and a line of footprints in the new sand relief, with no black areas",
+  "text": "In the new sand relief, the ground near the player drew black. Repaired and seen in the game. Goes into the next version once its cost in frame time is measured."
 }

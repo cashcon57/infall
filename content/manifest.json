@@ -7798,13 +7798,24 @@
   },
   {
    "id": "black-ground-near-the-player-in-the-new-sand-rel",
+   "date": "2026-12-23",
+   "time": "16:09",
    "title": "Black ground near the player in the new sand relief",
    "mark": "work",
-   "where": "unseen",
+   "where": "test",
    "system": "land",
-   "text": "In the new sand relief, the ground within 22 m of the player drew black. The cause is found and a cure is written, but it has not been seen in a picture yet.",
-   "time": "16:09",
-   "date": "2026-12-23"
+   "kind": "engine",
+   "picture": {
+    "name": "black-ground-near-the-player-in-the-new-sand-rel",
+    "widths": [
+     960,
+     1280
+    ],
+    "w": 1280,
+    "h": 720
+   },
+   "alt": "Red gravel ground with two tire tracks and a line of footprints in the new sand relief, with no black areas",
+   "text": "In the new sand relief, the ground near the player drew black. Repaired and seen in the game. Goes into the next version once its cost in frame time is measured."
   },
   {
    "id": "raider-hoods-remade-as-cloth",
@@ -7999,6 +8010,33 @@
    "card": "sand-with-tracks-and-footprints",
    "date": "2026-12-23",
    "time": "16:55"
+  },
+  {
+   "id": "the-star-map-opens-with-a-flight-through-dust",
+   "title": "The star map opens with a flight through dust",
+   "picture": {
+    "name": "the-star-map-opens-with-a-flight-through-dust",
+    "widths": [
+     960,
+     1280
+    ],
+    "w": 1280,
+    "h": 800
+   },
+   "video": {
+    "name": "the-star-map-opens-with-a-flight-through-dust",
+    "w": 1280,
+    "h": 800
+   },
+   "kind": "mockup",
+   "where": "render",
+   "system": "menus",
+   "mark": "new",
+   "card": "system-view",
+   "alt": "A system map with the black hole and its bright ring, named worlds with distances, an asteroid belt and a water world in front",
+   "text": "The star map opens with a flight through dust and the asteroid belt. Pre-rendered with the map's own code, not yet running in the game.",
+   "time": "17:00",
+   "date": "2026-12-23"
   }
  ]
 }
