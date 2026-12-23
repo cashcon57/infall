@@ -1,0 +1,22 @@
+{
+  "id": "inside-the-derelict-ship",
+  "mark": "none",
+  "where": "test",
+  "system": "ships",
+  "kind": "engine",
+  "picture": {
+    "name": "inside-the-derelict-ship",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1080
+  },
+  "title": "Inside the derelict ship",
+  "alt": "A dark hold with a curved ribbed wall, a hole that lets light in, crates and two doors, with the player in front",
+  "text": "The inside of the derelict. A test version, not a build.",
+  "card": "derelict-ships-you-can-repair-and-a-yard-that-se",
+  "time": "16:17",
+  "date": "2026-12-23"
+}

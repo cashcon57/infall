@@ -1,0 +1,27 @@
+{
+  "id": "derelict-ship-before-and-after-repair",
+  "title": "Derelict ship before and after repair",
+  "mark": "new",
+  "where": "test",
+  "system": "ships",
+  "kind": "engine",
+  "picture": {
+    "name": "derelict-ship-before-and-after-repair",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1080
+  },
+  "alt": "The same yellow ship after repair, standing higher on its legs on red sand",
+  "text": "A derelict ship you find and repair, its inside and a second ship that is for sale, in a test version and not a build. Still wrong: the repairs are hard to see, the inside is very dark, the dust on the blue ship repeats and there are white specks.",
+  "card": "derelict-ships-you-can-repair-and-a-yard-that-se",
+  "before": "derelict-ship-as-you-find-it",
+  "shows": [
+    "inside-the-derelict-ship",
+    "a-used-ship-for-sale"
+  ],
+  "time": "16:17",
+  "date": "2026-12-23"
+}

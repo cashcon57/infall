@@ -1,0 +1,22 @@
+{
+  "id": "a-used-ship-for-sale",
+  "mark": "none",
+  "where": "test",
+  "system": "ships",
+  "kind": "engine",
+  "picture": {
+    "name": "a-used-ship-for-sale",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1080
+  },
+  "title": "A used ship for sale",
+  "alt": "The side of a blue ship with the words LONG WEEKEND, a door, a ladder and dust on its lower half",
+  "text": "A ship that is for sale. A test version, not a build.",
+  "card": "derelict-ships-you-can-repair-and-a-yard-that-se",
+  "time": "16:17",
+  "date": "2026-12-23"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "derelict-ship-as-you-find-it",
+  "mark": "none",
+  "where": "test",
+  "system": "ships",
+  "kind": "engine",
+  "picture": {
+    "name": "derelict-ship-as-you-find-it",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1080
+  },
+  "title": "Derelict ship as you find it",
+  "alt": "A yellow ship with a large engine, resting crooked with its legs sunk in red sand below a rock wall",
+  "text": "The ship before repair. A test version, not a build.",
+  "card": "derelict-ships-you-can-repair-and-a-yard-that-se",
+  "time": "16:17",
+  "date": "2026-12-23"
+}

@@ -2321,7 +2321,7 @@
    "title": "A raid sometimes never ends",
    "wrong": "In 3 of 10 automated test runs, one raider got stuck on the way and the first raid stayed open. The game moves on after four minutes, but the second raid does not come.",
    "seen": "Play the first raid several times.",
-   "plan": "In build 7 a stuck raider gives up and leaves. A new test with a test player who plays like a beginner still found one raid out of 15 that never ended, and one raider who started inside a rock. Both are being fixed."
+   "plan": "A fix is measured in tests: in 20 fights with poor aim the first raid now takes 43 seconds on average and 74 at most. It is not in a build yet."
   },
   {
    "id": "nothing-shows-when-armor-stops-a-shot",
@@ -7759,6 +7759,110 @@
    "where": "test",
    "system": "sound",
    "card": "muffled-sound-without-air"
+  },
+  {
+   "id": "a-used-ship-for-sale",
+   "mark": "none",
+   "where": "test",
+   "system": "ships",
+   "kind": "engine",
+   "picture": {
+    "name": "a-used-ship-for-sale",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1080
+   },
+   "title": "A used ship for sale",
+   "alt": "The side of a blue ship with the words LONG WEEKEND, a door, a ladder and dust on its lower half",
+   "text": "A ship that is for sale. A test version, not a build.",
+   "card": "derelict-ships-you-can-repair-and-a-yard-that-se",
+   "time": "16:17",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "derelict-ship-as-you-find-it",
+   "mark": "none",
+   "where": "test",
+   "system": "ships",
+   "kind": "engine",
+   "picture": {
+    "name": "derelict-ship-as-you-find-it",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1080
+   },
+   "title": "Derelict ship as you find it",
+   "alt": "A yellow ship with a large engine, resting crooked with its legs sunk in red sand below a rock wall",
+   "text": "The ship before repair. A test version, not a build.",
+   "card": "derelict-ships-you-can-repair-and-a-yard-that-se",
+   "time": "16:17",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "derelict-ship-before-and-after-repair",
+   "title": "Derelict ship before and after repair",
+   "mark": "new",
+   "where": "test",
+   "system": "ships",
+   "kind": "engine",
+   "picture": {
+    "name": "derelict-ship-before-and-after-repair",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1080
+   },
+   "alt": "The same yellow ship after repair, standing higher on its legs on red sand",
+   "text": "A derelict ship you find and repair, its inside and a second ship that is for sale, in a test version and not a build. Still wrong: the repairs are hard to see, the inside is very dark, the dust on the blue ship repeats and there are white specks.",
+   "card": "derelict-ships-you-can-repair-and-a-yard-that-se",
+   "before": "derelict-ship-as-you-find-it",
+   "shows": [
+    "inside-the-derelict-ship",
+    "a-used-ship-for-sale"
+   ],
+   "time": "16:17",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "first-raid-no-longer-drags-on-for-minutes",
+   "title": "First raid no longer drags on for minutes",
+   "mark": "fixed",
+   "where": "test",
+   "system": "combat",
+   "card": "raids",
+   "text": "The first raid could go on for over three minutes when an enemy lost sight of you. In 20 test fights with poor aim it now takes 43 seconds on average and 74 at most; this is not in a build yet.",
+   "time": "16:17",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "inside-the-derelict-ship",
+   "mark": "none",
+   "where": "test",
+   "system": "ships",
+   "kind": "engine",
+   "picture": {
+    "name": "inside-the-derelict-ship",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1080
+   },
+   "title": "Inside the derelict ship",
+   "alt": "A dark hold with a curved ribbed wall, a hole that lets light in, crates and two doors, with the player in front",
+   "text": "The inside of the derelict. A test version, not a build.",
+   "card": "derelict-ships-you-can-repair-and-a-yard-that-se",
+   "time": "16:17",
+   "date": "2026-12-23"
   }
  ]
 }
