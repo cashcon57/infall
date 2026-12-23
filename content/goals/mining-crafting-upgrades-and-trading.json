@@ -1,21 +1,10 @@
 {
   "id": "mining-crafting-upgrades-and-trading",
-  "system": "mining",
+  "title": "Mining, crafting, upgrades and trading",
   "state": "in work",
-  "front": true,
+  "system": "mining",
   "date": "2026-12-23",
   "time": "00:45",
-  "title": "Mining, crafting, upgrades and trading",
-  "text": "Cutting rock stays as it is. Planned are a furnace in the ship, parts you make by hand, and blueprints you can find in wrecks, buy, or learn by taking devices apart. The cutter, suit, gun and ship get sockets for devices, and you can see each device on the model. Ports want different goods. The picture shows the workbench in a development version. Nothing of this is in a build yet.",
-  "picture": {
-    "name": "mining-crafting-upgrades-and-trading",
-    "widths": [
-      960,
-      1920
-    ],
-    "w": 1920,
-    "h": 1080
-  },
-  "kind": "engine",
-  "alt": "The player stands at a workbench with a lamp, a vise and small metal parts, below a board with tools"
+  "front": true,
+  "text": "Cutting rock stays as it is. Planned are a furnace in the ship, parts you make by hand, and blueprints you can find in wrecks, buy, or learn by taking devices apart. The cutter, suit, gun and ship get sockets for devices, and you can see each device on the model. Ports want different goods. The furnace and the workbench stand in a development version. Nothing of this is in a build yet."
 }

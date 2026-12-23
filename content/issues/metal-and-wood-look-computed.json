@@ -1,0 +1,23 @@
+{
+  "id": "metal-and-wood-look-computed",
+  "category": "graphics",
+  "priority": "high",
+  "state": "in work",
+  "title": "Metal and wood look computed",
+  "picture": {
+    "name": "metal-and-wood-look-computed",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1080
+  },
+  "kind": "engine",
+  "alt": "A dark iron furnace with even blotches all over its metal, next to wooden crates with a repeating grain",
+  "wrong": "Many surfaces are calculated patterns. The iron of the new furnace has the same blotches everywhere, and the wood of the crates has an artificial grain.",
+  "seen": "Look at the furnace, the crates and the ship up close. The furnace is only in a development version.",
+  "plan": "Every visible surface gets its color and relief from a scan of a real material, with wear on edges, bolts and handles. We start with metal, wood and paint for the furnace, the crates and the ship.",
+  "date": "2026-12-23",
+  "time": "09:20"
+}

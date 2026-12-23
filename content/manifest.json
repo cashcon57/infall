@@ -1278,25 +1278,6 @@
    "text": "The cabin has a bunk, a table, a shelf with cans and a plant, and stairs to the deck above. Screenshot from the current development version. The corners are still dark.",
    "date": "2026-12-23",
    "time": "09:00"
-  },
-  {
-   "id": "trade-first-look-at-the-furnace",
-   "system": "trade",
-   "kind": "engine",
-   "title": "First look at the furnace",
-   "picture": {
-    "name": "trade-first-look-at-the-furnace",
-    "widths": [
-     960,
-     1920
-    ],
-    "w": 1920,
-    "h": 1080
-   },
-   "alt": "A dark iron furnace in the cargo hold pours glowing metal into two molds, next to wooden crates with a cup on top",
-   "text": "Ore melts in a furnace in the cargo hold and runs into molds as bars. Screenshot from a development version. The furnace is not in a build yet and is planned for build 8.",
-   "date": "2026-12-23",
-   "time": "09:00"
   }
  ],
  "issue": [
@@ -2350,6 +2331,29 @@
    "plan": "Fix the eyes and hair together with the new heads of all characters.",
    "date": "2026-12-23",
    "time": "08:00"
+  },
+  {
+   "id": "metal-and-wood-look-computed",
+   "category": "graphics",
+   "priority": "high",
+   "state": "in work",
+   "title": "Metal and wood look computed",
+   "picture": {
+    "name": "metal-and-wood-look-computed",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1080
+   },
+   "kind": "engine",
+   "alt": "A dark iron furnace with even blotches all over its metal, next to wooden crates with a repeating grain",
+   "wrong": "Many surfaces are calculated patterns. The iron of the new furnace has the same blotches everywhere, and the wood of the crates has an artificial grain.",
+   "seen": "Look at the furnace, the crates and the ship up close. The furnace is only in a development version.",
+   "plan": "Every visible surface gets its color and relief from a scan of a real material, with wear on edges, bolts and handles. We start with metal, wood and paint for the furnace, the crates and the ship.",
+   "date": "2026-12-23",
+   "time": "09:20"
   }
  ],
  "goal": [
@@ -2879,24 +2883,13 @@
   },
   {
    "id": "mining-crafting-upgrades-and-trading",
-   "system": "mining",
+   "title": "Mining, crafting, upgrades and trading",
    "state": "in work",
-   "front": true,
+   "system": "mining",
    "date": "2026-12-23",
    "time": "00:45",
-   "title": "Mining, crafting, upgrades and trading",
-   "text": "Cutting rock stays as it is. Planned are a furnace in the ship, parts you make by hand, and blueprints you can find in wrecks, buy, or learn by taking devices apart. The cutter, suit, gun and ship get sockets for devices, and you can see each device on the model. Ports want different goods. The picture shows the workbench in a development version. Nothing of this is in a build yet.",
-   "picture": {
-    "name": "mining-crafting-upgrades-and-trading",
-    "widths": [
-     960,
-     1920
-    ],
-    "w": 1920,
-    "h": 1080
-   },
-   "kind": "engine",
-   "alt": "The player stands at a workbench with a lamp, a vise and small metal parts, below a board with tools"
+   "front": true,
+   "text": "Cutting rock stays as it is. Planned are a furnace in the ship, parts you make by hand, and blueprints you can find in wrecks, buy, or learn by taking devices apart. The cutter, suit, gun and ship get sockets for devices, and you can see each device on the model. Ports want different goods. The furnace and the workbench stand in a development version. Nothing of this is in a build yet."
   },
   {
    "id": "derelict-ships-you-can-repair-and-a-yard-that-se",
@@ -3485,7 +3478,7 @@
   {
    "id": "first-pictures-of-the-furnace-and-the-workbench",
    "title": "First pictures of the furnace and the workbench",
-   "text": "Both stand in the cargo hold, and the furnace pours glowing metal into molds. They passed their tests without graphics during the night. They are planned for build 8.",
+   "text": "Both stand in the cargo hold, and the furnace pours glowing metal into molds. The surfaces of the furnace and the crates are not good enough and will be replaced. Both are planned for build 8.",
    "date": "2026-12-23",
    "time": "09:00"
   }
