@@ -7684,6 +7684,17 @@
    "text": "The second hood, a preview render, not in the game yet.",
    "time": "16:09",
    "date": "2026-12-23"
+  },
+  {
+   "id": "sound-without-air-carried-by-the-low-tones",
+   "date": "2026-12-23",
+   "time": "16:12",
+   "title": "Sound without air carried by the low tones",
+   "text": "In a new test without air, shots, hits and engines arrive as low thumps through the ground, boots and suit, and your own breath sounds dull in the helmet. It still has to be judged by ear and is not in a build. There is no audio on this site yet.",
+   "mark": "better",
+   "where": "test",
+   "system": "sound",
+   "card": "muffled-sound-without-air"
   }
  ]
 }
