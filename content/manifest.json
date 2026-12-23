@@ -4485,46 +4485,6 @@
    "time": "10:21"
   },
   {
-   "id": "machines-that-come-apart",
-   "title": "Machines that come apart",
-   "text": "Robot enemies are built from plates, joints, legs, engines and sensors, and each part does something. Shoot off a leg and the machine stumbles and limps on; hit an engine and it spins or crashes. Fallen parts stay on the ground, and you can cut, carry and sell them. We start with a flying machine and a walker the size of a car. Design has started, and there is nothing to show yet.",
-   "state": "in work",
-   "system": "combat",
-   "order": 2,
-   "steps": [
-    {
-     "text": "Walking tested outside the engine",
-     "done": false
-    },
-    {
-     "text": "A flying machine",
-     "done": false
-    },
-    {
-     "text": "A walker the size of a car",
-     "done": false
-    },
-    {
-     "text": "Parts that break off and change how it moves",
-     "done": false
-    },
-    {
-     "text": "Parts you can cut, carry and sell",
-     "done": false
-    }
-   ],
-   "history": [
-    {
-     "date": "2026-12-23",
-     "time": "10:21",
-     "to": "in work",
-     "text": "Added."
-    }
-   ],
-   "date": "2026-12-23",
-   "time": "10:21"
-  },
-  {
    "id": "slowed-time-and-armor-with-weak-spots",
    "title": "Slowed time and armor with weak spots",
    "text": "Press both sticks to slow time for about eight seconds, on foot and in flight. Weak spots light up while time is slow. Where the air is thin, people wear thick plates that stop a bullet, and the narrow gaps between them are the places to hit.",
@@ -5618,6 +5578,72 @@
    ],
    "date": "2026-12-23",
    "time": "11:46"
+  },
+  {
+   "id": "machines-that-come-apart",
+   "title": "Machines that come apart",
+   "text": "Robot enemies are built from plates, joints, legs, engines and sensors, and each part does something. Shoot off a leg and the machine stumbles and limps on; hit an engine and it spins or crashes. Fallen parts stay on the ground, and you can cut, carry and sell them. We start with a flying machine and a walker the size of a car. The picture shows the first model of the flying machine, made in Blender. It is not in the game yet.",
+   "state": "in work",
+   "system": "combat",
+   "order": 2,
+   "kind": "mockup",
+   "alt": "A dark flying robot with a tall wedge-shaped body, one glowing orange eye and four engines on arms with curved blades",
+   "steps": [
+    {
+     "text": "Walking tested outside the engine",
+     "done": true
+    },
+    {
+     "text": "A flying machine",
+     "done": false
+    },
+    {
+     "text": "A walker the size of a car",
+     "done": false
+    },
+    {
+     "text": "Parts that break off and change how it moves",
+     "done": false
+    },
+    {
+     "text": "Parts you can cut, carry and sell",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-23",
+     "time": "10:21",
+     "to": "in work",
+     "text": "Added."
+    },
+    {
+     "date": "2026-12-23",
+     "time": "11:55",
+     "to": "in work",
+     "text": "Done: Walking tested outside the engine."
+    },
+    {
+     "date": "2026-12-23",
+     "time": "11:55",
+     "to": "in work",
+     "text": "First model of the flying machine, a preview made in Blender."
+    }
+   ],
+   "date": "2026-12-23",
+   "time": "11:55",
+   "picture": {
+    "name": "machines-that-come-apart",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 2000,
+    "h": 1240
+   },
+   "look": "e04f9cb0d909",
+   "shown": "2026-12-23",
+   "shown_time": "11:55"
   }
  ],
  "number": [
