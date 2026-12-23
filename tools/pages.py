@@ -212,7 +212,7 @@ def page_issues(data, names, stamp):
         b = f'<button type="button" data-f="{field}" data-v="" aria-pressed="true">All</button>'
         for v in values:
             count = sum(1 for i in issues if i[field] == v)
-            b += f'<button type="button" data-f="{field}" data-v="{v}" aria-pressed="false">{v.capitalize()} <span class="count">{count}</span></button>'
+            b += f'<button type="button" data-f="{field}" data-v="{v}" aria-pressed="false">{STATE.get(v, v.capitalize())} <span class="count">{count}</span></button>'
         return f'<div class="chips" role="group" aria-label="{label}"><span>{label}</span><div>{b}</div></div>'
     rows = ""
     for i in issues:
@@ -246,7 +246,7 @@ def page_next(data, names, stamp):
     body = f"""<header class="head"><h1>Next</h1><p class="lead">Planned features. The images show the direction, not the current game. Some are from the old Godot version.</p></header>
 {top}
 <div class="goals">{pics}</div>
-<section class="without"><h2>Planned, no image yet</h2><ul>{bare}</ul></section>"""
+<section class="without"><h2>No image yet</h2><ul>{bare}</ul></section>"""
     return shell("next", "Next", body, "Planned features for INFALL.", stamp)
 
 
@@ -260,8 +260,9 @@ def bars(rows):
 
 
 def table(ns, modes=False):
+    ns = sorted(sorted(ns, key=lambda n: n.get("target", 0)), key=lambda n: (n["date"], n["time"]), reverse=True)
     rows = "".join(f'<tr><td>{day(n["date"])}, {clock(n["time"])}</td>{"<td>" + x(n.get("mode", "")) + "</td>" if modes else ""}<td class="n">{f1(n["ms"])}</td><td class="n">{1000 / n["ms"]:.0f}</td>'
-                   f'<td>{n["size"]}{", inner size " + format(n["inner"], "g") + " %" if n.get("inner") else ""}</td><td>{x(n["text"])}</td></tr>' for n in reversed(ns))
+                   f'<td>{n["size"]}{", inner size " + format(n["inner"], "g") + " %" if n.get("inner") else ""}</td><td>{x(n["text"])}</td></tr>' for n in ns)
     return (f'<h3>All measurements</h3><div class="scroll" tabindex="0" role="region" aria-label="Table of measurements"><table><thead><tr><th>When</th>{"<th>Mode</th>" if modes else ""}'
             f'<th class="n">ms</th><th class="n">fps</th><th>Size</th><th>What was measured</th></tr></thead><tbody>{rows}</tbody></table></div>')
 
