@@ -7145,11 +7145,11 @@
    "alt": "Six steps of a deep forearm wound closing: open wound with bone, white threads across the muscle, pale new muscle, white foam at the edges, a white mesh, and closed skin"
   },
   {
-   "id": "muffled-sound-without-air",
+   "id": "first-test-of-sound-without-air",
    "date": "2026-12-23",
-   "title": "Muffled sound without air",
-   "text": "Without air, shots, hits and engines now sound dull and low, and your own breath and suit sound close. The change is gradual as the air gets thinner. Before, you heard nothing at all. It runs in a test and is planned for build 8. There is no audio on this site yet.",
    "time": "12:52",
+   "title": "First test of sound without air",
+   "text": "Without air, shots, hits and engines sound dull and low in a first test, and your own breath and suit sound close. Before, you heard nothing at all. It is not finished: too many high tones still come through, so the mix is being changed. There is no audio on this site yet.",
    "mark": "new",
    "where": "test",
    "system": "sound",
