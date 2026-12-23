@@ -452,7 +452,7 @@ def log_of(root):
 
 def tell_log(before, after, loud):
     """Nothing gets published past the Progress page: a new picture has to stand in the log, and the tool says what was added."""
-    seen = {i for r in after.values() for i in [*(q["id"] for q in r["shots"]), *r["twins"]]}
+    seen = {i for r in after.values() for i in [*(q["id"] for q in r["shots"]), *r.get("twins", [])]}
     for i in loud:
         if i not in seen:
             raise Stop(f"\"{i}\" gets a new picture, but the Progress page would not show it. Add a milestone with \"shows\": [\"{i}\"] in the same batch, "
