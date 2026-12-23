@@ -412,11 +412,52 @@ def remove(root, ident):
     path.unlink()
 
 
+def set_system(root, ident, name=None, first=False, after=None):
+    """Adds an area, renames it, or moves it. The order here is the order on the pages."""
+    path = root / "content" / "systems.json"
+    rows = json.loads(path.read_text())
+    if not re.fullmatch(r"[a-z][a-z-]{1,23}", ident):
+        raise Stop(f"The id \"{ident}\" may only have a-z and hyphens.")
+    old = next((r for r in rows if r["id"] == ident), None)
+    if not old and not name:
+        raise Stop(f"\"{ident}\" is a new area, so it needs --name.")
+    if name and len(name) > 40:
+        raise Stop(f"The name has {len(name)} characters, at most 40 fit.")
+    refuse_private(name or "", "The name")
+    row = {**(old or {}), "id": ident, "name": name or old["name"]}
+    at = rows.index(old) if old else len(rows)
+    rows = [r for r in rows if r["id"] != ident]
+    if after:
+        ids = [r["id"] for r in rows]
+        if after not in ids:
+            raise Stop(f"--after is \"{after}\", but it has to be one of: {', '.join(ids)}.")
+        at = ids.index(after) + 1
+    rows.insert(0 if first else at, row)
+    path.write_text("[\n" + ",\n".join("  " + json.dumps(r, ensure_ascii=False) for r in rows) + "\n]\n")
+
+
 def number(s):
     try:
         return float(s)
     except ValueError:
         raise Stop(f"\"{s}\" is not a number.")
+
+
+def deed_edit(root, row):
+    edit(root, row.pop("id", ""), row)
+
+
+def deed_solve(root, row):
+    edit(root, row.get("id", ""), {"state": "solved", "how": row.get("how", ""), "solved": row.get("date") or now().date().isoformat()}, "issue")
+
+
+# lines of a batch that change something instead of adding it
+DEEDS = {
+    "system": lambda root, row: set_system(root, row.get("id", ""), row.get("name"), row.get("first", False), row.get("after")),
+    "edit": deed_edit,
+    "solve": deed_solve,
+    "remove": lambda root, row: remove(root, row.get("id", "")),
+}
 
 
 def parse_parts(s):
@@ -485,6 +526,10 @@ def main():
     s.add_argument("ident", metavar="id"), s.add_argument("change", nargs="+", metavar="field=value")
     s = cmd("remove", "Take an entry and its pictures off the site", entry=False)
     s.add_argument("ident", metavar="id")
+    s = cmd("system", "Add an area such as \"Trading\", rename it or move it. Its place in the list is its place on the pages", entry=False)
+    s.add_argument("ident", metavar="id"), s.add_argument("--name")
+    s.add_argument("--first", action="store_true", help="before all others: its picture is the large one under Now")
+    s.add_argument("--after", metavar="id", help="right after this area")
     s = cmd("batch", "Several entries in one go: a file with one JSON object per line, each with \"add\": state, issue, ...", entry=False)
     s.add_argument("file")
     s = cmd("rebuild", "Build the pages again, after a change to the design was pushed", entry=False)
@@ -526,6 +571,8 @@ def main():
         publish(lambda root: edit(root, a.ident, changes), f"Edit: {a.ident}", a.dry_run)
     elif a.cmd == "remove":
         publish(lambda root: remove(root, a.ident), f"Remove: {a.ident}", a.dry_run)
+    elif a.cmd == "system":
+        publish(lambda root: set_system(root, a.ident, a.name, a.first, a.after), f"Area: {a.name or a.ident}", a.dry_run)
     elif a.cmd == "rebuild":
         publish(lambda root: None, "Rebuild the pages", a.dry_run)
     elif a.cmd == "batch":
@@ -538,10 +585,13 @@ def main():
             for i, row in enumerate(rows, 1):
                 row = dict(row)
                 kind = row.pop("add", None)
-                if kind not in FOLDERS:
-                    raise Stop(f"Line {i}: \"add\" has to be one of {', '.join(FOLDERS)}.")
+                if kind not in FOLDERS and kind not in DEEDS:
+                    raise Stop(f"Line {i}: \"add\" has to be one of {', '.join([*FOLDERS, *DEEDS])}.")
                 try:
-                    add(root, kind, row)
+                    if kind in DEEDS:
+                        DEEDS[kind](root, row)
+                    else:
+                        add(root, kind, row)
                 except Stop as s:
                     raise Stop(f"Line {i}: {s}")
         publish(all_rows, f"Add {len(rows)} entries", a.dry_run)
