@@ -2898,7 +2898,18 @@
    "date": "2026-12-23",
    "time": "00:49",
    "title": "Derelict ships you can repair, and a yard that sells ships",
-   "text": "You find a dead ship, go in with a lamp and find out what broke. Repairs to power, seals, engine and controls bring it back, and then you can fly it or sell it. At the yard you can buy and sell ships and add parts to your own, such as engines, tanks and hold racks. Repairing the first derelict, buying at the yard and loading a saved game work in tests without graphics. Nobody has seen any of it on screen yet, and it is not in a build."
+   "text": "You find a dead ship, go in with a lamp and find out what broke. Repairs to power, seals, engine and controls bring it back, and then you can fly it or sell it. At the yard you can buy and sell ships and add parts to your own, such as engines, tanks and hold racks. The picture shows the first derelict after its repair in a development version. Its rooms are still almost black and its hull needs better surfaces. It is not in a build yet.",
+   "picture": {
+    "name": "derelict-ships-you-can-repair-and-a-yard-that-se",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1080
+   },
+   "kind": "engine",
+   "alt": "A repaired cargo ship with a glass nose and an upright engine stands on orange sand under a sky full of red dust streaks"
   },
   {
    "id": "build-8",
@@ -2987,6 +2998,33 @@
    "text": "People, crates and bullets make waves. A ship flying low presses a dish into the water, blows foam and spray outward, and leaves a wake at least 300 meters long. The waves reach the shore and come back. The first place for it is the lagoon on Brine. The limit is 1.5 ms of extra time per frame.",
    "date": "2026-12-23",
    "time": "09:40"
+  },
+  {
+   "id": "inventory-screen",
+   "system": "menus",
+   "state": "in work",
+   "title": "Inventory screen",
+   "text": "One screen for everything you carry and wear. You can put on and take off each piece of clothing, and the change is visible on your character. It shares one frame of tabs with jobs, ship and system view, and opens at any time without a stutter.",
+   "date": "2026-12-23",
+   "time": "09:45"
+  },
+  {
+   "id": "system-view",
+   "system": "menus",
+   "state": "in work",
+   "title": "System view",
+   "text": "A live view of the whole planetary system, from the black hole down to a single landing place. It shows your course, prices, news and places nobody has explored yet.",
+   "date": "2026-12-23",
+   "time": "09:45"
+  },
+  {
+   "id": "curated-worlds",
+   "system": "land",
+   "state": "planned",
+   "title": "Curated worlds",
+   "text": "We use generators to propose land, plants and places, then keep, change or throw away each result by hand. The game generates nothing new while you play, and every player sees the same worlds. There will be a few large worlds instead of an endless number.",
+   "date": "2026-12-23",
+   "time": "09:47"
   }
  ],
  "number": [
@@ -3515,6 +3553,13 @@
    "text": "In a test without graphics, raiders stayed at least 6 meters away and no longer got stuck on the way. The death screen also named the right body part in all 616 checks. Both fixes are for the next build.",
    "date": "2026-12-23",
    "time": "09:25"
+  },
+  {
+   "id": "first-pictures-of-the-derelict-ship",
+   "title": "First pictures of the derelict ship",
+   "text": "The ship you will find and repair is on screen for the first time, in a development version. It looks good from outside at a distance, but the rooms are far too dark and the hull needs better surfaces.",
+   "date": "2026-12-23",
+   "time": "09:45"
   }
  ]
 }
