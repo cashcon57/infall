@@ -1,0 +1,12 @@
+{
+  "id": "the-second-raid-is-too-hard",
+  "category": "combat and controls",
+  "priority": "high",
+  "state": "in work",
+  "date": "2026-12-23",
+  "time": "01:17",
+  "title": "The second raid is too hard",
+  "wrong": "Five raiders attack at once. In the test of build 6 the player died once and fell to 5 percent health.",
+  "seen": "Win the first raid in build 6 and stay near the wreck.",
+  "plan": "New rules for how raiders attack, difficulty levels and aim help come with build 7. In the newest test of these rules the raiders hardly fired at all in the second raid, so they need more tuning."
+}

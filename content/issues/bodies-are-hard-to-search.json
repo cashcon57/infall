@@ -5,7 +5,7 @@
   "title": "Bodies are hard to search",
   "wrong": "The prompt to search a dead raider often does not appear, even when you stand next to the body.",
   "seen": "Win a raid and try to search a raider.",
-  "plan": "One short key press from up to 3 meters away. In a test it worked 20 out of 20 times. Ammo will be picked up when you walk past. Both are planned for build 7.",
+  "plan": "In build 6 you still have to hold the key. In build 7 one short press from up to 3 meters away will do. In a test it worked 20 out of 20 times. Ammo will be picked up when you walk past.",
   "state": "in work",
   "date": "2026-12-22",
   "time": "22:37"

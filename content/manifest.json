@@ -1162,7 +1162,7 @@
     "h": 2234
    },
    "alt": "Seen from behind, a scavenger with two gas tanks and tools on the back stands on red sand in front of tall banded cliffs in low orange light.",
-   "text": "You start with a fast gun, bleeding is less deadly, and the stairs of the ship can be walked. Space has fewer and more varied stars, the trader's face is lit, and the ship should sound softer. The first start takes longer, because the game prepares its ray tracing behind the title screen. Blood is still too weak from a distance, and searching a body is still difficult."
+   "text": "Better: the first gun holds 60 rounds, bleeding is slower, the stairs of the ship can be walked, and the ground no longer redraws after quick turns. It did not crash in ten test starts. The long freeze after Play did not come back in the last test, but the first start now loads for about 40 seconds. The ship's sound was reworked, and nobody has heard it yet. Still bad: blood from a distance, hits on armor, searching bodies, the second raid, and some stutter in the first raid."
   }
  ],
  "issue": [
@@ -1803,7 +1803,7 @@
    "title": "The first seconds after pressing Play stutter",
    "wrong": "In the first eight seconds the picture stalls 25 times for 60 to 270 ms. The first view also takes 26.7 ms of graphics time at the lowest inner resolution. The target is 25 ms.",
    "seen": "Press Play and look around.",
-   "plan": "Find out what is still being prepared at that point and do it behind the title screen.",
+   "plan": "Build 6 prepares more behind the title screen. Some stutter is left, mostly during the first raid. We are looking for what causes it.",
    "state": "in work",
    "date": "2026-12-22",
    "time": "22:09"
@@ -1925,7 +1925,7 @@
    "title": "Bodies are hard to search",
    "wrong": "The prompt to search a dead raider often does not appear, even when you stand next to the body.",
    "seen": "Win a raid and try to search a raider.",
-   "plan": "One short key press from up to 3 meters away. In a test it worked 20 out of 20 times. Ammo will be picked up when you walk past. Both are planned for build 7.",
+   "plan": "In build 6 you still have to hold the key. In build 7 one short press from up to 3 meters away will do. In a test it worked 20 out of 20 times. Ammo will be picked up when you walk past.",
    "state": "in work",
    "date": "2026-12-22",
    "time": "22:37"
@@ -2061,6 +2061,18 @@
    "wrong": "Models, materials and light in all trailer renders are too rough. This goes for the third version as well.",
    "seen": "Surfaces look flat up close, and the camera stays too far away from the things it should show.",
    "plan": "One shot is rebuilt first, at 1920x1080, with a closer camera, slowed time, new light and new bodies. The rest of the film will then be redone in that look."
+  },
+  {
+   "id": "the-second-raid-is-too-hard",
+   "category": "combat and controls",
+   "priority": "high",
+   "state": "in work",
+   "date": "2026-12-23",
+   "time": "01:17",
+   "title": "The second raid is too hard",
+   "wrong": "Five raiders attack at once. In the test of build 6 the player died once and fell to 5 percent health.",
+   "seen": "Win the first raid in build 6 and stay near the wreck.",
+   "plan": "New rules for how raiders attack, difficulty levels and aim help come with build 7. In the newest test of these rules the raiders hardly fired at all in the second raid, so they need more tuning."
   }
  ],
  "goal": [
@@ -2508,7 +2520,7 @@
    "state": "done",
    "date": "2026-12-22",
    "title": "Build 6",
-   "text": "A new gun to start with, less deadly bleeding, new blood, fewer and more varied stars, more light in the ship and the wreck, hands in first-person view, a softer ship sound, and aiming with the Option key. Not everything in it has been checked by a player yet.",
+   "text": "A first gun with 60 rounds, slower bleeding, new blood, stairs you can walk, a reworked ship sound, fewer and more varied stars, more light in the ship and the wreck, hands in first-person view, and aiming with the Option key. Not everything in it has been checked by a player yet.",
    "time": "22:35"
   },
   {
@@ -2608,6 +2620,26 @@
    "time": "00:49",
    "title": "Derelict ships you can repair, and a yard that sells ships",
    "text": "You find a dead ship, go in with a lamp and find out what broke. Repairs to power, seals, engine and controls bring it back, and then you can fly it or sell it. At the yard you can buy and sell ships and add parts to your own, such as engines, tanks and hold racks. Work is starting with one derelict and one yard. Nothing of this is in the game yet."
+  },
+  {
+   "id": "build-7",
+   "system": "play",
+   "state": "in work",
+   "front": true,
+   "date": "2026-12-23",
+   "time": "01:17",
+   "title": "Build 7",
+   "text": "A new damage and bleeding system, new gun handling with aim help, a lived-in ship, clearer screens, and ground with real relief."
+  },
+  {
+   "id": "build-8",
+   "system": "play",
+   "state": "planned",
+   "front": true,
+   "date": "2026-12-23",
+   "time": "01:17",
+   "title": "Build 8",
+   "text": "Crafting with a furnace, research, a yard that trades ships, and a first derelict ship to repair."
   }
  ],
  "number": [
