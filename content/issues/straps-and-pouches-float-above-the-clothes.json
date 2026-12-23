@@ -1,0 +1,12 @@
+{
+  "id": "straps-and-pouches-float-above-the-clothes",
+  "category": "people and animation",
+  "priority": "high",
+  "state": "in work",
+  "date": "2026-12-23",
+  "time": "01:20",
+  "title": "Straps and pouches float above the clothes",
+  "wrong": "On the player, the trader and the raiders, some straps, belts and pouches do not touch the clothes under them.",
+  "seen": "Look closely at a raider or at your own back in build 6.",
+  "plan": "All six characters have been imported again with straps that lie on the clothes. We still have to look at them in the game. The guns on the raiders' backs are fixed for build 7."
+}
