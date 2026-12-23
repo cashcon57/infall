@@ -5,14 +5,6 @@
   "state": "in work",
   "system": "flight",
   "order": 1,
-  "history": [
-    {
-      "date": "2026-12-23",
-      "time": "10:17",
-      "to": "in work",
-      "text": "Added."
-    }
-  ],
   "steps": [
     {
       "text": "New flight model and controls",
@@ -33,6 +25,14 @@
     {
       "text": "Tried by hand",
       "done": false
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-23",
+      "time": "10:17",
+      "to": "in work",
+      "text": "Added."
     }
   ],
   "date": "2026-12-23",

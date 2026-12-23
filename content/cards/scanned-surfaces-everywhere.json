@@ -1,0 +1,36 @@
+{
+  "id": "scanned-surfaces-everywhere",
+  "title": "Scanned surfaces everywhere",
+  "text": "Metal, wood and fabric that were calculated by formula look fake up close. We are replacing them with materials scanned from real surfaces, starting with the ship, the furnace and the crates.",
+  "state": "in work",
+  "system": "rooms",
+  "order": 1,
+  "steps": [
+    {
+      "text": "Scanned materials chosen",
+      "done": true
+    },
+    {
+      "text": "Furnace and crates",
+      "done": false
+    },
+    {
+      "text": "The player's ship",
+      "done": false
+    },
+    {
+      "text": "The derelict ship",
+      "done": false
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-23",
+      "time": "09:20",
+      "to": "in work",
+      "text": "Work started."
+    }
+  ],
+  "date": "2026-12-23",
+  "time": "09:20"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "a-device-that-heals-wounds",
+  "title": "A device that heals wounds",
+  "text": "A handheld tool replaces bandages. It rebuilds bone, muscle and skin while you watch, from the inside out. A graze takes under a second, a deep wound several seconds in which you are open to attack. It uses up cartridges that you make or buy.",
+  "state": "in work",
+  "system": "gore",
+  "order": 1,
+  "needs": [
+    "layered-wounds"
+  ],
+  "steps": [
+    {
+      "text": "Wounds that can close layer by layer",
+      "done": false
+    },
+    {
+      "text": "The tool in the hand",
+      "done": false
+    },
+    {
+      "text": "Cartridges to make and trade",
+      "done": false
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-23",
+      "time": "10:47",
+      "to": "in work",
+      "text": "Work started."
+    }
+  ],
+  "date": "2026-12-23",
+  "time": "10:47"
+}

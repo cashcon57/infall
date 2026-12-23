@@ -1,0 +1,18 @@
+{
+  "id": "muffled-sound-without-air",
+  "title": "Muffled sound without air",
+  "text": "In space and on worlds without air, sounds are dull and muffled instead of silent. Your own breath, the suit fan and knocks through your boots come closer.",
+  "state": "in work",
+  "system": "sound",
+  "order": 2,
+  "history": [
+    {
+      "date": "2026-12-23",
+      "time": "10:39",
+      "to": "in work",
+      "text": "Work started."
+    }
+  ],
+  "date": "2026-12-23",
+  "time": "10:39"
+}

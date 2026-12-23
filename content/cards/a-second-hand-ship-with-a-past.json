@@ -5,6 +5,9 @@
   "state": "planned",
   "system": "ships",
   "order": 3,
+  "needs": [
+    "derelict-ships-you-can-repair-and-a-yard-that-se"
+  ],
   "history": [
     {
       "date": "2026-12-22",

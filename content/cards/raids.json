@@ -1,0 +1,20 @@
+{
+  "id": "raids",
+  "title": "Raids",
+  "text": "Two raiders attack at the wreck, and a group of five comes later. They aim, use cover and stagger when they are hit.",
+  "state": "in the game",
+  "system": "combat",
+  "build": "4b",
+  "order": 1,
+  "mark": "none",
+  "history": [
+    {
+      "date": "2026-12-22",
+      "time": "21:27",
+      "to": "in the game",
+      "text": "In build 4b."
+    }
+  ],
+  "date": "2026-12-22",
+  "time": "21:27"
+}

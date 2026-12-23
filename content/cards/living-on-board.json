@@ -5,6 +5,9 @@
   "state": "planned",
   "system": "rooms",
   "order": 2,
+  "kind": "goal",
+  "alt": "A narrow worn cabin with a bare bulb, a bunk and a porthole.",
+  "made": "Blender render, the same study as on the Now page.",
   "history": [
     {
       "date": "2026-12-22",
@@ -13,9 +16,6 @@
       "text": "Added."
     }
   ],
-  "made": "Blender render, the same study as on the Now page.",
-  "alt": "A narrow worn cabin with a bare bulb, a bunk and a porthole.",
-  "kind": "goal",
   "date": "2026-12-22",
   "time": "12:20",
   "picture": {

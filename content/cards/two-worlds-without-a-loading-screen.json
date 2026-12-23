@@ -1,0 +1,21 @@
+{
+  "id": "two-worlds-without-a-loading-screen",
+  "title": "Two worlds without a loading screen",
+  "text": "Fly from the lagoon on Brine to the moon Drouth in one trip. Places are loaded while the ship is on its way.",
+  "state": "planned",
+  "system": "flight",
+  "order": 2,
+  "needs": [
+    "a-second-world-brine"
+  ],
+  "history": [
+    {
+      "date": "2026-12-22",
+      "time": "23:30",
+      "to": "planned",
+      "text": "Added."
+    }
+  ],
+  "date": "2026-12-22",
+  "time": "23:30"
+}

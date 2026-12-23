@@ -4,6 +4,7 @@
   "text": "A first gun with 60 rounds, slower bleeding, new blood, stairs you can walk, a reworked ship sound, fewer and more varied stars, more light in the ship and the wreck, hands in first-person view, and aiming with the Option key. Not everything in it has been checked by a player yet.",
   "state": "in the game",
   "system": "play",
+  "build": "6",
   "order": 1,
   "history": [
     {
@@ -19,7 +20,6 @@
       "text": "In build 6."
     }
   ],
-  "build": "6",
   "date": "2026-12-23",
   "time": "01:11"
 }

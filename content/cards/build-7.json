@@ -4,6 +4,7 @@
   "text": "A new damage and bleeding system, new gun handling with aim help, a lived-in ship, clearer screens, a scanner with four places to visit, and ground with more relief. Not everything in it has been checked by a player yet.",
   "state": "in the game",
   "system": "play",
+  "build": "7",
   "order": 1,
   "history": [
     {
@@ -19,7 +20,6 @@
       "text": "In build 7."
     }
   ],
-  "build": "7",
   "date": "2026-12-23",
   "time": "08:00"
 }

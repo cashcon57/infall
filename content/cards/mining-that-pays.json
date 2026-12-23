@@ -4,6 +4,7 @@
   "text": "Cut a rock open, collect the pieces and sell them. In the game since build 4b, with iron.",
   "state": "in the game",
   "system": "mining",
+  "build": "4b",
   "order": 1,
   "history": [
     {
@@ -19,7 +20,6 @@
       "text": "In build 4b."
     }
   ],
-  "build": "4b",
   "date": "2026-12-22",
   "time": "21:27"
 }

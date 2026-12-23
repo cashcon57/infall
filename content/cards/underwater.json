@@ -5,6 +5,9 @@
   "state": "planned",
   "system": "effects",
   "order": 2,
+  "needs": [
+    "water-that-reacts"
+  ],
   "history": [
     {
       "date": "2026-12-23",

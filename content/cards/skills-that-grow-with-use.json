@@ -1,0 +1,21 @@
+{
+  "id": "skills-that-grow-with-use",
+  "title": "Skills that grow with use",
+  "text": "Shooting, flying, mining, trading and other skills get better the more you use them well. Small gains come by themselves. Every fifth level gives one point to spend on a new ability in that skill. Repeating the same easy thing earns less and less.",
+  "state": "planned",
+  "system": "play",
+  "order": 2,
+  "needs": [
+    "inventory-screen"
+  ],
+  "history": [
+    {
+      "date": "2026-12-23",
+      "time": "10:31",
+      "to": "planned",
+      "text": "Added."
+    }
+  ],
+  "date": "2026-12-23",
+  "time": "10:31"
+}

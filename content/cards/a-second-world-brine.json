@@ -5,14 +5,6 @@
   "state": "in work",
   "system": "land",
   "order": 1,
-  "history": [
-    {
-      "date": "2026-12-22",
-      "time": "23:29",
-      "to": "in work",
-      "text": "Added."
-    }
-  ],
   "steps": [
     {
       "text": "First test images in the engine",
@@ -37,6 +29,14 @@
     {
       "text": "Flight from there to the first moon",
       "done": false
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-22",
+      "time": "23:29",
+      "to": "in work",
+      "text": "Added."
     }
   ],
   "date": "2026-12-22",

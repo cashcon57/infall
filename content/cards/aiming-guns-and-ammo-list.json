@@ -1,0 +1,20 @@
+{
+  "id": "aiming-guns-and-ammo-list",
+  "title": "Better gun handling and an ammo list",
+  "text": "The player holds a gun from the start, and every gun is listed with its ammo when a fight starts.",
+  "state": "in the game",
+  "system": "combat",
+  "build": "7",
+  "order": 1,
+  "mark": "none",
+  "history": [
+    {
+      "date": "2026-12-23",
+      "time": "08:00",
+      "to": "in the game",
+      "text": "In build 7."
+    }
+  ],
+  "date": "2026-12-23",
+  "time": "08:00"
+}

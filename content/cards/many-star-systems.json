@@ -5,6 +5,9 @@
   "state": "planned",
   "system": "sky",
   "order": 3,
+  "needs": [
+    "curated-worlds"
+  ],
   "history": [
     {
       "date": "2026-12-22",

@@ -4,22 +4,8 @@
   "text": "197 small objects in the truck, such as tools, mugs, blankets and canned food. Loose ones slide and fall when the ship moves. They made the flight stutter at first, and two test flights with the fix were smooth. All of this is in build 7. Better surfaces for metal and crates are next.",
   "state": "in work",
   "system": "rooms",
-  "order": 1,
-  "history": [
-    {
-      "date": "2026-12-22",
-      "time": "22:58",
-      "to": "planned",
-      "text": "Added."
-    },
-    {
-      "date": "2026-12-22",
-      "time": "23:32",
-      "to": "in work",
-      "text": "Work started."
-    }
-  ],
   "build": "8",
+  "order": 1,
   "steps": [
     {
       "text": "197 loose objects in the ship",
@@ -36,6 +22,20 @@
     {
       "text": "Brighter corners",
       "done": false
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-22",
+      "time": "22:58",
+      "to": "planned",
+      "text": "Added."
+    },
+    {
+      "date": "2026-12-22",
+      "time": "23:32",
+      "to": "in work",
+      "text": "Work started."
     }
   ],
   "date": "2026-12-22",

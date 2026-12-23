@@ -5,6 +5,9 @@
   "state": "planned",
   "system": "wildlife",
   "order": 2,
+  "kind": "old",
+  "alt": "Shaggy animals with glowing bulbs in a red forest, old version.",
+  "made": "Screenshot from the old Godot version.",
   "history": [
     {
       "date": "2026-12-22",
@@ -19,9 +22,6 @@
       "text": "Planned."
     }
   ],
-  "made": "Screenshot from the old Godot version.",
-  "alt": "Shaggy animals with glowing bulbs in a red forest, old version.",
-  "kind": "old",
   "date": "2026-12-22",
   "time": "23:36",
   "picture": {

@@ -5,6 +5,9 @@
   "state": "planned",
   "system": "city",
   "order": 3,
+  "kind": "old",
+  "alt": "The skyline of a large night city in the old version.",
+  "made": "Screenshot from the old Godot version. The scale is right, the buildings are plain boxes.",
   "history": [
     {
       "date": "2026-12-22",
@@ -13,9 +16,6 @@
       "text": "Added."
     }
   ],
-  "made": "Screenshot from the old Godot version. The scale is right, the buildings are plain boxes.",
-  "alt": "The skyline of a large night city in the old version.",
-  "kind": "old",
   "date": "2026-12-22",
   "time": "12:20",
   "picture": {

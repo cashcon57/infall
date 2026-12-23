@@ -1,0 +1,36 @@
+{
+  "id": "weapon-changes-with-real-arm-movement",
+  "title": "Weapon changes with real arm movement",
+  "text": "The hand reaches for the grip, closes, and only then draws the weapon. Shoulder and upper body move along, and heavy guns take longer than pistols. You can still run, jump and change your mind during the movement.",
+  "state": "in work",
+  "system": "combat",
+  "order": 1,
+  "steps": [
+    {
+      "text": "Movement tested outside the engine",
+      "done": false
+    },
+    {
+      "text": "First pictures in the engine",
+      "done": false
+    },
+    {
+      "text": "Raiders use it too",
+      "done": false
+    },
+    {
+      "text": "In a playable build",
+      "done": false
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-23",
+      "time": "10:17",
+      "to": "in work",
+      "text": "Work started."
+    }
+  ],
+  "date": "2026-12-23",
+  "time": "10:17"
+}

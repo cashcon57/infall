@@ -1,0 +1,20 @@
+{
+  "id": "a-scanner-and-places-to-visit",
+  "title": "A scanner and four places to visit",
+  "text": "One press shows what is around you, with name and distance. Four places between 0.5 and 7 km from the landing pad have something to cut or carry home.",
+  "state": "in the game",
+  "system": "play",
+  "build": "7",
+  "order": 1,
+  "mark": "none",
+  "history": [
+    {
+      "date": "2026-12-23",
+      "time": "08:00",
+      "to": "in the game",
+      "text": "In build 7."
+    }
+  ],
+  "date": "2026-12-23",
+  "time": "08:00"
+}

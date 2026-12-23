@@ -1,0 +1,20 @@
+{
+  "id": "a-trader-who-buys-iron",
+  "title": "A trader who buys iron",
+  "text": "The trader at the landing pad pays for iron and sells gear.",
+  "state": "in the game",
+  "system": "trade",
+  "build": "4b",
+  "order": 1,
+  "mark": "none",
+  "history": [
+    {
+      "date": "2026-12-22",
+      "time": "21:27",
+      "to": "in the game",
+      "text": "In build 4b."
+    }
+  ],
+  "date": "2026-12-22",
+  "time": "21:27"
+}

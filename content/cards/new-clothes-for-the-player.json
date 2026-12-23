@@ -4,22 +4,11 @@
   "text": "Jacket, shirt, pants, gloves, belt and cap are made from sewing patterns, and the folds are simulated on the body. The shoulder straps that stood off the back are removed. The outfit is ready to import but not in the game yet.",
   "state": "testing",
   "system": "people",
-  "order": 1,
-  "history": [
-    {
-      "date": "2026-12-23",
-      "time": "01:20",
-      "to": "in work",
-      "text": "Added."
-    },
-    {
-      "date": "2026-12-23",
-      "time": "10:50",
-      "to": "testing",
-      "text": "The player wears the outfit in a development version."
-    }
-  ],
   "build": "8",
+  "order": 1,
+  "kind": "mockup",
+  "alt": "Blender render of a worn blue denim jacket with stitched seams, metal buttons and a patched sleeve over a beige shirt",
+  "made": "Blender render in neutral light.",
   "steps": [
     {
       "text": "Sewing patterns and folds",
@@ -38,9 +27,20 @@
       "done": false
     }
   ],
-  "made": "Blender render in neutral light.",
-  "alt": "Blender render of a worn blue denim jacket with stitched seams, metal buttons and a patched sleeve over a beige shirt",
-  "kind": "mockup",
+  "history": [
+    {
+      "date": "2026-12-23",
+      "time": "01:20",
+      "to": "in work",
+      "text": "Added."
+    },
+    {
+      "date": "2026-12-23",
+      "time": "10:50",
+      "to": "testing",
+      "text": "The player wears the outfit in a development version."
+    }
+  ],
   "date": "2026-12-23",
   "time": "10:50",
   "picture": {

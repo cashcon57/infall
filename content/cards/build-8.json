@@ -4,7 +4,12 @@
   "text": "Crafting with a furnace, research, a yard that trades ships, and a first derelict ship to repair.",
   "state": "in work",
   "system": "play",
+  "build": "8",
   "order": 1,
+  "needs": [
+    "mining-crafting-upgrades-and-trading",
+    "derelict-ships-you-can-repair-and-a-yard-that-se"
+  ],
   "history": [
     {
       "date": "2026-12-23",
@@ -19,7 +24,6 @@
       "text": "Work started."
     }
   ],
-  "build": "8",
   "date": "2026-12-23",
   "time": "10:02"
 }

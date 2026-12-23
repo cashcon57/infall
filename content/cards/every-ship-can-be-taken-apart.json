@@ -5,6 +5,9 @@
   "state": "planned",
   "system": "ships",
   "order": 3,
+  "kind": "goal",
+  "alt": "A fighter taken apart into its pieces on trestles.",
+  "made": "Blender render.",
   "history": [
     {
       "date": "2026-12-22",
@@ -13,9 +16,6 @@
       "text": "Added."
     }
   ],
-  "made": "Blender render.",
-  "alt": "A fighter taken apart into its pieces on trestles.",
-  "kind": "goal",
   "date": "2026-12-22",
   "time": "12:20",
   "picture": {

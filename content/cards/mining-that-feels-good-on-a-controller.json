@@ -1,0 +1,18 @@
+{
+  "id": "mining-that-feels-good-on-a-controller",
+  "title": "Mining that feels good on a controller",
+  "text": "The same cut as with a mouse or trackpad: half a trigger shows the line, a full trigger cuts, and the controller shakes lightly with the grain of the rock.",
+  "state": "planned",
+  "system": "mining",
+  "order": 2,
+  "history": [
+    {
+      "date": "2026-12-23",
+      "time": "00:45",
+      "to": "planned",
+      "text": "Added."
+    }
+  ],
+  "date": "2026-12-23",
+  "time": "00:45"
+}

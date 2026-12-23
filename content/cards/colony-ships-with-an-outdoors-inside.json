@@ -5,6 +5,9 @@
   "state": "planned",
   "system": "ships",
   "order": 3,
+  "kind": "goal",
+  "alt": "A bright valley inside a ship: people on a white path, sunflowers, a lake with sailboats, green terraced towers and large ribs across an artificial sky.",
+  "made": "Blender render of a trailer set.",
   "history": [
     {
       "date": "2026-12-22",
@@ -19,9 +22,6 @@
       "text": "Planned."
     }
   ],
-  "made": "Blender render of a trailer set.",
-  "alt": "A bright valley inside a ship: people on a white path, sunflowers, a lake with sailboats, green terraced towers and large ribs across an artificial sky.",
-  "kind": "goal",
   "date": "2026-12-22",
   "time": "22:58",
   "picture": {

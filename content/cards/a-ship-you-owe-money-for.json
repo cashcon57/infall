@@ -5,14 +5,9 @@
   "state": "in work",
   "system": "ships",
   "order": 2,
-  "history": [
-    {
-      "date": "2026-12-22",
-      "time": "12:20",
-      "to": "in work",
-      "text": "Added."
-    }
-  ],
+  "kind": "goal",
+  "alt": "A worn yellow truck-like spaceship with an open cargo hold. A crane lifts a crate, and a person stands on the ramp.",
+  "made": "Blender render of the truck.",
   "steps": [
     {
       "text": "The truck is in the game",
@@ -27,9 +22,14 @@
       "done": false
     }
   ],
-  "made": "Blender render of the truck.",
-  "alt": "A worn yellow truck-like spaceship with an open cargo hold. A crane lifts a crate, and a person stands on the ramp.",
-  "kind": "goal",
+  "history": [
+    {
+      "date": "2026-12-22",
+      "time": "12:20",
+      "to": "in work",
+      "text": "Added."
+    }
+  ],
   "date": "2026-12-22",
   "time": "12:20",
   "picture": {

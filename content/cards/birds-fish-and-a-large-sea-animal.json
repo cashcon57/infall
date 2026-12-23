@@ -1,0 +1,21 @@
+{
+  "id": "birds-fish-and-a-large-sea-animal",
+  "title": "Birds, fish and a large sea animal",
+  "text": "Life for the lagoon on Brine. Until the animals look right, the lagoon stays without them.",
+  "state": "idea",
+  "system": "wildlife",
+  "order": 3,
+  "needs": [
+    "a-second-world-brine"
+  ],
+  "history": [
+    {
+      "date": "2026-12-22",
+      "time": "23:30",
+      "to": "idea",
+      "text": "Added."
+    }
+  ],
+  "date": "2026-12-22",
+  "time": "23:30"
+}

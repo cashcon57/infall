@@ -4,22 +4,8 @@
   "text": "Cutting rock stays as it is. Planned are a furnace in the ship, parts you make by hand, and blueprints you can find in wrecks, buy, or learn by taking devices apart. The cutter, suit, gun and ship get sockets for devices, and you can see each device on the model. Ports want different goods. The furnace and the workbench stand in a development version. Nothing of this is in a build yet.",
   "state": "in work",
   "system": "mining",
-  "order": 1,
-  "history": [
-    {
-      "date": "2026-12-23",
-      "time": "00:45",
-      "to": "planned",
-      "text": "Added."
-    },
-    {
-      "date": "2026-12-23",
-      "time": "03:38",
-      "to": "in work",
-      "text": "Work started."
-    }
-  ],
   "build": "8",
+  "order": 1,
   "steps": [
     {
       "text": "Furnace and workbench in the ship",
@@ -40,6 +26,20 @@
     {
       "text": "Ports that want different goods",
       "done": false
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-23",
+      "time": "00:45",
+      "to": "planned",
+      "text": "Added."
+    },
+    {
+      "date": "2026-12-23",
+      "time": "03:38",
+      "to": "in work",
+      "text": "Work started."
     }
   ],
   "date": "2026-12-23",

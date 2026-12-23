@@ -1,0 +1,21 @@
+{
+  "id": "suits-that-lose-air",
+  "title": "Suits that lose air",
+  "text": "A hit in a gap lets the air out of the suit in a white jet. People search for the hole, press a hand on it and try to patch it in time. Some make it, some do not. The same can happen to you, with a warning and time to patch.",
+  "state": "planned",
+  "system": "combat",
+  "order": 2,
+  "needs": [
+    "slowed-time-and-armor-with-weak-spots"
+  ],
+  "history": [
+    {
+      "date": "2026-12-23",
+      "time": "10:36",
+      "to": "planned",
+      "text": "Added."
+    }
+  ],
+  "date": "2026-12-23",
+  "time": "10:36"
+}

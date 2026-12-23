@@ -4,28 +4,11 @@
   "text": "Jackets and pants react to walking, turning, wind and gravity while you play. The player's outfit is ready and passes its first tests. The fabric still crumples under raised arms and forms a small spike at the elbow in a sprint. It is not in the game yet, and we have not measured what it costs.",
   "state": "testing",
   "system": "people",
-  "order": 1,
-  "history": [
-    {
-      "date": "2026-12-23",
-      "time": "01:24",
-      "to": "planned",
-      "text": "Added."
-    },
-    {
-      "date": "2026-12-23",
-      "time": "05:48",
-      "to": "in work",
-      "text": "Work started."
-    },
-    {
-      "date": "2026-12-23",
-      "time": "10:50",
-      "to": "testing",
-      "text": "The outfit passed its first tests in the engine."
-    }
-  ],
   "build": "8",
+  "order": 1,
+  "kind": "mockup",
+  "alt": "A running gray mannequin in a blue work jacket, brown pants, leather gloves, boots and a belt with pouches",
+  "made": "Movement simulated in Unreal, rendered outside of it on a gray fitting body.",
   "steps": [
     {
       "text": "Fabric simulated in the engine",
@@ -48,9 +31,26 @@
       "done": false
     }
   ],
-  "made": "Movement simulated in Unreal, rendered outside of it on a gray fitting body.",
-  "alt": "A running gray mannequin in a blue work jacket, brown pants, leather gloves, boots and a belt with pouches",
-  "kind": "mockup",
+  "history": [
+    {
+      "date": "2026-12-23",
+      "time": "01:24",
+      "to": "planned",
+      "text": "Added."
+    },
+    {
+      "date": "2026-12-23",
+      "time": "05:48",
+      "to": "in work",
+      "text": "Work started."
+    },
+    {
+      "date": "2026-12-23",
+      "time": "10:50",
+      "to": "testing",
+      "text": "The outfit passed its first tests in the engine."
+    }
+  ],
   "date": "2026-12-23",
   "time": "10:50",
   "picture": {

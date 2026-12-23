@@ -1,0 +1,32 @@
+{
+  "id": "shadows-under-the-black-hole",
+  "title": "Shadows under the black hole",
+  "text": "The glowing disc is a wide band with a dark middle, so shadows get one sharp and one soft edge, and light through leaves falls as small bright rings. First we check with a reference image whether this is visible at the real size of the disc.",
+  "state": "planned",
+  "system": "sky",
+  "order": 3,
+  "steps": [
+    {
+      "text": "Reference image outside the engine",
+      "done": false
+    },
+    {
+      "text": "Several lights along the disc",
+      "done": false
+    },
+    {
+      "text": "Light patterns under trees and grids",
+      "done": false
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-23",
+      "time": "10:36",
+      "to": "planned",
+      "text": "Added."
+    }
+  ],
+  "date": "2026-12-23",
+  "time": "10:36"
+}

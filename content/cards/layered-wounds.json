@@ -5,14 +5,10 @@
   "state": "in work",
   "system": "gore",
   "order": 1,
-  "history": [
-    {
-      "date": "2026-12-22",
-      "time": "12:20",
-      "to": "in work",
-      "text": "Added."
-    }
-  ],
+  "kind": "goal",
+  "alt": "Twelve different wound types on a flat sheet of skin.",
+  "made": "Blender render, the same sheet as on the Now page.",
+  "sensitive": true,
   "steps": [
     {
       "text": "Wounds appear where a shot hits",
@@ -35,10 +31,14 @@
       "done": false
     }
   ],
-  "made": "Blender render, the same sheet as on the Now page.",
-  "sensitive": true,
-  "alt": "Twelve different wound types on a flat sheet of skin.",
-  "kind": "goal",
+  "history": [
+    {
+      "date": "2026-12-22",
+      "time": "12:20",
+      "to": "in work",
+      "text": "Added."
+    }
+  ],
   "date": "2026-12-22",
   "time": "12:20",
   "picture": {

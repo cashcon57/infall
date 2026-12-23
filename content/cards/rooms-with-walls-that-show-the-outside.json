@@ -1,0 +1,18 @@
+{
+  "id": "rooms-with-walls-that-show-the-outside",
+  "title": "Rooms with walls that show the outside",
+  "text": "In some ships the walls, floor and ceiling are screens that show the view outside. Thin lines mark edges, steps and doors.",
+  "state": "planned",
+  "system": "rooms",
+  "order": 3,
+  "history": [
+    {
+      "date": "2026-12-22",
+      "time": "15:53",
+      "to": "planned",
+      "text": "Added."
+    }
+  ],
+  "date": "2026-12-22",
+  "time": "15:53"
+}

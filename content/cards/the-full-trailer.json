@@ -5,6 +5,9 @@
   "state": "planned",
   "system": "trailer",
   "order": 3,
+  "needs": [
+    "trailer-through-the-wreck-into-the-valley"
+  ],
   "history": [
     {
       "date": "2026-12-22",

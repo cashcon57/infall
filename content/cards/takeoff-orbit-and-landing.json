@@ -1,0 +1,20 @@
+{
+  "id": "takeoff-orbit-and-landing",
+  "title": "Takeoff, orbit and landing",
+  "text": "Lift off by hand, climb to orbit and land again anywhere on the moon Drouth, alone or with landing help.",
+  "state": "in the game",
+  "system": "flight",
+  "build": "4b",
+  "order": 1,
+  "mark": "none",
+  "history": [
+    {
+      "date": "2026-12-22",
+      "time": "21:27",
+      "to": "in the game",
+      "text": "In build 4b."
+    }
+  ],
+  "date": "2026-12-22",
+  "time": "21:27"
+}

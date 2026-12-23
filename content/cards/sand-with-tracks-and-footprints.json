@@ -1,0 +1,20 @@
+{
+  "id": "sand-with-tracks-and-footprints",
+  "title": "Sand with tracks and footprints",
+  "text": "Ripples, tire tracks and footprints have depth and cast shadows.",
+  "state": "in the game",
+  "system": "land",
+  "build": "7",
+  "order": 1,
+  "mark": "none",
+  "history": [
+    {
+      "date": "2026-12-23",
+      "time": "08:00",
+      "to": "in the game",
+      "text": "In build 7."
+    }
+  ],
+  "date": "2026-12-23",
+  "time": "08:00"
+}
