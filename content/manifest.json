@@ -3854,53 +3854,6 @@
    "time": "01:11"
   },
   {
-   "id": "mining-crafting-upgrades-and-trading",
-   "title": "Crafting and upgrades",
-   "text": "This is about what you do with the ore you bring home. Cutting rock stays as it is. A furnace in the ship melts the ore, and you make parts by hand. Blueprints are found in wrecks, bought, or learned by taking devices apart. The cutter, suit, gun and ship get sockets for devices, and you can see each device on the model. The furnace and the workbench stand in a development version. Nothing of this is in a build yet.",
-   "state": "in work",
-   "system": "mining",
-   "build": "8",
-   "order": 1,
-   "steps": [
-    {
-     "text": "Furnace and workbench in the ship",
-     "done": true
-    },
-    {
-     "text": "Parts made by hand",
-     "done": false
-    },
-    {
-     "text": "Blueprints to find",
-     "done": false
-    },
-    {
-     "text": "Sockets for devices on cutter, suit, gun and ship",
-     "done": false
-    },
-    {
-     "text": "Ports that want different goods",
-     "done": false
-    }
-   ],
-   "history": [
-    {
-     "date": "2026-12-23",
-     "time": "00:45",
-     "to": "planned",
-     "text": "Added."
-    },
-    {
-     "date": "2026-12-23",
-     "time": "03:38",
-     "to": "in work",
-     "text": "Work started."
-    }
-   ],
-   "date": "2026-12-23",
-   "time": "03:38"
-  },
-  {
    "id": "a-cargo-hold-and-loose-things-in-the-ship",
    "title": "A cargo hold and loose things in the ship",
    "text": "The hold takes four full packs. Crates, tools and other loose things slide when the ship moves.",
@@ -5334,6 +5287,83 @@
    ],
    "date": "2026-12-23",
    "time": "11:05"
+  },
+  {
+   "id": "mining-crafting-upgrades-and-trading",
+   "title": "Crafting and upgrades",
+   "text": "This is about what you do with the ore you bring home. Cutting rock stays as it is. A furnace in the ship melts the ore, and you make parts by hand. Blueprints are found in wrecks, bought, or learned by taking devices apart. The cutter, suit, gun and ship get sockets for devices, and you can see each device on the model. The picture shows a new lens on the cutter in a test version. The gloves still look like bark. Nothing of this is in a build yet.",
+   "state": "testing",
+   "system": "mining",
+   "build": "8",
+   "order": 1,
+   "kind": "engine",
+   "alt": "A yellow handheld cutter with a large copper and brass lens at the front, held by brown gloves with a rough, bark-like surface",
+   "steps": [
+    {
+     "text": "Furnace and workbench in the ship",
+     "done": true
+    },
+    {
+     "text": "Parts made by hand",
+     "done": false
+    },
+    {
+     "text": "Blueprints to find",
+     "done": false
+    },
+    {
+     "text": "Sockets for devices on cutter, suit, gun and ship",
+     "done": false
+    },
+    {
+     "text": "Ports that want different goods",
+     "done": false
+    },
+    {
+     "text": "Upgrades you can see on the cutter",
+     "done": true
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-23",
+     "time": "00:45",
+     "to": "planned",
+     "text": "Added."
+    },
+    {
+     "date": "2026-12-23",
+     "time": "03:38",
+     "to": "in work",
+     "text": "Work started."
+    },
+    {
+     "date": "2026-12-23",
+     "time": "11:16",
+     "to": "in work",
+     "text": "Done: Upgrades you can see on the cutter."
+    },
+    {
+     "date": "2026-12-23",
+     "time": "11:16",
+     "to": "testing",
+     "text": "Seen in the engine: the furnace pours, and a new lens and coils show on the cutter."
+    }
+   ],
+   "date": "2026-12-23",
+   "time": "11:16",
+   "picture": {
+    "name": "mining-crafting-upgrades-and-trading",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1080
+   },
+   "look": "a8d8c69a31e6",
+   "shown": "2026-12-23",
+   "shown_time": "11:16"
   }
  ],
  "number": [
