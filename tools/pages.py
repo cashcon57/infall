@@ -7,7 +7,7 @@ PAGES = [("index", "Now"), ("progress", "Progress"), ("then", "Then and now"), (
 PRIO = ["critical", "high", "medium", "low"]
 STATE = {"open": "Open", "in work": "In progress", "solved": "Solved"}
 MARK = {"new": "New", "fixed": "Fixed", "better": "Better", "work": "In work"}
-WHERE = {"game": "In the game", "test": "In a test", "unseen": "Not seen on screen yet", "render": "Blender render, not in the game",
+WHERE = {"game": "In the game", "test": "In a test", "unseen": "Not seen on screen yet", "render": "Made outside the engine, not in the game",
          "trailer": "Trailer, not gameplay", "old": "Old version in Godot"}
 AREAS = {"graphics": "Graphics", "performance": "Performance", "tools": "Tools and tests"}      # besides the systems
 AREA_OF = {"physics": "effects", "combat and controls": "combat", "people and animation": "people", "stellar bodies and awe": "sky", "atmosphere": "effects"}
@@ -137,7 +137,7 @@ def page_now(data, names, stamp):
 <p>Every image is labeled. {n["engine"]} of the {len(pictures)} areas shown here are running in Unreal.</p>
 <dl>
 <div><dt>{tag("engine", True)}</dt><dd>Screenshot from the Unreal Engine build.</dd></div>
-<div><dt>{tag("mockup", True)}</dt><dd>Blender render. Not in the game yet.</dd></div>
+<div><dt>{tag("mockup", True)}</dt><dd>Made outside the engine, mostly in Blender. Not in the game yet.</dd></div>
 <div><dt>{tag("goal", True)}</dt><dd>Target look. Not in the game yet.</dd></div>
 <div><dt>{tag("old", True)}</dt><dd>Version 0.1, made in Godot. No longer in development.</dd></div>
 </dl>
