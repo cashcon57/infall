@@ -1,0 +1,12 @@
+{
+  "id": "the-distance-marker-covers-the-name-of-the-gun",
+  "category": "graphics",
+  "priority": "low",
+  "state": "open",
+  "title": "The distance marker covers the name of the gun",
+  "wrong": "When your goal is to the right of the screen, its distance is written over the name of the gun.",
+  "seen": "Turn away from your goal with a gun in your hands.",
+  "plan": "Keep the marker out of the corner with the ammo.",
+  "date": "2026-12-23",
+  "time": "08:00"
+}

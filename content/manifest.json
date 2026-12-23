@@ -1181,7 +1181,7 @@
     "h": 720
    },
    "alt": "Yellow cargo ship seen from behind, 45 meters above an orange desert with mesas, under a huge black hole in a cloudy sky",
-   "text": "From the test copy of build 7, which is not released yet. The ship climbs to orbit at 25 ms per frame on average, measured at 1280x720. You take off by hand and can land anywhere on the moon."
+   "text": "Screenshot from the final test of build 7. The ship climbs to orbit at 25 ms per frame on average, measured at 1280x720. You take off by hand and can land anywhere on the moon."
   },
   {
    "id": "rooms-the-cargo-hold-with-things-in-it",
@@ -1200,7 +1200,7 @@
     "h": 720
    },
    "alt": "The player walks up a metal ramp into a dim cargo hold with crates, a tire, gas bottles and ceiling lamps",
-   "text": "From the test copy of build 7, which is not released yet. Crates, tools and other loose things lie around in the ship and slide when it moves. The hold is still quite dark."
+   "text": "Screenshot from the final test of build 7. Crates, tools and other loose things lie around in the ship and slide when it moves. The hold is still quite dark."
   },
   {
    "id": "land-the-moon-drouth-from-3-km-up",
@@ -1219,7 +1219,7 @@
     "h": 720
    },
    "alt": "The cargo ship descends toward a red desert with rows of mesas, craters and long bright ridges, seen from 3 kilometers up",
-   "text": "From the test copy of build 7, which is not released yet. The ship comes back from orbit and slows down in the thin air. You can land anywhere, or let the landing help bring you to the pad."
+   "text": "Screenshot from the final test of build 7. The ship comes back from orbit and slows down in the thin air. You can land anywhere, or let the landing help bring you to the pad."
   },
   {
    "id": "movement-walking-off-the-ship",
@@ -1238,7 +1238,26 @@
     "h": 720
    },
    "alt": "The player with two tanks on the back walks down the ship's metal ramp toward a red plain under layered cliffs",
-   "text": "From the test copy of build 7, which is not released yet. The ship's stairs and ramp can be walked now: in a test with graphics, 18 of 18 ways up and down worked. Hands in first person still have to be checked."
+   "text": "Screenshot from the final test of build 7. The ship's stairs and ramp can be walked now: in a test with graphics, 18 of 18 ways up and down worked. Hands in first person still have to be checked."
+  },
+  {
+   "id": "play-build-7-scanner-new-combat-and-a-lived-in-s",
+   "system": "play",
+   "kind": "engine",
+   "title": "Build 7: scanner, new combat and a lived-in ship",
+   "picture": {
+    "name": "play-build-7-scanner-new-combat-and-a-lived-in-s",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 3456,
+    "h": 2234
+   },
+   "alt": "The player stands on an orange desert plain facing a wreck, a trader's hut and the yellow cargo ship, under a black hole that fills much of the sky",
+   "text": "New: aim help, difficulty levels, clearer screens, a scanner, four places to visit, a cargo hold and loose things in the ship. Better: raids run without long pauses, one short press searches a body, and the stairs of the ship work. Still bad: blood looks wrong up close, coats of dead raiders stand up, and a frame takes 1 to 3 ms longer than in build 6. Nobody has played it by hand yet.",
+   "date": "2026-12-23",
+   "time": "08:00"
   }
  ],
  "issue": [
@@ -1349,9 +1368,9 @@
    "category": "performance",
    "priority": "medium",
    "title": "Flight and fights have not been measured",
-   "wrong": "Until now we only had frame times for the alley and for the start of the playable build. In the first tests of build 7 a frame takes 25 ms on average in the first raid and on the way to orbit, at 1280x720. Single frames still take up to 145 ms.",
+   "wrong": "In build 7 a frame takes 25 ms on average in the first raid and on the way to orbit, but only at 1280x720. At full screen resolution we have only measured the area around the landing pad.",
    "seen": "See the Numbers page.",
-   "plan": "Measure the same scenes at full screen resolution and repeat this after each big change.",
+   "plan": "Measure flight, orbit and raids at full screen resolution and repeat this after each big change.",
    "date": "2026-12-22",
    "time": "12:00",
    "state": "in work"
@@ -1735,7 +1754,7 @@
    "title": "Coats of dead raiders stand up",
    "wrong": "When a raider in a long coat falls, the coat stays stiff and sticks up in the air.",
    "seen": "Seen in build 4b.",
-   "plan": "The coat was rebuilt for build 5. We have not checked it in a fight yet.",
+   "plan": "The coat was rebuilt for build 5, but in a test of build 7 it still stood up around the body. Coats with simulated fabric should fix this.",
    "state": "in work",
    "date": "2026-12-22",
    "time": "21:05"
@@ -1807,7 +1826,7 @@
    "title": "Blood looks like a bright red ball",
    "wrong": "A hit throws one bright red clump through the air for about half a second. There is no spray, and the sand and the clothes stay clean.",
    "seen": "Shoot a raider from about five meters in build 5.",
-   "plan": "Build 6 has darker blood that sprays and leaves stains on the ground. Up close the spray still looks like torn cloth with square edges. Single drops and a pool under the body are planned for build 7.",
+   "plan": "Build 7 has single drops, stains and a pool under the body, and the blood is darker. Up close the drops and the pool look like thick scales instead of liquid. That is next.",
    "state": "in work",
    "date": "2026-12-22",
    "time": "22:01",
@@ -1879,7 +1898,7 @@
    "title": "The first seconds after pressing Play stutter",
    "wrong": "In the first eight seconds the picture stalls 25 times for 60 to 270 ms. The first view also takes 26.7 ms of graphics time at the lowest inner resolution. The target is 25 ms.",
    "seen": "Press Play and look around.",
-   "plan": "Build 6 prepares more behind the title screen. The long frames during raids came from two rocks that were far too detailed for the physics. In the test copy of build 7 this is fixed, and 24 test raids without graphics had no slow frames.",
+   "plan": "In build 7 the long frames during raids are gone, because two rocks that were far too detailed for the physics are replaced. A few frames of 60 to 160 ms are left, mostly when you turn around for the first time.",
    "state": "in work",
    "date": "2026-12-22",
    "time": "22:09"
@@ -1952,9 +1971,11 @@
    "wrong": "It only shows the gun in your hand. In the first playtest it looked like nine shells were all there was, although the second gun had 240 rounds.",
    "seen": "Fire all shells of the Doorknocker.",
    "plan": "Show every gun with its ammo, start with more shells and switch guns when one is empty.",
-   "state": "in work",
+   "state": "solved",
    "date": "2026-12-22",
-   "time": "22:26"
+   "time": "22:26",
+   "how": "Build 7 lists every gun with its ammo when a fight starts.",
+   "solved": "2026-12-23"
   },
   {
    "id": "raiders-hardly-show-blood",
@@ -1963,7 +1984,7 @@
    "title": "Raiders hardly show any blood",
    "wrong": "When you shoot a raider, you see almost no blood on the body or the ground. In a test of build 6, five hits from 10 meters left no mark on the clothes, and nothing was visible at 30 meters.",
    "seen": "Shoot a raider from 10 meters or more.",
-   "plan": "A stain on the clothes at every hit, a puddle under the body within two seconds, and a spray you can see from 30 meters. Raiders will also wear lighter clothes.",
+   "plan": "In build 7 a dead raider lies in a clear pool with many drops around it. We still have to check hits from 10 and 30 meters on screen. Raiders will also wear lighter clothes.",
    "state": "in work",
    "date": "2026-12-22",
    "time": "22:36"
@@ -2002,9 +2023,11 @@
    "wrong": "The prompt to search a dead raider often does not appear, even when you stand next to the body.",
    "seen": "Win a raid and try to search a raider.",
    "plan": "In build 6 you still have to hold the key. In build 7 one short press from up to 3 meters away will do. In a test it worked 20 out of 20 times. Ammo will be picked up when you walk past.",
-   "state": "in work",
+   "state": "solved",
    "date": "2026-12-22",
-   "time": "22:37"
+   "time": "22:37",
+   "how": "In build 7 one short press from up to 3 meters away searches a body. It worked in 20 of 20 tests and in the test with graphics.",
+   "solved": "2026-12-23"
   },
   {
    "id": "skin-lacks-detail",
@@ -2038,9 +2061,11 @@
    "wrong": "You have to jump to get up or down the steps at the side door. An invisible box stands around the whole staircase.",
    "seen": "Walk up to the parked ship and try to enter by the side door.",
    "plan": "In build 6 you can walk the ramp, the steps and the inner stairs, but you can still get stuck at an angle. The version for build 7 passed 1,260 automated walks and 18 of 18 in a test with graphics. If the ship lands on a steep slope, you may still get stuck next to the steps.",
-   "state": "in work",
+   "state": "solved",
    "date": "2026-12-22",
-   "time": "22:44"
+   "time": "22:44",
+   "how": "In build 7 the test player walks all ways up and down with the forward key only, 18 of 18 with graphics and 1,260 of 1,260 without. If the ship lands on a steep slope, you may still get stuck next to the steps.",
+   "solved": "2026-12-23"
   },
   {
    "id": "the-ship-sounds-harsh",
@@ -2049,7 +2074,7 @@
    "title": "The ship sounds harsh",
    "wrong": "In flight the ship sounds like grinding metal.",
    "seen": "Fly the ship and listen inside the cab.",
-   "plan": "The game heard the ship from up to 17 meters behind the seat and took the cab for a steel box of one meter. Build 6 has a first fix that makes the cab about 15 dB quieter. In build 7 the listener stays in the seat, and the ringing tone is gone in the measurements. Nobody has listened to either yet.",
+   "plan": "In build 7 the game hears the ship from the seat instead of from up to 17 meters behind it, and the ringing tone is gone in the measurements. The cab is much quieter in flight. Nobody has listened to it yet.",
    "state": "in work",
    "date": "2026-12-22",
    "time": "22:44"
@@ -2061,7 +2086,7 @@
    "title": "Weather particles inside the ship",
    "wrong": "Particles from outside drift through the ship's interior.",
    "seen": "Stand inside the ship while the wind is blowing.",
-   "plan": "No weather in rooms and under roofs, including the hull of a moving ship. In a test without graphics no outside particles were left inside the ship in flight. Dust still came through the walls of the trader's hut, and a fix for that is ready. Nobody has seen the change on screen yet.",
+   "plan": "Build 7 stops weather at roofs and walls, including the hull of a moving ship. In a test without graphics no outside particles were left inside the ship in flight. We still have to check it on screen.",
    "state": "in work",
    "date": "2026-12-22",
    "time": "22:44"
@@ -2088,7 +2113,7 @@
    "title": "You get hit before you hear the shot",
    "wrong": "A raider's shot is faster than its own sound. At 23 meters it arrives 35 ms earlier, so a deadly hit seems to come out of nowhere.",
    "seen": "Get shot by a raider from about 20 meters.",
-   "plan": "Raiders' shots now fly at 300 meters per second at most. Gunshots will also skip the filter that muffles sounds at low health. When many guns fired at once, the game dropped the newest shots, and that is fixed too. In a recording of both raids, every shot that hit the player could be heard before the hit. All of this comes with build 7."
+   "plan": "In build 7 raiders' shots fly at 300 meters per second at most, gunshots skip the filter that muffles sounds at low health, and the game no longer drops the newest shots. In a recording of both raids, every shot that hit the player could be heard before the hit. Nobody has listened to it in a real fight yet."
   },
   {
    "id": "a-raid-sometimes-never-ends",
@@ -2148,7 +2173,7 @@
    "title": "The second raid is too hard",
    "wrong": "Five raiders attack at once. In the test of build 6 the player died once and fell to 5 percent health.",
    "seen": "Win the first raid in build 6 and stay near the wreck.",
-   "plan": "New rules for how raiders attack, difficulty levels and aim help come with build 7. With the new rules an unsteady test player won 20 of 20 second raids and took about two hits in each. In the worst one the player was left with 3 percent health."
+   "plan": "Build 7 has new rules for how raiders attack, difficulty levels and aim help. With them an unsteady test player won 20 of 20 second raids and took about two hits in each. The issue stays open until a person has played it."
   },
   {
    "id": "straps-and-pouches-float-above-the-clothes",
@@ -2166,13 +2191,15 @@
    "id": "dust-and-smoke-take-too-much-processor-time",
    "category": "performance",
    "priority": "high",
-   "state": "in work",
+   "state": "solved",
    "date": "2026-12-23",
    "time": "01:34",
    "title": "Dust and smoke take too much processor time",
    "wrong": "Every puff asks for the wind 60 times per second, and each time the game searches all marks on the ground. This costs about 7 ms per frame. A whole frame should take 25 ms.",
    "seen": "Stand on the landing pad in build 6 and do nothing.",
-   "plan": "The game now keeps the wind and ground height for a few seconds instead of calculating them for every puff. The change is merged and comes with build 7. The time it saves still has to be measured on the landing pad."
+   "plan": "The game now keeps the wind and ground height for a few seconds instead of calculating them for every puff. The change is merged and comes with build 7. The time it saves still has to be measured on the landing pad.",
+   "how": "The game keeps the wind and ground height for a few seconds instead of calculating them for every puff. All game logic together now takes 1.6 to 3.6 ms per frame in build 7.",
+   "solved": "2026-12-23"
   },
   {
    "id": "a-hit-can-count-for-the-wrong-part-of-the-body",
@@ -2214,13 +2241,63 @@
    "id": "you-start-the-game-with-empty-hands",
    "category": "combat and controls",
    "priority": "medium",
-   "state": "in work",
+   "state": "solved",
    "date": "2026-12-23",
    "time": "05:12",
    "title": "You start the game with empty hands",
    "wrong": "After Play the player carries the cutter and the guns but holds none of them. You have to pick one yourself first.",
    "seen": "Found in an automated test of build 7 without graphics.",
-   "plan": "The first gun is now in the player's hands from the start. The change is in the main version but not in a build yet."
+   "plan": "The first gun is now in the player's hands from the start. The change is in the main version but not in a build yet.",
+   "how": "In build 7 the player holds the first gun from the start.",
+   "solved": "2026-12-23"
+  },
+  {
+   "id": "build-7-is-slower-than-build-6",
+   "category": "performance",
+   "priority": "high",
+   "state": "in work",
+   "title": "Build 7 is slower than build 6",
+   "wrong": "At 3456x2234, Balanced takes 27 to 28.5 ms per frame instead of 25 to 26, Beauty 34.7 instead of 33.3, and Fast 19.3 instead of 16.7. The graphics chip has about 3 ms more to do.",
+   "seen": "Stand near the landing pad in build 7.",
+   "plan": "Find out which of the new parts costs the time.",
+   "date": "2026-12-23",
+   "time": "08:00"
+  },
+  {
+   "id": "changing-the-graphics-mode-freezes-the-game-for",
+   "category": "performance",
+   "priority": "low",
+   "state": "open",
+   "title": "Changing the graphics mode freezes the game for a second",
+   "wrong": "When you switch between Fast, Balanced and Beauty, the picture stops for about 1.2 to 1.4 seconds.",
+   "seen": "Change the graphics mode in build 7.",
+   "plan": "Not planned yet.",
+   "date": "2026-12-23",
+   "time": "08:00"
+  },
+  {
+   "id": "the-distance-marker-covers-the-name-of-the-gun",
+   "category": "graphics",
+   "priority": "low",
+   "state": "open",
+   "title": "The distance marker covers the name of the gun",
+   "wrong": "When your goal is to the right of the screen, its distance is written over the name of the gun.",
+   "seen": "Turn away from your goal with a gun in your hands.",
+   "plan": "Keep the marker out of the corner with the ammo.",
+   "date": "2026-12-23",
+   "time": "08:00"
+  },
+  {
+   "id": "the-trader-has-white-eyes-and-flat-hair",
+   "category": "people and animation",
+   "priority": "medium",
+   "state": "open",
+   "title": "The trader has white eyes and flat hair",
+   "wrong": "In build 7 the trader's eyes are white, and the hair is a flat gray patch.",
+   "seen": "Talk to the trader at the landing pad.",
+   "plan": "Fix the eyes and hair together with the new heads of all characters.",
+   "date": "2026-12-23",
+   "time": "08:00"
   }
  ],
  "goal": [
@@ -2780,12 +2857,11 @@
   {
    "id": "build-7",
    "system": "play",
-   "state": "in work",
-   "front": true,
+   "state": "done",
    "date": "2026-12-23",
    "time": "01:17",
    "title": "Build 7",
-   "text": "A new damage and bleeding system, new gun handling with aim help, a lived-in ship, clearer screens, and ground with real relief."
+   "text": "A new damage and bleeding system, new gun handling with aim help, a lived-in ship, clearer screens, a scanner with four places to visit, and ground with more relief. Not everything in it has been checked by a player yet."
   },
   {
    "id": "new-clothes-for-the-player",
@@ -2898,6 +2974,42 @@
    "date": "2026-12-22",
    "time": "22:09",
    "text": "Build 5, standing beside the ship with nothing else running. The graphics chip is busy for 14.1 ms. No frame took longer than 60 ms."
+  },
+  {
+   "id": "2026-12-23-0800-balanced-playable-build-near-the",
+   "scene": "Playable build, near the trader",
+   "mode": "Balanced",
+   "ms": 26.9,
+   "size": "3456x2234",
+   "inner": 42,
+   "text": "Build 7, standing near the trader. The graphics chip is busy for 25.1 ms. No frame took longer than 60 ms.",
+   "target": 40,
+   "date": "2026-12-23",
+   "time": "08:00"
+  },
+  {
+   "id": "2026-12-23-0800-beauty-playable-build-near-the-t",
+   "scene": "Playable build, near the trader",
+   "mode": "Beauty",
+   "ms": 34.7,
+   "size": "3456x2234",
+   "inner": 50,
+   "text": "Build 7, standing near the trader. The graphics chip is busy for 32.7 ms. No frame took longer than 60 ms.",
+   "target": 30,
+   "date": "2026-12-23",
+   "time": "08:00"
+  },
+  {
+   "id": "2026-12-23-0800-fast-playable-build-near-the-tra",
+   "scene": "Playable build, near the trader",
+   "mode": "Fast",
+   "ms": 19.3,
+   "size": "3456x2234",
+   "inner": 33,
+   "text": "Build 7, standing near the trader. The graphics chip is busy for 17.6 ms. No frame took longer than 60 ms.",
+   "target": 60,
+   "date": "2026-12-23",
+   "time": "08:00"
   }
  ],
  "milestone": [
@@ -3299,6 +3411,13 @@
    "time": "07:43",
    "title": "First look at the test copy of build 7",
    "text": "Two automated runs with graphics passed all 19 steps, from the title screen to the first raid and from the ship to orbit and back. A frame took 25 ms on average at 1280x720. Build 7 is not released yet."
+  },
+  {
+   "id": "build-7-is-ready-to-play",
+   "title": "Build 7 is ready to play",
+   "text": "It has new wounds and blood, new gun handling with aim help, difficulty levels, a scanner, four places to visit, a cargo hold and a ship full of loose things. Its automated test runs with graphics passed. It runs 1 to 3 ms per frame slower than build 6, and nobody has played it by hand yet.",
+   "date": "2026-12-23",
+   "time": "08:00"
   }
  ]
 }

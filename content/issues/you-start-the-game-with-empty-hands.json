@@ -2,11 +2,13 @@
   "id": "you-start-the-game-with-empty-hands",
   "category": "combat and controls",
   "priority": "medium",
-  "state": "in work",
+  "state": "solved",
   "date": "2026-12-23",
   "time": "05:12",
   "title": "You start the game with empty hands",
   "wrong": "After Play the player carries the cutter and the guns but holds none of them. You have to pick one yourself first.",
   "seen": "Found in an automated test of build 7 without graphics.",
-  "plan": "The first gun is now in the player's hands from the start. The change is in the main version but not in a build yet."
+  "plan": "The first gun is now in the player's hands from the start. The change is in the main version but not in a build yet.",
+  "how": "In build 7 the player holds the first gun from the start.",
+  "solved": "2026-12-23"
 }

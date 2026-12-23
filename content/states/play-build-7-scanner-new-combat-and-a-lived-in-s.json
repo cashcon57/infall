@@ -1,0 +1,19 @@
+{
+  "id": "play-build-7-scanner-new-combat-and-a-lived-in-s",
+  "system": "play",
+  "kind": "engine",
+  "title": "Build 7: scanner, new combat and a lived-in ship",
+  "picture": {
+    "name": "play-build-7-scanner-new-combat-and-a-lived-in-s",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 3456,
+    "h": 2234
+  },
+  "alt": "The player stands on an orange desert plain facing a wreck, a trader's hut and the yellow cargo ship, under a black hole that fills much of the sky",
+  "text": "New: aim help, difficulty levels, clearer screens, a scanner, four places to visit, a cargo hold and loose things in the ship. Better: raids run without long pauses, one short press searches a body, and the stairs of the ship work. Still bad: blood looks wrong up close, coats of dead raiders stand up, and a frame takes 1 to 3 ms longer than in build 6. Nobody has played it by hand yet.",
+  "date": "2026-12-23",
+  "time": "08:00"
+}

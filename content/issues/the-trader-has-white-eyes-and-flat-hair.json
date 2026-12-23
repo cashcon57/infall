@@ -1,0 +1,12 @@
+{
+  "id": "the-trader-has-white-eyes-and-flat-hair",
+  "category": "people and animation",
+  "priority": "medium",
+  "state": "open",
+  "title": "The trader has white eyes and flat hair",
+  "wrong": "In build 7 the trader's eyes are white, and the hair is a flat gray patch.",
+  "seen": "Talk to the trader at the landing pad.",
+  "plan": "Fix the eyes and hair together with the new heads of all characters.",
+  "date": "2026-12-23",
+  "time": "08:00"
+}

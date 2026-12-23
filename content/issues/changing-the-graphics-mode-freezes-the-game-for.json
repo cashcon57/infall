@@ -1,0 +1,12 @@
+{
+  "id": "changing-the-graphics-mode-freezes-the-game-for",
+  "category": "performance",
+  "priority": "low",
+  "state": "open",
+  "title": "Changing the graphics mode freezes the game for a second",
+  "wrong": "When you switch between Fast, Balanced and Beauty, the picture stops for about 1.2 to 1.4 seconds.",
+  "seen": "Change the graphics mode in build 7.",
+  "plan": "Not planned yet.",
+  "date": "2026-12-23",
+  "time": "08:00"
+}

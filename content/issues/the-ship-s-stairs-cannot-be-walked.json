@@ -6,7 +6,9 @@
   "wrong": "You have to jump to get up or down the steps at the side door. An invisible box stands around the whole staircase.",
   "seen": "Walk up to the parked ship and try to enter by the side door.",
   "plan": "In build 6 you can walk the ramp, the steps and the inner stairs, but you can still get stuck at an angle. The version for build 7 passed 1,260 automated walks and 18 of 18 in a test with graphics. If the ship lands on a steep slope, you may still get stuck next to the steps.",
-  "state": "in work",
+  "state": "solved",
   "date": "2026-12-22",
-  "time": "22:44"
+  "time": "22:44",
+  "how": "In build 7 the test player walks all ways up and down with the forward key only, 18 of 18 with graphics and 1,260 of 1,260 without. If the ship lands on a steep slope, you may still get stuck next to the steps.",
+  "solved": "2026-12-23"
 }

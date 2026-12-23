@@ -5,7 +5,7 @@
   "title": "The first seconds after pressing Play stutter",
   "wrong": "In the first eight seconds the picture stalls 25 times for 60 to 270 ms. The first view also takes 26.7 ms of graphics time at the lowest inner resolution. The target is 25 ms.",
   "seen": "Press Play and look around.",
-  "plan": "Build 6 prepares more behind the title screen. The long frames during raids came from two rocks that were far too detailed for the physics. In the test copy of build 7 this is fixed, and 24 test raids without graphics had no slow frames.",
+  "plan": "In build 7 the long frames during raids are gone, because two rocks that were far too detailed for the physics are replaced. A few frames of 60 to 160 ms are left, mostly when you turn around for the first time.",
   "state": "in work",
   "date": "2026-12-22",
   "time": "22:09"

@@ -1,0 +1,12 @@
+{
+  "id": "build-7-is-slower-than-build-6",
+  "category": "performance",
+  "priority": "high",
+  "state": "in work",
+  "title": "Build 7 is slower than build 6",
+  "wrong": "At 3456x2234, Balanced takes 27 to 28.5 ms per frame instead of 25 to 26, Beauty 34.7 instead of 33.3, and Fast 19.3 instead of 16.7. The graphics chip has about 3 ms more to do.",
+  "seen": "Stand near the landing pad in build 7.",
+  "plan": "Find out which of the new parts costs the time.",
+  "date": "2026-12-23",
+  "time": "08:00"
+}

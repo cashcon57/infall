@@ -1,0 +1,12 @@
+{
+  "id": "2026-12-23-0800-fast-playable-build-near-the-tra",
+  "scene": "Playable build, near the trader",
+  "mode": "Fast",
+  "ms": 19.3,
+  "size": "3456x2234",
+  "inner": 33,
+  "text": "Build 7, standing near the trader. The graphics chip is busy for 17.6 ms. No frame took longer than 60 ms.",
+  "target": 60,
+  "date": "2026-12-23",
+  "time": "08:00"
+}
