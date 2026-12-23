@@ -7027,7 +7027,7 @@
    "id": "ship-sways-when-it-lands",
    "date": "2026-12-23",
    "title": "Ship sways when it lands",
-   "text": "On the way down the ship leans by 1 to 2 degrees and swings back in about four seconds. Its legs touch the ground one after another instead of all at once. This works in our flight simulation, outside the engine. It is not in the game yet.",
+   "text": "On the way down the ship leans by 1 to 2 degrees, and one sway takes about four seconds. Its legs touch the ground one after another instead of all at once. This works in our flight simulation, outside the engine. It is not in the game yet.",
    "time": "12:48",
    "mark": "better",
    "where": "test",
