@@ -1,0 +1,25 @@
+{
+  "id": "clouds-block-the-light-of-the-black-hole",
+  "category": "stellar bodies and awe",
+  "priority": "high",
+  "title": "Clouds block the light of the black hole",
+  "wrong": "A large cloud in front of the black hole turns almost black, and no light comes through it.",
+  "seen": "In the first test of the new clouds, the disc is cut off at the edge of the cloud.",
+  "plan": "Let the light spread inside the cloud, so that thin edges glow and thick parts glow faintly.",
+  "state": "in work",
+  "date": "2026-12-23",
+  "time": "11:34",
+  "system": "sky",
+  "card": "volumetric-clouds-everywhere",
+  "picture": {
+    "name": "clouds-block-the-light-of-the-black-hole",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1200
+  },
+  "alt": "A dark storm cloud covers most of the black hole; only a piece of the orange disc shows at its edge",
+  "kind": "engine"
+}

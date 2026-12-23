@@ -1,0 +1,25 @@
+{
+  "id": "the-new-clouds-seen-from-orbit",
+  "title": "The new clouds, seen from orbit",
+  "text": "The clouds over the ocean world are now real volumes with shadows, in place of a flat layer. Still wrong: from far away they look like hard crumbs, and the sea has dark patches with straight edges. This is a test version, not a build.",
+  "date": "2026-12-23",
+  "time": "11:31",
+  "kind": "engine",
+  "where": "test",
+  "mark": "new",
+  "system": "sky",
+  "card": "volumetric-clouds-everywhere",
+  "shows": [
+    "volumetric-clouds-everywhere"
+  ],
+  "picture": {
+    "name": "the-new-clouds-seen-from-orbit",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1200
+  },
+  "alt": "A blue planet with many small cloud towers from orbit, with the black hole and its orange disc filling the upper half"
+}

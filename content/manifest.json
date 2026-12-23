@@ -1778,12 +1778,13 @@
    "category": "stellar bodies and awe",
    "priority": "high",
    "title": "The black hole barely lights the planet",
-   "wrong": "It fills a quarter of the sky but has almost no effect on the color or shadows of the ground.",
+   "wrong": "It fills a quarter of the sky but has almost no effect on the color or shadows of the ground. The star is set 10 to 50 times brighter.",
    "seen": "In the dusk screenshot, the sun appears to be the only light source.",
-   "plan": "Treat it as a large light source with soft shadows and its own color.",
+   "plan": "Make the black hole the brightest light outdoors and the star a small companion, first on the ocean world and on Drouth.",
    "date": "2026-12-22",
    "time": "12:20",
-   "state": "open"
+   "state": "in work",
+   "card": "the-black-hole-lights-every-world"
   },
   {
    "id": "the-well-is-too-tidy",
@@ -2527,6 +2528,31 @@
    "date": "2026-12-23",
    "time": "10:17",
    "card": "weapon-changes-with-real-arm-movement"
+  },
+  {
+   "id": "clouds-block-the-light-of-the-black-hole",
+   "category": "stellar bodies and awe",
+   "priority": "high",
+   "title": "Clouds block the light of the black hole",
+   "wrong": "A large cloud in front of the black hole turns almost black, and no light comes through it.",
+   "seen": "In the first test of the new clouds, the disc is cut off at the edge of the cloud.",
+   "plan": "Let the light spread inside the cloud, so that thin edges glow and thick parts glow faintly.",
+   "state": "in work",
+   "date": "2026-12-23",
+   "time": "11:34",
+   "system": "sky",
+   "card": "volumetric-clouds-everywhere",
+   "picture": {
+    "name": "clouds-block-the-light-of-the-black-hole",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1200
+   },
+   "alt": "A dark storm cloud covers most of the black hole; only a piece of the orange disc shows at its edge",
+   "kind": "engine"
   }
  ],
  "card": [
@@ -6328,6 +6354,31 @@
    "shows": [
     "mining-crafting-upgrades-and-trading"
    ]
+  },
+  {
+   "id": "the-new-clouds-seen-from-orbit",
+   "title": "The new clouds, seen from orbit",
+   "text": "The clouds over the ocean world are now real volumes with shadows, in place of a flat layer. Still wrong: from far away they look like hard crumbs, and the sea has dark patches with straight edges. This is a test version, not a build.",
+   "date": "2026-12-23",
+   "time": "11:31",
+   "kind": "engine",
+   "where": "test",
+   "mark": "new",
+   "system": "sky",
+   "card": "volumetric-clouds-everywhere",
+   "shows": [
+    "volumetric-clouds-everywhere"
+   ],
+   "picture": {
+    "name": "the-new-clouds-seen-from-orbit",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1200
+   },
+   "alt": "A blue planet with many small cloud towers from orbit, with the black hole and its orange disc filling the upper half"
   }
  ]
 }

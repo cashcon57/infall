@@ -3,10 +3,11 @@
   "category": "stellar bodies and awe",
   "priority": "high",
   "title": "The black hole barely lights the planet",
-  "wrong": "It fills a quarter of the sky but has almost no effect on the color or shadows of the ground.",
+  "wrong": "It fills a quarter of the sky but has almost no effect on the color or shadows of the ground. The star is set 10 to 50 times brighter.",
   "seen": "In the dusk screenshot, the sun appears to be the only light source.",
-  "plan": "Treat it as a large light source with soft shadows and its own color.",
+  "plan": "Make the black hole the brightest light outdoors and the star a small companion, first on the ocean world and on Drouth.",
   "date": "2026-12-22",
   "time": "12:20",
-  "state": "open"
+  "state": "in work",
+  "card": "the-black-hole-lights-every-world"
 }
