@@ -8,5 +8,5 @@
   "title": "A raid sometimes never ends",
   "wrong": "In 3 of 10 automated test runs, one raider got stuck on the way and the first raid stayed open. The game moves on after four minutes, but the second raid does not come.",
   "seen": "Play the first raid several times.",
-  "plan": "In the new combat code a raid can no longer get stuck. The test player won 20 of 20 first raids and 20 of 20 second raids with it, and every raid ended. The change goes into build 7."
+  "plan": "The new combat code has a rule against stuck raiders. In tests with it, the player won 20 of 20 first raids and 19 of 20 second raids. The change goes into build 7."
 }

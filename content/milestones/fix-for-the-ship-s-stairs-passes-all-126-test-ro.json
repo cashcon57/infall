@@ -1,0 +1,7 @@
+{
+  "id": "fix-for-the-ship-s-stairs-passes-all-126-test-ro",
+  "date": "2026-12-23",
+  "time": "00:39",
+  "title": "Fix for the ship's stairs passes all 126 test routes",
+  "text": "The test player walked the ramp, the outside steps and the inner stairs without jumping, also at an angle and on sloping ground. The fix is planned for build 7."
+}
