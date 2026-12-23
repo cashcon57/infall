@@ -5807,6 +5807,46 @@
    "look": "de5744201094",
    "shown": "2026-12-23",
    "shown_time": "12:10"
+  },
+  {
+   "id": "glowing-surf",
+   "title": "Glowing surf",
+   "text": "At night, tiny life in the water glows blue wherever the water breaks: on wave crests, along the edge that runs up the beach, around rocks, behind anything that moves and in a ring under a landing ship. Calm water stays black. Wet sand sparks under each step, and the footprint fades behind you. The lagoon on Brine gets it first, as the start of life under water.",
+   "state": "planned",
+   "system": "wildlife",
+   "order": 2,
+   "needs": [
+    "a-second-world-brine",
+    "birds-fish-and-a-large-sea-animal"
+   ],
+   "steps": [
+    {
+     "text": "Water that glows where it is torn",
+     "done": false
+    },
+    {
+     "text": "Light from the glow on rocks and skin",
+     "done": false
+    },
+    {
+     "text": "Wet sand that sparks under each step",
+     "done": false
+    },
+    {
+     "text": "At most 0.3 ms per frame",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-23",
+     "time": "12:11",
+     "to": "planned",
+     "text": "Added."
+    }
+   ],
+   "date": "2026-12-23",
+   "time": "12:11"
   }
  ],
  "number": [
