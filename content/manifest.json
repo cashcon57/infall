@@ -7943,6 +7943,62 @@
    "card": "derelict-ships-you-can-repair-and-a-yard-that-se",
    "time": "16:17",
    "date": "2026-12-23"
+  },
+  {
+   "id": "fights-without-air-are-muffled",
+   "title": "Fights without air are muffled",
+   "mark": "better",
+   "where": "test",
+   "system": "sound",
+   "text": "Fights without air are muffled now, not silent. Low sounds get through, everything higher is dull. In the project since today, part of the next version.",
+   "card": "muffled-sound-without-air",
+   "time": "16:55",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "sand-tracks-with-thick-black-edges",
+   "mark": "none",
+   "where": "test",
+   "system": "land",
+   "kind": "engine",
+   "picture": {
+    "name": "sand-tracks-with-thick-black-edges",
+    "widths": [
+     960,
+     1280
+    ],
+    "w": 1280,
+    "h": 900
+   },
+   "title": "Sand tracks with thick black edges",
+   "alt": "Two tire tracks with thick black edges and a line of footprints in red gravel, with the player standing between them",
+   "text": "The tracks and footprints as they are in build 7.",
+   "card": "sand-with-tracks-and-footprints",
+   "time": "16:55",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "tire-tracks-and-footprints-in-sand",
+   "title": "Tire tracks and footprints in sand",
+   "mark": "better",
+   "where": "test",
+   "system": "land",
+   "kind": "engine",
+   "picture": {
+    "name": "tire-tracks-and-footprints-in-sand",
+    "widths": [
+     960,
+     1280
+    ],
+    "w": 1280,
+    "h": 900
+   },
+   "alt": "The same tire tracks with thin edges, a line of boot prints and fewer black pits in the gravel",
+   "text": "The thick black edges are gone, footprints read as boots and there are fewer black pits in the gravel. Tested in the game; it goes into the next version if it costs no extra time. Still open: the ground jumps a little when the camera turns fast.",
+   "before": "sand-tracks-with-thick-black-edges",
+   "card": "sand-with-tracks-and-footprints",
+   "time": "16:55",
+   "date": "2026-12-23"
   }
  ]
 }

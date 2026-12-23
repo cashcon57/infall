@@ -1,0 +1,11 @@
+{
+  "id": "fights-without-air-are-muffled",
+  "title": "Fights without air are muffled",
+  "mark": "better",
+  "where": "test",
+  "system": "sound",
+  "text": "Fights without air are muffled now, not silent. Low sounds get through, everything higher is dull. In the project since today, part of the next version.",
+  "card": "muffled-sound-without-air",
+  "time": "16:55",
+  "date": "2026-12-23"
+}

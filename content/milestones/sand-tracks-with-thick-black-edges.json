@@ -1,0 +1,22 @@
+{
+  "id": "sand-tracks-with-thick-black-edges",
+  "mark": "none",
+  "where": "test",
+  "system": "land",
+  "kind": "engine",
+  "picture": {
+    "name": "sand-tracks-with-thick-black-edges",
+    "widths": [
+      960,
+      1280
+    ],
+    "w": 1280,
+    "h": 900
+  },
+  "title": "Sand tracks with thick black edges",
+  "alt": "Two tire tracks with thick black edges and a line of footprints in red gravel, with the player standing between them",
+  "text": "The tracks and footprints as they are in build 7.",
+  "card": "sand-with-tracks-and-footprints",
+  "time": "16:55",
+  "date": "2026-12-23"
+}
