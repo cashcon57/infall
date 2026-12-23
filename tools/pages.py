@@ -6,7 +6,7 @@ KIND_SHORT = {"engine": "In engine", "mockup": "Mock-up", "goal": "Goal", "old":
 PAGES = [("index", "Now"), ("then", "Then and now"), ("issues", "Issues"), ("next", "Next"), ("numbers", "Numbers"), ("credits", "Credits")]
 PRIO = ["critical", "high", "medium", "low"]
 STATE = {"open": "Open", "in work": "In progress", "solved": "Solved"}
-TARGETS = [(33.3, "30 fps", "quality mode"), (25.0, "40 fps", "target"), (16.7, "60 fps", "performance mode")]
+TARGETS = [(33.3, "30 fps", "Beauty mode"), (25.0, "40 fps", "Balanced mode"), (16.7, "60 fps", "Fast mode")]
 x = html.escape
 
 
@@ -49,7 +49,7 @@ def figure(e, sizes, eager=False):
     inner = img(e, sizes, eager)
     inner = f'<div class="pic">{inner}{veil(big(e))}</div>' if s else f'<a class="pic" href="{big(e)}">{inner}</a>'
     p = e["picture"]
-    limit = f' style="max-width:{int(p["w"] * 1.3)}px"' if p["w"] < 1400 else ""
+    limit = f' style="max-width:{int(p["w"] * 1.3)}px"' if p["w"] < 1400 else f' style="--ratio:{p["w"] / p["h"]:.3f}"' if eager else ""
     return f'<figure{" class=sensitive" if s else ""}{limit}>{tag(e["kind"])}{inner}</figure>'
 
 
@@ -239,35 +239,58 @@ def f1(v):
     return f"{v:.1f}"
 
 
+def bars(rows):
+    m = max(ms for _, ms, _ in rows)
+    return "".join(f'<li><span>{x(name)}</span><span class="track"><i{" class=rest" if rest else ""} style="width:{100 * ms / m:.1f}%"></i></span><b>{f1(ms)}</b></li>' for name, ms, rest in rows)
+
+
+def table(ns, modes=False):
+    rows = "".join(f'<tr><td>{day(n["date"])}, {n["time"]}</td>{"<td>" + x(n.get("mode", "")) + "</td>" if modes else ""}<td class="n">{f1(n["ms"])}</td><td class="n">{1000 / n["ms"]:.0f}</td>'
+                   f'<td>{n["size"]}{", inner size " + format(n["inner"], "g") + " %" if n.get("inner") else ""}</td><td>{x(n["text"])}</td></tr>' for n in reversed(ns))
+    return (f'<h3>All measurements</h3><div class="scroll" tabindex="0" role="region" aria-label="Table of measurements"><table><thead><tr><th>When</th>{"<th>Mode</th>" if modes else ""}'
+            f'<th class="n">ms</th><th class="n">fps</th><th>Size</th><th>What was measured</th></tr></thead><tbody>{rows}</tbody></table></div>')
+
+
+def scene_modes(scene, ns):
+    """A scene measured in several picture modes: the newest time of each mode, against the target of that mode."""
+    last = sorted({n["mode"]: n for n in ns}.values(), key=lambda n: n["target"])
+    over = [(n, n["ms"] - 1000 / n["target"]) for n in last]
+    late = [f'{n["mode"]} is {f1(gap)} ms over its target.' for n, gap in over if gap > 0.2]   # 0.2 ms is the jitter of a measurement
+    verdict = " ".join(late) or ("Each picture mode holds its target." if len(last) > 1 else f'{last[0]["mode"]} mode holds its target.')
+    return f"""<section class="scene"><h2>{x(scene)}</h2><p class="lead">{x(verdict)}</p>
+<p class="axis">Milliseconds per frame, lower is better</p><ul class="parts">{bars([(f'{n["mode"]}, target {n["target"]} fps', n["ms"], False) for n in last])}</ul>
+{table(ns, True)}</section>"""
+
+
+def scene_line(scene, ns):
+    last = ns[-1]
+    top = max(40, max(n["ms"] for n in ns) * 1.15)
+    pct = lambda ms: f"{100 * ms / top:.2f}%"
+    at = lambda k: 50 if len(ns) == 1 else 8 + 84 * k / (len(ns) - 1)
+    lines = "".join(f'<div class="target{" goal" if t == 25.0 else ""}" style="bottom:{pct(t)}"><span><b>{f1(t)} ms</b> {a}, {b}</span></div>' for t, a, b in TARGETS)
+    path = " ".join(f"{'M' if k == 0 else 'L'}{at(k):.2f} {100 - 100 * n['ms'] / top:.2f}" for k, n in enumerate(ns))
+    dots = "".join(f'<button type="button" class="dot{" last" if n is last else ""}" style="left:{at(k):.2f}%;bottom:{pct(n["ms"])}" aria-label="{f1(n["ms"])} milliseconds, {day(n["date"])}, {n["time"]}"><span class="tip"><b>{f1(n["ms"])} ms</b><span>{day(n["date"], False)}, {n["time"]}</span></span></button>' for k, n in enumerate(ns))
+    gap = last["ms"] - 25.0
+    verdict = f"{f1(gap)} ms over the 40 fps target." if gap > 0 else f"{f1(-gap)} ms under the 40 fps target."
+    parts = ""
+    split = next((n for n in reversed(ns) if n.get("parts")), None)
+    if split:
+        rest = round(split["ms"] - sum(p["ms"] for p in split["parts"]), 1)
+        rows = [(p["name"], p["ms"], False) for p in sorted(split["parts"], key=lambda p: -p["ms"])] + ([("Everything else", rest, True)] if rest > 0 else [])
+        parts = f'<h3>Where the {f1(split["ms"])} ms of {day(split["date"], False)}, {split["time"]} go</h3><ul class="parts">{bars(rows)}</ul>'
+    single = '<p class="dim">Only one measurement so far.</p>' if len(ns) == 1 else ""
+    return f"""<section class="scene"><h2>{x(scene)}</h2><p class="lead">{f1(last["ms"])} ms per frame. {verdict}</p>
+<div class="chart" role="group" aria-label="Milliseconds per frame, {x(scene)}. Lower is better"><p class="axis">Milliseconds per frame, lower is better</p><div class="plot">{lines}<div class="pts"><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="{path}" vector-effect="non-scaling-stroke"/></svg>{dots}</div></div></div>
+{single}{parts}
+{table(ns)}</section>"""
+
+
 def page_numbers(data, names, stamp):
     scenes = {}
     for n in data["number"]:
         scenes.setdefault(n["scene"], []).append(n)
-    out = ""
-    for scene, ns in scenes.items():
-        last = ns[-1]
-        top = max(40, max(n["ms"] for n in ns) * 1.15)
-        pct = lambda ms: f"{100 * ms / top:.2f}%"
-        at = lambda k: 50 if len(ns) == 1 else 8 + 84 * k / (len(ns) - 1)
-        lines = "".join(f'<div class="target{" goal" if t == 25.0 else ""}" style="bottom:{pct(t)}"><span><b>{f1(t)} ms</b> {a}, {b}</span></div>' for t, a, b in TARGETS)
-        path = " ".join(f"{'M' if k == 0 else 'L'}{at(k):.2f} {100 - 100 * n['ms'] / top:.2f}" for k, n in enumerate(ns))
-        dots = "".join(f'<button type="button" class="dot{" last" if n is last else ""}" style="left:{at(k):.2f}%;bottom:{pct(n["ms"])}" aria-label="{f1(n["ms"])} milliseconds, {day(n["date"])}, {n["time"]}"><span class="tip"><b>{f1(n["ms"])} ms</b><span>{day(n["date"], False)}, {n["time"]}</span></span></button>' for k, n in enumerate(ns))
-        gap = last["ms"] - 25.0
-        verdict = f"{f1(gap)} ms over the 40 fps target." if gap > 0 else f"{f1(-gap)} ms under the 40 fps target."
-        parts = ""
-        split = next((n for n in reversed(ns) if n.get("parts")), None)
-        if split:
-            rest = round(split["ms"] - sum(p["ms"] for p in split["parts"]), 1)
-            ps = sorted(split["parts"], key=lambda p: -p["ms"]) + ([{"name": "Everything else", "ms": rest, "rest": 1}] if rest > 0 else [])
-            m = max(p["ms"] for p in ps)
-            parts = f'<h3>Where the {f1(split["ms"])} ms of {day(split["date"], False)}, {split["time"]} go</h3><ul class="parts">' + "".join(
-                f'<li><span>{x(p["name"])}</span><span class="track"><i{" class=rest" if p.get("rest") else ""} style="width:{100 * p["ms"] / m:.1f}%"></i></span><b>{f1(p["ms"])}</b></li>' for p in ps) + "</ul>"
-        rows = "".join(f'<tr><td>{day(n["date"])}, {n["time"]}</td><td class="n">{f1(n["ms"])}</td><td class="n">{1000 / n["ms"]:.0f}</td><td>{n["size"]}{", inner size " + format(n["inner"], "g") + " %" if n.get("inner") else ""}</td><td>{x(n["text"])}</td></tr>' for n in reversed(ns))
-        single = '<p class="dim">Only one measurement so far.</p>' if len(ns) == 1 else ""
-        out += f"""<section class="scene"><h2>{x(scene)}</h2><p class="lead">{f1(last["ms"])} ms per frame. {verdict}</p>
-<div class="chart" role="group" aria-label="Milliseconds per frame, {x(scene)}. Lower is better"><p class="axis">Milliseconds per frame, lower is better</p><div class="plot">{lines}<div class="pts"><svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><path d="{path}" vector-effect="non-scaling-stroke"/></svg>{dots}</div></div></div>
-{single}{parts}
-<h3>All measurements</h3><div class="scroll" tabindex="0" role="region" aria-label="Table of measurements"><table><thead><tr><th>When</th><th class="n">ms</th><th class="n">fps</th><th>Size</th><th>What was measured</th></tr></thead><tbody>{rows}</tbody></table></div></section>"""
+    newest = sorted(scenes.items(), key=lambda s: (s[1][-1]["date"], s[1][-1]["time"]), reverse=True)
+    out = "".join((scene_modes if ns[-1].get("mode") else scene_line)(scene, ns) for scene, ns in newest)
     body = f"""<header class="head"><h1>Numbers</h1><p class="lead">Frame times on a MacBook Pro with an M3 Max, the machine the game is developed on.</p></header>{out}"""
     return shell("numbers", "Numbers", body, "Measured frame times for INFALL.", stamp)
 

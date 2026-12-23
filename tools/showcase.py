@@ -8,7 +8,7 @@ CLONE = pathlib.Path(__file__).resolve().parent.parent
 LOCK = CLONE / ".git" / "showcase.lock"
 PRIVATE = CLONE / ".git" / "info" / "showcase-private.txt"   # words that may not appear. Never published, on purpose.
 KINDS = ("engine", "mockup", "goal", "old")
-CATEGORIES = ("graphics", "performance", "physics", "movement", "people and animation", "gore",
+CATEGORIES = ("graphics", "performance", "physics", "movement", "combat and controls", "people and animation", "gore",
               "stellar bodies and awe", "atmosphere", "ships", "sound", "story", "tools")
 PRIORITIES = ("critical", "high", "medium", "low")
 ISSUE_STATES = ("open", "in work", "solved")
@@ -18,7 +18,7 @@ FIELDS = {  # needed, allowed besides
     "state": ({"system", "title", "text", "date", "time"}, {"kind", "picture", "alt", "sensitive", "front"}),
     "issue": ({"category", "priority", "title", "wrong", "seen", "plan", "state", "date", "time"}, {"solved", "how", "picture", "alt", "kind", "sensitive"}),
     "goal": ({"title", "text", "state", "date", "time"}, {"system", "kind", "picture", "alt", "made", "sensitive"}),
-    "number": ({"scene", "ms", "size", "text", "date", "time"}, {"inner", "parts"}),
+    "number": ({"scene", "ms", "size", "text", "date", "time"}, {"inner", "parts", "mode", "target"}),
     "milestone": ({"title", "text", "date", "time"}, set()),
 }
 
@@ -147,6 +147,12 @@ def check_entry(root, kind, e, where=None):
             raise Stop(f"{where}: ms has to be a number of milliseconds for one picture, for example 31.0.")
         if not re.fullmatch(r"\d{3,5}x\d{3,5}", e["size"]):
             raise Stop(f"{where}: size has to look like 3456x2234.")
+        if e.get("target") not in (None, 30, 40, 60):
+            raise Stop(f"{where}: target is the frame rate it should reach: 30, 40 or 60.")
+        if bool(e.get("mode")) != bool(e.get("target")):
+            raise Stop(f"{where}: mode (\"Beauty\") and target (30) belong together.")
+        if len(e.get("mode") or "") > 24:
+            raise Stop(f"{where}: the mode has {len(e['mode'])} characters, at most 24 fit.")
         if sum(p["ms"] for p in e.get("parts", [])) > e["ms"] + 0.05:
             raise Stop(f"{where}: the parts add up to more than the whole picture.")
     if len(e.get("title", "")) > 90:
@@ -353,7 +359,7 @@ def add(root, kind, raw):
         raise Stop(f"This {kind} lacks a {'scene' if kind == 'number' else 'title'}.")
     if "id" not in e:
         first = {"state": e.get("system", ""), "number": e["date"] + "-" + e["time"].replace(":", "")}.get(kind, "")
-        e["id"] = slug(f"{first} {name}")
+        e["id"] = slug(f"{first} {e.get('mode', '')} {name}")
     if not re.fullmatch(r"[a-z0-9][a-z0-9-]{1,79}", e["id"]):
         raise Stop(f"The id \"{e['id']}\" may only have a-z, 0-9 and hyphens.")
     path = root / "content" / FOLDERS[kind] / f"{e['id']}.json"
@@ -520,6 +526,8 @@ def main():
     s.add_argument("--inner", help="inner size in percent, 50")
     s.add_argument("--text", required=True, help="what exactly was measured, and what was missing in the scene")
     s.add_argument("--parts", help="\"reflections=6.2, lamps=5.8\"")
+    s.add_argument("--mode", help="picture mode in the settings, for example Beauty: the modes of a scene stand side by side")
+    s.add_argument("--target", type=int, help="frame rate this mode should reach: 30, 40 or 60")
     s = cmd("milestone", "Something for the timeline")
     s.add_argument("--title", required=True), s.add_argument("--text", required=True)
     s = cmd("edit", "Change fields of an entry: edit <id> text=\"...\" priority=high", entry=False)
