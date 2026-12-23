@@ -15,5 +15,6 @@
   "text": "Walls, floor and ceiling show the camera view of the outside. Thin lines mark edges, steps and doors, and a grid lights up when somebody gets close to a wall. Blender render with our own black hole picture on the walls.",
   "alt": "Four people around a breakfast table and a cook at a counter in a room whose walls and floor show a black hole with glowing orange gas. Thin light lines trace steps, a door and the edges of the room.",
   "time": "15:53",
-  "date": "2026-12-22"
+  "date": "2026-12-22",
+  "card": "rooms-with-walls-that-show-the-outside"
 }

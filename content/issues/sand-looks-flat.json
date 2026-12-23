@@ -25,5 +25,6 @@
   "solved_time": "08:56",
   "build": "7",
   "system": "land",
-  "after": true
+  "after": true,
+  "card": "sand-with-tracks-and-footprints"
 }

@@ -5,5 +5,6 @@
   "title": "Cause of the harsh ship sound measured",
   "text": "Engine, hum and wind were ringing in a small steel box that the game used as the cab. With the fix, the cab in flight measures about 15 dB quieter and the ringing tones are gone. It comes with build 6. Nobody has listened to it yet.",
   "mark": "work",
-  "system": "sound"
+  "system": "sound",
+  "card": "sounds-voices-and-music"
 }

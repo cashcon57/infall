@@ -8,5 +8,6 @@
   "system": "movement",
   "shows": [
     "movement-a-body-leaps-off-a-platform"
-  ]
+  ],
+  "card": "movement-with-weight"
 }

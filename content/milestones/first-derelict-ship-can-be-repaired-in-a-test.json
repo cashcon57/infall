@@ -6,5 +6,6 @@
   "text": "An automated player went in, patched two holes, replaced a pump, repaired the controls, flew the ship and landed it again. This ran without graphics, and the ship had no models in the engine at that point. It is planned for build 8.",
   "mark": "new",
   "system": "ships",
-  "where": "test"
+  "where": "test",
+  "card": "derelict-ships-you-can-repair-and-a-yard-that-se"
 }

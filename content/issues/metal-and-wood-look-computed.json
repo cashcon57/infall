@@ -19,5 +19,6 @@
   "seen": "Look at the furnace, the crates and the ship up close. The furnace is only in a development version.",
   "plan": "Every visible surface gets its color and relief from a scan of a real material, with wear on edges, bolts and handles. The furnace has scanned metal in a development version now and looks clearly better in the first test images. The crates and the ship are next.",
   "date": "2026-12-23",
-  "time": "09:20"
+  "time": "09:20",
+  "card": "scanned-surfaces-everywhere"
 }

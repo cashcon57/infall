@@ -6,5 +6,6 @@
   "text": "In an automated test without graphics, all 19 checks passed with controller input: mining, trading, two raids, takeoff, landing and saving. The test player aimed much better than a person in the second raid, so it says little about the difficulty.",
   "mark": "new",
   "system": "menus",
-  "build": "7"
+  "build": "7",
+  "card": "the-whole-game-on-a-controller"
 }

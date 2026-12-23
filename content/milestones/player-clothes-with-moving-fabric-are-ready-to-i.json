@@ -10,5 +10,6 @@
   "shows": [
     "new-clothes-for-the-player",
     "clothes-that-move"
-  ]
+  ],
+  "card": "clothes-that-move"
 }

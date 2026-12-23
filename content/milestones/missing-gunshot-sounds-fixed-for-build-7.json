@@ -6,5 +6,6 @@
   "text": "When many guns fired at once, the game dropped the newest shots. In a worst-case test only 8 of 96 shots could be heard. With the fix all 96 can be heard, and the oldest sound stops first.",
   "mark": "fixed",
   "system": "sound",
-  "build": "7"
+  "build": "7",
+  "card": "sounds-voices-and-music"
 }

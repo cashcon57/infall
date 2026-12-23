@@ -272,7 +272,8 @@
    "title": "Wound with real depth",
    "text": "The wound is cut into the 3D body instead of painted on. Tested on the old character model.",
    "alt": "Close view of a carved chest wound on the old game body.",
-   "sensitive": true
+   "sensitive": true,
+   "card": "layered-wounds"
   },
   {
    "id": "gore-twelve-kinds-of-wounds",
@@ -292,7 +293,8 @@
    "title": "Twelve wound types",
    "text": "Each weapon type leaves a different wound. This is a Blender test sheet. In the playable build, wounds appear where a shot hits and bleed until you use a bandage, but they do not look like this yet.",
    "alt": "Twelve different wound types on a flat sheet of skin.",
-   "sensitive": true
+   "sensitive": true,
+   "card": "layered-wounds"
   },
   {
    "id": "rooms-a-cabin-as-a-study-of-light",
@@ -443,7 +445,8 @@
    },
    "title": "Burning drum",
    "text": "A test of fire, smoke and welding sparks. The smoke starts too far above the flame.",
-   "alt": "A burning drum in a concrete yard, smoke above it and bright welding sparks."
+   "alt": "A burning drum in a concrete yard, smoke above it and bright welding sparks.",
+   "card": "fire-that-spreads"
   },
   {
    "id": "flight-from-the-ground-to-orbit-without-a-cut",
@@ -829,7 +832,8 @@
    "text": "Walls, floor and ceiling show the camera view of the outside. Thin lines mark edges, steps and doors, and a grid lights up when somebody gets close to a wall. Blender render with our own black hole picture on the walls.",
    "alt": "Four people around a breakfast table and a cook at a counter in a room whose walls and floor show a black hole with glowing orange gas. Thin light lines trace steps, a door and the edges of the room.",
    "time": "15:53",
-   "date": "2026-12-22"
+   "date": "2026-12-22",
+   "card": "rooms-with-walls-that-show-the-outside"
   },
   {
    "id": "ships-the-kestrel-line-in-black-paint",
@@ -849,7 +853,8 @@
    "alt": "Seven black angular warships of very different shape stand on wet ground in gray haze, with glowing orange fins and small trucks and figures between them. A huge ship with a long ribbed gun hangs in the sky above.",
    "time": "15:53",
    "date": "2026-12-22",
-   "front": true
+   "front": true,
+   "card": "shipyards-that-disagree"
   },
   {
    "id": "colony-a-valley-inside-a-colony-ship",
@@ -868,7 +873,8 @@
     "h": 1080
    },
    "alt": "A bright valley inside a ship: people on a white path, sunflowers, a lake with sailboats, green terraced towers and large ribs across an artificial sky.",
-   "text": "A set for the trailer, with a lake, fields, homes and an artificial sky. Rendered in Blender and still in progress. It is not in the game."
+   "text": "A set for the trailer, with a lake, fields, homes and an artificial sky. Rendered in Blender and still in progress. It is not in the game.",
+   "card": "colony-ships-with-an-outdoors-inside"
   },
   {
    "id": "movement-movement-in-the-playable-build",
@@ -1213,7 +1219,8 @@
    "build": "7",
    "shows": [
     "197-objects-made-for-the-inside-of-the-ship"
-   ]
+   ],
+   "card": "a-cargo-hold-and-loose-things-in-the-ship"
   },
   {
    "id": "land-the-moon-drouth-from-3-km-up",
@@ -1289,7 +1296,8 @@
    "alt": "A ship cabin with metal walls in cream and green, a yellow stair rail, a bunk, a red rug, a table with cups and a shelf",
    "text": "The cabin has a bunk, a table, a shelf with cans and a plant, and stairs to the deck above. Screenshot from the current development version. The corners are still dark.",
    "date": "2026-12-23",
-   "time": "09:00"
+   "time": "09:00",
+   "card": "a-ship-interior-that-looks-lived-in"
   },
   {
    "id": "people-a-new-face-for-the-player",
@@ -1308,7 +1316,8 @@
     "h": 1080
    },
    "alt": "A man with a knit cap and welding goggles looks to the side in front of orange rock walls and sand",
-   "text": "The player gets a much more detailed face with stubble and small skin marks, and new work clothes. Still wrong: the skin glows too much in the sun, the eyes look dull and the goggles are blotchy. It is in a development version, not in a build yet."
+   "text": "The player gets a much more detailed face with stubble and small skin marks, and new work clothes. Still wrong: the skin glows too much in the sun, the eyes look dull and the goggles are blotchy. It is in a development version, not in a build yet.",
+   "card": "a-detailed-face-for-the-player"
   }
  ],
  "issue": [
@@ -1498,7 +1507,8 @@
    "how": "Raiders stagger when they are hit. When they die, their muscles go limp and the body falls with physics.",
    "solved": "2026-12-22",
    "build": "4b",
-   "solved_time": "22:35"
+   "solved_time": "22:35",
+   "card": "bodies-that-lose-their-balance"
   },
   {
    "id": "building-several-people-at-once-can-crash-the-en",
@@ -1526,7 +1536,8 @@
    "how": "The player, the trader and four raiders all wear different clothes.",
    "solved": "2026-12-22",
    "build": "5",
-   "solved_time": "22:35"
+   "solved_time": "22:35",
+   "card": "new-clothes-for-the-player"
   },
   {
    "id": "faces-cannot-move",
@@ -2064,7 +2075,8 @@
    "how": "Build 7 lists every gun with its ammo when a fight starts.",
    "solved": "2026-12-23",
    "solved_time": "08:00",
-   "build": "7"
+   "build": "7",
+   "card": "aiming-guns-and-ammo-list"
   },
   {
    "id": "raiders-hardly-show-blood",
@@ -2105,7 +2117,8 @@
    "solved_time": "08:56",
    "build": "7",
    "system": "land",
-   "after": true
+   "after": true,
+   "card": "sand-with-tracks-and-footprints"
   },
   {
    "id": "the-starting-gun-is-too-slow",
@@ -2365,7 +2378,8 @@
    "how": "In build 7 the player holds the first gun from the start.",
    "solved": "2026-12-23",
    "solved_time": "08:00",
-   "build": "7"
+   "build": "7",
+   "card": "aiming-guns-and-ammo-list"
   },
   {
    "id": "build-7-is-slower-than-build-6",
@@ -2436,7 +2450,8 @@
    "seen": "Look at the furnace, the crates and the ship up close. The furnace is only in a development version.",
    "plan": "Every visible surface gets its color and relief from a scan of a real material, with wear on edges, bolts and handles. The furnace has scanned metal in a development version now and looks clearly better in the first test images. The crates and the ship are next.",
    "date": "2026-12-23",
-   "time": "09:20"
+   "time": "09:20",
+   "card": "scanned-surfaces-everywhere"
   },
   {
    "id": "the-body-jerks-when-you-step-off-a-ledge",
@@ -2448,7 +2463,8 @@
    "seen": "Walk off a low ledge and watch your character from behind.",
    "plan": "The cause is found and a fix works in a calculation. Next we test it in the engine.",
    "date": "2026-12-23",
-   "time": "10:04"
+   "time": "10:04",
+   "card": "bodies-that-lose-their-balance"
   },
   {
    "id": "switching-guns-is-too-fast",
@@ -2460,7 +2476,8 @@
    "seen": "Switch between two guns in build 7.",
    "plan": "Drawing takes 0.5 to 0.8 seconds and a full switch 0.9 to 1.3 seconds. The hand reaches for the grip first, then the gun moves, and shoulders and torso turn with it. You can still break off a switch at any time. Raiders will use the same animations.",
    "date": "2026-12-23",
-   "time": "10:17"
+   "time": "10:17",
+   "card": "weapon-changes-with-real-arm-movement"
   }
  ],
  "card": [
@@ -5145,7 +5162,8 @@
    "system": "movement",
    "shows": [
     "movement-a-body-leaps-off-a-platform"
-   ]
+   ],
+   "card": "movement-with-weight"
   },
   {
    "id": "a-market-for-ships-on-paper",
@@ -5175,7 +5193,8 @@
    "title": "Bodies that stagger and fall",
    "text": "Feet stay planted, a push makes the body stagger, and a hard push makes it fall with physics. 22 automatic tests pass.",
    "mark": "new",
-   "system": "movement"
+   "system": "movement",
+   "card": "bodies-that-lose-their-balance"
   },
   {
    "id": "about-twenty-ships-by-seven-makers",
@@ -5191,7 +5210,8 @@
     "ships-kestrel-arsenal-eight-warships-at-one-scal",
     "ships-enough-rope-a-freighter-hung-from-cables",
     "ships-ships-to-live-in-by-three-makers"
-   ]
+   ],
+   "card": "shipyards-that-disagree"
   },
   {
    "id": "missing-bounced-light-fixed",
@@ -5297,7 +5317,8 @@
    "where": "trailer",
    "shows": [
     "trailer-trailer-opening-19-seconds"
-   ]
+   ],
+   "card": "trailer-through-the-wreck-into-the-valley"
   },
   {
    "id": "first-playtest",
@@ -5333,7 +5354,7 @@
    "date": "2026-12-22",
    "time": "23:30",
    "title": "Work started on a second world and on things to do after the landing",
-   "text": "The second world is called Brine. Both are at the top of the Next page.",
+   "text": "The second world is called Brine. Both are on the Roadmap.",
    "mark": "none"
   },
   {
@@ -5392,7 +5413,8 @@
    "title": "Cause of the harsh ship sound measured",
    "text": "Engine, hum and wind were ringing in a small steel box that the game used as the cab. With the fix, the cab in flight measures about 15 dB quieter and the ringing tones are gone. It comes with build 6. Nobody has listened to it yet.",
    "mark": "work",
-   "system": "sound"
+   "system": "sound",
+   "card": "sounds-voices-and-music"
   },
   {
    "id": "first-automated-playthrough-with-a-controller",
@@ -5424,7 +5446,7 @@
    "date": "2026-12-23",
    "time": "00:45",
    "title": "Plan for the core loop is written",
-   "text": "It covers mining, crafting, upgrades and trading. It is at the top of the Next page.",
+   "text": "It covers mining, crafting, upgrades and trading. It is on the Roadmap.",
    "mark": "none"
   },
   {
@@ -5438,7 +5460,8 @@
    "where": "trailer",
    "shows": [
     "trailer-trailer-opening-third-version-preview"
-   ]
+   ],
+   "card": "trailer-through-the-wreck-into-the-valley"
   },
   {
    "id": "changes-for-build-7-pass-18-of-19-checks-togethe",
@@ -5461,7 +5484,8 @@
    "shows": [
     "play-build-6-fixes-from-the-first-playtest",
     "build-6"
-   ]
+   ],
+   "card": "build-6"
   },
   {
    "id": "the-game-can-be-played-through-with-only-a-contr",
@@ -5471,7 +5495,8 @@
    "text": "In an automated test without graphics, all 19 checks passed with controller input: mining, trading, two raids, takeoff, landing and saving. The test player aimed much better than a person in the second raid, so it says little about the difficulty.",
    "mark": "new",
    "system": "menus",
-   "build": "7"
+   "build": "7",
+   "card": "the-whole-game-on-a-controller"
   },
   {
    "id": "new-gun-and-raid-rules-pass-their-tests",
@@ -5481,7 +5506,8 @@
    "text": "The test player won 20 of 20 first raids with an unsteady hand and needed about 40 rounds each time. All shots that hit the player could be heard first.",
    "mark": "better",
    "system": "combat",
-   "build": "7"
+   "build": "7",
+   "card": "raids"
   },
   {
    "id": "first-parts-of-build-7-are-merged",
@@ -5523,7 +5549,8 @@
    "text": "An automated player went in, patched two holes, replaced a pump, repaired the controls, flew the ship and landed it again. This ran without graphics, and the ship had no models in the engine at that point. It is planned for build 8.",
    "mark": "new",
    "system": "ships",
-   "where": "test"
+   "where": "test",
+   "card": "derelict-ships-you-can-repair-and-a-yard-that-se"
   },
   {
    "id": "all-parts-of-build-7-are-merged",
@@ -5541,7 +5568,8 @@
    "text": "When many guns fired at once, the game dropped the newest shots. In a worst-case test only 8 of 96 shots could be heard. With the fix all 96 can be heard, and the oldest sound stops first.",
    "mark": "fixed",
    "system": "sound",
-   "build": "7"
+   "build": "7",
+   "card": "sounds-voices-and-music"
   },
   {
    "id": "build-7-is-ready-to-be-packed",
@@ -5589,7 +5617,8 @@
    "shows": [
     "new-clothes-for-the-player",
     "clothes-that-move"
-   ]
+   ],
+   "card": "clothes-that-move"
   },
   {
    "id": "first-look-at-the-test-copy-of-build-7",
@@ -5616,16 +5645,18 @@
     "movement-walking-off-the-ship",
     "build-7",
     "scanner-four-places-to-visit-and-a-cargo-hold-ar"
-   ]
+   ],
+   "card": "build-7"
   },
   {
    "id": "first-pictures-of-the-furnace-and-the-workbench",
-   "title": "First pictures of the furnace and the workbench",
+   "title": "A furnace and a workbench in the ship",
    "text": "Both stand in the cargo hold, and the furnace pours glowing metal into molds. The surfaces of the furnace and the crates are not good enough and will be replaced. Both are planned for build 8.",
    "date": "2026-12-23",
    "time": "09:00",
    "mark": "new",
-   "system": "mining"
+   "system": "mining",
+   "card": "mining-crafting-upgrades-and-trading"
   },
   {
    "id": "raiders-keep-fighting-when-you-stand-still",
@@ -5634,7 +5665,8 @@
    "date": "2026-12-23",
    "time": "09:25",
    "mark": "fixed",
-   "system": "combat"
+   "system": "combat",
+   "card": "raids"
   },
   {
    "id": "first-pictures-of-the-derelict-ship",
@@ -5646,7 +5678,8 @@
    "system": "ships",
    "shows": [
     "derelict-ships-you-can-repair-and-a-yard-that-se"
-   ]
+   ],
+   "card": "derelict-ships-you-can-repair-and-a-yard-that-se"
   }
  ]
 }

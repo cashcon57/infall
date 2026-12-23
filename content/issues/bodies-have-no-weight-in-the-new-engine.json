@@ -12,5 +12,6 @@
   "how": "Raiders stagger when they are hit. When they die, their muscles go limp and the body falls with physics.",
   "solved": "2026-12-22",
   "build": "4b",
-  "solved_time": "22:35"
+  "solved_time": "22:35",
+  "card": "bodies-that-lose-their-balance"
 }

@@ -16,5 +16,6 @@
   "title": "Wound with real depth",
   "text": "The wound is cut into the 3D body instead of painted on. Tested on the old character model.",
   "alt": "Close view of a carved chest wound on the old game body.",
-  "sensitive": true
+  "sensitive": true,
+  "card": "layered-wounds"
 }
