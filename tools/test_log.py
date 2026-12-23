@@ -87,6 +87,7 @@ def pictures():
         for title, file, more in (("Log old", "wide", {}), ("Log side", "tall", {}), ("Log twin", "small", {"alt": "The new one"}), ("Log main", "small", {"alt": "The new one", "before": "log-old", "shows": ["log-side", "log-twin"]})):
             s.add(root, "milestone", {**P, "title": title, "alt": title, "picture": str(pathlib.Path(t) / f"{file}.png"), **more})
         s.build(root)
+        s.tell_log({}, s.log_of(root), ["log-side", "log-twin", "log-main"])
         page = (root / "progress.html").read_text()
         entry = page[page.index('id="log-main"'):].split("</li>")[0]
         got = [n for n in ("log-old", "log-main", "log-side", "log-twin") if f"pics/{n}-960.webp" in entry]

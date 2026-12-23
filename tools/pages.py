@@ -179,16 +179,17 @@ def log_rows(data):
             if mark == "none" or e["id"] in folded or (kind == "issue" and e["state"] != "solved"):
                 continue
             at = {"issue": ("solved", "solved_time"), "card": ("date", "time") if e.get("state") == "in the game" else ("shown", "shown_time")}.get(kind, ("date", "time"))
-            shots, seen = [], set()
+            shots, twins, seen = [], [], set()
             for q in [e, *(every[i] for i in e.get("shows", []) if i in every)]:      # the same picture only once
-                if q.get("picture") and (q.get("alt") or q["id"]) not in seen:
-                    shots.append(q)
-                    seen.add(q.get("alt") or q["id"])
+                if q.get("picture"):
+                    same = (q.get("alt") or q["id"], q["picture"]["w"], q["picture"]["h"])
+                    (twins if same in seen else shots).append(q)
+                    seen.add(same)
             k = shots[0].get("kind") if shots else ""
             where = e.get("where") or ("game" if e.get("build") and (kind != "card" or e["state"] == "in the game") else {"mockup": "render", "old": "old"}.get(k, "test"))
             rows.append({"id": e["id"], "from": kind, "mark": mark, "area": e.get("system") or AREA_OF.get(e.get("category"), e.get("category", "tools")),
                          "title": ("Fixed: " if kind == "issue" else "") + e["title"], "text": e["how"] if kind == "issue" else e["text"], "date": e.get(at[0]) or e["date"], "time": e.get(at[1]) or e["time"],
-                         "where": where, "build": e.get("build"), "card": e["id"] if kind == "card" else e.get("card"), "release": bool(e.get("release")), "shots": shots, "before": every.get(e.get("before")),
+                         "where": where, "build": e.get("build"), "card": e["id"] if kind == "card" else e.get("card"), "release": bool(e.get("release")), "shots": shots, "twins": [q["id"] for q in twins], "before": every.get(e.get("before")),
                          "stale": kind == "issue" and bool(e.get("picture")) and not e.get("after")})
     return sorted(rows, key=lambda r: (r["date"], r["time"], r["release"]), reverse=True)
 
