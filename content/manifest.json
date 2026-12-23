@@ -2610,7 +2610,7 @@
    "date": "2026-12-22",
    "time": "23:30",
    "title": "Things to do after the landing",
-   "text": "Scan the area, fly to places worth visiting, fill the cargo hold, take jobs, and buy gear that opens up new places. In build 6 there is still little to do once you have landed again."
+   "text": "Coming with build 7: a scanner, four places between 0.5 and 7 km from the landing pad, each with something different to cut or carry home, and a cargo hold that takes four full packs. The trader buys straight from the hold and pays less if you bring too much of one ore. Jobs and more gear are planned for build 8. In build 6 there is still little to do once you have landed again."
   },
   {
    "id": "mining-crafting-upgrades-and-trading",
@@ -3080,6 +3080,13 @@
    "time": "02:09",
    "title": "Screens, trade and sound for build 7 are merged",
    "text": "The player and the ship are still missing. All changes together pass 19 of 19 checks in the automated controller playthrough without graphics. Three smaller tests of walking and the ship still fail, and nobody has looked at the new version on screen yet."
+  },
+  {
+   "id": "scanner-four-places-to-visit-and-a-cargo-hold-ar",
+   "date": "2026-12-23",
+   "time": "02:20",
+   "title": "Scanner, four places to visit and a cargo hold are merged",
+   "text": "One press of the scanner shows what is around you, with name and distance. From the ship it finds places many kilometers away. All 14 trade tests pass, and it comes with build 7. There are no pictures yet."
   }
  ]
 }
