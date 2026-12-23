@@ -533,6 +533,9 @@ def add(root, kind, raw):
     path = root / "content" / FOLDERS[kind] / f"{e['id']}.json"
     if path.exists():
         raise Stop(f"There is already a {kind} \"{e['id']}\". Change it with `edit {e['id']} field=value`, or give another --id.")
+    for k, f in FOLDERS.items():
+        if k != kind and (root / "content" / f / f"{e['id']}.json").exists():
+            raise Stop(f"The id \"{e['id']}\" already belongs to a {k}. Choose another title, or give another --id.")
     e = {"id": e.pop("id"), **e}
     check_entry(root, kind, e)
     if e.get("picture"):
@@ -549,7 +552,7 @@ def find(root, ident):
     if not hits:
         near = [e["id"] for v in load(root).values() for e in v if slug(ident)[:8] in e["id"]][:5]
         raise Stop(f"There is no entry \"{ident}\"." + (f" Did you mean: {', '.join(near)}?" if near else " `list` shows them all."))
-    return hits[0]
+    return sorted(hits, key=lambda h: h[0] == "card")[0]      # a card is changed in the project, so the other one is meant
 
 
 def edit(root, ident, changes, only=None):

@@ -37,6 +37,8 @@ case("plan as in work", "in work", lambda r: s.add(r, "milestone", dict(M, mark=
 case("build and test at once", "in the game", lambda r: s.add(r, "milestone", dict(M, mark="new", system="ships", build="7", where="test")) and [])
 case("shows something that does not exist", "no such entry", lambda r: s.add(r, "milestone", dict(M, mark="new", system="ships", shows=["not-there"])) and s.check_all(r))
 case("new picture past the log", "Progress page would not show it", lambda r: [issue])
+card = s.load(HERE)["card"][0]
+case("an id that a card has already", "already belongs to a card", lambda r: s.add(r, "milestone", dict(M, title="Same id", id=card["id"], mark="new", system="ships")) and [])
 case("a right milestone", None, lambda r: s.add(r, "milestone", dict(M, mark="new", system="ships")) and [])
 case("a solved issue comes in by itself", None, lambda r: (s.deed_solve(r, {"id": issue, "how": "It works now."}), [] if issue in s.log_of(r) else [issue])[1])
 
