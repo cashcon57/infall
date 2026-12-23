@@ -1,7 +1,7 @@
 {
   "id": "dying-and-waking-up-in-your-ship",
   "title": "Dying and waking up in your ship",
-  "text": "When you die, a machine in your ship builds you a new body, and you wake up while it is still working. It is graphic and it hurts. Everything you carried stays on the old body until you fetch it. So does the skill progress you made since you last entered your ship: scanning the chip in the old body takes 5 to 10 seconds. The machine always prints a crude gun with a few strong shots, enough to win one fight and take a better weapon. Ordinary enemies stay dead.",
+  "text": "When you die, a machine in your ship builds you a new body, and you wake up while it is still working. It is graphic and it hurts. Everything you carried stays on the old body until you fetch it. So does the skill progress you made since you last entered your ship: scanning the chip in the old body takes 5 to 10 seconds. The machine always makes a crude gun with a few strong shots, enough to win one fight and take a better weapon. Ordinary enemies stay dead.",
   "state": "planned",
   "system": "play",
   "order": 1,
@@ -22,7 +22,7 @@
       "done": false
     },
     {
-      "text": "The printed gun",
+      "text": "The crude gun",
       "done": false
     },
     {

@@ -1,7 +1,7 @@
 {
   "id": "a-printer-instead-of-the-workbench",
-  "title": "A printer instead of the workbench",
-  "text": "A machine with a glass front in your ship prints parts layer by layer from carbon and metal powder. You can watch it work or walk away. A plate takes about 3 seconds, a large device about 15. The furnace stays and turns ore into metal for it. Small things can be printed by hand, anywhere. The first version of crafting still uses the workbench.",
+  "title": "A machine that replaces the workbench",
+  "text": "A machine in your ship makes parts out of carbon and metal. Fine lines of light draw the part in the air, dust drifts in and is pulled into threads, and the threads close into solid material from the inside out. A plate takes about 3 seconds, a large device about 15. The furnace stays and turns ore into metal for it. Small things can be made by hand, anywhere. Healing and rebuilding a body will look the same way. The first version of crafting still uses the workbench.",
   "state": "planned",
   "system": "mining",
   "order": 2,
@@ -11,19 +11,23 @@
   ],
   "steps": [
     {
-      "text": "The printer as a model",
+      "text": "The machine as a model",
       "done": false
     },
     {
-      "text": "Printing layer by layer in the engine",
+      "text": "A part woven from lines of light in a test render",
       "done": false
     },
     {
-      "text": "Small parts printed by hand",
+      "text": "The same in the engine",
       "done": false
     },
     {
-      "text": "Better printers that print stronger parts",
+      "text": "Small parts made by hand",
+      "done": false
+    },
+    {
+      "text": "Better machines for stronger parts",
       "done": false
     }
   ],
