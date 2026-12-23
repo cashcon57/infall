@@ -1,0 +1,22 @@
+{
+  "id": "combat-the-bailiff-asleep",
+  "mark": "none",
+  "date": "2026-12-23",
+  "time": "13:30",
+  "title": "The Bailiff asleep",
+  "text": "The same robot folded up. Preview render from Blender, not in the game yet.",
+  "alt": "A black armored robot folded flat on the ground",
+  "kind": "mockup",
+  "system": "combat",
+  "card": "machines-that-come-apart",
+  "where": "render",
+  "picture": {
+    "name": "combat-the-bailiff-asleep",
+    "widths": [
+      960,
+      1600
+    ],
+    "w": 1600,
+    "h": 900
+  }
+}

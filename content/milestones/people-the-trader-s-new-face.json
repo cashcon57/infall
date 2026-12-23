@@ -1,0 +1,22 @@
+{
+  "id": "people-the-trader-s-new-face",
+  "mark": "none",
+  "date": "2026-12-23",
+  "time": "13:06",
+  "title": "The trader's new face",
+  "text": "The trader's new face in the engine. This is a test version, not a build.",
+  "alt": "A bald older man with round wire glasses and a gray mustache, in a jacket with leather straps, on orange sand in front of rock walls",
+  "kind": "engine",
+  "system": "people",
+  "card": "a-detailed-face-for-the-player",
+  "where": "test",
+  "picture": {
+    "name": "people-the-trader-s-new-face",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1080
+  }
+}

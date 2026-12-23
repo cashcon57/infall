@@ -1,0 +1,24 @@
+{
+  "id": "raider-hoods-remade-as-cloth",
+  "title": "Raider hoods remade as cloth",
+  "picture": {
+    "name": "raider-hoods-remade-as-cloth",
+    "widths": [
+      960,
+      1100
+    ],
+    "w": 1100,
+    "h": 1100
+  },
+  "kind": "mockup",
+  "where": "render",
+  "system": "people",
+  "mark": "better",
+  "alt": "A head in a gray woven cloth hood with round amber goggles, a strap with a buckle and a light cloth over the mouth",
+  "text": "Two raider hoods are remade so they look like cloth, shown here as preview renders. The cloth still cuts into the goggle frames in places. They are not in the game yet.",
+  "shows": [
+    "rust-red-raider-hood"
+  ],
+  "time": "16:09",
+  "date": "2026-12-23"
+}

@@ -1369,11 +1369,13 @@
    "card": "scanned-surfaces-everywhere"
   },
   {
-   "id": "people-the-trader-s-new-face",
+   "id": "people-the-player-s-new-face",
    "system": "people",
    "kind": "engine",
+   "date": "2026-12-23",
+   "time": "13:06",
    "picture": {
-    "name": "people-the-trader-s-new-face",
+    "name": "people-the-player-s-new-face",
     "widths": [
      960,
      1920
@@ -1381,92 +1383,10 @@
     "w": 1920,
     "h": 1080
    },
-   "title": "The trader's new face",
-   "alt": "A bald older man with round wire glasses and a gray mustache, in a jacket with leather straps, on orange sand in front of rock walls",
-   "text": "The trader's new face in the engine. This is a test version, not a build.",
-   "card": "a-detailed-face-for-the-player",
-   "time": "13:06",
-   "date": "2026-12-23"
-  },
-  {
-   "id": "rooms-a-ship-door-with-scanned-surfaces",
-   "system": "rooms",
-   "kind": "engine",
-   "picture": {
-    "name": "rooms-a-ship-door-with-scanned-surfaces",
-    "widths": [
-     960,
-     1920
-    ],
-    "w": 1920,
-    "h": 1200
-   },
-   "title": "A ship door with scanned surfaces",
-   "alt": "A blue steel door with a round window, a locking wheel and the words NOT A TOY, between riveted panels and a yellow hull part",
-   "text": "A test scene, not a build.",
-   "card": "scanned-surfaces-everywhere",
-   "time": "13:24",
-   "date": "2026-12-23"
-  },
-  {
-   "id": "rooms-strapped-crates-with-scanned-surfaces",
-   "system": "rooms",
-   "kind": "engine",
-   "picture": {
-    "name": "rooms-strapped-crates-with-scanned-surfaces",
-    "widths": [
-     960,
-     1920
-    ],
-    "w": 1920,
-    "h": 1200
-   },
-   "title": "Strapped crates with scanned surfaces",
-   "alt": "Two stacked wooden crates held by straps beside an open hatch, with a plain orange test sky outside",
-   "text": "A test scene, not a build.",
-   "card": "scanned-surfaces-everywhere",
-   "time": "13:24",
-   "date": "2026-12-23"
-  },
-  {
-   "id": "rooms-the-cabin-with-scanned-surfaces",
-   "system": "rooms",
-   "kind": "engine",
-   "picture": {
-    "name": "rooms-the-cabin-with-scanned-surfaces",
-    "widths": [
-     960,
-     1920
-    ],
-    "w": 1920,
-    "h": 1200
-   },
-   "title": "The cabin with scanned surfaces",
-   "alt": "A ship cabin with a workbench, tools on the wall, a table with mugs and food, ceiling lamps, a gas bottle, fuel cans and a jacket on a hook",
-   "text": "The cabin of the player's ship with materials scanned from real surfaces. This is a test scene, not a build.",
-   "card": "scanned-surfaces-everywhere",
-   "time": "13:24",
-   "date": "2026-12-23"
-  },
-  {
-   "id": "combat-the-bailiff-asleep",
-   "system": "combat",
-   "kind": "mockup",
-   "picture": {
-    "name": "combat-the-bailiff-asleep",
-    "widths": [
-     960,
-     1600
-    ],
-    "w": 1600,
-    "h": 900
-   },
-   "title": "The Bailiff asleep",
-   "alt": "A black armored robot folded flat on the ground",
-   "text": "The same robot folded up. Preview render from Blender, not in the game yet.",
-   "card": "machines-that-come-apart",
-   "time": "13:30",
-   "date": "2026-12-23"
+   "title": "The player's new face",
+   "alt": "Close view of a young man with stubble, a knit cap and round goggles pushed up on it, in front of orange rock walls and sand",
+   "text": "The player's new face in the engine. This is a test version, not a build.",
+   "card": "a-detailed-face-for-the-player"
   }
  ],
  "issue": [
@@ -7509,10 +7429,33 @@
    "card": "a-detailed-face-for-the-player",
    "before": "people-a-new-face-for-the-player",
    "shows": [
-    "people-the-trader-s-new-face"
+    "people-the-trader-s-new-face",
+    "people-the-player-s-new-face"
    ],
    "time": "13:06",
    "date": "2026-12-23"
+  },
+  {
+   "id": "people-the-trader-s-new-face",
+   "mark": "none",
+   "date": "2026-12-23",
+   "time": "13:06",
+   "title": "The trader's new face",
+   "text": "The trader's new face in the engine. This is a test version, not a build.",
+   "alt": "A bald older man with round wire glasses and a gray mustache, in a jacket with leather straps, on orange sand in front of rock walls",
+   "kind": "engine",
+   "system": "people",
+   "card": "a-detailed-face-for-the-player",
+   "where": "test",
+   "picture": {
+    "name": "people-the-trader-s-new-face",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1080
+   }
   },
   {
    "id": "model-of-the-bailiff-a-walking-robot",
@@ -7538,6 +7481,72 @@
    "shows": [
     "combat-the-bailiff-asleep"
    ]
+  },
+  {
+   "id": "rooms-a-ship-door-with-scanned-surfaces",
+   "mark": "none",
+   "date": "2026-12-23",
+   "time": "13:24",
+   "title": "A ship door with scanned surfaces",
+   "text": "A test scene, not a build.",
+   "alt": "A blue steel door with a round window, a locking wheel and the words NOT A TOY, between riveted panels and a yellow hull part",
+   "kind": "engine",
+   "system": "rooms",
+   "card": "scanned-surfaces-everywhere",
+   "where": "test",
+   "picture": {
+    "name": "rooms-a-ship-door-with-scanned-surfaces",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1200
+   }
+  },
+  {
+   "id": "rooms-strapped-crates-with-scanned-surfaces",
+   "mark": "none",
+   "date": "2026-12-23",
+   "time": "13:24",
+   "title": "Strapped crates with scanned surfaces",
+   "text": "A test scene, not a build.",
+   "alt": "Two stacked wooden crates held by straps beside an open hatch, with a plain orange test sky outside",
+   "kind": "engine",
+   "system": "rooms",
+   "card": "scanned-surfaces-everywhere",
+   "where": "test",
+   "picture": {
+    "name": "rooms-strapped-crates-with-scanned-surfaces",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1200
+   }
+  },
+  {
+   "id": "rooms-the-cabin-with-scanned-surfaces",
+   "mark": "none",
+   "date": "2026-12-23",
+   "time": "13:24",
+   "title": "The cabin with scanned surfaces",
+   "text": "The cabin of the player's ship with materials scanned from real surfaces. This is a test scene, not a build.",
+   "alt": "A ship cabin with a workbench, tools on the wall, a table with mugs and food, ceiling lamps, a gas bottle, fuel cans and a jacket on a hook",
+   "kind": "engine",
+   "system": "rooms",
+   "card": "scanned-surfaces-everywhere",
+   "where": "test",
+   "picture": {
+    "name": "rooms-the-cabin-with-scanned-surfaces",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1200
+   }
   },
   {
    "id": "scanned-surfaces-in-the-cabin-and-the-hold",
@@ -7567,6 +7576,28 @@
    "date": "2026-12-23"
   },
   {
+   "id": "combat-the-bailiff-asleep",
+   "mark": "none",
+   "date": "2026-12-23",
+   "time": "13:30",
+   "title": "The Bailiff asleep",
+   "text": "The same robot folded up. Preview render from Blender, not in the game yet.",
+   "alt": "A black armored robot folded flat on the ground",
+   "kind": "mockup",
+   "system": "combat",
+   "card": "machines-that-come-apart",
+   "where": "render",
+   "picture": {
+    "name": "combat-the-bailiff-asleep",
+    "widths": [
+     960,
+     1600
+    ],
+    "w": 1600,
+    "h": 900
+   }
+  },
+  {
    "id": "preview-the-camera-flies-to-a-chosen-world",
    "title": "Preview: the camera flies to a chosen world",
    "picture": {
@@ -7594,30 +7625,58 @@
    "date": "2026-12-23"
   },
   {
-   "id": "preview-the-map-opens-with-a-flight-through-dust",
-   "title": "Preview: the map opens with a flight through dust",
+   "id": "black-ground-near-the-player-in-the-new-sand-rel",
+   "title": "Black ground near the player in the new sand relief",
+   "mark": "work",
+   "where": "unseen",
+   "system": "land",
+   "text": "In the new sand relief, the ground within 22 m of the player drew black. The cause is found and a cure is written, but it has not been seen in a picture yet.",
+   "time": "16:09",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "raider-hoods-remade-as-cloth",
+   "title": "Raider hoods remade as cloth",
    "picture": {
-    "name": "preview-the-map-opens-with-a-flight-through-dust",
+    "name": "raider-hoods-remade-as-cloth",
     "widths": [
      960,
-     1280
+     1100
     ],
-    "w": 1280,
-    "h": 800
-   },
-   "video": {
-    "name": "preview-the-map-opens-with-a-flight-through-dust",
-    "w": 640,
-    "h": 400
+    "w": 1100,
+    "h": 1100
    },
    "kind": "mockup",
-   "alt": "A system map seen from above the disc, with the black hole, named worlds with distances and an asteroid belt",
-   "text": "A preview of the camera flying through dust and rocks until the whole system is in view. Made outside the engine, not in the game yet.",
-   "mark": "new",
    "where": "render",
-   "system": "menus",
-   "card": "system-view",
-   "time": "13:34",
+   "system": "people",
+   "mark": "better",
+   "alt": "A head in a gray woven cloth hood with round amber goggles, a strap with a buckle and a light cloth over the mouth",
+   "text": "Two raider hoods are remade so they look like cloth, shown here as preview renders. The cloth still cuts into the goggle frames in places. They are not in the game yet.",
+   "shows": [
+    "rust-red-raider-hood"
+   ],
+   "time": "16:09",
+   "date": "2026-12-23"
+  },
+  {
+   "id": "rust-red-raider-hood",
+   "mark": "none",
+   "title": "Rust red raider hood",
+   "picture": {
+    "name": "rust-red-raider-hood",
+    "widths": [
+     960,
+     1100
+    ],
+    "w": 1100,
+    "h": 1100
+   },
+   "kind": "mockup",
+   "where": "render",
+   "system": "people",
+   "alt": "A head in a rust red cloth hood with stitched edges, round amber goggles and a light cloth over the mouth",
+   "text": "The second hood, a preview render, not in the game yet.",
+   "time": "16:09",
    "date": "2026-12-23"
   }
  ]

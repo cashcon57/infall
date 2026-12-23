@@ -1,0 +1,22 @@
+{
+  "id": "rooms-a-ship-door-with-scanned-surfaces",
+  "mark": "none",
+  "date": "2026-12-23",
+  "time": "13:24",
+  "title": "A ship door with scanned surfaces",
+  "text": "A test scene, not a build.",
+  "alt": "A blue steel door with a round window, a locking wheel and the words NOT A TOY, between riveted panels and a yellow hull part",
+  "kind": "engine",
+  "system": "rooms",
+  "card": "scanned-surfaces-everywhere",
+  "where": "test",
+  "picture": {
+    "name": "rooms-a-ship-door-with-scanned-surfaces",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1200
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "rust-red-raider-hood",
+  "mark": "none",
+  "title": "Rust red raider hood",
+  "picture": {
+    "name": "rust-red-raider-hood",
+    "widths": [
+      960,
+      1100
+    ],
+    "w": 1100,
+    "h": 1100
+  },
+  "kind": "mockup",
+  "where": "render",
+  "system": "people",
+  "alt": "A head in a rust red cloth hood with stitched edges, round amber goggles and a light cloth over the mouth",
+  "text": "The second hood, a preview render, not in the game yet.",
+  "time": "16:09",
+  "date": "2026-12-23"
+}

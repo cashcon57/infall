@@ -1,0 +1,20 @@
+{
+  "id": "people-the-player-s-new-face",
+  "system": "people",
+  "kind": "engine",
+  "date": "2026-12-23",
+  "time": "13:06",
+  "picture": {
+    "name": "people-the-player-s-new-face",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1080
+  },
+  "title": "The player's new face",
+  "alt": "Close view of a young man with stubble, a knit cap and round goggles pushed up on it, in front of orange rock walls and sand",
+  "text": "The player's new face in the engine. This is a test version, not a build.",
+  "card": "a-detailed-face-for-the-player"
+}

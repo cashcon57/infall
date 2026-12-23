@@ -19,7 +19,8 @@
   "card": "a-detailed-face-for-the-player",
   "before": "people-a-new-face-for-the-player",
   "shows": [
-    "people-the-trader-s-new-face"
+    "people-the-trader-s-new-face",
+    "people-the-player-s-new-face"
   ],
   "time": "13:06",
   "date": "2026-12-23"
