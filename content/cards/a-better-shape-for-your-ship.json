@@ -1,0 +1,36 @@
+{
+  "id": "a-better-shape-for-your-ship",
+  "title": "A better shape for your ship",
+  "text": "The yellow recovery ship you start with gets a new hull: one flowing line from nose to stern, a narrow waist at the engines, and a crane, legs and engine arms that grow out of the body. Its rooms, name and paint stay.",
+  "state": "in work",
+  "system": "ships",
+  "order": 1,
+  "steps": [
+    {
+      "text": "Three different outlines",
+      "done": false
+    },
+    {
+      "text": "Three finished pictures to choose from",
+      "done": false
+    },
+    {
+      "text": "Hull in the game",
+      "done": false
+    },
+    {
+      "text": "Damage and add-on parts fitted",
+      "done": false
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-23",
+      "time": "12:31",
+      "to": "in work",
+      "text": "Added."
+    }
+  ],
+  "date": "2026-12-23",
+  "time": "12:31"
+}

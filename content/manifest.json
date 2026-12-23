@@ -5310,7 +5310,7 @@
   {
    "id": "the-black-hole-lights-every-world",
    "title": "The black hole lights every world",
-   "text": "The black hole was once the star of this system. On every world with it in view, it will be the only large light outdoors: ground, water, people and clouds take their light and shadows from it. The second star that stands in the sky today will be removed, and there will be no hidden lamps to brighten a face or a cliff. Until now that star was 10 to 50 times brighter than the black hole. A first test on the moon Drouth looked flat next to the old light, so the new light gets more contrast: one bright side of the ring as a small strong lamp, long shadows and darker shade.",
+   "text": "The black hole was once the star of this system. On every world with it in view, it will be the only large light outdoors: ground, water, people and clouds take their light and shadows from it. The second star that stands in the sky today will be removed, and there will be no hidden lamps to brighten a face or a cliff. Until now that star was 10 to 50 times brighter than the black hole. A first test on the moon Drouth looked flat next to the old light, so the new light gets more contrast.",
    "state": "in work",
    "system": "sky",
    "order": 1,
@@ -5325,10 +5325,6 @@
     {
      "text": "First comparison with the old light",
      "done": true
-    },
-    {
-     "text": "As much color and contrast as before",
-     "done": false
     },
     {
      "text": "The same over Drouth",
@@ -5947,6 +5943,42 @@
    ],
    "date": "2026-12-23",
    "time": "12:29"
+  },
+  {
+   "id": "a-better-shape-for-your-ship",
+   "title": "A better shape for your ship",
+   "text": "The yellow recovery ship you start with gets a new hull: one flowing line from nose to stern, a narrow waist at the engines, and a crane, legs and engine arms that grow out of the body. Its rooms, name and paint stay.",
+   "state": "in work",
+   "system": "ships",
+   "order": 1,
+   "steps": [
+    {
+     "text": "Three different outlines",
+     "done": false
+    },
+    {
+     "text": "Three finished pictures to choose from",
+     "done": false
+    },
+    {
+     "text": "Hull in the game",
+     "done": false
+    },
+    {
+     "text": "Damage and add-on parts fitted",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-23",
+     "time": "12:31",
+     "to": "in work",
+     "text": "Added."
+    }
+   ],
+   "date": "2026-12-23",
+   "time": "12:31"
   }
  ],
  "number": [
