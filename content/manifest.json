@@ -963,7 +963,7 @@
    "title": "Pause, settings and saving",
    "date": "2026-12-22",
    "time": "22:06",
-   "text": "The game saves by itself, and Continue puts you back where you were. Settings include the graphics mode, brightness and a less-gore option. Controller support is written, but nobody has played with a controller yet."
+   "text": "The game saves by itself, and Continue puts you back where you were. Settings include the graphics mode, brightness and a less-gore option. The test player can play the first part with controller input only, but no person has tried a controller yet."
   },
   {
    "id": "mining-cut-iron-from-rocks",
@@ -1876,7 +1876,7 @@
    "title": "Bodies are hard to search",
    "wrong": "The prompt to search a dead raider often does not appear, even when you stand next to the body.",
    "seen": "Win a raid and try to search a raider.",
-   "plan": "A short key press from farther away, and ammo that is picked up when you walk past.",
+   "plan": "One short key press from up to 3 meters away. In a test it worked 20 out of 20 times. Ammo will be picked up when you walk past. Both are planned for build 7.",
    "state": "in work",
    "date": "2026-12-22",
    "time": "22:37"
@@ -1975,7 +1975,7 @@
    "title": "A raid sometimes never ends",
    "wrong": "In 3 of 10 automated test runs, one raider got stuck on the way and the first raid stayed open. The game moves on after four minutes, but the second raid does not come.",
    "seen": "Play the first raid several times.",
-   "plan": "In the new combat code a raid can no longer get stuck. The test player won 20 of 20 second raids with it. The first raid is tested next, then the change goes into build 7."
+   "plan": "In the new combat code a raid can no longer get stuck. The test player won 20 of 20 first raids and 20 of 20 second raids with it, and every raid ended. The change goes into build 7."
   },
   {
    "id": "nothing-shows-when-armor-stops-a-shot",
@@ -2825,6 +2825,13 @@
    "time": "00:10",
    "title": "Work on build 7 continues",
    "text": "Finished but still in testing: raids that cannot get stuck, a sign that shows how to stop bleeding, sand with real depth, and objects inside the ship."
+  },
+  {
+   "id": "first-automated-playthrough-with-a-controller",
+   "date": "2026-12-23",
+   "time": "00:23",
+   "title": "First automated playthrough with a controller",
+   "text": "The test player used only controller input and got from the title to orbit and back. 16 of 19 checks passed. Searching a body, the ship's steps and the second raid failed. The fixes for the search and the raid passed their own tests and are not merged yet."
   }
  ]
 }

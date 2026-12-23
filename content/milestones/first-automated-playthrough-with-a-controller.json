@@ -1,0 +1,7 @@
+{
+  "id": "first-automated-playthrough-with-a-controller",
+  "date": "2026-12-23",
+  "time": "00:23",
+  "title": "First automated playthrough with a controller",
+  "text": "The test player used only controller input and got from the title to orbit and back. 16 of 19 checks passed. Searching a body, the ship's steps and the second raid failed. The fixes for the search and the raid passed their own tests and are not merged yet."
+}
