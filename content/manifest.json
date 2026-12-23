@@ -5667,76 +5667,6 @@
    "time": "12:06"
   },
   {
-   "id": "system-view",
-   "title": "System view",
-   "text": "A live view of the whole planetary system, from the black hole down to a single landing place. It shows your course, prices, news and places nobody has explored yet. The first preview looked too flat, so the map gets a low, close camera: near worlds huge, far ones small, the black hole towering behind them. Three views are being made, and one will be picked.",
-   "state": "in work",
-   "system": "menus",
-   "order": 2,
-   "kind": "mockup",
-   "alt": "Map of a planetary system from above: a black hole with an orange disc in the middle, six worlds with names and distances on thin orbit lines, a yellow course between two of them",
-   "steps": [
-    {
-     "text": "Code for orbits and course compiles",
-     "done": true
-    },
-    {
-     "text": "Three views with strong depth to choose from",
-     "done": false
-    },
-    {
-     "text": "First run in the engine",
-     "done": true
-    },
-    {
-     "text": "One frame of tabs with the inventory",
-     "done": false
-    },
-    {
-     "text": "A small projector in the cabin and on the dashboard",
-     "done": false
-    },
-    {
-     "text": "Course you set on the chart helps the ship",
-     "done": false
-    }
-   ],
-   "history": [
-    {
-     "date": "2026-12-23",
-     "time": "09:45",
-     "to": "in work",
-     "text": "Added."
-    },
-    {
-     "date": "2026-12-23",
-     "time": "12:05",
-     "to": "in work",
-     "text": "First preview, made outside the engine. It looks too flat and will be redone with more depth."
-    },
-    {
-     "date": "2026-12-23",
-     "time": "12:06",
-     "to": "in work",
-     "text": "Done: First run in the engine."
-    }
-   ],
-   "date": "2026-12-23",
-   "time": "12:06",
-   "picture": {
-    "name": "system-view",
-    "widths": [
-     960,
-     1728
-    ],
-    "w": 1728,
-    "h": 1117
-   },
-   "look": "001ce831da37",
-   "shown": "2026-12-23",
-   "shown_time": "12:05"
-  },
-  {
    "id": "dust-under-ships",
    "title": "Dust under ships",
    "text": "A landing ship blows up a low ring of dust that grows into a thick roll. With the engines idling, a thin layer keeps moving, and after takeoff the ring breaks up and drifts with the wind. The color comes from the ground, and snow, ash and spray work the same way. This comes first of the new effects.",
@@ -5847,6 +5777,128 @@
    ],
    "date": "2026-12-23",
    "time": "12:11"
+  },
+  {
+   "id": "system-view",
+   "title": "System view",
+   "text": "A live view of the whole planetary system, from the black hole down to a single landing place. It shows your course, prices, news and places nobody has explored yet. The camera sits low and close, so near worlds are huge and far ones small, with the black hole behind them. Three previews exist, and one of them will be picked.",
+   "state": "in work",
+   "system": "menus",
+   "order": 2,
+   "kind": "mockup",
+   "alt": "Map view from low above the disc: the ocean world Brine large in front on the left, the black hole with its bright ring behind, four other worlds with names and distances, and a yellow course across the sky",
+   "steps": [
+    {
+     "text": "Code for orbits and course compiles",
+     "done": true
+    },
+    {
+     "text": "Three views with strong depth to choose from",
+     "done": true
+    },
+    {
+     "text": "First run in the engine",
+     "done": true
+    },
+    {
+     "text": "One frame of tabs with the inventory",
+     "done": false
+    },
+    {
+     "text": "A small projector in the cabin and on the dashboard",
+     "done": false
+    },
+    {
+     "text": "Course you set on the chart helps the ship",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-23",
+     "time": "09:45",
+     "to": "in work",
+     "text": "Added."
+    },
+    {
+     "date": "2026-12-23",
+     "time": "12:05",
+     "to": "in work",
+     "text": "First preview, made outside the engine. It looks too flat and will be redone with more depth."
+    },
+    {
+     "date": "2026-12-23",
+     "time": "12:06",
+     "to": "in work",
+     "text": "Done: First run in the engine."
+    },
+    {
+     "date": "2026-12-23",
+     "time": "12:24",
+     "to": "in work",
+     "text": "Three previews with much more depth, made outside the engine. One of them will be picked."
+    },
+    {
+     "date": "2026-12-23",
+     "time": "12:25",
+     "to": "in work",
+     "text": "Done: Three views with strong depth to choose from."
+    }
+   ],
+   "date": "2026-12-23",
+   "time": "12:25",
+   "picture": {
+    "name": "system-view",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1200
+   },
+   "look": "beab6fdcab35",
+   "shown": "2026-12-23",
+   "shown_time": "12:28"
+  },
+  {
+   "id": "ships-that-sway-when-they-land",
+   "title": "Ships that sway when they land",
+   "text": "A heavy ship leans and drifts a little while its engines balance it. It touches down on one or two legs first, sinks into them, rocks and settles. Cranes, hoses, lamps and loose cargo swing along. Steering stays as easy as before.",
+   "state": "planned",
+   "system": "flight",
+   "order": 1,
+   "steps": [
+    {
+     "text": "Measure how much the ship moves today",
+     "done": false
+    },
+    {
+     "text": "Late engines, wind and ground wash",
+     "done": false
+    },
+    {
+     "text": "Legs that touch one after another",
+     "done": false
+    },
+    {
+     "text": "Loose parts that swing along",
+     "done": false
+    },
+    {
+     "text": "Clip of a landing with the real flight",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-23",
+     "time": "12:28",
+     "to": "planned",
+     "text": "Added."
+    }
+   ],
+   "date": "2026-12-23",
+   "time": "12:28"
   }
  ],
  "number": [

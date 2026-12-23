@@ -1,12 +1,12 @@
 {
   "id": "system-view",
   "title": "System view",
-  "text": "A live view of the whole planetary system, from the black hole down to a single landing place. It shows your course, prices, news and places nobody has explored yet. The first preview looked too flat, so the map gets a low, close camera: near worlds huge, far ones small, the black hole towering behind them. Three views are being made, and one will be picked.",
+  "text": "A live view of the whole planetary system, from the black hole down to a single landing place. It shows your course, prices, news and places nobody has explored yet. The camera sits low and close, so near worlds are huge and far ones small, with the black hole behind them. Three previews exist, and one of them will be picked.",
   "state": "in work",
   "system": "menus",
   "order": 2,
   "kind": "mockup",
-  "alt": "Map of a planetary system from above: a black hole with an orange disc in the middle, six worlds with names and distances on thin orbit lines, a yellow course between two of them",
+  "alt": "Map view from low above the disc: the ocean world Brine large in front on the left, the black hole with its bright ring behind, four other worlds with names and distances, and a yellow course across the sky",
   "steps": [
     {
       "text": "Code for orbits and course compiles",
@@ -14,7 +14,7 @@
     },
     {
       "text": "Three views with strong depth to choose from",
-      "done": false
+      "done": true
     },
     {
       "text": "First run in the engine",
@@ -51,20 +51,32 @@
       "time": "12:06",
       "to": "in work",
       "text": "Done: First run in the engine."
+    },
+    {
+      "date": "2026-12-23",
+      "time": "12:24",
+      "to": "in work",
+      "text": "Three previews with much more depth, made outside the engine. One of them will be picked."
+    },
+    {
+      "date": "2026-12-23",
+      "time": "12:25",
+      "to": "in work",
+      "text": "Done: Three views with strong depth to choose from."
     }
   ],
   "date": "2026-12-23",
-  "time": "12:06",
+  "time": "12:25",
   "picture": {
     "name": "system-view",
     "widths": [
       960,
-      1728
+      1920
     ],
-    "w": 1728,
-    "h": 1117
+    "w": 1920,
+    "h": 1200
   },
-  "look": "001ce831da37",
+  "look": "beab6fdcab35",
   "shown": "2026-12-23",
-  "shown_time": "12:05"
+  "shown_time": "12:28"
 }

@@ -1,0 +1,40 @@
+{
+  "id": "ships-that-sway-when-they-land",
+  "title": "Ships that sway when they land",
+  "text": "A heavy ship leans and drifts a little while its engines balance it. It touches down on one or two legs first, sinks into them, rocks and settles. Cranes, hoses, lamps and loose cargo swing along. Steering stays as easy as before.",
+  "state": "planned",
+  "system": "flight",
+  "order": 1,
+  "steps": [
+    {
+      "text": "Measure how much the ship moves today",
+      "done": false
+    },
+    {
+      "text": "Late engines, wind and ground wash",
+      "done": false
+    },
+    {
+      "text": "Legs that touch one after another",
+      "done": false
+    },
+    {
+      "text": "Loose parts that swing along",
+      "done": false
+    },
+    {
+      "text": "Clip of a landing with the real flight",
+      "done": false
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-23",
+      "time": "12:28",
+      "to": "planned",
+      "text": "Added."
+    }
+  ],
+  "date": "2026-12-23",
+  "time": "12:28"
+}
