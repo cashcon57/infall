@@ -6353,6 +6353,46 @@
    ],
    "date": "2026-12-23",
    "time": "16:23"
+  },
+  {
+   "id": "a-drone-carries-your-goods-to-the-ship",
+   "title": "A drone carries your goods to the ship",
+   "text": "Send something from your suit to the ship and a small drone unlatches from your backpack, takes the load and flies it over. It brings things back the same way.",
+   "state": "planned",
+   "system": "menus",
+   "order": 3,
+   "steps": [
+    {
+     "text": "Model with cradle on the pack and hatch on the ship",
+     "done": false
+    },
+    {
+     "text": "Flight with a load, round walls and in the wind",
+     "done": false
+    },
+    {
+     "text": "Tied to the two inventories",
+     "done": false
+    },
+    {
+     "text": "Better drones with more reach",
+     "done": false
+    },
+    {
+     "text": "Can be shot down",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-23",
+     "time": "16:24",
+     "to": "planned",
+     "text": "Added."
+    }
+   ],
+   "date": "2026-12-23",
+   "time": "16:24"
   }
  ],
  "number": [
