@@ -2,12 +2,16 @@
   "id": "the-body-jerks-when-you-step-off-a-ledge",
   "category": "movement",
   "priority": "medium",
-  "state": "in work",
+  "state": "solved",
   "title": "The body jerks when you step off a ledge",
   "wrong": "After a step down from a ledge, the hips of the character move to the new height within one single frame.",
   "seen": "Walk off a low ledge and watch your character from behind.",
   "plan": "The cause is found and a fix works in a calculation. Next we test it in the engine.",
   "date": "2026-12-23",
   "time": "10:04",
-  "card": "bodies-that-lose-their-balance"
+  "card": "bodies-that-lose-their-balance",
+  "solved": "2026-12-23",
+  "solved_time": "11:35",
+  "how": "The hips now ease down over several frames. In the engine test at 60 fps their speed changes by at most 47 cm/s from one frame to the next; before, the calculated value was 333. The fix is in the main version, but not in a build yet.",
+  "where": "test"
 }
