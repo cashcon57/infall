@@ -5,7 +5,7 @@
   "title": "Beauty mode froze for 6.8 seconds",
   "wrong": "In the first playtest the picture stopped for 6.8 seconds, 24 seconds after Play. We have not seen this in the other two modes.",
   "seen": "Choose Beauty in the settings and start the game.",
-  "plan": "Being tested. A large piece of ray tracing code was prepared only when it was first needed. The test version of build 6 prepares it behind the title screen. That test run still had two long frames, 5.1 seconds during the start and 3.7 seconds later in the game, and their cause is unknown.",
+  "plan": "Build 6 prepares the ray tracing code behind the title screen. In the last test in Beauty mode the longest frame after Play took 0.7 seconds. Other test runs of this build still had single frames of 3.7 to 5.7 seconds while the Mac was busy. Their cause is unknown.",
   "state": "in work",
   "date": "2026-12-22",
   "time": "22:21"

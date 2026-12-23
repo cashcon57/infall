@@ -6,7 +6,7 @@
   "wrong": "From orbit you see thousands of stars of nearly the same size and brightness. It looks like snow.",
   "seen": "Climb to orbit.",
   "plan": "About a third as many, with real differences in brightness and a pale band for the galaxy. Written for build 6.",
-  "state": "in work",
+  "state": "solved",
   "date": "2026-12-22",
   "time": "21:18",
   "picture": {
@@ -18,5 +18,7 @@
     "h": 520
   },
   "kind": "engine",
-  "alt": "A black sky full of evenly spread white dots above the blue edge of the moon."
+  "alt": "A black sky full of evenly spread white dots above the blue edge of the moon.",
+  "how": "Build 6 has far fewer stars, and they differ in brightness.",
+  "solved": "2026-12-23"
 }

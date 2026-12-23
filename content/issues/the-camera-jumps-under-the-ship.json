@@ -5,7 +5,7 @@
   "title": "The camera jumps when you run under the ship",
   "wrong": "It moves 4.5 meters in a single frame.",
   "seen": "Run under the parked ship.",
-  "plan": "The camera will pull in gradually. Written for build 6.",
+  "plan": "In build 6 the camera pulls in gradually. We have not checked it in the game yet.",
   "state": "in work",
   "date": "2026-12-22",
   "time": "21:43"

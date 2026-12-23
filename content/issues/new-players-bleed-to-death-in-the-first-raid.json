@@ -5,7 +5,7 @@
   "title": "New players bleed to death in the first raid",
   "wrong": "In the first playtest the player died twice in the first raid, both times from bleeding. The first time the hits took 22 percent of the health and the bleeding 64 percent. The second time the raid was already won.",
   "seen": "Get grazed at the head or neck and do not use a bandage.",
-  "plan": "A graze stops bleeding by itself after 40 seconds, and after a won raid bleeding stops at a quarter of your health. The first raid comes 25 seconds after your first sale; in build 5 it comes 14 seconds after the first iron. A large sign shows that you are bleeding and how to stop it. None of this is in a build yet.",
+  "plan": "In build 6 neck hits bleed far less, bleeding no longer kills after a won raid, and the first raid comes only after the first sale. In an automated test the player lived for 60 seconds without a bandage. A large bleeding sign follows in build 7. The issue stays open until a new player has tried it.",
   "state": "in work",
   "date": "2026-12-22",
   "time": "22:25"

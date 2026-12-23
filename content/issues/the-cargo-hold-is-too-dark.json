@@ -5,7 +5,7 @@
   "title": "The cargo hold is too dark",
   "wrong": "The lamps barely light the walls and crates, and the frame of the cab is almost black.",
   "seen": "Walk up the ramp into the ship.",
-  "plan": "1.3 stops more light in the rooms and 0.9 stops in the cab. Both go into build 6.",
+  "plan": "Build 6 has 1.3 stops more light in the rooms and 0.9 stops more in the cab. It still has to be judged at full size.",
   "state": "in work",
   "date": "2026-12-22",
   "time": "22:05",

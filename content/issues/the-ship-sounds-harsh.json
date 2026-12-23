@@ -5,7 +5,7 @@
   "title": "The ship sounds harsh",
   "wrong": "In flight the ship sounds like grinding metal.",
   "seen": "Fly the ship and listen inside the cab.",
-  "plan": "The cause is measured: engine, hum and wind rang in a steel box of one meter that the game used as the cab. The fix takes them out of the box and makes the cab about 15 dB quieter in flight. It comes with build 6, and nobody has listened to it yet.",
+  "plan": "The cause is measured: engine, hum and wind rang in a steel box of one meter that the game used as the cab. The fix is in build 6 and makes the cab about 15 dB quieter in flight. Nobody has listened to it yet.",
   "state": "in work",
   "date": "2026-12-22",
   "time": "22:44"

@@ -5,7 +5,7 @@
   "title": "The ground flickers on quick turns",
   "wrong": "When the camera turns fast, the small shadows on the ground disappear for 12 to 16 frames. A filter in the lamp lighting smears light over them.",
   "seen": "Turn the camera quickly on the moon.",
-  "plan": "Weaken that filter. In a filmed test the shadows were back after two to three frames.",
+  "plan": "A weaker filter is in build 6. In a filmed test the shadows were back after two to three frames.",
   "state": "in work",
   "date": "2026-12-22",
   "time": "22:44"

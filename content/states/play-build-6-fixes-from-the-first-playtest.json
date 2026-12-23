@@ -1,0 +1,19 @@
+{
+  "id": "play-build-6-fixes-from-the-first-playtest",
+  "system": "play",
+  "kind": "engine",
+  "date": "2026-12-23",
+  "time": "01:11",
+  "title": "Build 6: fixes from the first playtest",
+  "picture": {
+    "name": "play-build-6-fixes-from-the-first-playtest",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 3456,
+    "h": 2234
+  },
+  "alt": "Seen from behind, a scavenger with two gas tanks and tools on the back stands on red sand in front of tall banded cliffs in low orange light.",
+  "text": "You start with a fast gun, bleeding is less deadly, and the stairs of the ship can be walked. Space has fewer and more varied stars, the trader's face is lit, and the ship should sound softer. The first start takes longer, because the game prepares its ray tracing behind the title screen. Blood is still too weak from a distance, and searching a body is still difficult."
+}

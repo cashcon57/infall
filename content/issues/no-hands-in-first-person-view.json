@@ -5,7 +5,7 @@
   "title": "No hands in first-person view",
   "wrong": "In first person you see neither your hands nor your tool.",
   "seen": "Press V while you hold a tool.",
-  "plan": "Written for build 6. We have not checked it in the game yet.",
+  "plan": "Hands and tool are in build 6. We have not checked them in the game yet.",
   "state": "in work",
   "date": "2026-12-22",
   "time": "21:43"
