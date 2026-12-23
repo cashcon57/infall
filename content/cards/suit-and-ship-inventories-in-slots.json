@@ -1,0 +1,40 @@
+{
+  "id": "suit-and-ship-inventories-in-slots",
+  "title": "Suit and ship inventories in slots",
+  "text": "Two separate grids, one for the suit and one for the ship. Near the ship they work together: move, split, sort, send everything over, and craft or sell from both.",
+  "state": "planned",
+  "system": "menus",
+  "order": 3,
+  "steps": [
+    {
+      "text": "Rules and tests: nothing lost, nothing doubled",
+      "done": false
+    },
+    {
+      "text": "Page with both grids, mouse and pad",
+      "done": false
+    },
+    {
+      "text": "Range of the ship, making and selling from both",
+      "done": false
+    },
+    {
+      "text": "More slots to buy and find",
+      "done": false
+    },
+    {
+      "text": "In the game",
+      "done": false
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-23",
+      "time": "16:23",
+      "to": "planned",
+      "text": "Added."
+    }
+  ],
+  "date": "2026-12-23",
+  "time": "16:23"
+}
