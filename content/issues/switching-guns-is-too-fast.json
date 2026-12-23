@@ -1,0 +1,12 @@
+{
+  "id": "switching-guns-is-too-fast",
+  "category": "people and animation",
+  "priority": "high",
+  "state": "in work",
+  "title": "Switching guns is too fast",
+  "wrong": "A gun is drawn within a quarter of a second, slides to the hand in a straight line, and the arm bends unnaturally to follow it.",
+  "seen": "Switch between two guns in build 7.",
+  "plan": "Drawing takes 0.5 to 0.8 seconds and a full switch 0.9 to 1.3 seconds. The hand reaches for the grip first, then the gun moves, and shoulders and torso turn with it. You can still break off a switch at any time. Raiders will use the same animations.",
+  "date": "2026-12-23",
+  "time": "10:17"
+}
