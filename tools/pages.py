@@ -3,9 +3,14 @@ import datetime, hashlib, html, json
 
 KIND = {"engine": "In engine", "mockup": "Mock-up, not in the game", "goal": "Goal, not in the game", "old": "Old version in Godot"}
 KIND_SHORT = {"engine": "In engine", "mockup": "Mock-up", "goal": "Goal", "old": "Old version"}
-PAGES = [("index", "Now"), ("then", "Then and now"), ("issues", "Issues"), ("next", "Next"), ("numbers", "Numbers"), ("credits", "Credits")]
+PAGES = [("index", "Now"), ("progress", "Progress"), ("then", "Then and now"), ("issues", "Issues"), ("next", "Next"), ("numbers", "Numbers"), ("credits", "Credits")]
 PRIO = ["critical", "high", "medium", "low"]
 STATE = {"open": "Open", "in work": "In progress", "solved": "Solved"}
+MARK = {"new": "New", "fixed": "Fixed", "better": "Better", "work": "In work"}
+WHERE = {"game": "In the game", "test": "In a test", "unseen": "Not seen on screen yet", "render": "Blender render, not in the game",
+         "trailer": "Trailer, not gameplay", "old": "Old version in Godot"}
+AREAS = {"graphics": "Graphics", "performance": "Performance", "tools": "Tools and tests"}      # besides the systems
+AREA_OF = {"physics": "effects", "combat and controls": "combat", "people and animation": "people", "stellar bodies and awe": "sky", "atmosphere": "effects"}
 TARGETS = [(33.3, "30 fps", "Beauty mode"), (25.0, "40 fps", "Balanced mode"), (16.7, "60 fps", "Fast mode")]
 x = html.escape
 
@@ -146,13 +151,90 @@ def page_now(data, names, stamp):
 <div class="words"><p class="system">{names[i]}</p><h2>{x(s["title"])}</h2><p>{x(s["text"])}</p><p class="dim">{when(s)}</p>{more}</div>
 </article>"""
     none = "".join(f'<li id="{i}"><p class="system">{names[i]}</p><h3>{x(s["title"])}</h3><p>{x(s["text"])}</p><p class="nopic">No image yet</p></li>' for i, s in without)
-    latest = "".join(f'<li><time datetime="{m["date"]}T{m["time"]}">{day(m["date"], False)}, {clock(m["time"])}</time><div><h3>{x(m["title"])}</h3><p>{x(m["text"])}</p></div></li>' for m in reversed(data["milestone"][-4:]))
-    latest = f'<section class="latest"><h2>Latest</h2><div><ol>{latest}</ol><p class="more"><a href="then.html#timeline">See the full timeline</a></p></div></section>'
+    def newest(r):
+        pic = None if r["stale"] else next((q for q in r["shots"] if not q.get("sensitive")), None)
+        pic = f'<a class="thumb" href="progress.html#{r["id"]}" tabindex="-1" aria-hidden="true">{img(dict(pic, alt=""), "(min-width: 900px) 15rem, 40vw")}{tag(pic["kind"], True)}</a>' if pic else ""
+        return (f'<li><div class="mark"><p class="st m-{r["mark"]}">{MARK[r["mark"]]}</p><time datetime="{r["date"]}T{r["time"]}">{day(r["date"], False)}, {clock(r["time"])}</time></div>'
+                f'<div><h3><a href="progress.html#{r["id"]}">{x(r["title"])}</a></h3><p>{x(r["text"])}</p></div>{pic}</li>')
+    latest = "".join(newest(r) for r in log_rows(data)[:3])
+    latest = f'<section class="latest"><h2>Latest</h2><div><ol>{latest}</ol><p class="more"><a href="progress.html">See all progress</a></p></div></section>'
     body = latest + block(hi, hero, True) + legend + "".join(block(i, s) for i, s in rest)
     if none:
         body += f'<section class="without"><h2>No image yet</h2><ul>{none}</ul></section>'
     body += f'<p class="onward"><a href="issues.html">See {openi} open issues</a></p>'
     return shell("index", "Now", body, "Current state of INFALL, a realistic space game in development.", stamp, top)
+
+
+# ---------------------------------------------------------------- the log: made from all entries, nobody writes it by hand
+def log_rows(data):
+    """What really changed, newest first. A milestone counts with its mark, an issue when it is solved, a goal when it is done, a state always.
+    `shows` folds other entries into one, so that one thing stands there once; `before` is the older picture to compare with."""
+    every = {e["id"]: e for kind in ("milestone", "goal", "issue", "state") for e in data[kind]}
+    folded = {i for v in data.values() for e in v for i in e.get("shows", [])}
+    rows = []
+    for kind in ("milestone", "state", "issue", "goal"):
+        for e in data[kind]:
+            mark = e.get("mark") or {"state": "better" if e.get("before") else "new", "issue": "fixed", "goal": "new"}.get(kind, "none")
+            if mark == "none" or e["id"] in folded or (kind == "issue" and e["state"] != "solved") or (kind == "goal" and e["state"] != "done"):
+                continue
+            at = {"issue": ("solved", "solved_time"), "goal": ("done", "done_time")}.get(kind, ("date", "time"))
+            shots = [q for q in [e, *(every[i] for i in e.get("shows", []) if i in every)] if q.get("picture")]
+            k = shots[0].get("kind") if shots else ""
+            where = e.get("where") or ("game" if e.get("build") else {"mockup": "render", "old": "old"}.get(k, "test"))
+            rows.append({"id": e["id"], "from": kind, "mark": mark, "area": e.get("system") or AREA_OF.get(e.get("category"), e.get("category", "tools")),
+                         "title": ("Fixed: " if kind == "issue" else "") + e["title"], "text": e["how"] if kind == "issue" else e["text"], "date": e.get(at[0]) or e["date"], "time": e.get(at[1]) or e["time"],
+                         "where": where, "build": e.get("build"), "release": bool(e.get("release")), "shots": shots, "before": every.get(e.get("before")),
+                         "stale": kind == "issue" and bool(e.get("picture")) and not e.get("after")})
+    return sorted(rows, key=lambda r: (r["date"], r["time"], r["release"]), reverse=True)
+
+
+def where_text(r):
+    return f'In the game since build {x(r["build"])}' if r["where"] == "game" and r["build"] else WHERE[r["where"]]
+
+
+def shot(e, sizes, note=""):
+    f = figure(e, sizes)
+    return f.replace("</figure>", f"<figcaption>{note}</figcaption></figure>") if note else f
+
+
+def page_progress(data, names, stamp):
+    rows = log_rows(data)
+    names = {**names, **AREAS}
+
+    def media(r):
+        if not r["shots"]:
+            return ""
+        if r["before"] and r["before"].get("picture"):
+            old, new = r["before"], r["shots"][0]
+            half = "(min-width: 900px) 38vw, 100vw"
+            return (f'<div class="twin">{shot(old, half, f"Before, {day(old['date'], False)}, {clock(old['time'])}")}'
+                    f'{shot(new, half, "After")}</div>')
+        main, more = r["shots"][0], r["shots"][1:]
+        if r["stale"] and more:      # the picture of an issue shows the fault, the first one it points to shows the result
+            return (f'<div class="twin">{shot(main, "(min-width: 900px) 38vw, 100vw", "Before the fix")}'
+                    f'{shot(more[0], "(min-width: 900px) 38vw, 100vw", "After")}</div>')
+        out = shot(main, "(min-width: 900px) 60vw, 100vw", "Before the fix. There is no picture of the result yet." if r["stale"] else "")
+        if more:
+            out += '<div class="shots">' + "".join(shot(q, "(min-width: 900px) 20vw, 50vw", x(q["title"])) for q in more) + "</div>"
+        return out
+    days = {}
+    for r in rows:
+        days.setdefault(r["date"], []).append(r)
+    out = ""
+    for d, rs in days.items():
+        items = "".join(f"""<li class="entry{' release' if r["release"] else ''}" id="{r["id"]}" data-mark="{r["mark"]}" data-area="{r["area"]}" data-pics="{int(bool(r["shots"]))}">
+<div class="mark"><time datetime="{r["date"]}T{r["time"]}">{clock(r["time"])}</time><p class="st m-{r["mark"]}">{MARK[r["mark"]]}</p><p class="dim">{names[r["area"]]}<br>{where_text(r)}</p></div>
+<div class="body"><h3>{x(r["title"])}</h3><p>{x(r["text"])}</p>{media(r)}</div></li>""" for r in rs)
+        out += f'<section class="day"><h2><time datetime="{d}">{day(d)}</time></h2><ol>{items}</ol></section>'
+    used = [i for i in names if any(r["area"] == i for r in rows)]
+    n = {m: sum(1 for r in rows if r["mark"] == m) for m in MARK}
+    chip = lambda f, v, t, c, on=False: f'<button type="button" data-f="{f}" data-v="{v}" aria-pressed="{str(on).lower()}">{t} <span class="count">{c}</span></button>'
+    chips = chip("", "", "All", len(rows), True) + "".join(chip("mark", m, MARK[m], n[m]) for m in MARK if n[m]) + chip("pics", "1", "With pictures", sum(1 for r in rows if r["shots"]))
+    pick = "".join(f'<option value="{i}">{names[i]} ({sum(1 for r in rows if r["area"] == i)})</option>' for i in used)
+    body = f"""<header class="head"><h1>Progress</h1><p class="lead">What was fixed, what is new and what looks better. Newest first, times are US Central.</p></header>
+<div class="logbar" hidden><div class="chips" role="group" aria-label="Show"><div>{chips}</div></div><label>Area <select><option value="">All areas</option>{pick}</select></label><p class="dim" role="status"></p></div>
+<div class="log">{out}</div><p class="empty" hidden>Nothing matches these filters. <button type="button" data-reset>Show everything</button></p>"""
+    return shell("progress", "Progress", body, "Log of fixes, new features and pictures for INFALL.", stamp)
 
 
 def page_then(data, names, stamp):
@@ -328,6 +410,6 @@ def page_credits(data, names, stamp):
 def write(root, data, systems):
     names = {i: s["name"] for i, s in systems.items()}
     stamp = hashlib.sha256((root / "css/site.css").read_bytes() + (root / "js/site.js").read_bytes() + (root / "js/hero.js").read_bytes()).hexdigest()[:8]
-    for name, make in (("index", page_now), ("then", page_then), ("issues", page_issues), ("next", page_next), ("numbers", page_numbers), ("credits", page_credits)):
+    for name, make in (("index", page_now), ("progress", page_progress), ("then", page_then), ("issues", page_issues), ("next", page_next), ("numbers", page_numbers), ("credits", page_credits)):
         (root / f"{name}.html").write_text(make(data, names, stamp))
     (root / "content" / "manifest.json").write_text(json.dumps({"systems": list(systems.values()), **data}, indent=1, ensure_ascii=False) + "\n")

@@ -14,12 +14,16 @@ PRIORITIES = ("critical", "high", "medium", "low")
 ISSUE_STATES = ("open", "in work", "solved")
 GOAL_STATES = ("idea", "planned", "in work", "done")
 FOLDERS = {"state": "states", "issue": "issues", "goal": "goals", "number": "numbers", "milestone": "milestones"}
+MARKS = ("new", "fixed", "better", "work", "none")
+WHERES = ("game", "test", "unseen", "render", "trailer", "old")
+EXTRA_AREAS = ("graphics", "performance", "tools")    # areas of the Progress page that are no systems
+LOG = {"mark", "where", "build", "shows", "before"}   # how an entry stands on the Progress page
 FIELDS = {  # needed, allowed besides
-    "state": ({"system", "title", "text", "date", "time"}, {"kind", "picture", "alt", "sensitive", "front", "video"}),
-    "issue": ({"category", "priority", "title", "wrong", "seen", "plan", "state", "date", "time"}, {"solved", "how", "picture", "alt", "kind", "sensitive"}),
-    "goal": ({"title", "text", "state", "date", "time"}, {"system", "kind", "picture", "alt", "made", "sensitive", "front"}),
+    "state": ({"system", "title", "text", "date", "time"}, {"kind", "picture", "alt", "sensitive", "front", "video"} | LOG),
+    "issue": ({"category", "priority", "title", "wrong", "seen", "plan", "state", "date", "time"}, {"solved", "solved_time", "how", "picture", "alt", "kind", "sensitive", "system", "after"} | LOG),
+    "goal": ({"title", "text", "state", "date", "time"}, {"system", "kind", "picture", "alt", "made", "sensitive", "front", "done", "done_time"} | LOG),
     "number": ({"scene", "ms", "size", "text", "date", "time"}, {"inner", "parts", "mode", "target"}),
-    "milestone": ({"title", "text", "date", "time"}, set()),
+    "milestone": ({"title", "text", "date", "time", "mark"}, {"system", "kind", "picture", "alt", "sensitive", "video", "release"} | LOG),
 }
 
 
@@ -125,14 +129,25 @@ def check_entry(root, kind, e, where=None):
         if e.get(field) is not None and e[field] not in allowed:
             raise Stop(f"{where}: {field} is \"{e[field]}\", but it has to be one of: {', '.join(allowed)}.")
     one_of("kind", KINDS)
-    one_of("system", tuple(systems(root)))
+    one_of("system", (*systems(root), *(EXTRA_AREAS if kind in ("issue", "milestone") else ())))
+    one_of("mark", MARKS), one_of("where", WHERES)
+    if kind == "milestone" and e["mark"] != "none" and not e.get("system"):
+        raise Stop(f"{where} stands on the Progress page, so it needs --system: {', '.join((*systems(root), *EXTRA_AREAS))}. Plans and orders take --mark none.")
+    if e.get("mark") == "work" and not (e.get("picture") or e.get("shows") or re.search(r"\d", e.get("text", ""))):
+        raise Stop(f"{where} is marked as in work. That needs a picture or a measured number in the text; plans belong on the roadmap.")
+    if e.get("build") and not re.fullmatch(r"\d{1,3}[a-z]?", str(e["build"])):
+        raise Stop(f"{where}: build is \"{e['build']}\", but it has to look like 7.")
+    if e.get("build") and e.get("where") not in (None, "game"):
+        raise Stop(f"{where} names a build, so it is in the game. Leave --where out, or leave --build out.")
+    if "shows" in e and not (isinstance(e["shows"], list) and all(isinstance(i, str) for i in e["shows"])):
+        raise Stop(f"{where}: shows has to be a list of ids.")
     if kind == "issue":
         one_of("category", CATEGORIES), one_of("priority", PRIORITIES), one_of("state", ISSUE_STATES)
         if e["state"] == "solved" and not (e.get("solved") and e.get("how")):
             raise Stop(f"{where} is solved, so it needs the date (solved) and how it was solved (how).")
     if kind == "goal":
         one_of("state", GOAL_STATES)
-    for f in ("date", "solved"):
+    for f in ("date", "solved", "done"):
         if e.get(f):
             try:
                 day = datetime.date.fromisoformat(e[f])
@@ -140,8 +155,9 @@ def check_entry(root, kind, e, where=None):
                 raise Stop(f"{where}: {f} is \"{e[f]}\", but it has to look like 2026-12-22.")
             if day > now().date():
                 raise Stop(f"{where}: {f} {e[f]} lies in the future.")
-    if not re.fullmatch(r"([01]\d|2[0-3]):[0-5]\d", e["time"]):
-        raise Stop(f"{where}: time is \"{e['time']}\", but it has to look like 14:05 (US Central).")
+    for f in ("time", "solved_time", "done_time"):
+        if f in e and not re.fullmatch(r"([01]\d|2[0-3]):[0-5]\d", e[f]):
+            raise Stop(f"{where}: {f} is \"{e[f]}\", but it has to look like 14:05 (US Central).")
     if kind == "number":
         if not isinstance(e["ms"], (int, float)) or not 0 < e["ms"] < 2000:
             raise Stop(f"{where}: ms has to be a number of milliseconds for one picture, for example 31.0.")
@@ -194,6 +210,12 @@ def load(root):
 def check_all(root):
     data = load(root)
     used = set()
+    known = {e["id"] for v in data.values() for e in v}
+    for v in data.values():
+        for e in v:
+            for i in [*e.get("shows", []), *([e["before"]] if e.get("before") else [])]:
+                if i not in known:
+                    raise Stop(f"{e['id']} points to \"{i}\", but there is no such entry.")
     for kind, entries in data.items():
         for e in entries:
             check_entry(root, kind, e, f"{FOLDERS[kind]}/{e['id']}")
@@ -203,7 +225,7 @@ def check_all(root):
                     if not (root / "pics" / v).is_file():
                         raise Stop(f"{FOLDERS[kind]}/{e['id']}: the picture pics/{v} is missing.")
                     used.add(v)
-    clips = {f"{e['video']['name']}.mp4" for e in data["state"] if e.get("video")}
+    clips = {f"{e['video']['name']}.mp4" for v in data.values() for e in v if e.get("video")}
     there = {f.name for f in (root / "clips").glob("*")}
     if clips != there:
         raise Stop(f"clips/ and the entries do not match: {', '.join(sorted(clips ^ there))}.")
@@ -267,10 +289,13 @@ def make_video(root, source, name):
         raise Stop(f"{src.name} is longer than two minutes.")
     out = root / "clips" / f"{name}.mp4"
     out.parent.mkdir(exist_ok=True)
-    run("nice", "-n", "15", "ffmpeg", "-v", "error", "-y", "-i", src, "-map", "0:v:0", "-an", "-map_metadata", "-1", "-map_chapters", "-1",
-        "-vf", "scale='min(1280,iw)':-2", "-c:v", "libx264", "-threads", "2", "-preset", "medium", "-crf", "25", "-pix_fmt", "yuv420p", "-movflags", "+faststart", out)
-    if out.stat().st_size > 20_000_000:
-        raise Stop(f"{src.name} is still {out.stat().st_size / 1e6:.0f} MB as a web copy, at most 20 fit.")
+    for crf in (25, 28, 31):
+        run("nice", "-n", "15", "ffmpeg", "-v", "error", "-y", "-i", src, "-map", "0:v:0", "-an", "-map_metadata", "-1", "-map_chapters", "-1",
+            "-vf", "scale='min(1280,iw)':-2", "-c:v", "libx264", "-threads", "2", "-preset", "medium", "-crf", crf, "-pix_fmt", "yuv420p", "-movflags", "+faststart", out)
+        if out.stat().st_size <= 8_000_000:
+            break
+    else:
+        raise Stop(f"{src.name} is still {out.stat().st_size / 1e6:.0f} MB as a web copy, at most 8 fit. Cut it shorter.")
     w, h = run("ffprobe", "-v", "error", "-show_entries", "stream=width,height", "-of", "csv=p=0", out).stdout.strip().split(",")[:2]
     return {"name": name, "w": int(w), "h": int(h)}
 
@@ -312,12 +337,32 @@ def drop_lock():
         pass
 
 
-def build(root):
+def pages_of(root):
     spec = importlib.util.spec_from_file_location("pages", root / "tools" / "pages.py")
     pages = importlib.util.module_from_spec(spec)
     sys.dont_write_bytecode = True
     spec.loader.exec_module(pages)
-    pages.write(root, load(root), systems(root))
+    return pages
+
+
+def build(root):
+    pages_of(root).write(root, load(root), systems(root))
+
+
+def log_of(root):
+    """What the Progress page shows, as {id: everything of the entry}."""
+    return {r["id"]: r for r in pages_of(root).log_rows(load(root))}
+
+
+def tell_log(before, after, loud):
+    """Nothing gets published past the Progress page: a new picture has to stand in the log, and the tool says what was added."""
+    seen = {q["id"] for r in after.values() for q in r["shots"]}
+    for i in loud:
+        if i not in seen:
+            raise Stop(f"\"{i}\" gets a new picture, but the Progress page would not show it. Add a milestone with \"shows\": [\"{i}\"] in the same batch, "
+                       "or give the line \"quiet\": true if the picture only repeats something.")
+    new = [r for i, r in after.items() if i not in before]
+    print(f"Progress page: {len(new)} new" + (": " + "; ".join(r["title"] for r in new) if new else ". Nothing in this change is a fix, a new thing or a picture."))
 
 
 def publish(change, message, dry=False):
@@ -331,9 +376,11 @@ def publish(change, message, dry=False):
                 raise Stop("GitHub cannot be reached. Nothing was changed.")
             git("worktree", "prune")
             git("worktree", "add", "-q", "--detach", tree, "origin/main")
-            change(tree)
+            before = log_of(tree) if (tree / "progress.html").exists() else {}
+            loud = change(tree) or []
             build(tree)
             check_all(tree)
+            tell_log(before, log_of(tree), loud)
             git("add", "-A", cwd=tree)
             files = git("diff", "--cached", "--name-only", cwd=tree).stdout.split()
             if not files:
@@ -370,13 +417,15 @@ def slug(text):
 
 
 def add(root, kind, raw):
-    e = {k: v for k, v in raw.items() if v not in (None, False) and k not in ("crop", "replace")}
+    e = {k: v for k, v in raw.items() if v not in (None, False) and k not in ("crop", "replace", "quiet")}
     t = now()
     if "time" not in e:
         e["time"] = t.strftime("%H:%M") if e.get("date", t.date().isoformat()) == t.date().isoformat() else "12:00"
     e.setdefault("date", t.date().isoformat())
     if kind in ("issue", "goal"):
         e.setdefault("state", "open" if kind == "issue" else "idea")
+    if isinstance(e.get("shows"), str):
+        e["shows"] = [i.strip() for i in e["shows"].split(",") if i.strip()]
     name = e.get("scene") if kind == "number" else e.get("title")
     if not name:
         raise Stop(f"This {kind} lacks a {'scene' if kind == 'number' else 'title'}.")
@@ -412,6 +461,13 @@ def edit(root, ident, changes, only=None):
     if only and kind != only:
         raise Stop(f"\"{ident}\" is a {kind}, not an {only}.")
     e = json.loads(path.read_text())
+    changes = {k: v for k, v in changes.items() if k != "quiet"}
+    t = now()
+    if kind == "goal" and changes.get("state") == "done" and e["state"] != "done":
+        changes = {"done": t.date().isoformat(), "done_time": t.strftime("%H:%M"), **changes}
+    if kind == "issue" and changes.get("state") == "solved" and e["state"] != "solved":
+        day = changes.get("solved", t.date().isoformat())
+        changes = {"solved": day, "solved_time": t.strftime("%H:%M") if day == t.date().isoformat() else "12:00", **changes}
     for k, v in changes.items():
         if k == "id":
             raise Stop("The id cannot be changed.")
@@ -422,7 +478,9 @@ def edit(root, ident, changes, only=None):
                     f.unlink()
         elif k == "video":
             v = make_video(root, v, ident) if v else (root / "clips" / f"{ident}.mp4").unlink(missing_ok=True)
-        elif k in ("sensitive", "front"):
+        elif k == "shows" and isinstance(v, str):
+            v = [i.strip() for i in v.split(",") if i.strip()]
+        elif k in ("sensitive", "front", "release", "after"):
             v = str(v).lower() in ("yes", "true", "1")
             if k == "sensitive" and v != bool(e.get(k)):
                 raise Stop("To change `sensitive`, remove the entry and add it again with its picture.")
@@ -482,7 +540,12 @@ def deed_edit(root, row):
 
 
 def deed_solve(root, row):
-    edit(root, row.get("id", ""), {"state": "solved", "how": row.get("how", ""), "solved": row.get("date") or now().date().isoformat()}, "issue")
+    more = {k: row[k] for k in ("build", "where", "shows", "before", "system") if row.get(k)}
+    if row.get("date"):
+        more["solved"] = row["date"]
+    if row.get("time"):
+        more["solved_time"] = row["time"]
+    edit(root, row.get("id", ""), {"state": "solved", "how": row.get("how", ""), **more}, "issue")
 
 
 # lines of a batch that change something instead of adding it
@@ -529,11 +592,19 @@ def main():
             s.add_argument("--crop", help="use only a part: WIDTHxHEIGHT+X+Y")
             s.add_argument("--sensitive", action="store_true", help="gore: blurred behind a warning until clicked")
         return s
+    def logged(s, mark=None):
+        s.add_argument("--build", help="the build that has it, for example 7: \"In the game since build 7\"")
+        s.add_argument("--where", choices=WHERES, help="if no build has it: test (default), unseen (nobody saw it on screen yet), render, trailer")
+        s.add_argument("--before", metavar="ID", help="entry with the older picture: both stand side by side on the Progress page")
+        s.add_argument("--shows", metavar="ID,ID", help="entries that belong to this one: their pictures stand here, and they get no line of their own")
+        if mark:
+            s.add_argument("--mark", choices=MARKS, required=mark == "must", help="on the Progress page: new, fixed, better, work (needs a picture or a number), none (plans, orders)")
     s = cmd("state", "How a system looks now. The state before it stays under Then and now", True)
     s.add_argument("--system", required=True, help=ids)
     s.add_argument("--title", required=True), s.add_argument("--text", required=True)
     s.add_argument("--front", action="store_true", help="show this one under Now even if a newer or a more real picture exists")
     s.add_argument("--video", help="a clip up to two minutes. The web copy has no sound; --picture is its still frame")
+    logged(s, "may")
     s = cmd("issue", "Something is wrong", True)
     s.add_argument("--category", required=True, help=", ".join(CATEGORIES))
     s.add_argument("--priority", required=True, help=", ".join(PRIORITIES))
@@ -544,7 +615,7 @@ def main():
     s.add_argument("ident", metavar="id"), s.add_argument("--plan", help="new plan, if it changed")
     s = cmd("solve", "An issue is solved", entry=False)
     s.add_argument("ident", metavar="id"), s.add_argument("--how", required=True, help="what solved it and how one can see that")
-    s.add_argument("--date")
+    s.add_argument("--date"), s.add_argument("--time"), logged(s)
     s = cmd("goal", "Something for the backlog", True)
     s.add_argument("--title", required=True), s.add_argument("--text", required=True, help="what it should feel like")
     s.add_argument("--state", default="idea", help=", ".join(GOAL_STATES)), s.add_argument("--system", help=ids)
@@ -558,8 +629,11 @@ def main():
     s.add_argument("--parts", help="\"reflections=6.2, lamps=5.8\"")
     s.add_argument("--mode", help="picture mode in the settings, for example Beauty: the modes of a scene stand side by side")
     s.add_argument("--target", type=int, help="frame rate this mode should reach: 30, 40 or 60")
-    s = cmd("milestone", "Something for the timeline")
+    s = cmd("milestone", "Something new, fixed or better, for the Progress page and the timeline", True)
     s.add_argument("--title", required=True), s.add_argument("--text", required=True)
+    s.add_argument("--system", help=ids + ", " + ", ".join(EXTRA_AREAS))
+    s.add_argument("--video", help="a clip; --picture is its still frame"), s.add_argument("--release", action="store_true", help="a new build: stands there as a large heading")
+    logged(s, "must")
     s = cmd("edit", "Change fields of an entry: edit <id> text=\"...\" priority=high", entry=False)
     s.add_argument("ident", metavar="id"), s.add_argument("change", nargs="+", metavar="field=value")
     s = cmd("remove", "Take an entry and its pictures off the site", entry=False)
@@ -597,16 +671,17 @@ def main():
             raw["ms"] = number(raw["ms"])
             raw["inner"] = number(raw["inner"]) if raw["inner"] else None
             raw["parts"] = parse_parts(raw["parts"]) if raw["parts"] else None
-        publish(lambda root: add(root, a.cmd, raw), f"{a.cmd.capitalize()}: {raw.get('title') or raw.get('scene')}", a.dry_run)
+        publish(lambda root: [add(root, a.cmd, raw)["id"]] if raw.get("picture") and a.cmd in ("state", "milestone") else (add(root, a.cmd, raw), [])[1], f"{a.cmd.capitalize()}: {raw.get('title') or raw.get('scene')}", a.dry_run)
     elif a.cmd == "work":
         publish(lambda root: edit(root, a.ident, {"state": "in work", **({"plan": a.plan} if a.plan else {})}, "issue"), f"In work: {a.ident}", a.dry_run)
     elif a.cmd == "solve":
-        publish(lambda root: edit(root, a.ident, {"state": "solved", "how": a.how, "solved": a.date or now().date().isoformat()}, "issue"), f"Solved: {a.ident}", a.dry_run)
+        publish(lambda root: deed_solve(root, {"id": a.ident, **{k: v for k, v in vars(a).items() if k in ("how", "date", "time", "build", "where", "before") and v},
+                                              **({"shows": a.shows.split(",")} if a.shows else {})}), f"Solved: {a.ident}", a.dry_run)
     elif a.cmd == "edit":
         if any("=" not in c for c in a.change):
             raise Stop("Changes have to look like field=value.")
         changes = dict(c.split("=", 1) for c in a.change)
-        publish(lambda root: edit(root, a.ident, changes), f"Edit: {a.ident}", a.dry_run)
+        publish(lambda root: (edit(root, a.ident, changes), [a.ident] if changes.get("picture") and not changes.get("quiet") else [])[1], f"Edit: {a.ident}", a.dry_run)
     elif a.cmd == "remove":
         publish(lambda root: remove(root, a.ident), f"Remove: {a.ident}", a.dry_run)
     elif a.cmd == "system":
@@ -620,11 +695,14 @@ def main():
             raise Stop(f"{a.file} cannot be read: {err}")
 
         def all_rows(root):
+            loud = []
             for i, row in enumerate(rows, 1):
                 row = dict(row)
                 kind = row.pop("add", None)
                 if kind not in FOLDERS and kind not in DEEDS:
                     raise Stop(f"Line {i}: \"add\" has to be one of {', '.join([*FOLDERS, *DEEDS])}.")
+                if row.get("picture") and not row.get("quiet") and kind in ("edit", "state", "milestone") and row.get("mark") != "none":
+                    loud.append(row.get("id") or slug(f"{row.get('system', '') if kind == 'state' else ''} {row.get('title', '')}"))
                 try:
                     if kind in DEEDS:
                         DEEDS[kind](root, row)
@@ -632,6 +710,7 @@ def main():
                         add(root, kind, row)
                 except Stop as s:
                     raise Stop(f"Line {i}: {s}")
+            return loud
         publish(all_rows, f"Add {len(rows)} entries", a.dry_run)
 
 
