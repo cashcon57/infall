@@ -879,7 +879,7 @@
     "h": 2234
    },
    "alt": "The player from behind, with a jetpack, in front of a trader's stall at a landing pad.",
-   "text": "You can walk, sprint, slide, jump and use a jetpack, in third or first person. Since build 6 you can also walk up the ship's stairs, but you can still get stuck there at an angle. Hands in first person are new in build 6 and not checked yet."
+   "text": "You can walk, sprint, slide, jump and use a jetpack, in third or first person. The ship's stairs work since build 7, but after a landing on a steep slope you may still get stuck next to them. Hands in first person are in the game since build 6 and not checked by a person yet."
   },
   {
    "id": "people-a-raider-in-build-5",
@@ -1048,7 +1048,7 @@
    "title": "First sounds, voices and music",
    "date": "2026-12-22",
    "time": "22:06",
-   "text": "The playable build has footsteps, wind, engines, guns and spoken lines, plus music on the title screen and in fights. The voices come from an AI model and are not final. The harsh sound of the ship was reworked in build 6, but nobody has listened to it yet."
+   "text": "The playable build has footsteps, wind, engines, guns and spoken lines, plus music on the title screen and in fights. The voices come from an AI model and are not final. The harsh sound of the ship was reworked in builds 6 and 7, but nobody has listened to it yet."
   },
   {
    "id": "story-a-radio-voice-guides-the-first-evening",
