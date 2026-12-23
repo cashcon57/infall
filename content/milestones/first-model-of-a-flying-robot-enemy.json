@@ -1,0 +1,25 @@
+{
+  "id": "first-model-of-a-flying-robot-enemy",
+  "title": "First model of a flying robot enemy",
+  "text": "A preview made in Blender. In our physics simulation it stays in the air on three of its four engines, and it always crashes when both engines on one side are gone. It is not in the game yet.",
+  "date": "2026-12-23",
+  "time": "11:48",
+  "kind": "mockup",
+  "where": "render",
+  "mark": "new",
+  "system": "combat",
+  "card": "machines-that-come-apart",
+  "shows": [
+    "machines-that-come-apart"
+  ],
+  "picture": {
+    "name": "first-model-of-a-flying-robot-enemy",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 2000,
+    "h": 1240
+  },
+  "alt": "Front view of a dark flying robot: a tall narrow body with a glowing orange eye, two engines on arms at each side and curved blades outside"
+}
