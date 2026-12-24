@@ -10151,7 +10151,7 @@
     "lagoon-cliff-at-the-water-night-build"
    ],
    "title": "The lagoon in daylight",
-   "text": "Daylight, with the black hole over the sea. Not in the main project yet. Known fault: the big cliff on the right and the rock towers have no mirror image in the water.",
+   "text": "Daylight, with the black hole over the sea. In this picture the big cliff on the right and the rock towers have no mirror image in the water; a newer picture shows the repair.",
    "picture": {
     "name": "lagoon-wide-daylight",
     "widths": [
@@ -10231,6 +10231,63 @@
     "h": 1080
    },
    "alt": "A trader at a stall counter and, beside it, a board with drawings of parts over two wooden crates"
+  },
+  {
+   "id": "cracked-boulders-repaired",
+   "date": "2026-12-23",
+   "time": "23:39",
+   "system": "land",
+   "mark": "none",
+   "title": "Two cracked boulders on Drouth repaired",
+   "text": "Two cracked boulders are repaired and tested, and each went from 260,000 to 12,000 triangles for lighting and physics. The pictures are still to be checked, and this is not in the main project yet."
+  },
+  {
+   "id": "lagoon-from-above",
+   "date": "2026-12-23",
+   "time": "23:39",
+   "system": "land",
+   "card": "a-second-world-brine",
+   "kind": "engine",
+   "where": "test",
+   "mark": "none",
+   "title": "The lagoon from above",
+   "text": "Sand bars, rock towers and a parked truck seen from high up.",
+   "picture": {
+    "name": "lagoon-from-above",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1200
+   },
+   "alt": "A lagoon seen from high up with sand bars, green rock towers, a small truck on the shore and a black hole with a bright ring above"
+  },
+  {
+   "id": "lagoon-rocks-mirrored",
+   "date": "2026-12-23",
+   "time": "23:39",
+   "system": "land",
+   "card": "a-second-world-brine",
+   "kind": "engine",
+   "where": "test",
+   "mark": "fixed",
+   "before": "lagoon-wide-daylight",
+   "shows": [
+    "lagoon-from-above"
+   ],
+   "title": "The rocks now stand in the water",
+   "text": "The cliff and the far rocks now have their mirror image. Not in the main project yet, and the cost in speed has not been measured. Known faults: a bare twig in the front of the view from above, gravel on the sand bars that looks like a carpet with a hard edge, grass that throws solid shadows, and boulders on the beach that are too dark.",
+   "picture": {
+    "name": "lagoon-rocks-mirrored",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1200
+   },
+   "alt": "A lagoon with cliffs and rock towers mirrored in the water under a large black hole with a bright ring"
   }
  ]
 }

@@ -1,0 +1,22 @@
+{
+  "id": "lagoon-from-above",
+  "date": "2026-12-23",
+  "time": "23:39",
+  "system": "land",
+  "card": "a-second-world-brine",
+  "kind": "engine",
+  "where": "test",
+  "mark": "none",
+  "title": "The lagoon from above",
+  "text": "Sand bars, rock towers and a parked truck seen from high up.",
+  "picture": {
+    "name": "lagoon-from-above",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1200
+  },
+  "alt": "A lagoon seen from high up with sand bars, green rock towers, a small truck on the shore and a black hole with a bright ring above"
+}
