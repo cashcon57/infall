@@ -5811,12 +5811,12 @@
   {
    "id": "machines-that-come-apart",
    "title": "Machines that come apart",
-   "text": "Robot enemies are built from plates, joints, legs, engines and sensors, and each part does something. Shoot off a leg and the machine stumbles and limps on; hit an engine and it spins or crashes. Fallen parts stay on the ground, and you can cut, carry and sell them. We start with a flying machine and a walker. The walker, called the Bailiff, has five legs, two shields and a gun, and there is a first film of it unfolding in the engine, so far without sound. It comes to the game after the next build. The model of the flying machine is finished in Blender and is not in the game yet.",
+   "text": "Robot enemies are built from plates, joints, legs, engines and sensors, and each part does something. Shoot off a leg and the machine stumbles and limps on; hit an engine and it spins or crashes. Fallen parts stay on the ground, and you can cut, carry and sell them. We start with a flying machine, called the Witness, and a walker, called the Bailiff, with five legs, two shields and a gun. The picture shows the Witness in the engine, and there is a first film of the Bailiff unfolding, so far without sound. The machines come to the game after the next build.",
    "state": "in work",
    "system": "combat",
    "order": 2,
    "kind": "engine",
-   "alt": "A dark walking machine with long legs, two shields and a gun on its back, standing on red sand in front of a wreck",
+   "alt": "The dark outline of a flying machine hovering between a broken wreck and a yellow ship, with the black hole behind it",
    "steps": [
     {
      "text": "Walking tested outside the engine",
@@ -5880,9 +5880,9 @@
     "w": 1920,
     "h": 1080
    },
-   "look": "0ed07d9863dc",
+   "look": "62b6f2a8c22b",
    "shown": "2026-12-23",
-   "shown_time": "19:33"
+   "shown_time": "19:41"
   },
   {
    "id": "ships-that-sway-when-they-land",
