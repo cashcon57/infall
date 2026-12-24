@@ -10284,15 +10284,6 @@
    "alt": "A trader at a stall counter and, beside it, a board with drawings of parts over two wooden crates"
   },
   {
-   "id": "cracked-boulders-repaired",
-   "date": "2026-12-23",
-   "time": "23:39",
-   "system": "land",
-   "mark": "better",
-   "title": "Two boulders on Drouth repaired",
-   "text": "Two cracked boulders with an open underside are repaired and seen from four sides. Each went from 260,000 to 12,000 triangles for lighting and physics. They are going into the main project now."
-  },
-  {
    "id": "lagoon-rocks-mirrored",
    "date": "2026-12-23",
    "time": "23:39",
@@ -10434,6 +10425,27 @@
    "mark": "better",
    "title": "Morning haze in the colour of the ground",
    "text": "The haze before the wreck was mustard yellow and now takes the colour of the ground. Tests passed, but it has not been seen in a picture yet, and it is not in the main project."
+  },
+  {
+   "id": "cracked-boulders-repaired",
+   "date": "2026-12-24",
+   "time": "00:14",
+   "system": "land",
+   "mark": "fixed",
+   "kind": "engine",
+   "where": "test",
+   "title": "Two boulders on Drouth repaired",
+   "text": "The two cracked boulders with an open underside are repaired in the main project and playable with the next build, with 19 tests passed. Each now uses 12,000 triangles for physics and light instead of about 260,000.",
+   "picture": {
+    "name": "cracked-boulders-repaired",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1080
+   },
+   "alt": "A large angular sandstone boulder half buried in rippled orange sand, with a gas bottle and a barrel behind it"
   }
  ]
 }
