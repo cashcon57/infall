@@ -1,0 +1,40 @@
+{
+  "id": "take-off-and-landing-that-feel-flown",
+  "title": "Take-off and landing that feel flown",
+  "text": "The ship tilts to move, lifts one side first and climbs away on a curve. Coming in, it slows with the nose up, settles over the spot on the air of its own jets and sets its feet down one after the other. The buttons stay the same and letting go still makes it hover.",
+  "state": "in work",
+  "system": "flight",
+  "order": 1,
+  "steps": [
+    {
+      "text": "Tilt makes the push near the ground",
+      "done": false
+    },
+    {
+      "text": "Take-off on a curve",
+      "done": false
+    },
+    {
+      "text": "Landing help with a flare and a cushion of air",
+      "done": false
+    },
+    {
+      "text": "Same success in 48 landings as before",
+      "done": false
+    },
+    {
+      "text": "Film from the seat and from outside",
+      "done": false
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-23",
+      "time": "21:44",
+      "to": "in work",
+      "text": "Added."
+    }
+  ],
+  "date": "2026-12-23",
+  "time": "21:44"
+}
