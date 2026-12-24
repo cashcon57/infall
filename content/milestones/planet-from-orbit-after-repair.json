@@ -6,7 +6,7 @@
   "where": "test",
   "before": "planet-from-orbit-before-repair",
   "title": "Repair: the desert planet seen from orbit",
-  "alt": "The same view after the repair: orange ground with rock fields and thin clouds, a blue rim of air",
+  "alt": "The same view after the repair: orange ground with rock fields and thin clouds, without the haze of the air over it",
   "picture": {
     "name": "planet-from-orbit-after-repair",
     "widths": [
@@ -16,7 +16,7 @@
     "w": 1920,
     "h": 1080
   },
-  "text": "Same spot, about 50 miles up. The smeared blocks, the line across the ground and the pink haze are repaired. This is the repair, not the planet's new look. Still wrong: a blue band round the rim, green spots and flat clouds. Not in a playable build yet.",
+  "text": "Corrected 10:47 PM. Same spot, about 50 miles up. The ribbons and arcs on the ground are gone, because the ground is now drawn in finer pieces from far away. The haze setting had taken the air away by accident, so this after picture shows bare ground without atmosphere; that setting has been taken out again. New pictures with proper air and Drouth's own landscape follow. Not in a playable build.",
   "card": "planets-that-look-real-from-orbit",
   "date": "2026-12-23",
   "time": "22:12"
