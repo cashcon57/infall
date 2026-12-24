@@ -6685,7 +6685,7 @@
   {
    "id": "planets-that-look-real-from-orbit",
    "title": "Planets that look real from orbit",
-   "text": "The goal: from low orbit you see canyons, dune seas, plains, clouds with shadows and a thin glowing rim of air. The view stays continuous from takeoff to landing. Build 8a shows smeared stripes from orbit. A repair works in a test; it is not in a playable build yet. Still wrong: a blue band round the rim, green spots and flat clouds.",
+   "text": "The goal: from low orbit you see canyons, dune seas, plains, clouds with shadows and a thin glowing rim of air. The view stays continuous from takeoff to landing. Build 8a shows smeared stripes from orbit. Corrected 10:47 PM: in a test the ribbons and arcs are gone, because the ground is drawn in finer pieces from far away. A haze setting that had taken the air away by accident has been taken out again. New pictures with proper air and Drouth's own landscape follow. Not in a playable build.",
    "state": "in work",
    "system": "land",
    "build": "8",
