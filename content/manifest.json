@@ -7335,6 +7335,47 @@
    "look": "00c5b8d480d2",
    "shown": "2026-12-23",
    "shown_time": "23:08"
+  },
+  {
+   "id": "an-old-luxury-ship-inside-too",
+   "title": "An old luxury ship, inside too",
+   "text": "Your first ship was built for somebody rich, a long time ago. Dark wood, brass, green leather and stone mosaic are still there, between the repairs of everyone who owned her since.",
+   "state": "planned",
+   "system": "ships",
+   "build": "9",
+   "order": 1,
+   "steps": [
+    {
+     "text": "Hold, cabin and cockpit planned",
+     "done": false
+    },
+    {
+     "text": "New surfaces",
+     "done": false
+    },
+    {
+     "text": "New furniture and fittings",
+     "done": false
+    },
+    {
+     "text": "Old lamps",
+     "done": false
+    },
+    {
+     "text": "Walked through in the game",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-24",
+     "time": "09:29",
+     "to": "planned",
+     "text": "Added."
+    }
+   ],
+   "date": "2026-12-24",
+   "time": "09:29"
   }
  ],
  "number": [
