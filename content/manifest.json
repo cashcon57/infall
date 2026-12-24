@@ -7505,6 +7505,33 @@
    "mark": "none"
   },
   {
+   "id": "camera-indoors-smaller-jumps",
+   "date": "2026-12-23",
+   "time": "00:10",
+   "system": "movement",
+   "mark": "work",
+   "card": "a-camera-that-behaves-indoors",
+   "kind": "engine",
+   "where": "test",
+   "title": "Indoor camera: smaller jumps, not solved",
+   "text": "The first round is in the main project and playable with the next build, but the camera is not solved; a second round is in work. Still wrong: the figure's place and size keep changing, the figure disappears on the cockpit stairs, and too often one sees a bare wall. Round two: of 15 places looked at as stills, the new framing is good at 10, one has a shelf post in the picture, and 4 could not be used because the camera stood outside the room. It is being rebuilt so that it never leaves the room. The film shows one walk, before left and now right, without sound: the largest camera step was 45 cm (18 in) and is 17 cm (7 in); steps over 10 cm (4 in) went from 43 to 12. A harder test on another walk went from 276 cm (9 ft) to between 19 and 36 cm (7 to 14 in).",
+   "picture": {
+    "name": "camera-indoors-smaller-jumps",
+    "widths": [
+     960,
+     1280
+    ],
+    "w": 1280,
+    "h": 360
+   },
+   "alt": "Two views side by side, before and now, of a person with air tanks in a ship's cockpit facing a wide window",
+   "video": {
+    "name": "camera-indoors-smaller-jumps",
+    "w": 1280,
+    "h": 360
+   }
+  },
+  {
    "id": "work-on-build-7-continues",
    "date": "2026-12-23",
    "time": "00:10",
@@ -9386,7 +9413,7 @@
    "kind": "engine",
    "where": "test",
    "system": "play",
-   "title": "Build 8a: crafting, jobs, a scanner, inventory and ship repair",
+   "title": "Build 8a: a small step between 7 and 8",
    "alt": "A person in front of an ore shop and workbench under a huge wrecked hull, with a black hole in the sky",
    "picture": {
     "name": "build-8a-crafting-jobs-scanner-repair",
@@ -9397,7 +9424,7 @@
     "w": 2560,
     "h": 1440
    },
-   "mark": "work",
+   "mark": "new",
    "shows": [
     "build8a-inventory",
     "build8a-counter-jobs",
@@ -9406,7 +9433,8 @@
     "build8a-bench-mends",
     "build8a-red-gully"
    ],
-   "text": "Build 8a has passed its checks. The automated playthrough passed 18 of 19 steps; the failed one is a time limit set in the test itself. Old saves load. The first start took 44 seconds, and the walk after it had no pause over a quarter of a second. New in it: smelting in the hold, making parts that show on the tool, mending the ship at the bench, three jobs at the counter, an inventory page, and a scanner with names and distances. Known faults: smeared stripes on the planet seen from orbit (cause found, fix in work), the camera can enter walls in narrow rooms, and a full pack is not shown clearly."
+   "text": "The newest build that can be played, first played on the evening of December 23. New in it: smelting in the hold, making parts that show on the tool, mending the ship at the bench, three jobs at the counter, an inventory page, and a scanner with names and distances. It passed 18 of 19 automated steps (the failed one is a time limit in the test itself), and old saves load. Known faults: the planet seen from orbit has smeared stripes, the indoor camera can enter walls, a full pack is not shown clearly, and some icons are missing. There is no download.",
+   "release": true
   },
   {
    "id": "build8a-bench-mends",
@@ -10241,8 +10269,8 @@
    "time": "23:39",
    "system": "land",
    "mark": "better",
-   "title": "Two cracked boulders on Drouth repaired",
-   "text": "Two cracked boulders are repaired and tested, and each went from 260,000 to 12,000 triangles for lighting and physics. The pictures are still to be checked, and this is not in the main project yet."
+   "title": "Two boulders on Drouth repaired",
+   "text": "Two cracked boulders with an open underside are repaired and seen from four sides. Each went from 260,000 to 12,000 triangles for lighting and physics. They are going into the main project now."
   },
   {
    "id": "lagoon-rocks-mirrored",
@@ -10319,33 +10347,6 @@
    "alt": "A person with air tanks on a sand plain in the morning under a black hole with an orange ring and several worlds"
   },
   {
-   "id": "camera-indoors-smaller-jumps",
-   "date": "2026-12-23",
-   "time": "23:46",
-   "system": "movement",
-   "mark": "work",
-   "card": "a-camera-that-behaves-indoors",
-   "kind": "engine",
-   "where": "test",
-   "title": "Indoor camera: smaller jumps, not solved",
-   "text": "The first round is in the main project and playable with the next build, but the camera is not solved; a second round is in work. Still wrong: the figure's place and size keep changing, the figure disappears on the cockpit stairs for about 0.7 seconds, and too often one sees a bare wall. Plan for round two: 2 m (6 ft 7 in) behind the figure in the hold and 1.15 m (3 ft 9 in) in all other rooms; calculated, not yet seen. The film shows one walk, before left and now right, without sound: the largest camera step was 45 cm (18 in) and is 17 cm (7 in); steps over 10 cm (4 in) went from 43 to 12. A harder test on another walk went from 276 cm (9 ft) to between 19 and 36 cm (7 to 14 in).",
-   "picture": {
-    "name": "camera-indoors-smaller-jumps",
-    "widths": [
-     960,
-     1280
-    ],
-    "w": 1280,
-    "h": 360
-   },
-   "alt": "Two views side by side, before and now, of a person with air tanks in a ship's cockpit facing a wide window",
-   "video": {
-    "name": "camera-indoors-smaller-jumps",
-    "w": 1280,
-    "h": 360
-   }
-  },
-  {
    "id": "two-walking-views-on-one-key",
    "date": "2026-12-23",
    "time": "23:46",
@@ -10404,6 +10405,15 @@
    "mark": "better",
    "title": "Water that glows blue where someone wades",
    "text": "It works in the test scene, not yet in the main project. A picture is being taken again. Being fixed: open water behind the sandbar glows evenly although nothing moves there, spray under a hovering ship looks like cotton, and clouds at night are far too bright. Accepted for now: the ship's reflection has one hard straight edge."
+  },
+  {
+   "id": "morning-haze-takes-the-ground-colour",
+   "date": "2026-12-24",
+   "time": "00:10",
+   "system": "sky",
+   "mark": "better",
+   "title": "Morning haze in the colour of the ground",
+   "text": "The haze before the wreck was mustard yellow and now takes the colour of the ground. Tests passed, but it has not been seen in a picture yet, and it is not in the main project."
   }
  ]
 }
