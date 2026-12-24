@@ -2999,6 +2999,10 @@
     {
      "text": "Softer landings from a jump",
      "done": false
+    },
+    {
+     "text": "Bump into somebody and both of you feel it: a shoulder, a few quick steps, or a fall",
+     "done": false
     }
    ],
    "history": [
@@ -3272,6 +3276,10 @@
     },
     {
      "text": "Tried with a controller by hand",
+     "done": false
+    },
+    {
+     "text": "Every change of movement is picked by motion matching, for everybody",
      "done": false
     }
    ],
@@ -7166,6 +7174,46 @@
    ],
    "date": "2026-12-24",
    "time": "00:52"
+  },
+  {
+   "id": "trip-and-fall-if-you-are-careless",
+   "title": "Trip and fall if you are careless",
+   "text": "Sprint into a pipe or a rock without jumping and your foot catches: you stumble, and if you do not steer into it, you fall. Steep slopes, ice and hard landings can do the same. Walking is always safe, and it is never luck.",
+   "state": "planned",
+   "system": "movement",
+   "order": 1,
+   "steps": [
+    {
+     "text": "The foot notices what it hits at a sprint",
+     "done": false
+    },
+    {
+     "text": "Stumble, and catching yourself by steering",
+     "done": false
+    },
+    {
+     "text": "The fall, and getting up from the way you lie",
+     "done": false
+    },
+    {
+     "text": "Slopes, slippery ground and a roll after a landing",
+     "done": false
+    },
+    {
+     "text": "The same for raiders",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-24",
+     "time": "00:54",
+     "to": "planned",
+     "text": "Added."
+    }
+   ],
+   "date": "2026-12-24",
+   "time": "00:54"
   }
  ],
  "number": [

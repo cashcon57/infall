@@ -21,6 +21,10 @@
     {
       "text": "Tried with a controller by hand",
       "done": false
+    },
+    {
+      "text": "Every change of movement is picked by motion matching, for everybody",
+      "done": false
     }
   ],
   "history": [
