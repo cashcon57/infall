@@ -4,7 +4,7 @@
   "text": "Organs will be separate models at the right size, weight and place, held the way they are in a real body. They will move like wet tissue, stick, leave trails and come to rest, and whatever falls out will be missing inside. A setting will control how much of it you see.",
   "state": "in work",
   "system": "gore",
-  "order": 1,
+  "order": 2,
   "steps": [
     {
       "text": "First renders at rest and sliding out",

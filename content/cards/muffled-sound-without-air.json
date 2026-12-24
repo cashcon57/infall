@@ -4,7 +4,7 @@
   "text": "In space and on worlds without air, sounds are dull and muffled instead of silent. Your own breath, the suit fan and knocks through your boots come closer.",
   "state": "in work",
   "system": "sound",
-  "order": 2,
+  "order": 3,
   "steps": [
     {
       "text": "One rule for every sound, with tests",

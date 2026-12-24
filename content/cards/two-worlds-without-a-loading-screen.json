@@ -4,7 +4,7 @@
   "text": "Fly from the lagoon on Brine to the moon Drouth in one trip. Places are loaded while the ship is on its way.",
   "state": "planned",
   "system": "flight",
-  "order": 2,
+  "order": 1,
   "needs": [
     "a-second-world-brine"
   ],

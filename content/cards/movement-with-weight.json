@@ -4,7 +4,7 @@
   "text": "Fast and responsive, but you can feel the weight when you start, turn and land. Sprinting, sliding, jumping and the jetpack are in the playable build. Climbing still needs a test.",
   "state": "in work",
   "system": "movement",
-  "order": 2,
+  "order": 1,
   "steps": [
     {
       "text": "Sprint, slide, jump and jetpack",

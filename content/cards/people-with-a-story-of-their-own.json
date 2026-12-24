@@ -4,7 +4,7 @@
   "text": "Hand-made characters you meet again on every visit, each with their own face, clothes, voice and story. They want things that have nothing to do with you, and they remember what you did.",
   "state": "planned",
   "system": "people",
-  "order": 2,
+  "order": 1,
   "steps": [
     {
       "text": "Characters written and chosen",

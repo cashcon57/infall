@@ -4,7 +4,7 @@
   "text": "A handheld tool replaces bandages. It closes small wounds completely in one to four seconds, layer by layer. Deep wounds are only held shut with a pale, half clear skin, so you can fight on in worse shape until you reach your ship. It hurts, and it uses up cartridges.",
   "state": "in work",
   "system": "gore",
-  "order": 1,
+  "order": 2,
   "kind": "mockup",
   "alt": "Six steps of a deep forearm wound closing: open wound with bone, white threads across the muscle, pale new muscle, white foam at the edges, a white mesh, and closed skin",
   "made": "Blender preview, not in the game yet.",

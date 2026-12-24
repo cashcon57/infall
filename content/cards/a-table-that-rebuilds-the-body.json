@@ -4,7 +4,7 @@
   "text": "Six jointed arms in the ship repair what the handheld tool can only hold shut: organs, burns and lost limbs. They build new flesh strand by strand in 15 to 40 seconds, and you are awake for it.",
   "state": "planned",
   "system": "gore",
-  "order": 2,
+  "order": 3,
   "needs": [
     "a-device-that-heals-wounds"
   ],

@@ -4,7 +4,7 @@
   "text": "Press both sticks to slow time for about eight seconds, on foot and in flight. Weak spots light up while time is slow. Where the air is thin, people wear thick plates that stop a bullet, and the narrow gaps between them are the places to hit. Bullet holes in armor plates no longer have a dark ring around them; that is not in a playable build yet.",
   "state": "in work",
   "system": "combat",
-  "order": 1,
+  "order": 2,
   "steps": [
     {
       "text": "Rules and numbers tested outside the engine",

@@ -4,7 +4,7 @@
   "text": "Robot enemies are built from plates, joints, legs, engines and sensors, and each part does something. Shoot off a leg and the machine stumbles and limps on; hit an engine and it spins or crashes. Fallen parts stay on the ground, and you can cut, carry and sell them. We start with a flying machine, called the Witness, and a walker, called the Bailiff, with five legs, two shields and a gun. The picture shows the Witness in the engine, and there is a first film of the Bailiff unfolding, so far without sound. The machines come to the game after the next build.",
   "state": "in work",
   "system": "combat",
-  "order": 2,
+  "order": 3,
   "kind": "engine",
   "alt": "The dark outline of a flying machine hovering between a broken wreck and a yellow ship, with the black hole behind it",
   "steps": [

@@ -3052,7 +3052,7 @@
    "text": "People walking to work, shopping and waiting in line. They step around you and run when shooting starts. The target is 1,000 people in view for at most 3 ms on the graphics chip. After build 8 we compare our own crowd system with the one that comes with Unreal and keep the faster one.",
    "state": "planned",
    "system": "people",
-   "order": 2,
+   "order": 1,
    "steps": [
     {
      "text": "300 people drawn at once in a test",
@@ -3126,7 +3126,7 @@
    "text": "Clothing, skin, fat, muscle and bone are separate layers. Blades, bullets and fire damage each of them differently.",
    "state": "in work",
    "system": "gore",
-   "order": 1,
+   "order": 2,
    "kind": "goal",
    "alt": "Twelve different wound types on a flat sheet of skin.",
    "made": "Blender render, the same sheet as on the Now page.",
@@ -3260,7 +3260,7 @@
    "text": "Fast and responsive, but you can feel the weight when you start, turn and land. Sprinting, sliding, jumping and the jetpack are in the playable build. Climbing still needs a test.",
    "state": "in work",
    "system": "movement",
-   "order": 2,
+   "order": 1,
    "steps": [
     {
      "text": "Sprint, slide, jump and jetpack",
@@ -3886,7 +3886,7 @@
    "text": "Fly from the lagoon on Brine to the moon Drouth in one trip. Places are loaded while the ship is on its way.",
    "state": "planned",
    "system": "flight",
-   "order": 2,
+   "order": 1,
    "needs": [
     "a-second-world-brine"
    ],
@@ -4179,7 +4179,7 @@
    "text": "Organs will be separate models at the right size, weight and place, held the way they are in a real body. They will move like wet tissue, stick, leave trails and come to rest, and whatever falls out will be missing inside. A setting will control how much of it you see.",
    "state": "in work",
    "system": "gore",
-   "order": 1,
+   "order": 2,
    "steps": [
     {
      "text": "First renders at rest and sliding out",
@@ -4405,7 +4405,7 @@
    "text": "Each material gets its own sparks, dust or splinters, its own sound and a hole or dent that stays. Guns recoil and settle with more weight.",
    "state": "planned",
    "system": "combat",
-   "order": 1,
+   "order": 2,
    "history": [
     {
      "date": "2026-12-23",
@@ -4423,7 +4423,7 @@
    "text": "Press both sticks to slow time for about eight seconds, on foot and in flight. Weak spots light up while time is slow. Where the air is thin, people wear thick plates that stop a bullet, and the narrow gaps between them are the places to hit. Bullet holes in armor plates no longer have a dark ring around them; that is not in a playable build yet.",
    "state": "in work",
    "system": "combat",
-   "order": 1,
+   "order": 2,
    "steps": [
     {
      "text": "Rules and numbers tested outside the engine",
@@ -4700,7 +4700,7 @@
    "text": "Six jointed arms in the ship repair what the handheld tool can only hold shut: organs, burns and lost limbs. They build new flesh strand by strand in 15 to 40 seconds, and you are awake for it.",
    "state": "planned",
    "system": "gore",
-   "order": 2,
+   "order": 3,
    "needs": [
     "a-device-that-heals-wounds"
    ],
@@ -4798,7 +4798,7 @@
    "text": "A slow simulation of the air over each world produces wind, clouds, rain, snow and lightning. You can see a storm coming from miles away. When it hits, wind and dust push around anything that is not tied down, and it leaves wet or buried ground behind.",
    "state": "in work",
    "system": "effects",
-   "order": 2,
+   "order": 3,
    "kind": "old",
    "alt": "A wall of brown dust balls rolls over a plain, old version.",
    "made": "Screenshot from the old Godot version. The brown balls were supposed to be dust.",
@@ -4910,7 +4910,7 @@
    "text": "When you die, a machine in your ship builds you a new body, and you wake up while it is still working. It is graphic and it hurts. Everything you carried stays on the old body until you fetch it. So does the skill progress you made since you last entered your ship: scanning the chip in the old body takes 5 to 10 seconds. The machine always makes a crude gun with a few strong shots, enough to win one fight and take a better weapon. Ordinary enemies stay dead.",
    "state": "planned",
    "system": "play",
-   "order": 1,
+   "order": 2,
    "needs": [
     "a-table-that-rebuilds-the-body"
    ],
@@ -5194,7 +5194,7 @@
    "text": "A machine in your ship makes parts out of carbon and metal. Fine lines of light draw the part in the air, dust drifts in and is pulled into threads, and the threads close into solid material from the inside out. A plate takes about 3 seconds, a large device about 15. The furnace stays and turns ore into metal for it. Small things can be made by hand, anywhere. Healing and rebuilding a body will look the same way. The first version of crafting still uses the workbench.",
    "state": "planned",
    "system": "mining",
-   "order": 2,
+   "order": 3,
    "needs": [
     "mining-crafting-upgrades-and-trading",
     "carbon-from-plants"
@@ -5797,7 +5797,7 @@
    "text": "The ship you start with is an 80 year old luxury ship that somebody turned into a work ship. It gets a curved hull, 150 feet long, with a crane on its back and a hold that people can walk into. Its name stays; the paint is still changing. The pictures are rendered in Blender, and this ship is not in the game yet: the playable build has a simpler truck. The import into the engine has begun. The new hull reaches the game after the next build.",
    "state": "in work",
    "system": "ships",
-   "order": 1,
+   "order": 2,
    "kind": "mockup",
    "alt": "The rear of a yellow ship with an open hold, a ramp and a crane lifting a crate, rendered in Blender",
    "steps": [
@@ -5853,7 +5853,7 @@
    "text": "A handheld tool replaces bandages. It closes small wounds completely in one to four seconds, layer by layer. Deep wounds are only held shut with a pale, half clear skin, so you can fight on in worse shape until you reach your ship. It hurts, and it uses up cartridges.",
    "state": "in work",
    "system": "gore",
-   "order": 1,
+   "order": 2,
    "kind": "mockup",
    "alt": "Six steps of a deep forearm wound closing: open wound with bone, white threads across the muscle, pale new muscle, white foam at the edges, a white mesh, and closed skin",
    "made": "Blender preview, not in the game yet.",
@@ -5918,7 +5918,7 @@
    "text": "Robot enemies are built from plates, joints, legs, engines and sensors, and each part does something. Shoot off a leg and the machine stumbles and limps on; hit an engine and it spins or crashes. Fallen parts stay on the ground, and you can cut, carry and sell them. We start with a flying machine, called the Witness, and a walker, called the Bailiff, with five legs, two shields and a gun. The picture shows the Witness in the engine, and there is a first film of the Bailiff unfolding, so far without sound. The machines come to the game after the next build.",
    "state": "in work",
    "system": "combat",
-   "order": 2,
+   "order": 3,
    "kind": "engine",
    "alt": "The dark outline of a flying machine hovering between a broken wreck and a yellow ship, with the black hole behind it",
    "steps": [
@@ -6078,7 +6078,7 @@
    "text": "Hand-made characters you meet again on every visit, each with their own face, clothes, voice and story. They want things that have nothing to do with you, and they remember what you did.",
    "state": "planned",
    "system": "people",
-   "order": 2,
+   "order": 1,
    "steps": [
     {
      "text": "Characters written and chosen",
@@ -6226,7 +6226,7 @@
    "text": "In space and on worlds without air, sounds are dull and muffled instead of silent. Your own breath, the suit fan and knocks through your boots come closer.",
    "state": "in work",
    "system": "sound",
-   "order": 2,
+   "order": 3,
    "steps": [
     {
      "text": "One rule for every sound, with tests",
@@ -6722,7 +6722,7 @@
    "text": "His helmet looks like a bucket and his plates look inflated. He gets armor that someone could have built from ship plate and mining gear, with thick edges, hinges, straps, a deep view slit and wear where metal rubs.",
    "state": "in work",
    "system": "people",
-   "order": 2,
+   "order": 3,
    "steps": [
     {
      "text": "Outline and construction",

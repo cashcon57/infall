@@ -4,7 +4,7 @@
   "text": "A slow simulation of the air over each world produces wind, clouds, rain, snow and lightning. You can see a storm coming from miles away. When it hits, wind and dust push around anything that is not tied down, and it leaves wet or buried ground behind.",
   "state": "in work",
   "system": "effects",
-  "order": 2,
+  "order": 3,
   "kind": "old",
   "alt": "A wall of brown dust balls rolls over a plain, old version.",
   "made": "Screenshot from the old Godot version. The brown balls were supposed to be dust.",

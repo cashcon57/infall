@@ -4,7 +4,7 @@
   "text": "Each material gets its own sparks, dust or splinters, its own sound and a hole or dent that stays. Guns recoil and settle with more weight.",
   "state": "planned",
   "system": "combat",
-  "order": 1,
+  "order": 2,
   "history": [
     {
       "date": "2026-12-23",

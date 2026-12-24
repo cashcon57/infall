@@ -4,7 +4,7 @@
   "text": "Clothing, skin, fat, muscle and bone are separate layers. Blades, bullets and fire damage each of them differently.",
   "state": "in work",
   "system": "gore",
-  "order": 1,
+  "order": 2,
   "kind": "goal",
   "alt": "Twelve different wound types on a flat sheet of skin.",
   "made": "Blender render, the same sheet as on the Now page.",
