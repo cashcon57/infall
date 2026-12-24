@@ -1,0 +1,12 @@
+{
+  "id": "game-freezes-after-a-raider-is-shot-dead",
+  "category": "performance",
+  "priority": "high",
+  "title": "The game froze for two minutes after a raider died",
+  "wrong": "A raider who was shot dead froze the game for about two minutes.",
+  "seen": "In one of three test evenings.",
+  "plan": "The cause is not known yet. It is being looked into, and the next build waits for it.",
+  "date": "2026-12-23",
+  "time": "23:46",
+  "state": "open"
+}

@@ -1,14 +1,14 @@
 {
   "id": "camera-indoors-smaller-jumps",
   "date": "2026-12-23",
-  "time": "23:27",
+  "time": "23:46",
   "system": "movement",
   "mark": "work",
   "card": "a-camera-that-behaves-indoors",
   "kind": "engine",
   "where": "test",
   "title": "Indoor camera: smaller jumps, not solved",
-  "text": "Not solved: the film looks only a little better. Still wrong: the figure's place and size keep changing, the figure disappears on the cockpit stairs for about 0.7 seconds, and too often one sees a bare wall. Plan for round two, before the next build: 2 m (6 ft 7 in) behind the figure in the hold and 1.15 m (3 ft 9 in) in all other rooms, one visible change instead of many; calculated, not yet seen. The film shows one walk, before left and now right, without sound: the largest camera step was 45 cm (18 in) and is 17 cm (7 in); steps over 10 cm (4 in) went from 43 to 12. A harder test on another walk went from 276 cm (9 ft) to between 19 and 36 cm (7 to 14 in). Not in the main project yet.",
+  "text": "The first round is in the main project and playable with the next build, but the camera is not solved; a second round is in work. Still wrong: the figure's place and size keep changing, the figure disappears on the cockpit stairs for about 0.7 seconds, and too often one sees a bare wall. Plan for round two: 2 m (6 ft 7 in) behind the figure in the hold and 1.15 m (3 ft 9 in) in all other rooms; calculated, not yet seen. The film shows one walk, before left and now right, without sound: the largest camera step was 45 cm (18 in) and is 17 cm (7 in); steps over 10 cm (4 in) went from 43 to 12. A harder test on another walk went from 276 cm (9 ft) to between 19 and 36 cm (7 to 14 in).",
   "picture": {
     "name": "camera-indoors-smaller-jumps",
     "widths": [

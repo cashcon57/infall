@@ -1992,7 +1992,7 @@
    "title": "Blood looks like a bright red ball",
    "wrong": "A hit throws one bright red clump through the air for about half a second. There is no spray, and the sand and the clothes stay clean.",
    "seen": "Shoot a raider from about five meters in build 5.",
-   "plan": "Build 7 has single drops, stains and a pool under the body, and the blood is darker, but up close the drops and the pool look like thick scales. In a new test the blood in the air tears into threads and drops and is gone within half a second. That is not in a build yet.",
+   "plan": "Build 7 has single drops, stains and a pool under the body, and the blood is darker, but up close the drops and the pool look like thick scales. In a new test the blood in the air tears into threads and drops and is gone within half a second. That is not in a build yet. The blood stain on coats stays as it is in the main project; another attempt was tested and dropped because it was not better.",
    "state": "in work",
    "date": "2026-12-22",
    "time": "22:01",
@@ -2687,6 +2687,18 @@
    "plan": "A fix is being built. In the next build, clothes will not offer \"take off\".",
    "date": "2026-12-23",
    "time": "23:44",
+   "state": "open"
+  },
+  {
+   "id": "game-freezes-after-a-raider-is-shot-dead",
+   "category": "performance",
+   "priority": "high",
+   "title": "The game froze for two minutes after a raider died",
+   "wrong": "A raider who was shot dead froze the game for about two minutes.",
+   "seen": "In one of three test evenings.",
+   "plan": "The cause is not known yet. It is being looked into, and the next build waits for it.",
+   "date": "2026-12-23",
+   "time": "23:46",
    "state": "open"
   }
  ],
@@ -10176,33 +10188,6 @@
    "alt": "A wide lagoon with sandbanks, cliffs and rock towers under a large black hole with a bright ring in a blue sky"
   },
   {
-   "id": "camera-indoors-smaller-jumps",
-   "date": "2026-12-23",
-   "time": "23:27",
-   "system": "movement",
-   "mark": "work",
-   "card": "a-camera-that-behaves-indoors",
-   "kind": "engine",
-   "where": "test",
-   "title": "Indoor camera: smaller jumps, not solved",
-   "text": "Not solved: the film looks only a little better. Still wrong: the figure's place and size keep changing, the figure disappears on the cockpit stairs for about 0.7 seconds, and too often one sees a bare wall. Plan for round two, before the next build: 2 m (6 ft 7 in) behind the figure in the hold and 1.15 m (3 ft 9 in) in all other rooms, one visible change instead of many; calculated, not yet seen. The film shows one walk, before left and now right, without sound: the largest camera step was 45 cm (18 in) and is 17 cm (7 in); steps over 10 cm (4 in) went from 43 to 12. A harder test on another walk went from 276 cm (9 ft) to between 19 and 36 cm (7 to 14 in). Not in the main project yet.",
-   "picture": {
-    "name": "camera-indoors-smaller-jumps",
-    "widths": [
-     960,
-     1280
-    ],
-    "w": 1280,
-    "h": 360
-   },
-   "alt": "Two views side by side, before and now, of a person with air tanks in a ship's cockpit facing a wide window",
-   "video": {
-    "name": "camera-indoors-smaller-jumps",
-    "w": 1280,
-    "h": 360
-   }
-  },
-  {
    "id": "beam-of-light-in-the-wreck",
    "date": "2026-12-23",
    "time": "23:37",
@@ -10348,6 +10333,43 @@
     "h": 1200
    },
    "alt": "A person with air tanks on a sand plain in the morning under a black hole with an orange ring and several worlds"
+  },
+  {
+   "id": "camera-indoors-smaller-jumps",
+   "date": "2026-12-23",
+   "time": "23:46",
+   "system": "movement",
+   "mark": "work",
+   "card": "a-camera-that-behaves-indoors",
+   "kind": "engine",
+   "where": "test",
+   "title": "Indoor camera: smaller jumps, not solved",
+   "text": "The first round is in the main project and playable with the next build, but the camera is not solved; a second round is in work. Still wrong: the figure's place and size keep changing, the figure disappears on the cockpit stairs for about 0.7 seconds, and too often one sees a bare wall. Plan for round two: 2 m (6 ft 7 in) behind the figure in the hold and 1.15 m (3 ft 9 in) in all other rooms; calculated, not yet seen. The film shows one walk, before left and now right, without sound: the largest camera step was 45 cm (18 in) and is 17 cm (7 in); steps over 10 cm (4 in) went from 43 to 12. A harder test on another walk went from 276 cm (9 ft) to between 19 and 36 cm (7 to 14 in).",
+   "picture": {
+    "name": "camera-indoors-smaller-jumps",
+    "widths": [
+     960,
+     1280
+    ],
+    "w": 1280,
+    "h": 360
+   },
+   "alt": "Two views side by side, before and now, of a person with air tanks in a ship's cockpit facing a wide window",
+   "video": {
+    "name": "camera-indoors-smaller-jumps",
+    "w": 1280,
+    "h": 360
+   }
+  },
+  {
+   "id": "two-walking-views-on-one-key",
+   "date": "2026-12-23",
+   "time": "23:46",
+   "system": "movement",
+   "card": "two-camera-distances-one-key",
+   "mark": "new",
+   "title": "Two walking views on one key",
+   "text": "A tap on V or D-pad left switches between a wide view and a close one while walking. Holding it shows the world through your character's own eyes. In the main project and playable with the next build."
   }
  ]
 }
