@@ -1,0 +1,22 @@
+{
+  "id": "ships-new-hull-from-behind",
+  "mark": "work",
+  "date": "2026-12-23",
+  "time": "19:35",
+  "title": "The new hull from behind",
+  "text": "The new hull of the player's ship seen from behind: 150 feet long, with the hold open and the crane on top. This is a picture made in Blender, not in the game yet. The light and the rocks around it are still being worked on.",
+  "alt": "The back of the yellow ship with its hold open, a ramp down to red sand and the crane holding a crate",
+  "kind": "mockup",
+  "system": "ships",
+  "card": "a-better-shape-for-your-ship",
+  "where": "render",
+  "picture": {
+    "name": "ships-new-hull-from-behind",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 2553,
+    "h": 1436
+  }
+}
