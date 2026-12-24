@@ -11407,6 +11407,15 @@
    "mark": "fixed",
    "title": "No more freeze when changing picture mode",
    "text": "Changing the picture mode stopped the game for 20 to 30 seconds because a setting for reflections made the Mac prepare every material again. Fixed in the main version, still to be proven in a fresh build. Known side effect: parts that were cut off still look whole in reflections."
+  },
+  {
+   "id": "more-ships-and-everyday-objects",
+   "title": "More ships and everyday objects",
+   "text": "First 3D models are being made for 10 more ships and 21 sets of everyday objects, from kitchens and repair shops to trash. None of it is in the game yet.",
+   "system": "ships",
+   "mark": "none",
+   "time": "14:35",
+   "date": "2026-12-24"
   }
  ]
 }
