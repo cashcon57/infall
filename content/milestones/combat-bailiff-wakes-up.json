@@ -1,0 +1,27 @@
+{
+  "id": "combat-bailiff-wakes-up",
+  "date": "2026-12-23",
+  "time": "19:32",
+  "kind": "engine",
+  "where": "test",
+  "mark": "work",
+  "system": "combat",
+  "card": "machines-that-come-apart",
+  "title": "The Bailiff wakes up",
+  "text": "The first film from the engine of a machine called the Bailiff. It unfolds from what looks like scrap into a walker with five legs, two shields and a gun. No sound yet. It comes to the game after the next build.",
+  "alt": "A dark walking machine with long legs, two shields and a gun on its back, standing on red sand in front of a wreck",
+  "picture": {
+    "name": "combat-bailiff-wakes-up",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1080
+  },
+  "video": {
+    "name": "combat-bailiff-wakes-up",
+    "w": 1280,
+    "h": 720
+  }
+}

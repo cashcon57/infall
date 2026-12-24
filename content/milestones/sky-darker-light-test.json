@@ -1,0 +1,22 @@
+{
+  "id": "sky-darker-light-test",
+  "date": "2026-12-23",
+  "time": "19:32",
+  "kind": "engine",
+  "where": "test",
+  "mark": "work",
+  "system": "sky",
+  "card": "moodier-light-from-the-black-hole",
+  "title": "Darker light on the first world",
+  "text": "A test of darker light from the black hole on the first world. It is still a test and not final.",
+  "alt": "The player seen from behind on a plain with blowing sand, a wreck and a ship, under the black hole and its orange disc",
+  "picture": {
+    "name": "sky-darker-light-test",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1200
+  }
+}

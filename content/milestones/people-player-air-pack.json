@@ -1,0 +1,22 @@
+{
+  "id": "people-player-air-pack",
+  "date": "2026-12-23",
+  "time": "19:32",
+  "kind": "engine",
+  "where": "test",
+  "mark": "none",
+  "title": "The player's air pack",
+  "text": "Two air tanks with a gauge and a regulator. A picture from the engine.",
+  "alt": "Two gray air tanks labeled AIR 300 BAR with a pressure gauge between them",
+  "picture": {
+    "name": "people-player-air-pack",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1080
+  },
+  "system": "people",
+  "card": "new-clothes-for-the-player"
+}

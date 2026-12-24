@@ -1,0 +1,22 @@
+{
+  "id": "people-player-belt-and-tools",
+  "date": "2026-12-23",
+  "time": "19:32",
+  "kind": "engine",
+  "where": "test",
+  "mark": "none",
+  "title": "The player's belt and tools",
+  "text": "Jacket, gloves, belt, pouches and a gun. A picture from the engine.",
+  "alt": "A gloved hand holding a gun in front of a green jacket and a leather belt with pouches",
+  "picture": {
+    "name": "people-player-belt-and-tools",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1080
+  },
+  "system": "people",
+  "card": "new-clothes-for-the-player"
+}

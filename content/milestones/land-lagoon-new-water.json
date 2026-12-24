@@ -1,0 +1,25 @@
+{
+  "id": "land-lagoon-new-water",
+  "date": "2026-12-23",
+  "time": "19:32",
+  "kind": "engine",
+  "where": "test",
+  "mark": "work",
+  "title": "New water in the lagoon",
+  "text": "New pictures of the lagoon water, in work, in a test scene with the earlier light. The wake of the ship, a floating crate and the colors under water are fixed in calculation, and new pictures will follow.",
+  "alt": "Clear turquoise water with wooden posts, a rock tower and the black hole with its orange disc on the horizon",
+  "picture": {
+    "name": "land-lagoon-new-water",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1024
+  },
+  "shows": [
+    "land-lagoon-from-above"
+  ],
+  "system": "land",
+  "card": "a-second-world-brine"
+}

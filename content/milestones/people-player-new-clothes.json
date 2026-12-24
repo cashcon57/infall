@@ -1,0 +1,27 @@
+{
+  "id": "people-player-new-clothes",
+  "date": "2026-12-23",
+  "time": "19:32",
+  "kind": "engine",
+  "where": "test",
+  "mark": "work",
+  "title": "New clothes, air pack, belt and cap for the player",
+  "text": "Pictures from the engine of the player's new clothes and gear. This is in work. The breast pocket still swallows part of a strap, and that is being fixed.",
+  "alt": "The player's face close up, with goggles pushed up on a knitted cap and the black hole reflected in one lens",
+  "picture": {
+    "name": "people-player-new-clothes",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1080
+  },
+  "shows": [
+    "people-player-air-pack",
+    "people-player-belt-and-tools",
+    "people-player-cap"
+  ],
+  "system": "people",
+  "card": "new-clothes-for-the-player"
+}

@@ -1,0 +1,22 @@
+{
+  "id": "land-lagoon-from-above",
+  "date": "2026-12-23",
+  "time": "19:32",
+  "kind": "engine",
+  "where": "test",
+  "mark": "none",
+  "title": "The lagoon from above",
+  "text": "Shallow water, sandbars and two rock towers, in a test scene.",
+  "alt": "Turquoise water with sandbars and two tall rocks casting long shadows, seen from above",
+  "picture": {
+    "name": "land-lagoon-from-above",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1024
+  },
+  "system": "land",
+  "card": "a-second-world-brine"
+}

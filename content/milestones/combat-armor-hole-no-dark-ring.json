@@ -1,0 +1,23 @@
+{
+  "id": "combat-armor-hole-no-dark-ring",
+  "date": "2026-12-23",
+  "time": "19:32",
+  "kind": "engine",
+  "where": "test",
+  "mark": "work",
+  "system": "combat",
+  "card": "slowed-time-and-armor-with-weak-spots",
+  "sensitive": true,
+  "title": "Bullet holes in armor plates without the dark ring",
+  "text": "Before on the left, after on the right: a bullet hole in an armor plate no longer has a dark ring around it. It is not in a playable build yet.",
+  "alt": "Two close views of a bullet hole in an armor plate, with a dark ring on the left and none on the right",
+  "picture": {
+    "name": "combat-armor-hole-no-dark-ring",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 2624,
+    "h": 852
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "people-player-cap",
+  "date": "2026-12-23",
+  "time": "19:32",
+  "kind": "engine",
+  "where": "test",
+  "mark": "none",
+  "title": "The player's cap",
+  "text": "The knitted cap with the strap of the goggles. A picture from the engine.",
+  "alt": "The back of a head in a knitted cap with goggles on a strap, the ship's ramp behind",
+  "picture": {
+    "name": "people-player-cap",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1080
+  },
+  "system": "people",
+  "card": "new-clothes-for-the-player"
+}
