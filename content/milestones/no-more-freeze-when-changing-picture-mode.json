@@ -1,0 +1,9 @@
+{
+  "id": "no-more-freeze-when-changing-picture-mode",
+  "date": "2026-12-24",
+  "time": "11:06",
+  "system": "performance",
+  "mark": "fixed",
+  "title": "No more freeze when changing picture mode",
+  "text": "Changing the picture mode stopped the game for 20 to 30 seconds because a setting for reflections made the Mac prepare every material again. Fixed in the main version, still to be proven in a fresh build. Known side effect: parts that were cut off still look whole in reflections."
+}

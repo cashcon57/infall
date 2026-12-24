@@ -1,0 +1,24 @@
+{
+  "id": "new-shape-for-the-starting-ship",
+  "date": "2026-12-24",
+  "time": "11:06",
+  "system": "ships",
+  "mark": "work",
+  "card": "a-better-shape-for-your-ship",
+  "kind": "engine",
+  "title": "New shape for the starting ship",
+  "text": "The ship players begin with has a new hull and a first coat of cream paint, a black band and brass. It is in the main version of the project, not yet in a playable build. Still missing: brass trim, new landing legs and the new hold.",
+  "picture": {
+    "name": "new-shape-for-the-starting-ship",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1072
+  },
+  "alt": "A cream ship with a black band and the name Second Mortgage, a round engine, stairs and landing legs, standing on flat red ground under a blue sky",
+  "shows": [
+    "new-shape-for-the-starting-ship-on-drouth"
+  ]
+}

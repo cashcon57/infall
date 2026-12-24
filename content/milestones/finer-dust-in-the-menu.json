@@ -1,0 +1,20 @@
+{
+  "id": "finer-dust-in-the-menu",
+  "date": "2026-12-24",
+  "time": "11:06",
+  "system": "menus",
+  "mark": "better",
+  "kind": "engine",
+  "title": "Finer dust in the menu",
+  "text": "The floating dust in the menu was blocky. It is now drawn after upscaling, much smaller and softer. The picture shows the menu before on the left and now on the right.",
+  "picture": {
+    "name": "finer-dust-in-the-menu",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 2000,
+    "h": 562
+  },
+  "alt": "Two side-by-side views of the menu with part of the white title, labeled Before and Now: the dust specks on the left are larger and blockier than on the right"
+}

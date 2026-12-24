@@ -1,0 +1,21 @@
+{
+  "id": "new-shape-for-the-starting-ship-on-drouth",
+  "date": "2026-12-24",
+  "time": "11:06",
+  "system": "ships",
+  "mark": "none",
+  "card": "a-better-shape-for-your-ship",
+  "kind": "engine",
+  "title": "The starting ship on Drouth",
+  "text": "A second picture from the same work.",
+  "picture": {
+    "name": "new-shape-for-the-starting-ship-on-drouth",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1072
+  },
+  "alt": "The cream ship with a black band and the name Second Mortgage on orange ground before red rock cliffs and blowing dust"
+}
