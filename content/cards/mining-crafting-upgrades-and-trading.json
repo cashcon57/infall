@@ -1,7 +1,7 @@
 {
   "id": "mining-crafting-upgrades-and-trading",
   "title": "Crafting and upgrades",
-  "text": "This is about what you do with the ore you bring home. Cutting rock stays as it is. A furnace in the ship melts the ore, and you make parts by hand. Blueprints are found in wrecks, bought, or learned by taking devices apart. The cutter, suit, gun and ship get sockets for devices, and you can see each device on the model. The picture shows the furnace pouring steel in the engine. It joins the project together with the new inventory. Still open: the skin on the liquid metal looks too even, and it needs more sparks. Nothing of this is in a build yet.",
+  "text": "This is about what you do with the ore you bring home. Cutting rock stays as it is. A furnace in the ship melts the ore, and you make parts by hand. Blueprints are found in wrecks, bought, or learned by taking devices apart. The cutter, suit, gun and ship get sockets for devices, and you can see each device on the model. The furnace and crafting are in the project since 6:14 PM, not in a playable build yet. The picture shows the furnace pouring steel in the engine. Still open: the skin on the liquid metal looks too even, and it needs more sparks.",
   "state": "testing",
   "system": "mining",
   "build": "8",

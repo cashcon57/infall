@@ -1,8 +1,8 @@
 {
   "id": "trading-between-ports",
   "title": "Trading between ports",
-  "text": "Every port makes some goods and wants others. Buy crates where they are made and sell them where they are needed. Selling a lot lowers the price for a while, and valuable cargo attracts raiders.",
-  "state": "planned",
+  "text": "Every port makes some goods and wants others. Buy crates where they are made and sell them where they are needed. Selling a lot lowers the price for a while, and valuable cargo attracts raiders. A first version is in the project since 6:14 PM, not in a playable build yet.",
+  "state": "testing",
   "system": "trade",
   "order": 2,
   "needs": [
@@ -14,8 +14,14 @@
       "time": "00:45",
       "to": "planned",
       "text": "Added."
+    },
+    {
+      "date": "2026-12-23",
+      "time": "18:15",
+      "to": "testing",
+      "text": "Merged into the main project at 6:14 PM on December 23. Not in a playable build yet."
     }
   ],
   "date": "2026-12-23",
-  "time": "00:45"
+  "time": "18:15"
 }

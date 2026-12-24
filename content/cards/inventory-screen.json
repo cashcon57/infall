@@ -1,10 +1,12 @@
 {
   "id": "inventory-screen",
   "title": "Inventory screen",
-  "text": "One screen for everything you carry and wear. You can put on and take off each piece of clothing, and the change is visible on your character. It shares one frame of tabs with jobs, ship and system view, and opens at any time without a stutter.",
-  "state": "in work",
+  "text": "One screen for everything you carry and wear. You can put on and take off each piece of clothing. It shares one frame of tabs with jobs, ship and system view, and opens at any time without a stutter. The page is in the project since 6:14 PM, and the next build brings it. Still missing: icons for the boots, shorts and jetpack, and some names and colors.",
+  "state": "testing",
   "system": "menus",
   "order": 1,
+  "kind": "engine",
+  "alt": "The inventory page in the engine: the dressed character holding a gun on the left, and lists of worn clothes, guns, tools and carried goods on the right",
   "steps": [
     {
       "text": "Rules for clothes and slots",
@@ -16,7 +18,7 @@
     },
     {
       "text": "The page itself in the engine",
-      "done": false
+      "done": true
     },
     {
       "text": "Clothes that come off on the character",
@@ -33,8 +35,32 @@
       "time": "09:45",
       "to": "in work",
       "text": "Added."
+    },
+    {
+      "date": "2026-12-23",
+      "time": "18:14",
+      "to": "in work",
+      "text": "Done: The page itself in the engine."
+    },
+    {
+      "date": "2026-12-23",
+      "time": "18:15",
+      "to": "testing",
+      "text": "Merged into the main project at 6:14 PM on December 23. Not in a playable build yet."
     }
   ],
   "date": "2026-12-23",
-  "time": "09:45"
+  "time": "18:15",
+  "picture": {
+    "name": "inventory-screen",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1080
+  },
+  "look": "29a30f85e681",
+  "shown": "2026-12-23",
+  "shown_time": "18:15"
 }

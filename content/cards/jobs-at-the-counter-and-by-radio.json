@@ -1,8 +1,8 @@
 {
   "id": "jobs-at-the-counter-and-by-radio",
   "title": "Jobs at the counter and by radio",
-  "text": "There are always three open jobs: bring a certain ore, open a wreck, clear a camp or find out what happened to somebody. Each one names a real place, and a finished job is replaced by a new one.",
-  "state": "planned",
+  "text": "There are always three open jobs: bring a certain ore, open a wreck, clear a camp or find out what happened to somebody. Each one names a real place, and a finished job is replaced by a new one. In the project since 6:14 PM, not in a playable build yet.",
+  "state": "testing",
   "system": "trade",
   "build": "8",
   "order": 1,
@@ -12,8 +12,14 @@
       "time": "23:30",
       "to": "planned",
       "text": "Added."
+    },
+    {
+      "date": "2026-12-23",
+      "time": "18:15",
+      "to": "testing",
+      "text": "Merged into the main project at 6:14 PM on December 23. Not in a playable build yet."
     }
   ],
-  "date": "2026-12-22",
-  "time": "23:30"
+  "date": "2026-12-23",
+  "time": "18:15"
 }

@@ -3678,66 +3678,6 @@
    "time": "23:30"
   },
   {
-   "id": "jobs-at-the-counter-and-by-radio",
-   "title": "Jobs at the counter and by radio",
-   "text": "There are always three open jobs: bring a certain ore, open a wreck, clear a camp or find out what happened to somebody. Each one names a real place, and a finished job is replaced by a new one.",
-   "state": "planned",
-   "system": "trade",
-   "build": "8",
-   "order": 1,
-   "history": [
-    {
-     "date": "2026-12-22",
-     "time": "23:30",
-     "to": "planned",
-     "text": "Added."
-    }
-   ],
-   "date": "2026-12-22",
-   "time": "23:30"
-  },
-  {
-   "id": "things-to-do-after-the-landing",
-   "title": "Places and jobs after the landing",
-   "text": "This is about where you go and why. Build 7 has a scanner and four places between 0.5 and 7 km from the landing pad, each with something different to cut or carry home. Jobs from the trader come next, then more places, and gear that lets you into places you cannot reach at first. A second ship is something to save up for. By our calculation it takes about two and a half hours of play.",
-   "state": "in work",
-   "system": "play",
-   "build": "8",
-   "order": 1,
-   "steps": [
-    {
-     "text": "Scanner",
-     "done": true
-    },
-    {
-     "text": "Four places to visit",
-     "done": true
-    },
-    {
-     "text": "Jobs at the counter and by radio",
-     "done": false
-    },
-    {
-     "text": "More places",
-     "done": false
-    },
-    {
-     "text": "Gear that opens new places",
-     "done": false
-    }
-   ],
-   "history": [
-    {
-     "date": "2026-12-22",
-     "time": "23:30",
-     "to": "in work",
-     "text": "Added."
-    }
-   ],
-   "date": "2026-12-22",
-   "time": "23:30"
-  },
-  {
    "id": "two-worlds-without-a-loading-screen",
    "title": "Two worlds without a loading screen",
    "text": "Fly from the lagoon on Brine to the moon Drouth in one trip. Places are loaded while the ship is on its way.",
@@ -3844,27 +3784,6 @@
    "state": "planned",
    "system": "mining",
    "order": 2,
-   "history": [
-    {
-     "date": "2026-12-23",
-     "time": "00:45",
-     "to": "planned",
-     "text": "Added."
-    }
-   ],
-   "date": "2026-12-23",
-   "time": "00:45"
-  },
-  {
-   "id": "trading-between-ports",
-   "title": "Trading between ports",
-   "text": "Every port makes some goods and wants others. Buy crates where they are made and sell them where they are needed. Selling a lot lowers the price for a while, and valuable cargo attracts raiders.",
-   "state": "planned",
-   "system": "trade",
-   "order": 2,
-   "needs": [
-    "things-to-do-after-the-landing"
-   ],
    "history": [
     {
      "date": "2026-12-23",
@@ -4090,46 +4009,6 @@
    ],
    "date": "2026-12-23",
    "time": "09:27"
-  },
-  {
-   "id": "inventory-screen",
-   "title": "Inventory screen",
-   "text": "One screen for everything you carry and wear. You can put on and take off each piece of clothing, and the change is visible on your character. It shares one frame of tabs with jobs, ship and system view, and opens at any time without a stutter.",
-   "state": "in work",
-   "system": "menus",
-   "order": 1,
-   "steps": [
-    {
-     "text": "Rules for clothes and slots",
-     "done": true
-    },
-    {
-     "text": "Saving what you wear and carry",
-     "done": true
-    },
-    {
-     "text": "The page itself in the engine",
-     "done": false
-    },
-    {
-     "text": "Clothes that come off on the character",
-     "done": false
-    },
-    {
-     "text": "Opens without a stutter",
-     "done": false
-    }
-   ],
-   "history": [
-    {
-     "date": "2026-12-23",
-     "time": "09:45",
-     "to": "in work",
-     "text": "Added."
-    }
-   ],
-   "date": "2026-12-23",
-   "time": "09:45"
   },
   {
    "id": "a-detailed-face-for-the-player",
@@ -5100,7 +4979,7 @@
   {
    "id": "mining-crafting-upgrades-and-trading",
    "title": "Crafting and upgrades",
-   "text": "This is about what you do with the ore you bring home. Cutting rock stays as it is. A furnace in the ship melts the ore, and you make parts by hand. Blueprints are found in wrecks, bought, or learned by taking devices apart. The cutter, suit, gun and ship get sockets for devices, and you can see each device on the model. The picture shows the furnace pouring steel in the engine. It joins the project together with the new inventory. Still open: the skin on the liquid metal looks too even, and it needs more sparks. Nothing of this is in a build yet.",
+   "text": "This is about what you do with the ore you bring home. Cutting rock stays as it is. A furnace in the ship melts the ore, and you make parts by hand. Blueprints are found in wrecks, bought, or learned by taking devices apart. The cutter, suit, gun and ship get sockets for devices, and you can see each device on the model. The furnace and crafting are in the project since 6:14 PM, not in a playable build yet. The picture shows the furnace pouring steel in the engine. Still open: the skin on the liquid metal looks too even, and it needs more sparks.",
    "state": "testing",
    "system": "mining",
    "build": "8",
@@ -5672,7 +5551,7 @@
   {
    "id": "system-view",
    "title": "System view",
-   "text": "A live view of the whole planetary system, from the black hole down to a single landing place. It shows your course, prices, news and places nobody has explored yet. The camera sits low and close, so near worlds are huge and far ones small, with the black hole behind them. Three previews exist, and one of them will be picked.",
+   "text": "A live view of the whole planetary system, from the black hole down to a single landing place. It shows your course, prices, news and places nobody has explored yet. The camera sits low and close, so near worlds are huge and far ones small, with the black hole behind them. Three previews exist, and one of them will be picked. A clearer start and movement at the destination are being drawn; there is no new film yet.",
    "state": "in work",
    "system": "menus",
    "order": 2,
@@ -6429,6 +6308,171 @@
    ],
    "date": "2026-12-23",
    "time": "16:24"
+  },
+  {
+   "id": "inventory-screen",
+   "title": "Inventory screen",
+   "text": "One screen for everything you carry and wear. You can put on and take off each piece of clothing. It shares one frame of tabs with jobs, ship and system view, and opens at any time without a stutter. The page is in the project since 6:14 PM, and the next build brings it. Still missing: icons for the boots, shorts and jetpack, and some names and colors.",
+   "state": "testing",
+   "system": "menus",
+   "order": 1,
+   "kind": "engine",
+   "alt": "The inventory page in the engine: the dressed character holding a gun on the left, and lists of worn clothes, guns, tools and carried goods on the right",
+   "steps": [
+    {
+     "text": "Rules for clothes and slots",
+     "done": true
+    },
+    {
+     "text": "Saving what you wear and carry",
+     "done": true
+    },
+    {
+     "text": "The page itself in the engine",
+     "done": true
+    },
+    {
+     "text": "Clothes that come off on the character",
+     "done": false
+    },
+    {
+     "text": "Opens without a stutter",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-23",
+     "time": "09:45",
+     "to": "in work",
+     "text": "Added."
+    },
+    {
+     "date": "2026-12-23",
+     "time": "18:14",
+     "to": "in work",
+     "text": "Done: The page itself in the engine."
+    },
+    {
+     "date": "2026-12-23",
+     "time": "18:15",
+     "to": "testing",
+     "text": "Merged into the main project at 6:14 PM on December 23. Not in a playable build yet."
+    }
+   ],
+   "date": "2026-12-23",
+   "time": "18:15",
+   "picture": {
+    "name": "inventory-screen",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1080
+   },
+   "look": "29a30f85e681",
+   "shown": "2026-12-23",
+   "shown_time": "18:15"
+  },
+  {
+   "id": "jobs-at-the-counter-and-by-radio",
+   "title": "Jobs at the counter and by radio",
+   "text": "There are always three open jobs: bring a certain ore, open a wreck, clear a camp or find out what happened to somebody. Each one names a real place, and a finished job is replaced by a new one. In the project since 6:14 PM, not in a playable build yet.",
+   "state": "testing",
+   "system": "trade",
+   "build": "8",
+   "order": 1,
+   "history": [
+    {
+     "date": "2026-12-22",
+     "time": "23:30",
+     "to": "planned",
+     "text": "Added."
+    },
+    {
+     "date": "2026-12-23",
+     "time": "18:15",
+     "to": "testing",
+     "text": "Merged into the main project at 6:14 PM on December 23. Not in a playable build yet."
+    }
+   ],
+   "date": "2026-12-23",
+   "time": "18:15"
+  },
+  {
+   "id": "things-to-do-after-the-landing",
+   "title": "Places and jobs after the landing",
+   "text": "This is about where you go and why. Build 7 has a scanner and four places between 0.5 and 7 km from the landing pad, each with something different to cut or carry home. Jobs from the trader are in the project and come with the next build. Then more places, and gear that lets you into places you cannot reach at first. A second ship is something to save up for. By our calculation it takes about two and a half hours of play.",
+   "state": "in work",
+   "system": "play",
+   "build": "8",
+   "order": 1,
+   "steps": [
+    {
+     "text": "Scanner",
+     "done": true
+    },
+    {
+     "text": "Four places to visit",
+     "done": true
+    },
+    {
+     "text": "Jobs at the counter and by radio",
+     "done": true
+    },
+    {
+     "text": "More places",
+     "done": false
+    },
+    {
+     "text": "Gear that opens new places",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-22",
+     "time": "23:30",
+     "to": "in work",
+     "text": "Added."
+    },
+    {
+     "date": "2026-12-23",
+     "time": "18:15",
+     "to": "in work",
+     "text": "Done: Jobs at the counter and by radio."
+    }
+   ],
+   "date": "2026-12-23",
+   "time": "18:15"
+  },
+  {
+   "id": "trading-between-ports",
+   "title": "Trading between ports",
+   "text": "Every port makes some goods and wants others. Buy crates where they are made and sell them where they are needed. Selling a lot lowers the price for a while, and valuable cargo attracts raiders. A first version is in the project since 6:14 PM, not in a playable build yet.",
+   "state": "testing",
+   "system": "trade",
+   "order": 2,
+   "needs": [
+    "things-to-do-after-the-landing"
+   ],
+   "history": [
+    {
+     "date": "2026-12-23",
+     "time": "00:45",
+     "to": "planned",
+     "text": "Added."
+    },
+    {
+     "date": "2026-12-23",
+     "time": "18:15",
+     "to": "testing",
+     "text": "Merged into the main project at 6:14 PM on December 23. Not in a playable build yet."
+    }
+   ],
+   "date": "2026-12-23",
+   "time": "18:15"
   }
  ],
  "number": [

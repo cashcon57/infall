@@ -1,7 +1,7 @@
 {
   "id": "things-to-do-after-the-landing",
   "title": "Places and jobs after the landing",
-  "text": "This is about where you go and why. Build 7 has a scanner and four places between 0.5 and 7 km from the landing pad, each with something different to cut or carry home. Jobs from the trader come next, then more places, and gear that lets you into places you cannot reach at first. A second ship is something to save up for. By our calculation it takes about two and a half hours of play.",
+  "text": "This is about where you go and why. Build 7 has a scanner and four places between 0.5 and 7 km from the landing pad, each with something different to cut or carry home. Jobs from the trader are in the project and come with the next build. Then more places, and gear that lets you into places you cannot reach at first. A second ship is something to save up for. By our calculation it takes about two and a half hours of play.",
   "state": "in work",
   "system": "play",
   "build": "8",
@@ -17,7 +17,7 @@
     },
     {
       "text": "Jobs at the counter and by radio",
-      "done": false
+      "done": true
     },
     {
       "text": "More places",
@@ -34,8 +34,14 @@
       "time": "23:30",
       "to": "in work",
       "text": "Added."
+    },
+    {
+      "date": "2026-12-23",
+      "time": "18:15",
+      "to": "in work",
+      "text": "Done: Jobs at the counter and by radio."
     }
   ],
-  "date": "2026-12-22",
-  "time": "23:30"
+  "date": "2026-12-23",
+  "time": "18:15"
 }

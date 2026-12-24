@@ -1,7 +1,7 @@
 {
   "id": "system-view",
   "title": "System view",
-  "text": "A live view of the whole planetary system, from the black hole down to a single landing place. It shows your course, prices, news and places nobody has explored yet. The camera sits low and close, so near worlds are huge and far ones small, with the black hole behind them. Three previews exist, and one of them will be picked.",
+  "text": "A live view of the whole planetary system, from the black hole down to a single landing place. It shows your course, prices, news and places nobody has explored yet. The camera sits low and close, so near worlds are huge and far ones small, with the black hole behind them. Three previews exist, and one of them will be picked. A clearer start and movement at the destination are being drawn; there is no new film yet.",
   "state": "in work",
   "system": "menus",
   "order": 2,
