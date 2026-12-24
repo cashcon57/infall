@@ -3279,7 +3279,7 @@
   {
    "id": "weightless-casino",
    "title": "Weightless casino",
-   "text": "An abandoned casino station in zero gravity. Chips, glasses and furniture float through the rooms, guns push you backward, and some rooms have a lever that turns gravity on. Inspired by The Almagest in Starfield.",
+   "text": "An abandoned casino station in zero gravity. Chips, glasses and furniture float through the rooms, guns push you backward, and some rooms have a lever that turns gravity on.",
    "state": "idea",
    "system": "rooms",
    "order": 3,
@@ -5645,12 +5645,12 @@
   {
    "id": "a-better-shape-for-your-ship",
    "title": "A better shape for your ship",
-   "text": "The yellow recovery ship you start with gets a curved hull, 45.7 metres long, with a crane on its back and a hold that people can walk into. Its name and paint stay. The picture is a render of the finished model, not the game. Next it goes into the engine and learns to land.",
+   "text": "The yellow recovery ship you start with gets a curved hull, 45.7 metres long, with a crane on its back and a hold that people can walk into. Its name and paint stay. The picture is from the second round, made in Blender, not the game. The import into the engine has begun. The new hull reaches the game after the next build.",
    "state": "in work",
    "system": "ships",
    "order": 1,
    "kind": "mockup",
-   "alt": "The dark outline of the new ship with its crane on a sand plain, under the bright disc around the black hole",
+   "alt": "The yellow ship with a glass cockpit, a large engine, a crane arm and the name Second Mortgage, on red sand under a hazy cloudy sky",
    "steps": [
     {
      "text": "Three different outlines",
@@ -5691,12 +5691,12 @@
      960,
      1920
     ],
-    "w": 2553,
-    "h": 1436
+    "w": 1920,
+    "h": 1080
    },
-   "look": "bde4ff839932",
+   "look": "4c058b6157c4",
    "shown": "2026-12-23",
-   "shown_time": "17:43"
+   "shown_time": "18:28"
   },
   {
    "id": "a-device-that-heals-wounds",
