@@ -1,0 +1,21 @@
+{
+  "id": "ship-over-clear-water",
+  "date": "2026-12-24",
+  "time": "00:41",
+  "kind": "engine",
+  "where": "test",
+  "system": "land",
+  "card": "a-second-world-brine",
+  "mark": "work",
+  "title": "The ship over clear water",
+  "text": "A test scene at the lagoon. Not in the main project yet.",
+  "picture": {
+    "name": "ship-over-clear-water",
+    "widths": [
+      960
+    ],
+    "w": 960,
+    "h": 540
+  },
+  "alt": "A yellow cargo ship hovering over clear turquoise water and a small sandbank under white clouds"
+}

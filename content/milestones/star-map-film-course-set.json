@@ -1,0 +1,26 @@
+{
+  "id": "star-map-film-course-set",
+  "date": "2026-12-24",
+  "time": "00:41",
+  "kind": "engine",
+  "where": "test",
+  "system": "menus",
+  "mark": "work",
+  "title": "The star map in motion",
+  "text": "Opening the map and setting a course. The film is two recordings with a short fade between them and has no sound. Not in the main project yet.",
+  "picture": {
+    "name": "star-map-film-course-set",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1200
+  },
+  "alt": "The star map: a black hole with its disc, named worlds with their distances and a course set to Drouth",
+  "video": {
+    "name": "star-map-film-course-set",
+    "w": 1280,
+    "h": 800
+  }
+}

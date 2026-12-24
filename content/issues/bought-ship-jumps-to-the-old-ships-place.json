@@ -8,5 +8,8 @@
   "plan": "A fix is built and comes with the new flying.",
   "date": "2026-12-23",
   "time": "23:36",
-  "state": "open"
+  "state": "solved",
+  "solved": "2026-12-24",
+  "solved_time": "00:40",
+  "how": "A bought ship now stays where it stands. In the main project with the new flying, playable with build 8."
 }

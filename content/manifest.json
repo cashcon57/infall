@@ -2682,7 +2682,10 @@
    "plan": "A fix is built and comes with the new flying.",
    "date": "2026-12-23",
    "time": "23:36",
-   "state": "open"
+   "state": "solved",
+   "solved": "2026-12-24",
+   "solved_time": "00:40",
+   "how": "A bought ship now stays where it stands. In the main project with the new flying, playable with build 8."
   },
   {
    "id": "wrong-thing-picked-at-the-counter",
@@ -2694,7 +2697,10 @@
    "plan": "A fix is built and comes with the new flying.",
    "date": "2026-12-23",
    "time": "23:36",
-   "state": "open"
+   "state": "solved",
+   "solved": "2026-12-24",
+   "solved_time": "00:40",
+   "how": "At the counter you now pick what you look at in the picture. In the main project with the new flying, playable with build 8."
   },
   {
    "id": "taking-off-the-jacket-changes-only-the-list",
@@ -2729,7 +2735,7 @@
    "title": "The land turned flat brown while climbing",
    "wrong": "A small rest of ground fog stayed on while climbing and hid the land behind flat brown.",
    "seen": "In the view from space.",
-   "plan": "Found and cured in code. New pictures are still to come.",
+   "plan": "Fixed in pictures taken from 1 to 14 miles (2 to 22 km) up. From 435 miles (700 km) the ground is still too pink. Not in the main project yet.",
    "state": "open"
   },
   {
@@ -2741,7 +2747,7 @@
    "title": "From space the planet showed crumbs instead of clouds",
    "wrong": "Since December 23, 10:57 PM, the wide cloud layer was switched off whenever the clouds near the ground were on, so the planet showed crumbs instead of long streaks and a cyclone.",
    "seen": "In the main project. Build 8a does not have this fault.",
-   "plan": "Found and cured in code. New pictures are still to come.",
+   "plan": "Fixed in pictures taken from 1 to 14 miles (2 to 22 km) up. Not in the main project yet.",
    "state": "open"
   }
  ],
@@ -10295,7 +10301,7 @@
    "mark": "new",
    "system": "ships",
    "title": "A stand for selling your ship",
-   "text": "The papers for selling a ship have their own stand beside the trader's stall, so they no longer sit on the counter. Buying a ship is now saved and checked. In the main project and playable with the next build. Still open: a bought ship can jump to the old ship's place if you have never flown, and at the counter the wrong thing can be picked when the trader stands in the middle of the picture. The shadows are also too purple.",
+   "text": "The papers for selling a ship have their own stand beside the trader's stall, so they no longer sit on the counter. Buying a ship is now saved and checked. In the main project and playable with the next build. The bought ship jumping and the wrong pick at the counter are fixed since. The shadows are still too purple.",
    "picture": {
     "name": "sell-a-ship-stand",
     "widths": [
@@ -10518,14 +10524,14 @@
   {
    "id": "ship-tilts-to-move",
    "date": "2026-12-24",
-   "time": "00:33",
+   "time": "00:40",
    "kind": "engine",
    "where": "test",
    "system": "flight",
    "card": "take-off-and-landing-that-feel-flown",
-   "mark": "work",
-   "title": "The ship now tilts to move",
-   "text": "The ship tilts to move, raises its nose to brake and comes down within about 0.3 m (1 ft) of the spot it left, with 35 tests passed. It is being added to the main project now. The film has no sound; \"before\" is today's build switched to the old flying. Still weak: the last 5 m (16 ft) of the landing are slow, and the sway is hardly visible.",
+   "mark": "better",
+   "title": "New flying: the ship tilts to move",
+   "text": "In the main project and playable with build 8. The ship tilts to move, raises its nose to brake and comes down within about 0.3 m (1 ft) of the spot it left. Boost and fall drive have their own keys, a bought ship stays where it stands, and at the trader's counter you now pick what you look at. All landing tests passed. The film has no sound; \"before\" is build 8a's flying. Still weak: the last 5 m (16 ft) of the landing are slow, and the sway is hardly visible. A quicker last part with one foot down first is written, not yet in the engine.",
    "picture": {
     "name": "ship-tilts-to-move",
     "widths": [
@@ -10540,6 +10546,74 @@
     "name": "ship-tilts-to-move",
     "w": 1280,
     "h": 720
+   }
+  },
+  {
+   "id": "climb-out-of-drouth-14-km",
+   "date": "2026-12-24",
+   "time": "00:41",
+   "kind": "engine",
+   "where": "test",
+   "system": "sky",
+   "mark": "work",
+   "title": "The climb out of Drouth, from 9 miles (14 km)",
+   "text": "In pictures from 1 to 14 miles (2 to 22 km) both faults in the view from above are gone: the wide clouds are back and the flat brown is no longer there. From 435 miles (700 km) the ground is still too pink. Not in the main project yet.",
+   "picture": {
+    "name": "climb-out-of-drouth-14-km",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1200
+   },
+   "alt": "The curved edge of a world with streaked clouds in blue and violet under a huge black hole with an orange disc"
+  },
+  {
+   "id": "ship-over-clear-water",
+   "date": "2026-12-24",
+   "time": "00:41",
+   "kind": "engine",
+   "where": "test",
+   "system": "land",
+   "card": "a-second-world-brine",
+   "mark": "work",
+   "title": "The ship over clear water",
+   "text": "A test scene at the lagoon. Not in the main project yet.",
+   "picture": {
+    "name": "ship-over-clear-water",
+    "widths": [
+     960
+    ],
+    "w": 960,
+    "h": 540
+   },
+   "alt": "A yellow cargo ship hovering over clear turquoise water and a small sandbank under white clouds"
+  },
+  {
+   "id": "star-map-film-course-set",
+   "date": "2026-12-24",
+   "time": "00:41",
+   "kind": "engine",
+   "where": "test",
+   "system": "menus",
+   "mark": "work",
+   "title": "The star map in motion",
+   "text": "Opening the map and setting a course. The film is two recordings with a short fade between them and has no sound. Not in the main project yet.",
+   "picture": {
+    "name": "star-map-film-course-set",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1200
+   },
+   "alt": "The star map: a black hole with its disc, named worlds with their distances and a course set to Drouth",
+   "video": {
+    "name": "star-map-film-course-set",
+    "w": 1280,
+    "h": 800
    }
   }
  ]

@@ -1,0 +1,21 @@
+{
+  "id": "climb-out-of-drouth-14-km",
+  "date": "2026-12-24",
+  "time": "00:41",
+  "kind": "engine",
+  "where": "test",
+  "system": "sky",
+  "mark": "work",
+  "title": "The climb out of Drouth, from 9 miles (14 km)",
+  "text": "In pictures from 1 to 14 miles (2 to 22 km) both faults in the view from above are gone: the wide clouds are back and the flat brown is no longer there. From 435 miles (700 km) the ground is still too pink. Not in the main project yet.",
+  "picture": {
+    "name": "climb-out-of-drouth-14-km",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1200
+  },
+  "alt": "The curved edge of a world with streaked clouds in blue and violet under a huge black hole with an orange disc"
+}

@@ -7,6 +7,6 @@
   "title": "From space the planet showed crumbs instead of clouds",
   "wrong": "Since December 23, 10:57 PM, the wide cloud layer was switched off whenever the clouds near the ground were on, so the planet showed crumbs instead of long streaks and a cyclone.",
   "seen": "In the main project. Build 8a does not have this fault.",
-  "plan": "Found and cured in code. New pictures are still to come.",
+  "plan": "Fixed in pictures taken from 1 to 14 miles (2 to 22 km) up. Not in the main project yet.",
   "state": "open"
 }

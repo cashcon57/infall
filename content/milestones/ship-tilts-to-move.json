@@ -1,14 +1,14 @@
 {
   "id": "ship-tilts-to-move",
   "date": "2026-12-24",
-  "time": "00:33",
+  "time": "00:40",
   "kind": "engine",
   "where": "test",
   "system": "flight",
   "card": "take-off-and-landing-that-feel-flown",
-  "mark": "work",
-  "title": "The ship now tilts to move",
-  "text": "The ship tilts to move, raises its nose to brake and comes down within about 0.3 m (1 ft) of the spot it left, with 35 tests passed. It is being added to the main project now. The film has no sound; \"before\" is today's build switched to the old flying. Still weak: the last 5 m (16 ft) of the landing are slow, and the sway is hardly visible.",
+  "mark": "better",
+  "title": "New flying: the ship tilts to move",
+  "text": "In the main project and playable with build 8. The ship tilts to move, raises its nose to brake and comes down within about 0.3 m (1 ft) of the spot it left. Boost and fall drive have their own keys, a bought ship stays where it stands, and at the trader's counter you now pick what you look at. All landing tests passed. The film has no sound; \"before\" is build 8a's flying. Still weak: the last 5 m (16 ft) of the landing are slow, and the sway is hardly visible. A quicker last part with one foot down first is written, not yet in the engine.",
   "picture": {
     "name": "ship-tilts-to-move",
     "widths": [
