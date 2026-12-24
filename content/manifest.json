@@ -5563,46 +5563,6 @@
    "shown_time": "12:10"
   },
   {
-   "id": "glowing-surf",
-   "title": "Glowing surf",
-   "text": "At night, tiny life in the water glows blue wherever the water breaks: on wave crests, along the edge that runs up the beach, around rocks, behind anything that moves and in a ring under a landing ship. Calm water stays black. Wet sand sparks under each step, and the footprint fades behind you. The lagoon on Brine gets it first, as the start of life under water.",
-   "state": "planned",
-   "system": "wildlife",
-   "order": 2,
-   "needs": [
-    "a-second-world-brine",
-    "birds-fish-and-a-large-sea-animal"
-   ],
-   "steps": [
-    {
-     "text": "Water that glows where it is torn",
-     "done": false
-    },
-    {
-     "text": "Light from the glow on rocks and skin",
-     "done": false
-    },
-    {
-     "text": "Wet sand that sparks under each step",
-     "done": false
-    },
-    {
-     "text": "At most 0.3 ms per frame",
-     "done": false
-    }
-   ],
-   "history": [
-    {
-     "date": "2026-12-23",
-     "time": "12:11",
-     "to": "planned",
-     "text": "Added."
-    }
-   ],
-   "date": "2026-12-23",
-   "time": "12:11"
-  },
-  {
    "id": "system-view",
    "title": "System view",
    "text": "A live view of the whole planetary system, from the black hole down to a single landing place. It shows your course, prices, news and places nobody has explored yet. The camera sits low and close, so near worlds are huge and far ones small, with the black hole behind them. The map now runs in the game engine, and the picture is from there. In the engine the opening now has one big rock, dust and the ring instead of static. Still open: the movement at the end is being made stronger, and the land of the planets needs work up close.",
@@ -7025,6 +6985,52 @@
    ],
    "date": "2026-12-23",
    "time": "23:31"
+  },
+  {
+   "id": "glowing-surf",
+   "title": "Glowing surf",
+   "text": "At night, tiny life in the water glows blue wherever the water breaks: on wave crests, along the edge that runs up the beach, around rocks, behind anything that moves and in a ring under a landing ship. Calm water stays black. Wet sand sparks under each step, and the footprint fades behind you. The lagoon on Brine gets it first, as the start of life under water.",
+   "state": "in work",
+   "system": "wildlife",
+   "order": 2,
+   "needs": [
+    "a-second-world-brine",
+    "birds-fish-and-a-large-sea-animal"
+   ],
+   "steps": [
+    {
+     "text": "Water that glows where it is torn",
+     "done": false
+    },
+    {
+     "text": "Light from the glow on rocks and skin",
+     "done": false
+    },
+    {
+     "text": "Wet sand that sparks under each step",
+     "done": false
+    },
+    {
+     "text": "At most 0.3 ms per frame",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-23",
+     "time": "12:11",
+     "to": "planned",
+     "text": "Added."
+    },
+    {
+     "date": "2026-12-23",
+     "time": "23:57",
+     "to": "in work",
+     "text": "The blue glow where someone wades works in the test scene."
+    }
+   ],
+   "date": "2026-12-23",
+   "time": "23:57"
   }
  ],
  "number": [

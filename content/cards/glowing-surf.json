@@ -2,7 +2,7 @@
   "id": "glowing-surf",
   "title": "Glowing surf",
   "text": "At night, tiny life in the water glows blue wherever the water breaks: on wave crests, along the edge that runs up the beach, around rocks, behind anything that moves and in a ring under a landing ship. Calm water stays black. Wet sand sparks under each step, and the footprint fades behind you. The lagoon on Brine gets it first, as the start of life under water.",
-  "state": "planned",
+  "state": "in work",
   "system": "wildlife",
   "order": 2,
   "needs": [
@@ -33,8 +33,14 @@
       "time": "12:11",
       "to": "planned",
       "text": "Added."
+    },
+    {
+      "date": "2026-12-23",
+      "time": "23:57",
+      "to": "in work",
+      "text": "The blue glow where someone wades works in the test scene."
     }
   ],
   "date": "2026-12-23",
-  "time": "12:11"
+  "time": "23:57"
 }
