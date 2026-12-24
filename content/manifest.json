@@ -2982,7 +2982,17 @@
    "text": "Bodies stay where they fell and stiffen over time. Blood dries, cracks and sticks to boots. When you come back hours later, the place still shows what happened.",
    "state": "planned",
    "system": "gore",
-   "order": 3,
+   "order": 2,
+   "steps": [
+    {
+     "text": "Dead bodies keep their weight when someone walks into them",
+     "done": false
+    },
+    {
+     "text": "Stains match the blood that flew and do not vanish while you are there",
+     "done": false
+    }
+   ],
    "history": [
     {
      "date": "2026-12-22",
@@ -3172,6 +3182,10 @@
     },
     {
      "text": "Clothes that tear",
+     "done": false
+    },
+    {
+     "text": "Every shot leaves its own hole instead of one large area",
      "done": false
     }
    ],
