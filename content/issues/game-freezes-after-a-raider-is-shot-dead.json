@@ -4,8 +4,8 @@
   "priority": "high",
   "title": "The game froze for two minutes after a raider died",
   "wrong": "A raider who was shot dead froze the game for about two minutes.",
-  "seen": "In one of three test evenings.",
-  "plan": "The cause is not known yet. It is being looked into, and the next build waits for it.",
+  "seen": "In the one full test run made since the new raiders and their new behaviour landed.",
+  "plan": "The cause is not known yet. The length of the freeze, about two minutes, is an estimate from the log. Test runs now fail when one picture takes over two seconds. It is being looked into, and the next build waits for it.",
   "date": "2026-12-23",
   "time": "23:46",
   "state": "open"
