@@ -1,12 +1,12 @@
 {
   "id": "a-second-world-brine",
   "title": "A second world: Brine",
-  "text": "A lagoon with limestone towers. The black hole is the only sun here, and the shore has plants and rocks. The picture is from the engine, and this is not in a playable build yet. Known and being fixed: one rock pillar does not touch the water properly, and the sand ripples are too large.",
+  "text": "A lagoon with limestone towers. The black hole is the only sun here, and the shore has plants and rocks. The picture is from the engine; this is not in the main project or a playable build yet. Known faults: the big cliff on the right and the rock towers have no mirror image in the water, and the mirror image of the wall has a few turquoise gaps, which are being checked.",
   "state": "in work",
   "system": "land",
   "order": 1,
   "kind": "engine",
-  "alt": "A lagoon with many green limestone towers and sandbanks under a black hole with a bright ring",
+  "alt": "A wide lagoon with sandbanks, cliffs and rock towers under a large black hole with a bright ring in a blue sky",
   "steps": [
     {
       "text": "First test images in the engine",
@@ -52,7 +52,7 @@
     "w": 1920,
     "h": 1200
   },
-  "look": "c372741f948b",
+  "look": "3dd5ad2ad4f2",
   "shown": "2026-12-23",
-  "shown_time": "22:45"
+  "shown_time": "23:18"
 }
