@@ -1,12 +1,12 @@
 {
   "id": "system-view",
   "title": "System view",
-  "text": "A live view of the whole planetary system, from the black hole down to a single landing place. It shows your course, prices, news and places nobody has explored yet. The camera sits low and close, so near worlds are huge and far ones small, with the black hole behind them. Three previews exist, and one of them will be picked. A clearer start and movement at the destination are being drawn; there is no new film yet.",
+  "text": "A live view of the whole planetary system, from the black hole down to a single landing place. It shows your course, prices, news and places nobody has explored yet. The camera sits low and close, so near worlds are huge and far ones small, with the black hole behind them. The map now runs in the game engine, and the picture is from there. Still open: the opening inside the engine is less clear than in the film made outside it, and the land of the planets needs work up close.",
   "state": "in work",
   "system": "menus",
   "order": 2,
-  "kind": "mockup",
-  "alt": "Map view from low above the disc: the ocean world Brine large in front on the left, the black hole with its bright ring behind, four other worlds with names and distances, and a yellow course across the sky",
+  "kind": "engine",
+  "alt": "The star map: the black hole with its orange disc, rings, a belt of rocks and six named worlds with their distances",
   "steps": [
     {
       "text": "Code for orbits and course compiles",
@@ -88,7 +88,7 @@
     "w": 1920,
     "h": 1200
   },
-  "look": "beab6fdcab35",
+  "look": "9e5c4d67e9a0",
   "shown": "2026-12-23",
-  "shown_time": "12:28"
+  "shown_time": "19:45"
 }
