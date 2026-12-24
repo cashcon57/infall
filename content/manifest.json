@@ -2624,7 +2624,7 @@
    "title": "Smeared stripes on the planet seen from orbit",
    "wrong": "From orbit the planet's surface shows smeared stripes.",
    "seen": "In build 8a, looking down from orbit.",
-   "plan": "Corrected 10:47 PM: in a test the ribbons and arcs are gone, because the ground is drawn in finer pieces from far away. A haze setting that took the air away has been taken out again. New pictures follow. Not in a playable build.",
+   "plan": "Corrected 10:47 PM: in a test the ribbons and arcs are gone, because the ground is drawn in finer pieces from far away. A haze setting that took the air away has been taken out again. Newer pictures with air are on the Progress page. Not in a playable build.",
    "time": "20:46",
    "date": "2026-12-23",
    "state": "in work"
@@ -9574,10 +9574,12 @@
   {
    "id": "planet-from-orbit-after-repair",
    "system": "land",
-   "mark": "fixed",
+   "mark": "none",
    "kind": "engine",
    "where": "test",
-   "before": "planet-from-orbit-before-repair",
+   "card": "planets-that-look-real-from-orbit",
+   "date": "2026-12-23",
+   "time": "22:12",
    "title": "Repair: the desert planet seen from orbit",
    "alt": "The same view after the repair: orange ground with rock fields and thin clouds, without the haze of the air over it",
    "picture": {
@@ -9589,10 +9591,7 @@
     "w": 1920,
     "h": 1080
    },
-   "text": "Corrected 10:47 PM. Same spot, about 50 miles up. The ribbons and arcs on the ground are gone, because the ground is now drawn in finer pieces from far away. The haze setting had taken the air away by accident, so this after picture shows bare ground without atmosphere; that setting has been taken out again. New pictures with proper air and Drouth's own landscape follow. Not in a playable build.",
-   "card": "planets-that-look-real-from-orbit",
-   "date": "2026-12-23",
-   "time": "22:12"
+   "text": "Corrected 10:47 PM. Same spot, about 50 miles up. The ribbons and arcs on the ground are gone, because the ground is now drawn in finer pieces from far away. A haze setting had taken the air away by accident, so this picture shows bare ground without atmosphere; that setting has been taken out again."
   },
   {
    "id": "planet-from-orbit-before-repair",
@@ -9749,7 +9748,7 @@
    "time": "22:44",
    "system": "movement",
    "title": "The camera jumps far less inside the ship",
-   "text": "While walking through the ship, the largest jump from one picture to the next was 276 cm (9 ft) before and is 28 cm (11 in) now. Tests are green. A film follows.",
+   "text": "While walking through the ship, the largest jump from one picture to the next was 276 cm (9 ft) before. It is now between 19 and 36 cm (7 to 14 in), depending on the run. Tests are green. A film follows.",
    "mark": "better",
    "card": "a-camera-that-behaves-indoors"
   },
@@ -9894,27 +9893,6 @@
    "alt": "Eight pictures of the same desert landing pad: black hole rising, high in the sky, purple midday sky, red evening and dark night with lamps"
   },
   {
-   "id": "enemies-flank-and-find-paths",
-   "date": "2026-12-23",
-   "time": "23:02",
-   "system": "combat",
-   "mark": "work",
-   "kind": "engine",
-   "where": "test",
-   "title": "Enemies that come around your side",
-   "text": "Raiders are getting path finding, so they can walk around obstacles and flank you. This is going into the project now and is not in a playable build.",
-   "picture": {
-    "name": "enemies-flank-and-find-paths",
-    "widths": [
-     960,
-     1920
-    ],
-    "w": 1920,
-    "h": 1200
-   },
-   "alt": "Two armed raiders in worn armour and masks beside a market stall in red desert"
-  },
-  {
    "id": "faces-raider-goggles-hood",
    "date": "2026-12-23",
    "kind": "engine",
@@ -9961,6 +9939,99 @@
     "h": 1080
    },
    "alt": "A man's face with a knit cap and goggles pushed up, red cliffs behind"
+  },
+  {
+   "id": "drouth-canyon-from-200-km",
+   "date": "2026-12-23",
+   "kind": "engine",
+   "where": "test",
+   "time": "23:06",
+   "system": "land",
+   "mark": "none",
+   "card": "planets-that-look-real-from-orbit",
+   "title": "Drouth's rift from 124 miles (200 km)",
+   "text": "The rift and its side arms. The ground is still a little soft from this height, and the canyon walls have equally spaced notches.",
+   "picture": {
+    "name": "drouth-canyon-from-200-km",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1080
+   },
+   "alt": "A long branching canyon across an orange planet below a starry sky"
+  },
+  {
+   "id": "drouth-from-1500-km",
+   "date": "2026-12-23",
+   "kind": "engine",
+   "where": "test",
+   "time": "23:06",
+   "system": "land",
+   "mark": "none",
+   "card": "planets-that-look-real-from-orbit",
+   "title": "Drouth from 932 miles (1500 km)",
+   "text": "The whole planet inside its thin rings.",
+   "picture": {
+    "name": "drouth-from-1500-km",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1080
+   },
+   "alt": "A whole orange desert planet with swirling clouds inside thin rings"
+  },
+  {
+   "id": "drouth-its-own-landscape",
+   "date": "2026-12-23",
+   "kind": "engine",
+   "where": "test",
+   "time": "23:06",
+   "system": "land",
+   "mark": "better",
+   "before": "planet-from-orbit-before-repair",
+   "card": "planets-that-look-real-from-orbit",
+   "shows": [
+    "drouth-canyon-from-200-km",
+    "drouth-from-1500-km",
+    "planet-from-orbit-after-repair"
+   ],
+   "title": "Drouth has its own landscape from space",
+   "text": "A rift with side arms, the shores of a dried sea and ridges, all placed by hand. Seen from 435 miles (700 km), with the old light. Not in the main project yet. Known faults: the blue rim glows like neon, one patch of cloud has a straight cut edge, the canyon walls have equally spaced notches, and the ground is a little soft from 124 miles.",
+   "picture": {
+    "name": "drouth-its-own-landscape",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1080
+   },
+   "alt": "An orange desert planet with a branching rift, ridges and clouds, a blue rim and thin rings"
+  },
+  {
+   "id": "enemies-flank-and-find-paths",
+   "date": "2026-12-23",
+   "kind": "engine",
+   "where": "test",
+   "time": "23:06",
+   "system": "combat",
+   "mark": "better",
+   "title": "Raiders come around walls and flank you",
+   "text": "Raiders now find their way around walls and come at you from the side. This is in the main project, with 30 tests green, and is playable with the next build.",
+   "picture": {
+    "name": "enemies-flank-and-find-paths",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1200
+   },
+   "alt": "Two armed raiders in worn armour and masks beside a market stall in red desert"
   }
  ]
 }

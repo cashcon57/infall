@@ -1,13 +1,13 @@
 {
   "id": "enemies-flank-and-find-paths",
   "date": "2026-12-23",
-  "time": "23:02",
-  "system": "combat",
-  "mark": "work",
   "kind": "engine",
   "where": "test",
-  "title": "Enemies that come around your side",
-  "text": "Raiders are getting path finding, so they can walk around obstacles and flank you. This is going into the project now and is not in a playable build.",
+  "time": "23:06",
+  "system": "combat",
+  "mark": "better",
+  "title": "Raiders come around walls and flank you",
+  "text": "Raiders now find their way around walls and come at you from the side. This is in the main project, with 30 tests green, and is playable with the next build.",
   "picture": {
     "name": "enemies-flank-and-find-paths",
     "widths": [

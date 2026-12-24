@@ -1,0 +1,28 @@
+{
+  "id": "drouth-its-own-landscape",
+  "date": "2026-12-23",
+  "kind": "engine",
+  "where": "test",
+  "time": "23:06",
+  "system": "land",
+  "mark": "better",
+  "before": "planet-from-orbit-before-repair",
+  "card": "planets-that-look-real-from-orbit",
+  "shows": [
+    "drouth-canyon-from-200-km",
+    "drouth-from-1500-km",
+    "planet-from-orbit-after-repair"
+  ],
+  "title": "Drouth has its own landscape from space",
+  "text": "A rift with side arms, the shores of a dried sea and ridges, all placed by hand. Seen from 435 miles (700 km), with the old light. Not in the main project yet. Known faults: the blue rim glows like neon, one patch of cloud has a straight cut edge, the canyon walls have equally spaced notches, and the ground is a little soft from 124 miles.",
+  "picture": {
+    "name": "drouth-its-own-landscape",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1080
+  },
+  "alt": "An orange desert planet with a branching rift, ridges and clouds, a blue rim and thin rings"
+}

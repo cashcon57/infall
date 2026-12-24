@@ -1,0 +1,22 @@
+{
+  "id": "drouth-canyon-from-200-km",
+  "date": "2026-12-23",
+  "kind": "engine",
+  "where": "test",
+  "time": "23:06",
+  "system": "land",
+  "mark": "none",
+  "card": "planets-that-look-real-from-orbit",
+  "title": "Drouth's rift from 124 miles (200 km)",
+  "text": "The rift and its side arms. The ground is still a little soft from this height, and the canyon walls have equally spaced notches.",
+  "picture": {
+    "name": "drouth-canyon-from-200-km",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1080
+  },
+  "alt": "A long branching canyon across an orange planet below a starry sky"
+}

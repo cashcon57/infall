@@ -1,0 +1,22 @@
+{
+  "id": "drouth-from-1500-km",
+  "date": "2026-12-23",
+  "kind": "engine",
+  "where": "test",
+  "time": "23:06",
+  "system": "land",
+  "mark": "none",
+  "card": "planets-that-look-real-from-orbit",
+  "title": "Drouth from 932 miles (1500 km)",
+  "text": "The whole planet inside its thin rings.",
+  "picture": {
+    "name": "drouth-from-1500-km",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1080
+  },
+  "alt": "A whole orange desert planet with swirling clouds inside thin rings"
+}
