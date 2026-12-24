@@ -1,10 +1,12 @@
 {
   "id": "moodier-light-from-the-black-hole",
   "title": "Moodier light from the black hole",
-  "text": "The black hole is the only sun. Its light will come in low and from the brighter side of the ring, with long shadows, stronger contrast and deep orange against blue-violet shade.",
+  "text": "The black hole is the only sun. Its light will come in low and from the brighter side of the ring, with long shadows, stronger contrast and deep orange against blue-violet shade. The picture is a test on the first world and is not final.",
   "state": "in work",
   "system": "sky",
   "order": 1,
+  "kind": "engine",
+  "alt": "The player seen from behind on a plain with blowing sand, under the black hole and its orange disc",
   "steps": [
     {
       "text": "Brighter side of the ring as the main light",
@@ -36,5 +38,17 @@
     }
   ],
   "date": "2026-12-23",
-  "time": "12:29"
+  "time": "12:29",
+  "picture": {
+    "name": "moodier-light-from-the-black-hole",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1200
+  },
+  "look": "628d8c1b7f1a",
+  "shown": "2026-12-23",
+  "shown_time": "19:33"
 }

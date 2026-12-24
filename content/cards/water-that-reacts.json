@@ -1,10 +1,12 @@
 {
   "id": "water-that-reacts",
   "title": "Water that reacts",
-  "text": "People, crates and bullets make waves, and breaking waves flow around bodies and push them. A ship flying low presses a dish into the water, blows foam and spray outward, and leaves a wake at least 300 meters long. The waves reach the shore and come back. The first place for it is the lagoon on Brine.",
+  "text": "People, crates and bullets make waves, and breaking waves flow around bodies and push them. A ship flying low presses a dish into the water, blows foam and spray outward, and leaves a wake at least 300 meters long. The waves reach the shore and come back. The first place for it is the lagoon on Brine. The picture is from a test scene. The wake of the ship, a floating crate and the colors under water are fixed in calculation, and new pictures will follow.",
   "state": "in work",
   "system": "effects",
   "order": 1,
+  "kind": "engine",
+  "alt": "Clear turquoise water with wooden posts, a rock tower and the black hole on the horizon",
   "steps": [
     {
       "text": "A map of the shore that waves bounce off",
@@ -42,5 +44,17 @@
     }
   ],
   "date": "2026-12-23",
-  "time": "10:02"
+  "time": "10:02",
+  "picture": {
+    "name": "water-that-reacts",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1024
+  },
+  "look": "5500b6b9010c",
+  "shown": "2026-12-23",
+  "shown_time": "19:33"
 }

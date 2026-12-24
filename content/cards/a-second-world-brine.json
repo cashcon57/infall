@@ -1,10 +1,12 @@
 {
   "id": "a-second-world-brine",
   "title": "A second world: Brine",
-  "text": "A lagoon with limestone towers and the black hole on the horizon. The first test images from the engine show rocks, half of the plants, the water and the sky. The morning light, the wet edges at the shore and the reflections still need work, so we are not showing an image yet.",
+  "text": "A lagoon with limestone towers and the black hole on the horizon. The picture is from a test scene in the engine with the new water, which is in work. The morning light, the wet edges at the shore and the reflections still need work.",
   "state": "in work",
   "system": "land",
   "order": 1,
+  "kind": "engine",
+  "alt": "Turquoise water with sandbars and two tall rocks casting long shadows, seen from above",
   "steps": [
     {
       "text": "First test images in the engine",
@@ -40,5 +42,17 @@
     }
   ],
   "date": "2026-12-22",
-  "time": "23:29"
+  "time": "23:29",
+  "picture": {
+    "name": "a-second-world-brine",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1024
+  },
+  "look": "fb0a35926ccc",
+  "shown": "2026-12-23",
+  "shown_time": "19:33"
 }

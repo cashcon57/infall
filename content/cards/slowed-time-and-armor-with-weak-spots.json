@@ -1,7 +1,7 @@
 {
   "id": "slowed-time-and-armor-with-weak-spots",
   "title": "Slowed time and armor with weak spots",
-  "text": "Press both sticks to slow time for about eight seconds, on foot and in flight. Weak spots light up while time is slow. Where the air is thin, people wear thick plates that stop a bullet, and the narrow gaps between them are the places to hit.",
+  "text": "Press both sticks to slow time for about eight seconds, on foot and in flight. Weak spots light up while time is slow. Where the air is thin, people wear thick plates that stop a bullet, and the narrow gaps between them are the places to hit. Bullet holes in armor plates no longer have a dark ring around them; that is not in a playable build yet.",
   "state": "in work",
   "system": "combat",
   "order": 1,
