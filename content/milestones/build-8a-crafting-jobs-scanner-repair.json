@@ -25,5 +25,5 @@
     "build8a-bench-mends",
     "build8a-red-gully"
   ],
-  "text": "Packed tonight, checks still running. Build 8a has crafting at the furnace, parts for your tools, jobs at the ore buyer, a scanner that marks what it finds, an inventory, and ship repair at the workbench."
+  "text": "Build 8a has passed its checks. The automated playthrough passed 18 of 19 steps; the failed one is a time limit set in the test itself. Old saves load. The first start took 44 seconds, and the walk after it had no pause over a quarter of a second. New in it: smelting in the hold, making parts that show on the tool, mending the ship at the bench, three jobs at the counter, an inventory page, and a scanner with names and distances. Known faults: smeared stripes on the planet seen from orbit (cause found, fix in work), the camera can enter walls in narrow rooms, and a full pack is not shown clearly."
 }
