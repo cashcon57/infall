@@ -2592,6 +2592,18 @@
    "time": "11:41",
    "system": "gore",
    "card": "wounds-and-bleeding"
+  },
+  {
+   "id": "the-camera-can-enter-walls-in-narrow-rooms",
+   "category": "movement",
+   "priority": "medium",
+   "title": "The camera can enter walls in narrow rooms",
+   "wrong": "In narrow rooms the camera can go into a wall.",
+   "seen": "In build 8a.",
+   "plan": "Keep the camera inside the room.",
+   "time": "20:43",
+   "date": "2026-12-23",
+   "state": "open"
   }
  ],
  "card": [
