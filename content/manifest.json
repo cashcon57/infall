@@ -8262,6 +8262,28 @@
     "w": 1280,
     "h": 720
    }
+  },
+  {
+   "id": "menus-inventory-jobs-trade-furnace-merged",
+   "mark": "work",
+   "date": "2026-12-23",
+   "time": "18:14",
+   "title": "Inventory, jobs, trading and crafting are in the project",
+   "text": "The inventory page, jobs and gear, trading and the furnace with crafting were merged into the main project, and 77 tests pass. They are not in a playable build yet; the next build brings them. Still missing in the inventory: icons for the boots, shorts and jetpack, and some names and colors.",
+   "alt": "The inventory page in the engine: the dressed character holding a gun on the left, and lists of worn clothes, guns, tools and carried goods on the right",
+   "kind": "engine",
+   "system": "menus",
+   "card": "inventory-screen",
+   "where": "test",
+   "picture": {
+    "name": "menus-inventory-jobs-trade-furnace-merged",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1080
+   }
   }
  ]
 }
