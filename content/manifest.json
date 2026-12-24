@@ -2721,7 +2721,7 @@
    "title": "The game froze for two minutes after a raider died",
    "wrong": "A raider who was shot dead froze the game for about two minutes.",
    "seen": "In the one full test run made since the new raiders and their new behaviour landed.",
-   "plan": "The cause is not known yet. The length of the freeze, about two minutes, is an estimate from the log. Test runs now fail when one picture takes over two seconds, proven with a freeze made on purpose. It is being looked into, and the next build waits for it.",
+   "plan": "A likely cause of long stops after a raider dies is found and repaired (two sand boulders too detailed for physics), but it is not proven that this two minute freeze was the same thing. Its length is an estimate from the log. Test runs now fail when one picture takes over two seconds.",
    "date": "2026-12-23",
    "time": "23:46",
    "state": "open"
@@ -2748,6 +2748,30 @@
    "wrong": "Since December 23, 10:57 PM, the wide cloud layer was switched off whenever the clouds near the ground were on, so the planet showed crumbs instead of long streaks and a cyclone.",
    "seen": "In the main project. Build 8a does not have this fault.",
    "plan": "Fixed in pictures taken from 1 to 14 miles (2 to 22 km) up. Not in the main project yet.",
+   "state": "open"
+  },
+  {
+   "id": "a-dead-body-is-thrown-away-too-fast",
+   "category": "physics",
+   "priority": "medium",
+   "title": "Rarely a body is thrown away far too fast",
+   "wrong": "In about 2 of 540 test deaths the body was thrown away far too fast.",
+   "seen": "In testing.",
+   "plan": "Still being worked on.",
+   "date": "2026-12-24",
+   "time": "00:44",
+   "state": "open"
+  },
+  {
+   "id": "picture-stands-for-seconds-after-a-raider-dies",
+   "category": "performance",
+   "priority": "high",
+   "title": "The picture stands for seconds after a raider dies",
+   "wrong": "In one test evening the picture stood for 3 to 13 seconds at a time after a raider died.",
+   "seen": "In testing. The current playable build still has the old boulders.",
+   "plan": "Likely cause found: two sand boulders used their full 260,000 triangles for physics, so a man or a gun landing on one could stop the game. A test reproduced steps of 2.4 to 2.8 seconds; with the repaired boulders the longest step in the same scene is 10 milliseconds. The repair is in the main project since 12:14 AM.",
+   "date": "2026-12-24",
+   "time": "00:44",
    "state": "open"
   }
  ],

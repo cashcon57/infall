@@ -1,0 +1,12 @@
+{
+  "id": "picture-stands-for-seconds-after-a-raider-dies",
+  "category": "performance",
+  "priority": "high",
+  "title": "The picture stands for seconds after a raider dies",
+  "wrong": "In one test evening the picture stood for 3 to 13 seconds at a time after a raider died.",
+  "seen": "In testing. The current playable build still has the old boulders.",
+  "plan": "Likely cause found: two sand boulders used their full 260,000 triangles for physics, so a man or a gun landing on one could stop the game. A test reproduced steps of 2.4 to 2.8 seconds; with the repaired boulders the longest step in the same scene is 10 milliseconds. The repair is in the main project since 12:14 AM.",
+  "date": "2026-12-24",
+  "time": "00:44",
+  "state": "open"
+}

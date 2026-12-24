@@ -5,7 +5,7 @@
   "title": "The game froze for two minutes after a raider died",
   "wrong": "A raider who was shot dead froze the game for about two minutes.",
   "seen": "In the one full test run made since the new raiders and their new behaviour landed.",
-  "plan": "The cause is not known yet. The length of the freeze, about two minutes, is an estimate from the log. Test runs now fail when one picture takes over two seconds, proven with a freeze made on purpose. It is being looked into, and the next build waits for it.",
+  "plan": "A likely cause of long stops after a raider dies is found and repaired (two sand boulders too detailed for physics), but it is not proven that this two minute freeze was the same thing. Its length is an estimate from the log. Test runs now fail when one picture takes over two seconds.",
   "date": "2026-12-23",
   "time": "23:46",
   "state": "open"

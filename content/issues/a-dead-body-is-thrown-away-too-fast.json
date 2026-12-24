@@ -1,0 +1,12 @@
+{
+  "id": "a-dead-body-is-thrown-away-too-fast",
+  "category": "physics",
+  "priority": "medium",
+  "title": "Rarely a body is thrown away far too fast",
+  "wrong": "In about 2 of 540 test deaths the body was thrown away far too fast.",
+  "seen": "In testing.",
+  "plan": "Still being worked on.",
+  "date": "2026-12-24",
+  "time": "00:44",
+  "state": "open"
+}
