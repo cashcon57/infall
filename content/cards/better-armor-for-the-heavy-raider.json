@@ -1,0 +1,36 @@
+{
+  "id": "better-armor-for-the-heavy-raider",
+  "title": "Better armor for the heavy raider",
+  "text": "His helmet looks like a bucket and his plates look inflated. He gets armor that someone could have built from ship plate and mining gear, with thick edges, hinges, straps, a deep view slit and wear where metal rubs.",
+  "state": "in work",
+  "system": "people",
+  "order": 2,
+  "steps": [
+    {
+      "text": "Outline and construction",
+      "done": false
+    },
+    {
+      "text": "Helmet finished in a test render",
+      "done": false
+    },
+    {
+      "text": "Shoulders, chest and arms",
+      "done": false
+    },
+    {
+      "text": "In the game and fitted in every pose",
+      "done": false
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-23",
+      "time": "19:55",
+      "to": "in work",
+      "text": "Added."
+    }
+  ],
+  "date": "2026-12-23",
+  "time": "19:55"
+}
