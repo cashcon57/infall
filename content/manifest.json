@@ -2628,6 +2628,18 @@
    "time": "20:46",
    "date": "2026-12-23",
    "state": "in work"
+  },
+  {
+   "id": "lagoon-night-as-bright-as-an-overcast-day",
+   "category": "atmosphere",
+   "priority": "medium",
+   "title": "The lagoon at midnight is far too bright",
+   "wrong": "At midnight the light from the sky over the water was as bright as on an overcast day.",
+   "seen": "In tests of the lagoon, which is not in the main project yet.",
+   "plan": "The fault is found and a fix is being built.",
+   "date": "2026-12-23",
+   "time": "23:29",
+   "state": "open"
   }
  ],
  "card": [
@@ -10089,7 +10101,7 @@
    "card": "a-second-world-brine",
    "mark": "none",
    "title": "The cliff at the water",
-   "text": "A limestone wall and its mirror image. A few turquoise gaps in the mirror image are being checked.",
+   "text": "A limestone wall and its mirror image. The turquoise patches are bright sand seen through the shallow water.",
    "picture": {
     "name": "lagoon-cliff-at-the-water-night-build",
     "widths": [
@@ -10115,7 +10127,7 @@
     "lagoon-cliff-at-the-water-night-build"
    ],
    "title": "The lagoon in daylight",
-   "text": "Daylight, with the black hole over the sea. Not in the main project yet. Known faults: the big cliff on the right and the rock towers have no mirror image in the water, and the mirror image of the wall has a few turquoise gaps, which are being checked.",
+   "text": "Daylight, with the black hole over the sea. Not in the main project yet. Known fault: the big cliff on the right and the rock towers have no mirror image in the water.",
    "picture": {
     "name": "lagoon-wide-daylight",
     "widths": [

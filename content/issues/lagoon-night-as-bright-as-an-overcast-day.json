@@ -1,0 +1,12 @@
+{
+  "id": "lagoon-night-as-bright-as-an-overcast-day",
+  "category": "atmosphere",
+  "priority": "medium",
+  "title": "The lagoon at midnight is far too bright",
+  "wrong": "At midnight the light from the sky over the water was as bright as on an overcast day.",
+  "seen": "In tests of the lagoon, which is not in the main project yet.",
+  "plan": "The fault is found and a fix is being built.",
+  "date": "2026-12-23",
+  "time": "23:29",
+  "state": "open"
+}
