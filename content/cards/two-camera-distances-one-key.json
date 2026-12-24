@@ -1,0 +1,43 @@
+{
+  "id": "two-camera-distances-one-key",
+  "title": "Two camera distances, one key",
+  "text": "A tap on V or D-pad left switches between a wide view and a close one while walking. Holding the same key shows the world through your own eyes. The game remembers the choice.",
+  "state": "in work",
+  "system": "movement",
+  "build": "8",
+  "order": 1,
+  "steps": [
+    {
+      "text": "tap switches wide and close with a short glide",
+      "done": false
+    },
+    {
+      "text": "hold shows your own eyes",
+      "done": false
+    },
+    {
+      "text": "aiming and sprinting follow the chosen view",
+      "done": false
+    },
+    {
+      "text": "the choice is saved",
+      "done": false
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-23",
+      "time": "19:35",
+      "to": "planned",
+      "text": "Added."
+    },
+    {
+      "date": "2026-12-23",
+      "time": "19:35",
+      "to": "in work",
+      "text": "The switch is being built, with its own test."
+    }
+  ],
+  "date": "2026-12-23",
+  "time": "19:35"
+}

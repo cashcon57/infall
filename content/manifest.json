@@ -5690,12 +5690,12 @@
   {
    "id": "a-better-shape-for-your-ship",
    "title": "A better shape for your ship",
-   "text": "The yellow recovery ship you start with gets a curved hull, 45.7 metres long, with a crane on its back and a hold that people can walk into. Its name and paint stay. The picture is from the second round, made in Blender, not the game. The import into the engine has begun. The new hull reaches the game after the next build.",
+   "text": "The yellow recovery ship you start with gets a curved hull, 150 feet long, with a crane on its back and a hold that people can walk into. Its name and paint stay. The picture was made in Blender and is not in the game yet; the light and the rocks around the ship are still being worked on. The import into the engine has begun. The new hull reaches the game after the next build.",
    "state": "in work",
    "system": "ships",
    "order": 1,
    "kind": "mockup",
-   "alt": "The yellow ship with a glass cockpit, a large engine, a crane arm and the name Second Mortgage, on red sand under a hazy cloudy sky",
+   "alt": "The back of the yellow ship with its hold open, a ramp down to red sand and the crane holding a crate",
    "steps": [
     {
      "text": "Three different outlines",
@@ -5736,12 +5736,12 @@
      960,
      1920
     ],
-    "w": 1920,
-    "h": 1080
+    "w": 2553,
+    "h": 1436
    },
-   "look": "4c058b6157c4",
+   "look": "d1b5e1f8a728",
    "shown": "2026-12-23",
-   "shown_time": "18:28"
+   "shown_time": "19:35"
   },
   {
    "id": "a-device-that-heals-wounds",
@@ -6611,6 +6611,82 @@
    ],
    "date": "2026-12-23",
    "time": "18:49"
+  },
+  {
+   "id": "two-camera-distances-one-key",
+   "title": "Two camera distances, one key",
+   "text": "A tap on V or D-pad left switches between a wide view and a close one while walking. Holding the same key shows the world through your own eyes. The game remembers the choice.",
+   "state": "in work",
+   "system": "movement",
+   "build": "8",
+   "order": 1,
+   "steps": [
+    {
+     "text": "tap switches wide and close with a short glide",
+     "done": false
+    },
+    {
+     "text": "hold shows your own eyes",
+     "done": false
+    },
+    {
+     "text": "aiming and sprinting follow the chosen view",
+     "done": false
+    },
+    {
+     "text": "the choice is saved",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-23",
+     "time": "19:35",
+     "to": "planned",
+     "text": "Added."
+    },
+    {
+     "date": "2026-12-23",
+     "time": "19:35",
+     "to": "in work",
+     "text": "The switch is being built, with its own test."
+    }
+   ],
+   "date": "2026-12-23",
+   "time": "19:35"
+  },
+  {
+   "id": "two-views-on-foot-one-key",
+   "title": "Two views on foot, one key",
+   "text": "Tap one key or one button and the camera behind you changes between a wide view and a closer one. Aiming and sprinting keep their feel in both. Hold it to look through your own eyes. The game remembers your choice.",
+   "state": "in work",
+   "system": "movement",
+   "build": "8",
+   "order": 1,
+   "steps": [
+    {
+     "text": "Two views, a tap changes between them, held: own eyes",
+     "done": false
+    },
+    {
+     "text": "Settings remember the choice",
+     "done": false
+    },
+    {
+     "text": "Seen standing, aiming and sprinting in both",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-23",
+     "time": "19:35",
+     "to": "in work",
+     "text": "Added."
+    }
+   ],
+   "date": "2026-12-23",
+   "time": "19:35"
   }
  ],
  "number": [
