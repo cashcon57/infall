@@ -1,0 +1,22 @@
+{
+  "id": "faces-raider-goggles-hood",
+  "date": "2026-12-23",
+  "kind": "engine",
+  "where": "test",
+  "time": "23:02",
+  "system": "people",
+  "mark": "none",
+  "card": "a-detailed-face-for-the-player",
+  "title": "A raider's hood and goggles",
+  "text": "A hooded raider close up. The raiders are still being finished.",
+  "picture": {
+    "name": "faces-raider-goggles-hood",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1080
+  },
+  "alt": "Close view of a rust-red cloth hood and round metal goggles that reflect the desert"
+}

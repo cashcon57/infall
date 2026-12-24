@@ -1,0 +1,21 @@
+{
+  "id": "enemies-flank-and-find-paths",
+  "date": "2026-12-23",
+  "time": "23:02",
+  "system": "combat",
+  "mark": "work",
+  "kind": "engine",
+  "where": "test",
+  "title": "Enemies that come around your side",
+  "text": "Raiders are getting path finding, so they can walk around obstacles and flank you. This is going into the project now and is not in a playable build.",
+  "picture": {
+    "name": "enemies-flank-and-find-paths",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1200
+  },
+  "alt": "Two armed raiders in worn armour and masks beside a market stall in red desert"
+}

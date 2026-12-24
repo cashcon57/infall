@@ -9472,16 +9472,6 @@
    "card": "clothes-that-move"
   },
   {
-   "id": "days-and-nights-built-in-testing",
-   "date": "2026-12-23",
-   "time": "22:05",
-   "system": "sky",
-   "mark": "new",
-   "title": "Days and nights are built and in testing",
-   "text": "The black hole rises and sets, so a world has mornings, evenings and nights. There are no pictures of it yet.",
-   "card": "days-and-nights"
-  },
-  {
    "id": "old-ships-hold",
    "date": "2026-12-23",
    "time": "22:05",
@@ -9633,19 +9623,6 @@
     "w": 1920,
     "h": 1080
    },
-   "card": "a-detailed-face-for-the-player",
-   "date": "2026-12-23",
-   "time": "22:24"
-  },
-  {
-   "id": "faces-your-character-in-the-game",
-   "system": "people",
-   "mark": "better",
-   "title": "Your character's face in the game",
-   "text": "The player's face is approved and goes into the next build. The raiders are still being finished.",
-   "shows": [
-    "faces-raider-red-hood"
-   ],
    "card": "a-detailed-face-for-the-player",
    "date": "2026-12-23",
    "time": "22:24"
@@ -9857,6 +9834,122 @@
     "h": 1020
    },
    "alt": "A small ship flying low over clear green water, the black hole low on the horizon"
+  },
+  {
+   "id": "days-and-nights-in-main-project",
+   "date": "2026-12-23",
+   "kind": "engine",
+   "where": "test",
+   "time": "22:57",
+   "system": "sky",
+   "mark": "better",
+   "card": "days-and-nights",
+   "shows": [
+    "days-and-nights-whole-day"
+   ],
+   "title": "Real days and nights are in the main project",
+   "text": "The black hole rises, crosses the sky and sets. A day on Drouth takes 60 minutes of play, about 40 light and 20 dark, and the old star is gone from six worlds. Tests are green (57). Playable with the next build. Known faults: the noon sky is too dark and violet, the sunset gets brighter before it goes dark, and midnight is too black because the ring gets no light. The causes are found and the fixes are being built.",
+   "picture": {
+    "name": "days-and-nights-in-main-project",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1200
+   },
+   "alt": "A person with air tanks on a sand plain in the morning, a black hole with an orange ring and three worlds above a wrecked ship"
+  },
+  {
+   "id": "days-and-nights-whole-day",
+   "date": "2026-12-23",
+   "kind": "engine",
+   "where": "test",
+   "time": "22:57",
+   "system": "sky",
+   "mark": "none",
+   "card": "days-and-nights",
+   "title": "Eight hours of one day",
+   "text": "The same spot by the landing pad at eight times of day, from the black hole rising to deep night.",
+   "picture": {
+    "name": "days-and-nights-whole-day",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1936,
+    "h": 2432
+   },
+   "alt": "Eight pictures of the same desert landing pad: black hole rising, high in the sky, purple midday sky, red evening and dark night with lamps"
+  },
+  {
+   "id": "enemies-flank-and-find-paths",
+   "date": "2026-12-23",
+   "time": "23:02",
+   "system": "combat",
+   "mark": "work",
+   "kind": "engine",
+   "where": "test",
+   "title": "Enemies that come around your side",
+   "text": "Raiders are getting path finding, so they can walk around obstacles and flank you. This is going into the project now and is not in a playable build.",
+   "picture": {
+    "name": "enemies-flank-and-find-paths",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1200
+   },
+   "alt": "Two armed raiders in worn armour and masks beside a market stall in red desert"
+  },
+  {
+   "id": "faces-raider-goggles-hood",
+   "date": "2026-12-23",
+   "kind": "engine",
+   "where": "test",
+   "time": "23:02",
+   "system": "people",
+   "mark": "none",
+   "card": "a-detailed-face-for-the-player",
+   "title": "A raider's hood and goggles",
+   "text": "A hooded raider close up. The raiders are still being finished.",
+   "picture": {
+    "name": "faces-raider-goggles-hood",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1080
+   },
+   "alt": "Close view of a rust-red cloth hood and round metal goggles that reflect the desert"
+  },
+  {
+   "id": "faces-your-character-in-the-game",
+   "date": "2026-12-23",
+   "kind": "engine",
+   "where": "test",
+   "time": "23:02",
+   "system": "people",
+   "mark": "better",
+   "card": "a-detailed-face-for-the-player",
+   "shows": [
+    "faces-raider-goggles-hood",
+    "faces-raider-red-hood"
+   ],
+   "title": "Your character's face in the game",
+   "text": "The player's face is approved and goes into the next build. It is not in the main project yet.",
+   "picture": {
+    "name": "faces-your-character-in-the-game",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1080
+   },
+   "alt": "A man's face with a knit cap and goggles pushed up, red cliffs behind"
   }
  ]
 }

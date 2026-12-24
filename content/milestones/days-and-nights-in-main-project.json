@@ -1,0 +1,25 @@
+{
+  "id": "days-and-nights-in-main-project",
+  "date": "2026-12-23",
+  "kind": "engine",
+  "where": "test",
+  "time": "22:57",
+  "system": "sky",
+  "mark": "better",
+  "card": "days-and-nights",
+  "shows": [
+    "days-and-nights-whole-day"
+  ],
+  "title": "Real days and nights are in the main project",
+  "text": "The black hole rises, crosses the sky and sets. A day on Drouth takes 60 minutes of play, about 40 light and 20 dark, and the old star is gone from six worlds. Tests are green (57). Playable with the next build. Known faults: the noon sky is too dark and violet, the sunset gets brighter before it goes dark, and midnight is too black because the ring gets no light. The causes are found and the fixes are being built.",
+  "picture": {
+    "name": "days-and-nights-in-main-project",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1200
+  },
+  "alt": "A person with air tanks on a sand plain in the morning, a black hole with an orange ring and three worlds above a wrecked ship"
+}

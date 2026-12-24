@@ -1,0 +1,22 @@
+{
+  "id": "days-and-nights-whole-day",
+  "date": "2026-12-23",
+  "kind": "engine",
+  "where": "test",
+  "time": "22:57",
+  "system": "sky",
+  "mark": "none",
+  "card": "days-and-nights",
+  "title": "Eight hours of one day",
+  "text": "The same spot by the landing pad at eight times of day, from the black hole rising to deep night.",
+  "picture": {
+    "name": "days-and-nights-whole-day",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1936,
+    "h": 2432
+  },
+  "alt": "Eight pictures of the same desert landing pad: black hole rising, high in the sky, purple midday sky, red evening and dark night with lamps"
+}
