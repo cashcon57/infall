@@ -1,7 +1,7 @@
 {
   "id": "inventory-screen",
   "title": "Inventory screen",
-  "text": "One screen for everything you carry and wear. You can put on and take off each piece of clothing. It shares one frame of tabs with jobs, ship and system view, and opens at any time without a stutter. The page is in the project since 6:14 PM, and the next build brings it. Still missing: icons for the boots, shorts and jetpack, and some names and colors.",
+  "text": "One screen for everything you carry and wear. You can put on and take off clothing; pieces that cannot come off do not offer it. It shares one frame of tabs with jobs, ship and system view, and opens at any time without a stutter. The final pictures and icons are in the project and come with build 8.",
   "state": "testing",
   "system": "menus",
   "order": 1,
