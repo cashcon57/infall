@@ -1,0 +1,26 @@
+{
+  "id": "menus-star-map-in-engine",
+  "date": "2026-12-23",
+  "time": "19:44",
+  "system": "menus",
+  "card": "system-view",
+  "mark": "work",
+  "kind": "engine",
+  "where": "test",
+  "title": "The star map runs in the game engine",
+  "text": "The whole system, one world and a landing place on the map, in pictures from the game engine. Still open: the opening inside the engine is less clear than in the film, and the land of the planets needs work up close.",
+  "alt": "The star map: the black hole with its orange disc, rings, a belt of rocks and six named worlds with their distances",
+  "picture": {
+    "name": "menus-star-map-in-engine",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1200
+  },
+  "shows": [
+    "menus-star-map-one-world",
+    "menus-star-map-surface"
+  ]
+}

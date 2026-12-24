@@ -1,0 +1,22 @@
+{
+  "id": "menus-star-map-one-world",
+  "date": "2026-12-23",
+  "time": "19:44",
+  "system": "menus",
+  "card": "system-view",
+  "mark": "none",
+  "kind": "engine",
+  "where": "test",
+  "title": "The star map at one world",
+  "text": "One world up close on the map, from the game engine.",
+  "alt": "The ocean world Brine large on the left, a belt of rocks and the black hole behind, with a short text about the place",
+  "picture": {
+    "name": "menus-star-map-one-world",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1200
+  }
+}

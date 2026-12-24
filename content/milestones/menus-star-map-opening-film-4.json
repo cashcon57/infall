@@ -1,0 +1,27 @@
+{
+  "id": "menus-star-map-opening-film-4",
+  "date": "2026-12-23",
+  "time": "19:44",
+  "system": "menus",
+  "card": "system-view",
+  "mark": "work",
+  "kind": "mockup",
+  "where": "render",
+  "title": "The opening of the star map, as a film",
+  "text": "How the star map is meant to open. The film was drawn outside the engine with the same view. Inside the engine the opening is still less clear than this. No sound.",
+  "alt": "The system seen from above its rings, with the black hole, named worlds and a belt of rocks",
+  "picture": {
+    "name": "menus-star-map-opening-film-4",
+    "widths": [
+      960,
+      1280
+    ],
+    "w": 1280,
+    "h": 800
+  },
+  "video": {
+    "name": "menus-star-map-opening-film-4",
+    "w": 1280,
+    "h": 800
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "id": "menus-star-map-surface",
+  "date": "2026-12-23",
+  "time": "19:44",
+  "system": "menus",
+  "card": "system-view",
+  "mark": "none",
+  "kind": "engine",
+  "where": "test",
+  "title": "The star map at the surface",
+  "text": "A landing place on the map, from the game engine. The land of the planets still needs work up close.",
+  "alt": "Dark volcanic land with lines of lava, a marked lookout and the length of the way there",
+  "picture": {
+    "name": "menus-star-map-surface",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1200
+  }
+}
