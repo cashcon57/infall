@@ -1,0 +1,41 @@
+{
+  "id": "your-ship-is-yours-from-the-first-minute-and-bro",
+  "title": "Your ship is yours from the first minute, and broken",
+  "text": "You start with your own ship. It cannot fly yet. You cut iron, repair power, hull and engine with your own hands, and each repair stays visible at its place. The first takeoff is planned about 15 minutes into the game. After that the ship flies but still looks battered, and more of it can be restored over time.",
+  "state": "planned",
+  "system": "ships",
+  "build": "9",
+  "order": 1,
+  "steps": [
+    {
+      "text": "Three repairs with your own hands",
+      "done": false
+    },
+    {
+      "text": "Lamps, doors and engines depend on them",
+      "done": false
+    },
+    {
+      "text": "Goals lead through the repairs",
+      "done": false
+    },
+    {
+      "text": "Repairs stay visible on the ship",
+      "done": false
+    },
+    {
+      "text": "Played from the start to the first takeoff",
+      "done": false
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-24",
+      "time": "12:46",
+      "to": "planned",
+      "text": "Added."
+    }
+  ],
+  "date": "2026-12-24",
+  "time": "12:46"
+}
