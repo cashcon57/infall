@@ -1,0 +1,21 @@
+{
+  "id": "ships-hull-scanned-metal-wreck",
+  "date": "2026-12-23",
+  "time": "20:23",
+  "kind": "engine",
+  "where": "test",
+  "system": "ships",
+  "title": "The new ship metal, with you and the wreck",
+  "alt": "A person with air tanks facing a large wrecked hull and a small shop",
+  "picture": {
+    "name": "ships-hull-scanned-metal-wreck",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 2560,
+    "h": 1655
+  },
+  "mark": "none",
+  "text": "A second picture from the same work."
+}

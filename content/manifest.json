@@ -8992,6 +8992,206 @@
    "shows": [
     "people-raider-goggles-close"
    ]
+  },
+  {
+   "id": "ships-hull-scanned-metal-in-project",
+   "date": "2026-12-23",
+   "time": "20:23",
+   "kind": "engine",
+   "where": "test",
+   "system": "ships",
+   "title": "Scanned metal on the player's ship is in the project",
+   "alt": "An orange ship with a crane, an open cargo ramp and an engine pod standing on red ground",
+   "picture": {
+    "name": "ships-hull-scanned-metal-in-project",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 2560,
+    "h": 1655
+   },
+   "mark": "better",
+   "shows": [
+    "ships-hull-scanned-metal-wreck"
+   ],
+   "text": "The player's ship now uses metal scanned from real surfaces. It went into the project at 8:23 PM and 27 tests pass. It is not in build 8a."
+  },
+  {
+   "id": "ships-hull-scanned-metal-wreck",
+   "date": "2026-12-23",
+   "time": "20:23",
+   "kind": "engine",
+   "where": "test",
+   "system": "ships",
+   "title": "The new ship metal, with you and the wreck",
+   "alt": "A person with air tanks facing a large wrecked hull and a small shop",
+   "picture": {
+    "name": "ships-hull-scanned-metal-wreck",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 2560,
+    "h": 1655
+   },
+   "mark": "none",
+   "text": "A second picture from the same work."
+  },
+  {
+   "id": "build-8a-crafting-jobs-scanner-repair",
+   "date": "2026-12-23",
+   "time": "20:28",
+   "kind": "engine",
+   "where": "test",
+   "system": "play",
+   "title": "Build 8a: crafting, jobs, a scanner, inventory and ship repair",
+   "alt": "A person in front of an ore shop and workbench under a huge wrecked hull, with a black hole in the sky",
+   "picture": {
+    "name": "build-8a-crafting-jobs-scanner-repair",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 2560,
+    "h": 1440
+   },
+   "mark": "work",
+   "shows": [
+    "build8a-inventory",
+    "build8a-counter-jobs",
+    "build8a-furnace",
+    "build8a-wide-lens",
+    "build8a-bench-mends",
+    "build8a-red-gully"
+   ],
+   "text": "Packed tonight, checks still running. Build 8a has crafting at the furnace, parts for your tools, jobs at the ore buyer, a scanner that marks what it finds, an inventory, and ship repair at the workbench."
+  },
+  {
+   "id": "build8a-bench-mends",
+   "date": "2026-12-23",
+   "time": "20:28",
+   "kind": "engine",
+   "where": "test",
+   "system": "ships",
+   "title": "Build 8a: ship repair at the bench",
+   "alt": "A person crouched at a workbench with tools on the wall",
+   "picture": {
+    "name": "build8a-bench-mends",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 2560,
+    "h": 1440
+   },
+   "mark": "none",
+   "text": "Hold a key at the workbench to mend damage on your ship, one fault at a time."
+  },
+  {
+   "id": "build8a-counter-jobs",
+   "date": "2026-12-23",
+   "time": "20:28",
+   "kind": "engine",
+   "where": "test",
+   "system": "trade",
+   "title": "Build 8a: jobs at the ore buyer",
+   "alt": "A shop screen listing jobs and parts for sale, with a shop container behind it",
+   "picture": {
+    "name": "build8a-counter-jobs",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 2560,
+    "h": 1440
+   },
+   "mark": "none",
+   "text": "Sell what you found, take a job, or buy parts for your gear."
+  },
+  {
+   "id": "build8a-furnace",
+   "date": "2026-12-23",
+   "time": "20:28",
+   "kind": "engine",
+   "where": "test",
+   "system": "mining",
+   "title": "Build 8a: the furnace pours",
+   "alt": "A furnace pouring glowing metal into three molds",
+   "picture": {
+    "name": "build8a-furnace",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 2560,
+    "h": 1440
+   },
+   "mark": "none",
+   "text": "The furnace in the ship pours metal into molds."
+  },
+  {
+   "id": "build8a-inventory",
+   "date": "2026-12-23",
+   "time": "20:28",
+   "kind": "engine",
+   "where": "test",
+   "system": "menus",
+   "title": "Build 8a: the inventory",
+   "alt": "An inventory screen beside a person with a pack and a gun on red sand",
+   "picture": {
+    "name": "build8a-inventory",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 2560,
+    "h": 1440
+   },
+   "mark": "none",
+   "text": "What you wear, carry and hold, with weights."
+  },
+  {
+   "id": "build8a-red-gully",
+   "date": "2026-12-23",
+   "time": "20:28",
+   "kind": "engine",
+   "where": "test",
+   "system": "play",
+   "title": "Build 8a: scanner marks near a rock wall",
+   "alt": "A person with air tanks looking at a tall layered rock wall, with marks on iron and a crate",
+   "picture": {
+    "name": "build8a-red-gully",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 2560,
+    "h": 1440
+   },
+   "mark": "none",
+   "text": "Iron and a crate marked with their distance."
+  },
+  {
+   "id": "build8a-wide-lens",
+   "date": "2026-12-23",
+   "time": "20:28",
+   "kind": "engine",
+   "where": "test",
+   "system": "mining",
+   "title": "Build 8a: a tool part you can see",
+   "alt": "A close view of a cutter with a wide lens, carried at a person's hip",
+   "picture": {
+    "name": "build8a-wide-lens",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 2560,
+    "h": 1440
+   },
+   "mark": "none",
+   "text": "A wide lens fitted to the cutter."
   }
  ]
 }

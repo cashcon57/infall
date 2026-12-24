@@ -1,0 +1,29 @@
+{
+  "id": "build-8a-crafting-jobs-scanner-repair",
+  "date": "2026-12-23",
+  "time": "20:28",
+  "kind": "engine",
+  "where": "test",
+  "system": "play",
+  "title": "Build 8a: crafting, jobs, a scanner, inventory and ship repair",
+  "alt": "A person in front of an ore shop and workbench under a huge wrecked hull, with a black hole in the sky",
+  "picture": {
+    "name": "build-8a-crafting-jobs-scanner-repair",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 2560,
+    "h": 1440
+  },
+  "mark": "work",
+  "shows": [
+    "build8a-inventory",
+    "build8a-counter-jobs",
+    "build8a-furnace",
+    "build8a-wide-lens",
+    "build8a-bench-mends",
+    "build8a-red-gully"
+  ],
+  "text": "Packed tonight, checks still running. Build 8a has crafting at the furnace, parts for your tools, jobs at the ore buyer, a scanner that marks what it finds, an inventory, and ship repair at the workbench."
+}

@@ -1,0 +1,21 @@
+{
+  "id": "build8a-red-gully",
+  "date": "2026-12-23",
+  "time": "20:28",
+  "kind": "engine",
+  "where": "test",
+  "system": "play",
+  "title": "Build 8a: scanner marks near a rock wall",
+  "alt": "A person with air tanks looking at a tall layered rock wall, with marks on iron and a crate",
+  "picture": {
+    "name": "build8a-red-gully",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 2560,
+    "h": 1440
+  },
+  "mark": "none",
+  "text": "Iron and a crate marked with their distance."
+}

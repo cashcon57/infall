@@ -1,0 +1,21 @@
+{
+  "id": "build8a-counter-jobs",
+  "date": "2026-12-23",
+  "time": "20:28",
+  "kind": "engine",
+  "where": "test",
+  "system": "trade",
+  "title": "Build 8a: jobs at the ore buyer",
+  "alt": "A shop screen listing jobs and parts for sale, with a shop container behind it",
+  "picture": {
+    "name": "build8a-counter-jobs",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 2560,
+    "h": 1440
+  },
+  "mark": "none",
+  "text": "Sell what you found, take a job, or buy parts for your gear."
+}

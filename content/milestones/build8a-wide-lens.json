@@ -1,0 +1,21 @@
+{
+  "id": "build8a-wide-lens",
+  "date": "2026-12-23",
+  "time": "20:28",
+  "kind": "engine",
+  "where": "test",
+  "system": "mining",
+  "title": "Build 8a: a tool part you can see",
+  "alt": "A close view of a cutter with a wide lens, carried at a person's hip",
+  "picture": {
+    "name": "build8a-wide-lens",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 2560,
+    "h": 1440
+  },
+  "mark": "none",
+  "text": "A wide lens fitted to the cutter."
+}

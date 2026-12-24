@@ -1,0 +1,21 @@
+{
+  "id": "build8a-inventory",
+  "date": "2026-12-23",
+  "time": "20:28",
+  "kind": "engine",
+  "where": "test",
+  "system": "menus",
+  "title": "Build 8a: the inventory",
+  "alt": "An inventory screen beside a person with a pack and a gun on red sand",
+  "picture": {
+    "name": "build8a-inventory",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 2560,
+    "h": 1440
+  },
+  "mark": "none",
+  "text": "What you wear, carry and hold, with weights."
+}

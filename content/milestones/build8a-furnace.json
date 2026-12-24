@@ -1,0 +1,21 @@
+{
+  "id": "build8a-furnace",
+  "date": "2026-12-23",
+  "time": "20:28",
+  "kind": "engine",
+  "where": "test",
+  "system": "mining",
+  "title": "Build 8a: the furnace pours",
+  "alt": "A furnace pouring glowing metal into three molds",
+  "picture": {
+    "name": "build8a-furnace",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 2560,
+    "h": 1440
+  },
+  "mark": "none",
+  "text": "The furnace in the ship pours metal into molds."
+}
