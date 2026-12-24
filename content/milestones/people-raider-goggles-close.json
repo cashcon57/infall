@@ -1,0 +1,21 @@
+{
+  "id": "people-raider-goggles-close",
+  "date": "2026-12-23",
+  "time": "19:55",
+  "kind": "engine",
+  "where": "test",
+  "system": "people",
+  "mark": "none",
+  "title": "A raider's goggles up close",
+  "text": "Goggles that reflect the land, with a strap and buckle. A picture from the engine.",
+  "alt": "A close view of round goggles on a cloth hood, reflecting rocks and a person standing on sand",
+  "picture": {
+    "name": "people-raider-goggles-close",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1080
+  }
+}

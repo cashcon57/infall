@@ -8911,6 +8911,51 @@
     "w": 1920,
     "h": 1200
    }
+  },
+  {
+   "id": "people-raider-goggles-close",
+   "date": "2026-12-23",
+   "time": "19:55",
+   "kind": "engine",
+   "where": "test",
+   "system": "people",
+   "mark": "none",
+   "title": "A raider's goggles up close",
+   "text": "Goggles that reflect the land, with a strap and buckle. A picture from the engine.",
+   "alt": "A close view of round goggles on a cloth hood, reflecting rocks and a person standing on sand",
+   "picture": {
+    "name": "people-raider-goggles-close",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1080
+   }
+  },
+  {
+   "id": "people-raider-headwear",
+   "date": "2026-12-23",
+   "time": "19:55",
+   "kind": "engine",
+   "where": "test",
+   "system": "people",
+   "mark": "work",
+   "title": "New headwear for the raiders",
+   "text": "New headwear for the raiders with woven cloth, goggles that reflect the land, and buckles. It is being tested and is not in a playable build yet.",
+   "alt": "A raider in a rust-colored cloth hood, goggles with a buckled strap and a cloth over the mouth",
+   "picture": {
+    "name": "people-raider-headwear",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1080
+   },
+   "shows": [
+    "people-raider-goggles-close"
+   ]
   }
  ]
 }
