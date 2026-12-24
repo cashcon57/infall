@@ -6437,7 +6437,7 @@
   {
    "id": "weapon-changes-with-real-arm-movement",
    "title": "Weapon changes with real arm movement",
-   "text": "The hand reaches for the grip, closes, and only then draws the weapon. Shoulder and upper body move along, and heavy guns take longer than pistols. You can still run, jump and change your mind during the movement. In a fight, adrenaline makes changes 30 percent faster: a change of 1.1 seconds becomes 0.85. Enemies follow the same rule.",
+   "text": "The hand reaches for the grip, closes, and only then draws the weapon. Shoulder and upper body move along, and heavy guns take longer than pistols. You can still run, jump and change your mind during the movement. In a fight, adrenaline is meant to make changes 30 percent faster: a change of 1.1 seconds becomes 0.85. Enemies follow the same rule. The new movement is in the project since 6:32 PM and being tested, not in a playable build yet. The faster pace in a fight is not connected yet. Known fault: dark copies of the hose show for about 0.2 seconds when the cutter is drawn.",
    "state": "testing",
    "system": "combat",
    "order": 1,
