@@ -25,6 +25,10 @@
     {
       "text": "Favorites for each character",
       "done": false
+    },
+    {
+      "text": "Leave any small movement straight from the frame it is in, by motion matching",
+      "done": false
     }
   ],
   "history": [
