@@ -1,14 +1,14 @@
 {
   "id": "take-off-and-landing-that-feel-flown",
   "title": "Take-off and landing that feel flown",
-  "text": "The ship tilts to move, lifts one side first and climbs away on a curve. Coming in, it slows with the nose up, settles over the spot on the air of its own jets and sets its feet down one after the other. The buttons stay the same and letting go still makes it hover.",
-  "state": "in work",
+  "text": "The ship tilts to move, raises its nose to brake and comes down on the spot it left; boost and fall drive have their own keys. In the main project, playable with build 8. Next, written but not yet in the engine: a quicker last part of the landing, one foot down first.",
+  "state": "testing",
   "system": "flight",
   "order": 1,
   "steps": [
     {
       "text": "Tilt makes the push near the ground",
-      "done": false
+      "done": true
     },
     {
       "text": "Take-off on a curve",
@@ -24,7 +24,7 @@
     },
     {
       "text": "Film from the seat and from outside",
-      "done": false
+      "done": true
     }
   ],
   "history": [
@@ -33,8 +33,26 @@
       "time": "21:44",
       "to": "in work",
       "text": "Added."
+    },
+    {
+      "date": "2026-12-24",
+      "time": "00:42",
+      "to": "testing",
+      "text": "The new flying is in the main project and playable with build 8."
+    },
+    {
+      "date": "2026-12-24",
+      "time": "00:42",
+      "to": "testing",
+      "text": "Done: Tilt makes the push near the ground."
+    },
+    {
+      "date": "2026-12-24",
+      "time": "00:42",
+      "to": "testing",
+      "text": "Done: Film from the seat and from outside."
     }
   ],
-  "date": "2026-12-23",
-  "time": "21:44"
+  "date": "2026-12-24",
+  "time": "00:42"
 }
