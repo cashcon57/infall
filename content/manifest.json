@@ -1387,6 +1387,25 @@
    "alt": "Close view of a young man with stubble, a knit cap and round goggles pushed up on it, in front of orange rock walls and sand",
    "text": "The player's new face in the engine. This is a test version, not a build.",
    "card": "a-detailed-face-for-the-player"
+  },
+  {
+   "id": "play-build-8a-a-small-step-between-7-and-8",
+   "system": "play",
+   "kind": "engine",
+   "date": "2026-12-23",
+   "time": "20:28",
+   "title": "Build 8a: a small step between 7 and 8",
+   "text": "The newest build that can be played, first played on the evening of December 23. New in it: smelting in the hold, making parts that show on the tool, mending the ship at the bench, three jobs at the counter, an inventory page, and a scanner with names and distances. It passed 18 of 19 automated steps (the failed one is a time limit in the test itself), and old saves load. Known faults: the planet seen from orbit has smeared stripes, the indoor camera can enter walls, a full pack is not shown clearly, and some icons are missing. There is no download.",
+   "picture": {
+    "name": "play-build-8a-a-small-step-between-7-and-8",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 2560,
+    "h": 1440
+   },
+   "alt": "A person in front of an ore shop and workbench under a huge wrecked hull, with a black hole in the sky"
   }
  ],
  "issue": [
@@ -9426,6 +9445,7 @@
    },
    "mark": "new",
    "shows": [
+    "play-build-8a-a-small-step-between-7-and-8",
     "build8a-inventory",
     "build8a-counter-jobs",
     "build8a-furnace",
