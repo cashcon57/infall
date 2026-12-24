@@ -7417,6 +7417,43 @@
    ],
    "date": "2026-12-24",
    "time": "09:32"
+  },
+  {
+   "id": "the-ship-s-ai-comes-with-you",
+   "title": "The ship's AI comes with you",
+   "text": "Your first ship was the best of its day, and the AI on board was an experiment that newer ships do without. It belongs to you. Change ships and it is already there.",
+   "state": "planned",
+   "system": "ships",
+   "build": "9",
+   "order": 1,
+   "steps": [
+    {
+     "text": "The AI belongs to you, not to one hull",
+     "done": false
+    },
+    {
+     "text": "It moves by itself when you change ships",
+     "done": false
+    },
+    {
+     "text": "First remarks recorded",
+     "done": false
+    },
+    {
+     "text": "It notices how long you were away",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-24",
+     "time": "09:41",
+     "to": "planned",
+     "text": "Added."
+    }
+   ],
+   "date": "2026-12-24",
+   "time": "09:41"
   }
  ],
  "number": [
