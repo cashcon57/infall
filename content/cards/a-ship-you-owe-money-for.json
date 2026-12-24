@@ -1,7 +1,7 @@
 {
   "id": "a-ship-you-owe-money-for",
   "title": "Your first ship, bought on credit",
-  "text": "You live in it, work out of it and still have payments to make. The truck is in the playable build, and you can walk in and fly it. There are no payments yet.",
+  "text": "An 80 year old luxury ship that somebody turned into a work ship. You live in it, work out of it and still have payments to make. The playable build has an earlier, simpler truck in its place; you can walk in and fly it. There are no payments yet.",
   "state": "in work",
   "system": "ships",
   "order": 2,
