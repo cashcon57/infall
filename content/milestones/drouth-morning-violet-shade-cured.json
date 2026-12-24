@@ -1,0 +1,26 @@
+{
+  "id": "drouth-morning-violet-shade-cured",
+  "date": "2026-12-23",
+  "time": "23:44",
+  "system": "sky",
+  "card": "days-and-nights",
+  "kind": "engine",
+  "where": "test",
+  "mark": "fixed",
+  "shows": [
+    "drouth-midnight-cabins-lit"
+  ],
+  "before": "days-and-nights-in-main-project",
+  "title": "Morning on Drouth without the violet shade",
+  "text": "The violet shade by day is cured. Not in the main project yet. Seen from above, a first fix removed the violet, but from space the world now looks salmon pink, too bright and without clouds, and the sand at noon is too pink. A second round is in work, and the next build waits for it.",
+  "picture": {
+    "name": "drouth-morning-violet-shade-cured",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1200
+  },
+  "alt": "A person with air tanks on a sand plain in the morning under a black hole with an orange ring and several worlds"
+}

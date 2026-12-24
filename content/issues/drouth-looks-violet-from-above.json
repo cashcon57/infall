@@ -5,7 +5,7 @@
   "title": "Drouth looks violet from above",
   "wrong": "Under the new sky the orange desert world looks violet with a glowing blue rim when seen from above, from about 3 miles (5 km) up. On the ground at dusk it is not affected.",
   "seen": "In the main project with the new sky, not in a playable build.",
-  "plan": "The cause is known: the thin air adds too much blue on the way up. A fix is being built, and the next build waits for it.",
+  "plan": "A first fix removed the violet, but from space the world now looks salmon pink, too bright and without clouds, and the sand at noon is too pink. A second round is in work, and the next build waits for it.",
   "date": "2026-12-23",
   "time": "23:34",
   "state": "open"

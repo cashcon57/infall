@@ -2648,7 +2648,7 @@
    "title": "Drouth looks violet from above",
    "wrong": "Under the new sky the orange desert world looks violet with a glowing blue rim when seen from above, from about 3 miles (5 km) up. On the ground at dusk it is not affected.",
    "seen": "In the main project with the new sky, not in a playable build.",
-   "plan": "The cause is known: the thin air adds too much blue on the way up. A fix is being built, and the next build waits for it.",
+   "plan": "A first fix removed the violet, but from space the world now looks salmon pink, too bright and without clouds, and the sand at noon is too pink. A second round is in work, and the next build waits for it.",
    "date": "2026-12-23",
    "time": "23:34",
    "state": "open"
@@ -2675,6 +2675,18 @@
    "plan": "A fix is built and comes with the new flying.",
    "date": "2026-12-23",
    "time": "23:36",
+   "state": "open"
+  },
+  {
+   "id": "taking-off-the-jacket-changes-only-the-list",
+   "category": "people and animation",
+   "priority": "medium",
+   "title": "Taking off the jacket changes only the list",
+   "wrong": "In the inventory, taking off the jacket changed the list but not the figure.",
+   "seen": "In testing of the inventory.",
+   "plan": "A fix is being built. In the next build, clothes will not offer \"take off\".",
+   "date": "2026-12-23",
+   "time": "23:44",
    "state": "open"
   }
  ],
@@ -10173,7 +10185,7 @@
    "kind": "engine",
    "where": "test",
    "title": "Indoor camera: smaller jumps, not solved",
-   "text": "Not solved: the film looks only a little better, and a second round is in work before the next build. Still wrong: the figure's place and size in the picture keep changing, the figure disappears on the cockpit stairs for about 0.7 seconds, and too often one sees a bare wall. Goal of round two: one steady over-the-shoulder view per room, set by hand, that does not react to single objects. The film shows the same walk from the ramp to the pilot's seat, before on the left and now on the right, without sound. In this walk the largest step of the camera between two pictures was 45 cm (18 in) before and 17 cm (7 in) now; steps over 10 cm (4 in) went from 43 to 12. A harder test on another walk went from 276 cm (9 ft) to between 19 and 36 cm (7 to 14 in). Not in the main project yet.",
+   "text": "Not solved: the film looks only a little better. Still wrong: the figure's place and size keep changing, the figure disappears on the cockpit stairs for about 0.7 seconds, and too often one sees a bare wall. Plan for round two, before the next build: 2 m (6 ft 7 in) behind the figure in the hold and 1.15 m (3 ft 9 in) in all other rooms, one visible change instead of many; calculated, not yet seen. The film shows one walk, before left and now right, without sound: the largest camera step was 45 cm (18 in) and is 17 cm (7 in); steps over 10 cm (4 in) went from 43 to 12. A harder test on another walk went from 276 cm (9 ft) to between 19 and 36 cm (7 to 14 in). Not in the main project yet.",
    "picture": {
     "name": "camera-indoors-smaller-jumps",
     "widths": [
@@ -10288,6 +10300,54 @@
     "h": 1200
    },
    "alt": "A lagoon with cliffs and rock towers mirrored in the water under a large black hole with a bright ring"
+  },
+  {
+   "id": "drouth-midnight-cabins-lit",
+   "date": "2026-12-23",
+   "time": "23:44",
+   "system": "sky",
+   "card": "days-and-nights",
+   "kind": "engine",
+   "where": "test",
+   "mark": "none",
+   "title": "Midnight at the wreck",
+   "text": "The wreck's cabins are lit at night.",
+   "picture": {
+    "name": "drouth-midnight-cabins-lit",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1200
+   },
+   "alt": "A dark desert at night with the lit cabins of a wrecked ship and a lamp post"
+  },
+  {
+   "id": "drouth-morning-violet-shade-cured",
+   "date": "2026-12-23",
+   "time": "23:44",
+   "system": "sky",
+   "card": "days-and-nights",
+   "kind": "engine",
+   "where": "test",
+   "mark": "fixed",
+   "shows": [
+    "drouth-midnight-cabins-lit"
+   ],
+   "before": "days-and-nights-in-main-project",
+   "title": "Morning on Drouth without the violet shade",
+   "text": "The violet shade by day is cured. Not in the main project yet. Seen from above, a first fix removed the violet, but from space the world now looks salmon pink, too bright and without clouds, and the sand at noon is too pink. A second round is in work, and the next build waits for it.",
+   "picture": {
+    "name": "drouth-morning-violet-shade-cured",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1200
+   },
+   "alt": "A person with air tanks on a sand plain in the morning under a black hole with an orange ring and several worlds"
   }
  ]
 }

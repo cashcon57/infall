@@ -1,0 +1,12 @@
+{
+  "id": "taking-off-the-jacket-changes-only-the-list",
+  "category": "people and animation",
+  "priority": "medium",
+  "title": "Taking off the jacket changes only the list",
+  "wrong": "In the inventory, taking off the jacket changed the list but not the figure.",
+  "seen": "In testing of the inventory.",
+  "plan": "A fix is being built. In the next build, clothes will not offer \"take off\".",
+  "date": "2026-12-23",
+  "time": "23:44",
+  "state": "open"
+}

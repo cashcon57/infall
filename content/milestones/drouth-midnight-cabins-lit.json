@@ -1,0 +1,22 @@
+{
+  "id": "drouth-midnight-cabins-lit",
+  "date": "2026-12-23",
+  "time": "23:44",
+  "system": "sky",
+  "card": "days-and-nights",
+  "kind": "engine",
+  "where": "test",
+  "mark": "none",
+  "title": "Midnight at the wreck",
+  "text": "The wreck's cabins are lit at night.",
+  "picture": {
+    "name": "drouth-midnight-cabins-lit",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1200
+  },
+  "alt": "A dark desert at night with the lit cabins of a wrecked ship and a lamp post"
+}
