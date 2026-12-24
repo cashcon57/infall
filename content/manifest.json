@@ -8360,6 +8360,28 @@
     "w": 1920,
     "h": 1080
    }
+  },
+  {
+   "id": "ships-new-hull-second-round",
+   "mark": "work",
+   "date": "2026-12-23",
+   "time": "18:28",
+   "title": "Second round of the new hull",
+   "text": "A second round of the ship's new hull. This is a picture made in Blender, not the game. The import into the engine has begun, and the new hull comes to the game after the next build.",
+   "alt": "The yellow ship with a glass cockpit, a large engine, a crane arm and the name Second Mortgage, on red sand under a hazy cloudy sky",
+   "kind": "mockup",
+   "system": "ships",
+   "card": "a-better-shape-for-your-ship",
+   "where": "render",
+   "picture": {
+    "name": "ships-new-hull-second-round",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1080
+   }
   }
  ]
 }
