@@ -1,0 +1,22 @@
+{
+  "id": "lagoon-cliff-at-the-water-night-build",
+  "date": "2026-12-23",
+  "time": "23:25",
+  "kind": "engine",
+  "where": "test",
+  "system": "land",
+  "card": "a-second-world-brine",
+  "mark": "none",
+  "title": "The cliff at the water",
+  "text": "A limestone wall and its mirror image. A few turquoise gaps in the mirror image are being checked.",
+  "picture": {
+    "name": "lagoon-cliff-at-the-water-night-build",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1200
+  },
+  "alt": "A tall pale cliff with green bushes standing in clear turquoise water that mirrors it"
+}
