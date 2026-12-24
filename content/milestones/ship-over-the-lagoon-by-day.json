@@ -1,0 +1,22 @@
+{
+  "id": "ship-over-the-lagoon-by-day",
+  "date": "2026-12-24",
+  "time": "00:33",
+  "kind": "engine",
+  "where": "test",
+  "system": "land",
+  "card": "a-second-world-brine",
+  "mark": "work",
+  "title": "The ship over the lagoon by day",
+  "text": "Not in the main project yet. The ship's effect on the water (dents, foam and glow) is switched off for now, because it turned the sea into a grey sheet by day and an even blue one at night.",
+  "picture": {
+    "name": "ship-over-the-lagoon-by-day",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1080
+  },
+  "alt": "A yellow cargo ship flying low over clear water in front of a tall dark rock, the black hole to the left"
+}

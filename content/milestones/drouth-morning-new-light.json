@@ -1,0 +1,22 @@
+{
+  "id": "drouth-morning-new-light",
+  "date": "2026-12-24",
+  "time": "00:33",
+  "kind": "engine",
+  "where": "test",
+  "system": "sky",
+  "card": "days-and-nights",
+  "mark": "work",
+  "title": "Morning at the first wreck in the new light",
+  "text": "The same spot under the newest version of the light. Not in the main project yet.",
+  "picture": {
+    "name": "drouth-morning-new-light",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1200
+  },
+  "alt": "A person with air tanks facing a wrecked ship on a sand plain under a black hole with an orange ring"
+}

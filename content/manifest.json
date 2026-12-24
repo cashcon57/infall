@@ -2719,6 +2719,30 @@
    "date": "2026-12-23",
    "time": "23:46",
    "state": "open"
+  },
+  {
+   "id": "ground-fog-hid-the-land-while-climbing",
+   "date": "2026-12-24",
+   "time": "00:33",
+   "category": "stellar bodies and awe",
+   "priority": "medium",
+   "title": "The land turned flat brown while climbing",
+   "wrong": "A small rest of ground fog stayed on while climbing and hid the land behind flat brown.",
+   "seen": "In the view from space.",
+   "plan": "Found and cured in code. New pictures are still to come.",
+   "state": "open"
+  },
+  {
+   "id": "wide-clouds-switched-off-from-space",
+   "date": "2026-12-24",
+   "time": "00:33",
+   "category": "stellar bodies and awe",
+   "priority": "high",
+   "title": "From space the planet showed crumbs instead of clouds",
+   "wrong": "Since December 23, 10:57 PM, the wide cloud layer was switched off whenever the clouds near the ground were on, so the planet showed crumbs instead of long streaks and a cyclone.",
+   "seen": "In the main project. Build 8a does not have this fault.",
+   "plan": "Found and cured in code. New pictures are still to come.",
+   "state": "open"
   }
  ],
  "card": [
@@ -10446,6 +10470,77 @@
     "h": 1080
    },
    "alt": "A large angular sandstone boulder half buried in rippled orange sand, with a gas bottle and a barrel behind it"
+  },
+  {
+   "id": "drouth-morning-new-light",
+   "date": "2026-12-24",
+   "time": "00:33",
+   "kind": "engine",
+   "where": "test",
+   "system": "sky",
+   "card": "days-and-nights",
+   "mark": "work",
+   "title": "Morning at the first wreck in the new light",
+   "text": "The same spot under the newest version of the light. Not in the main project yet.",
+   "picture": {
+    "name": "drouth-morning-new-light",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1200
+   },
+   "alt": "A person with air tanks facing a wrecked ship on a sand plain under a black hole with an orange ring"
+  },
+  {
+   "id": "ship-over-the-lagoon-by-day",
+   "date": "2026-12-24",
+   "time": "00:33",
+   "kind": "engine",
+   "where": "test",
+   "system": "land",
+   "card": "a-second-world-brine",
+   "mark": "work",
+   "title": "The ship over the lagoon by day",
+   "text": "Not in the main project yet. The ship's effect on the water (dents, foam and glow) is switched off for now, because it turned the sea into a grey sheet by day and an even blue one at night.",
+   "picture": {
+    "name": "ship-over-the-lagoon-by-day",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1080
+   },
+   "alt": "A yellow cargo ship flying low over clear water in front of a tall dark rock, the black hole to the left"
+  },
+  {
+   "id": "ship-tilts-to-move",
+   "date": "2026-12-24",
+   "time": "00:33",
+   "kind": "engine",
+   "where": "test",
+   "system": "flight",
+   "card": "take-off-and-landing-that-feel-flown",
+   "mark": "work",
+   "title": "The ship now tilts to move",
+   "text": "The ship tilts to move, raises its nose to brake and comes down within about 0.3 m (1 ft) of the spot it left, with 35 tests passed. It is being added to the main project now. The film has no sound; \"before\" is today's build switched to the old flying. Still weak: the last 5 m (16 ft) of the landing are slow, and the sway is hardly visible.",
+   "picture": {
+    "name": "ship-tilts-to-move",
+    "widths": [
+     960,
+     1280
+    ],
+    "w": 1280,
+    "h": 720
+   },
+   "alt": "Two views side by side, before and now, of an orange cargo ship taking off over a desert",
+   "video": {
+    "name": "ship-tilts-to-move",
+    "w": 1280,
+    "h": 720
+   }
   }
  ]
 }
