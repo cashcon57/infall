@@ -6773,6 +6773,43 @@
    ],
    "date": "2026-12-23",
    "time": "20:43"
+  },
+  {
+   "id": "days-and-nights",
+   "title": "Days and nights",
+   "text": "The black hole rises, crosses the sky and sets. Each world has mornings, noon, evenings and dark nights. One day on Drouth takes about an hour of play.",
+   "state": "in work",
+   "system": "sky",
+   "build": "8",
+   "order": 2,
+   "steps": [
+    {
+     "text": "Black hole rises and sets at the landing pad",
+     "done": false
+    },
+    {
+     "text": "Eight hours of the day in pictures",
+     "done": false
+    },
+    {
+     "text": "Night lit by stars, worlds and lamps",
+     "done": false
+    },
+    {
+     "text": "Every other world gets its own day",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-23",
+     "time": "20:47",
+     "to": "in work",
+     "text": "Added."
+    }
+   ],
+   "date": "2026-12-23",
+   "time": "20:47"
   }
  ],
  "number": [
