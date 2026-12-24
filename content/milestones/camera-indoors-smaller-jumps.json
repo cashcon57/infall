@@ -3,12 +3,12 @@
   "date": "2026-12-23",
   "time": "23:27",
   "system": "movement",
-  "mark": "better",
+  "mark": "work",
   "card": "a-camera-that-behaves-indoors",
   "kind": "engine",
   "where": "test",
-  "title": "The camera jumps far less inside the ship",
-  "text": "The film shows the same walk from the ramp to the pilot's seat, before on the left and now on the right, without sound. In this walk the largest step of the camera between two pictures was 45 cm (18 in) before and is 17 cm (7 in) now; steps over 10 cm (4 in) went from 43 to 12. A harder test on another walk went from 276 cm (9 ft) to between 19 and 36 cm (7 to 14 in). Not in the main project yet. Known fault: on the cockpit stairs the figure is not drawn for about 0.7 seconds because the camera comes too near.",
+  "title": "Indoor camera: smaller jumps, not solved",
+  "text": "Not solved: the film looks only a little better, and a second round is in work before the next build. Still wrong: the figure's place and size in the picture keep changing, the figure disappears on the cockpit stairs for about 0.7 seconds, and too often one sees a bare wall. Goal of round two: one steady over-the-shoulder view per room, set by hand, that does not react to single objects. The film shows the same walk from the ramp to the pilot's seat, before on the left and now on the right, without sound. In this walk the largest step of the camera between two pictures was 45 cm (18 in) before and 17 cm (7 in) now; steps over 10 cm (4 in) went from 43 to 12. A harder test on another walk went from 276 cm (9 ft) to between 19 and 36 cm (7 to 14 in). Not in the main project yet.",
   "picture": {
     "name": "camera-indoors-smaller-jumps",
     "widths": [
