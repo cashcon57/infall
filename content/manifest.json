@@ -7122,6 +7122,46 @@
    ],
    "date": "2026-12-24",
    "time": "00:42"
+  },
+  {
+   "id": "people-who-never-just-stand-there",
+   "title": "People who never just stand there",
+   "text": "Your character and everybody else shift their weight, look around, toss something in one hand, take food out of the pack and eat it, smoke, kick a stone or dance a few bored steps. You never have to start it, and when a fight begins they drop what they are holding.",
+   "state": "planned",
+   "system": "people",
+   "order": 1,
+   "steps": [
+    {
+     "text": "Use all eighteen recorded small movements, with shorter pauses and no repeats",
+     "done": false
+    },
+    {
+     "text": "Twenty new whole-body movements",
+     "done": false
+    },
+    {
+     "text": "Things in the hand: tossing, eating, smoking, dropped when a fight begins",
+     "done": false
+    },
+    {
+     "text": "Kick stones and dirt, lean on walls, look at the view",
+     "done": false
+    },
+    {
+     "text": "Favorites for each character",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-24",
+     "time": "00:52",
+     "to": "planned",
+     "text": "Added."
+    }
+   ],
+   "date": "2026-12-24",
+   "time": "00:52"
   }
  ],
  "number": [
