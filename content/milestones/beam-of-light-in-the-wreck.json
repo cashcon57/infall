@@ -1,13 +1,13 @@
 {
   "id": "beam-of-light-in-the-wreck",
   "date": "2026-12-23",
-  "time": "23:16",
+  "time": "23:37",
   "kind": "engine",
   "where": "test",
-  "mark": "work",
+  "mark": "new",
   "system": "rooms",
   "title": "A beam of light inside the wreck",
-  "text": "Daylight falls through a hole in the hull. Not in the main project yet. Known fault: the shadows are too purple; a fix is being built.",
+  "text": "Daylight falls through a hole in the hull, and the beam follows the sky. In the main project and playable with the next build. Known fault: the shadows are too purple.",
   "picture": {
     "name": "beam-of-light-in-the-wreck",
     "widths": [

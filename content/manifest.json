@@ -2652,6 +2652,30 @@
    "date": "2026-12-23",
    "time": "23:34",
    "state": "open"
+  },
+  {
+   "id": "bought-ship-jumps-to-the-old-ships-place",
+   "category": "ships",
+   "priority": "medium",
+   "title": "A bought ship can jump to the old ship's place",
+   "wrong": "If you have never flown, a ship you bought can jump to the place of the old ship.",
+   "seen": "In the main project, not in a playable build.",
+   "plan": "A fix is built and comes with the new flying.",
+   "date": "2026-12-23",
+   "time": "23:36",
+   "state": "open"
+  },
+  {
+   "id": "wrong-thing-picked-at-the-counter",
+   "category": "combat and controls",
+   "priority": "medium",
+   "title": "The wrong thing can be picked at the counter",
+   "wrong": "At the trader's counter the wrong thing can be picked when the trader stands in the middle of the picture.",
+   "seen": "In the main project, not in a playable build.",
+   "plan": "A fix is built and comes with the new flying.",
+   "date": "2026-12-23",
+   "time": "23:36",
+   "state": "open"
   }
  ],
  "card": [
@@ -10092,48 +10116,6 @@
    "alt": "A man's face with a knit cap and goggles pushed up, red cliffs behind"
   },
   {
-   "id": "beam-of-light-in-the-wreck",
-   "date": "2026-12-23",
-   "time": "23:16",
-   "kind": "engine",
-   "where": "test",
-   "mark": "work",
-   "system": "rooms",
-   "title": "A beam of light inside the wreck",
-   "text": "Daylight falls through a hole in the hull. Not in the main project yet. Known fault: the shadows are too purple; a fix is being built.",
-   "picture": {
-    "name": "beam-of-light-in-the-wreck",
-    "widths": [
-     960,
-     1920
-    ],
-    "w": 1920,
-    "h": 1080
-   },
-   "alt": "A person with air tanks in a dark ship hold, a beam of light coming through a hole in the wall"
-  },
-  {
-   "id": "sell-a-ship-stand",
-   "date": "2026-12-23",
-   "time": "23:16",
-   "kind": "engine",
-   "where": "test",
-   "mark": "work",
-   "system": "ships",
-   "title": "A stand for selling your ship",
-   "text": "The papers for selling a ship get their own stand beside the trader's stall, so they no longer sit on the counter. Not in the main project yet. Known fault: the shadows are too purple; a fix is being built.",
-   "picture": {
-    "name": "sell-a-ship-stand",
-    "widths": [
-     960,
-     1920
-    ],
-    "w": 1920,
-    "h": 1080
-   },
-   "alt": "A trader at a stall counter and, beside it, a board with drawings of parts over two wooden crates"
-  },
-  {
    "id": "lagoon-cliff-at-the-water-night-build",
    "date": "2026-12-23",
    "time": "23:19",
@@ -10207,6 +10189,48 @@
     "w": 1280,
     "h": 360
    }
+  },
+  {
+   "id": "beam-of-light-in-the-wreck",
+   "date": "2026-12-23",
+   "time": "23:37",
+   "kind": "engine",
+   "where": "test",
+   "mark": "new",
+   "system": "rooms",
+   "title": "A beam of light inside the wreck",
+   "text": "Daylight falls through a hole in the hull, and the beam follows the sky. In the main project and playable with the next build. Known fault: the shadows are too purple.",
+   "picture": {
+    "name": "beam-of-light-in-the-wreck",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1080
+   },
+   "alt": "A person with air tanks in a dark ship hold, a beam of light coming through a hole in the wall"
+  },
+  {
+   "id": "sell-a-ship-stand",
+   "date": "2026-12-23",
+   "time": "23:37",
+   "kind": "engine",
+   "where": "test",
+   "mark": "new",
+   "system": "ships",
+   "title": "A stand for selling your ship",
+   "text": "The papers for selling a ship have their own stand beside the trader's stall, so they no longer sit on the counter. Buying a ship is now saved and checked. In the main project and playable with the next build. Still open: a bought ship can jump to the old ship's place if you have never flown, and at the counter the wrong thing can be picked when the trader stands in the middle of the picture. The shadows are also too purple.",
+   "picture": {
+    "name": "sell-a-ship-stand",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1080
+   },
+   "alt": "A trader at a stall counter and, beside it, a board with drawings of parts over two wooden crates"
   }
  ]
 }

@@ -1,13 +1,13 @@
 {
   "id": "sell-a-ship-stand",
   "date": "2026-12-23",
-  "time": "23:16",
+  "time": "23:37",
   "kind": "engine",
   "where": "test",
-  "mark": "work",
+  "mark": "new",
   "system": "ships",
   "title": "A stand for selling your ship",
-  "text": "The papers for selling a ship get their own stand beside the trader's stall, so they no longer sit on the counter. Not in the main project yet. Known fault: the shadows are too purple; a fix is being built.",
+  "text": "The papers for selling a ship have their own stand beside the trader's stall, so they no longer sit on the counter. Buying a ship is now saved and checked. In the main project and playable with the next build. Still open: a bought ship can jump to the old ship's place if you have never flown, and at the counter the wrong thing can be picked when the trader stands in the middle of the picture. The shadows are also too purple.",
   "picture": {
     "name": "sell-a-ship-stand",
     "widths": [

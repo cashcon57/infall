@@ -1,0 +1,12 @@
+{
+  "id": "wrong-thing-picked-at-the-counter",
+  "category": "combat and controls",
+  "priority": "medium",
+  "title": "The wrong thing can be picked at the counter",
+  "wrong": "At the trader's counter the wrong thing can be picked when the trader stands in the middle of the picture.",
+  "seen": "In the main project, not in a playable build.",
+  "plan": "A fix is built and comes with the new flying.",
+  "date": "2026-12-23",
+  "time": "23:36",
+  "state": "open"
+}

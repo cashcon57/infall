@@ -1,0 +1,12 @@
+{
+  "id": "bought-ship-jumps-to-the-old-ships-place",
+  "category": "ships",
+  "priority": "medium",
+  "title": "A bought ship can jump to the old ship's place",
+  "wrong": "If you have never flown, a ship you bought can jump to the place of the old ship.",
+  "seen": "In the main project, not in a playable build.",
+  "plan": "A fix is built and comes with the new flying.",
+  "date": "2026-12-23",
+  "time": "23:36",
+  "state": "open"
+}
