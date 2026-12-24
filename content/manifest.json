@@ -2631,7 +2631,7 @@
    "title": "A full pack is not shown clearly",
    "wrong": "The game does not show clearly that the pack is full.",
    "seen": "In build 8a.",
-   "plan": "A clear sign when the pack is full.",
+   "plan": "Rock now stays on the ground while the pack is full. That is in the main project and comes with build 8.",
    "time": "20:44",
    "date": "2026-12-23",
    "state": "in work"
@@ -2712,7 +2712,10 @@
    "plan": "A fix is being built. In the next build, clothes will not offer \"take off\".",
    "date": "2026-12-23",
    "time": "23:44",
-   "state": "open"
+   "state": "solved",
+   "solved": "2026-12-24",
+   "solved_time": "01:05",
+   "how": "Clothes that cannot come off no longer offer \"take off\". In the main project, playable with build 8."
   },
   {
    "id": "game-freezes-after-a-raider-is-shot-dead",
@@ -10781,6 +10784,16 @@
     "w": 1280,
     "h": 800
    }
+  },
+  {
+   "id": "inventory-final-pictures-and-icons",
+   "date": "2026-12-24",
+   "time": "01:05",
+   "system": "menus",
+   "card": "inventory-screen",
+   "mark": "better",
+   "title": "Inventory: final pictures and icons",
+   "text": "The inventory has its final pictures and icons. Clothes that cannot come off no longer offer it, and rock stays on the ground while the pack is full. In the main project with 81 tests passed, playable with build 8."
   }
  ]
 }

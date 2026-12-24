@@ -8,5 +8,8 @@
   "plan": "A fix is being built. In the next build, clothes will not offer \"take off\".",
   "date": "2026-12-23",
   "time": "23:44",
-  "state": "open"
+  "state": "solved",
+  "solved": "2026-12-24",
+  "solved_time": "01:05",
+  "how": "Clothes that cannot come off no longer offer \"take off\". In the main project, playable with build 8."
 }
