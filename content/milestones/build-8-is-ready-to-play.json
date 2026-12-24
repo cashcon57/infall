@@ -1,0 +1,26 @@
+{
+  "id": "build-8-is-ready-to-play",
+  "date": "2026-12-24",
+  "time": "05:00",
+  "system": "play",
+  "kind": "engine",
+  "picture": {
+    "name": "build-8-is-ready-to-play",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 2224,
+    "h": 2202
+  },
+  "alt": "Three pairs of views of Drouth from 700, 22 and 14 km up: violet and blue before, orange and tan now",
+  "text": "New in it: the inventory, the indoor camera, take-off and landing with weight, a new sky and haze, and Drouth seen from space. The freeze after a death on rock is cured, and bought cartridges and ammunition are kept after loading. Still wrong: standstills of a few seconds when new things come into view (not measured at full size yet), and the lagoon is built but cannot be reached yet. The picture shows Drouth from above, before and now, in real pictures from the game.",
+  "title": "Build 8 is ready to play",
+  "mark": "new",
+  "build": "8",
+  "release": true,
+  "shows": [
+    "play-build-8"
+  ],
+  "card": "build-8"
+}
