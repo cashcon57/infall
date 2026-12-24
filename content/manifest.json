@@ -5787,10 +5787,11 @@
   {
    "id": "a-better-shape-for-your-ship",
    "title": "A better shape for your ship",
-   "text": "The ship you start with is an 80 year old luxury ship that somebody turned into a work ship. It gets a curved hull, 150 feet long, with a crane on its back and a hold that people can walk into. Its name stays; the paint is still changing. The pictures are rendered in Blender, and this ship is not in the game yet: the playable build has a simpler truck. The import into the engine has begun. The new hull reaches the game after the next build.",
+   "text": "The ship you start with is an old luxury ship, 150 feet long, with a curved hull and a hold that people can walk into. New design since 24 December: cream white paint, black lacquer, brass seams and rims. The crane on its back is removed. Next come sturdier landing legs and a round, lit cargo hold. The picture shows the earlier yellow version, rendered in Blender. This ship is not in the playable build yet.",
    "state": "in work",
    "system": "ships",
-   "order": 2,
+   "build": "9",
+   "order": 1,
    "kind": "mockup",
    "alt": "The rear of a yellow ship with an open hold, a ramp and a crane lifting a crate, rendered in Blender",
    "steps": [
