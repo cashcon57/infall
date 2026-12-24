@@ -2,7 +2,7 @@
   "id": "build-8",
   "title": "Build 8",
   "text": "Crafting with a furnace, research, a yard that trades ships, and a first derelict ship to repair.",
-  "state": "in work",
+  "state": "testing",
   "system": "play",
   "build": "8",
   "order": 1,
@@ -40,8 +40,14 @@
       "time": "10:02",
       "to": "in work",
       "text": "Work started."
+    },
+    {
+      "date": "2026-12-24",
+      "time": "07:19",
+      "to": "testing",
+      "text": "Build 8 is packed and being played."
     }
   ],
-  "date": "2026-12-23",
-  "time": "10:02"
+  "date": "2026-12-24",
+  "time": "07:19"
 }

@@ -4275,53 +4275,6 @@
    "time": "09:56"
   },
   {
-   "id": "build-8",
-   "title": "Build 8",
-   "text": "Crafting with a furnace, research, a yard that trades ships, and a first derelict ship to repair.",
-   "state": "in work",
-   "system": "play",
-   "build": "8",
-   "order": 1,
-   "needs": [
-    "mining-crafting-upgrades-and-trading",
-    "derelict-ships-you-can-repair-and-a-yard-that-se"
-   ],
-   "steps": [
-    {
-     "text": "Every part of it passes its tests",
-     "done": false
-    },
-    {
-     "text": "All parts together in one version",
-     "done": false
-    },
-    {
-     "text": "An automated player plays all goals, with pictures",
-     "done": false
-    },
-    {
-     "text": "Packed and started as an app",
-     "done": false
-    }
-   ],
-   "history": [
-    {
-     "date": "2026-12-23",
-     "time": "01:15",
-     "to": "planned",
-     "text": "Added."
-    },
-    {
-     "date": "2026-12-23",
-     "time": "10:02",
-     "to": "in work",
-     "text": "Work started."
-    }
-   ],
-   "date": "2026-12-23",
-   "time": "10:02"
-  },
-  {
    "id": "water-that-reacts",
    "title": "Water that reacts",
    "text": "People, crates and bullets make waves, and breaking waves flow around bodies and push them. A ship flying low presses a dish into the water, blows foam and spray outward, and leaves a wake at least 300 meters long. The waves reach the shore and come back. The first place for it is the lagoon on Brine. The picture is from a test scene. The wake of the ship, a floating crate and the colors under water are fixed in calculation, and new pictures will follow. The ship's effect on the water is switched off for now, because it turned the sea into a grey sheet by day and an even blue one at night.",
@@ -6775,67 +6728,6 @@
    "time": "19:55"
   },
   {
-   "id": "planets-that-look-real-from-orbit",
-   "title": "Planets that look real from orbit",
-   "text": "The goal: from low orbit you see canyons, dune seas, plains, clouds with shadows and a thin glowing rim of air. The view stays continuous from takeoff to landing. Build 8a shows smeared stripes from orbit. In tests the stripes are gone and Drouth has its own landscape, shown in the picture with the old light. It is not in the main project or a playable build yet.",
-   "state": "in work",
-   "system": "land",
-   "build": "8",
-   "order": 1,
-   "kind": "engine",
-   "alt": "An orange desert planet with a branching rift, ridges and clouds, a blue rim and thin rings",
-   "steps": [
-    {
-     "text": "Find the cause of the flakes and hard edges",
-     "done": true
-    },
-    {
-     "text": "Clean view at 50 miles",
-     "done": false
-    },
-    {
-     "text": "Large landforms",
-     "done": false
-    },
-    {
-     "text": "Clouds with shadows from above",
-     "done": false
-    },
-    {
-     "text": "No visible jump on the way down",
-     "done": false
-    }
-   ],
-   "history": [
-    {
-     "date": "2026-12-23",
-     "time": "20:31",
-     "to": "in work",
-     "text": "Added."
-    },
-    {
-     "date": "2026-12-23",
-     "time": "20:43",
-     "to": "in work",
-     "text": "Done: Find the cause of the flakes and hard edges."
-    }
-   ],
-   "date": "2026-12-23",
-   "time": "20:43",
-   "picture": {
-    "name": "planets-that-look-real-from-orbit",
-    "widths": [
-     960,
-     1920
-    ],
-    "w": 1920,
-    "h": 1080
-   },
-   "look": "00c5b8d480d2",
-   "shown": "2026-12-23",
-   "shown_time": "23:08"
-  },
-  {
    "id": "a-detailed-face-for-the-player",
    "title": "A detailed face for the player",
    "text": "The player, the trader and the raiders have new faces and gear, in the main project and playable with the next build. Still wrong: one mask strap end hangs loose, one ear is flattened, the sideburn and neck hair end in a hard edge and the ears are too smooth.",
@@ -7305,6 +7197,126 @@
    "look": "fa42bc5b1a2a",
    "shown": "2026-12-24",
    "shown_time": "01:50"
+  },
+  {
+   "id": "build-8",
+   "title": "Build 8",
+   "text": "Crafting with a furnace, research, a yard that trades ships, and a first derelict ship to repair.",
+   "state": "testing",
+   "system": "play",
+   "build": "8",
+   "order": 1,
+   "needs": [
+    "mining-crafting-upgrades-and-trading",
+    "derelict-ships-you-can-repair-and-a-yard-that-se"
+   ],
+   "steps": [
+    {
+     "text": "Every part of it passes its tests",
+     "done": false
+    },
+    {
+     "text": "All parts together in one version",
+     "done": false
+    },
+    {
+     "text": "An automated player plays all goals, with pictures",
+     "done": false
+    },
+    {
+     "text": "Packed and started as an app",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-23",
+     "time": "01:15",
+     "to": "planned",
+     "text": "Added."
+    },
+    {
+     "date": "2026-12-23",
+     "time": "10:02",
+     "to": "in work",
+     "text": "Work started."
+    },
+    {
+     "date": "2026-12-24",
+     "time": "07:19",
+     "to": "testing",
+     "text": "Build 8 is packed and being played."
+    }
+   ],
+   "date": "2026-12-24",
+   "time": "07:19"
+  },
+  {
+   "id": "planets-that-look-real-from-orbit",
+   "title": "Planets that look real from orbit",
+   "text": "The goal: from low orbit you see canyons, dune seas, plains, clouds with shadows and a thin glowing rim of air. The view stays continuous from takeoff to landing. Build 8a shows smeared stripes from orbit. In tests the stripes are gone and Drouth has its own landscape, shown in the picture with the old light. It is not in the main project or a playable build yet.",
+   "state": "testing",
+   "system": "land",
+   "build": "8",
+   "order": 1,
+   "kind": "engine",
+   "alt": "An orange desert planet with a branching rift, ridges and clouds, a blue rim and thin rings",
+   "steps": [
+    {
+     "text": "Find the cause of the flakes and hard edges",
+     "done": true
+    },
+    {
+     "text": "Clean view at 50 miles",
+     "done": false
+    },
+    {
+     "text": "Large landforms",
+     "done": false
+    },
+    {
+     "text": "Clouds with shadows from above",
+     "done": false
+    },
+    {
+     "text": "No visible jump on the way down",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-23",
+     "time": "20:31",
+     "to": "in work",
+     "text": "Added."
+    },
+    {
+     "date": "2026-12-23",
+     "time": "20:43",
+     "to": "in work",
+     "text": "Done: Find the cause of the flakes and hard edges."
+    },
+    {
+     "date": "2026-12-24",
+     "time": "07:19",
+     "to": "testing",
+     "text": "Build 8 is packed and being played."
+    }
+   ],
+   "date": "2026-12-24",
+   "time": "07:19",
+   "picture": {
+    "name": "planets-that-look-real-from-orbit",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1080
+   },
+   "look": "00c5b8d480d2",
+   "shown": "2026-12-23",
+   "shown_time": "23:08"
   }
  ],
  "number": [
