@@ -2,17 +2,19 @@
   "id": "weapon-changes-with-real-arm-movement",
   "title": "Weapon changes with real arm movement",
   "text": "The hand reaches for the grip, closes, and only then draws the weapon. Shoulder and upper body move along, and heavy guns take longer than pistols. You can still run, jump and change your mind during the movement. In a fight, adrenaline makes changes 30 percent faster: a change of 1.1 seconds becomes 0.85. Enemies follow the same rule.",
-  "state": "in work",
+  "state": "testing",
   "system": "combat",
   "order": 1,
+  "kind": "engine",
+  "alt": "A man in the desert looks down while his left hand puts one tool away and his right hand reaches behind his hip for the next",
   "steps": [
     {
       "text": "Movement tested outside the engine",
-      "done": false
+      "done": true
     },
     {
       "text": "First pictures in the engine",
-      "done": false
+      "done": true
     },
     {
       "text": "Raiders use it too",
@@ -33,8 +35,38 @@
       "time": "10:17",
       "to": "in work",
       "text": "Work started."
+    },
+    {
+      "date": "2026-12-23",
+      "time": "18:16",
+      "to": "in work",
+      "text": "Done: Movement tested outside the engine."
+    },
+    {
+      "date": "2026-12-23",
+      "time": "18:16",
+      "to": "in work",
+      "text": "Done: First pictures in the engine."
+    },
+    {
+      "date": "2026-12-23",
+      "time": "18:16",
+      "to": "testing",
+      "text": "All changes between the four tools now run in the engine with real arm movement. Not in a playable build yet, and the faster pace in a fight is not connected yet."
     }
   ],
   "date": "2026-12-23",
-  "time": "10:17"
+  "time": "18:16",
+  "picture": {
+    "name": "weapon-changes-with-real-arm-movement",
+    "widths": [
+      960,
+      1280
+    ],
+    "w": 1280,
+    "h": 720
+  },
+  "look": "ebd110fc6bb2",
+  "shown": "2026-12-23",
+  "shown_time": "18:17"
 }
