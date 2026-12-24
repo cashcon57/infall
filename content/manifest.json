@@ -8819,6 +8819,28 @@
     "w": 2553,
     "h": 1436
    }
+  },
+  {
+   "id": "combat-witness-hovers",
+   "mark": "work",
+   "date": "2026-12-23",
+   "time": "19:41",
+   "title": "The Witness in the engine",
+   "text": "A flying machine called the Witness hovers between the broken wreck and the player's ship, with the black hole behind it. This picture is from the game engine. The machines come to the game after the next build.",
+   "alt": "The dark outline of a flying machine with two side engines, hovering between a broken wreck and a yellow ship, with the black hole behind it",
+   "kind": "engine",
+   "system": "combat",
+   "card": "machines-that-come-apart",
+   "where": "test",
+   "picture": {
+    "name": "combat-witness-hovers",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1080
+   }
   }
  ]
 }
