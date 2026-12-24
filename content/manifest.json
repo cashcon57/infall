@@ -7582,6 +7582,115 @@
    ],
    "date": "2026-12-24",
    "time": "12:46"
+  },
+  {
+   "id": "start-something-before-you-dive-collect-it-when",
+   "title": "Start something before you dive, collect it when you return",
+   "text": "Order, lend, build or plant before you fly down to the black hole. While hours pass for you, years pass at home, and what you began has gone on without you. Nobody has to dive: mining, trading and exploring work without it.",
+   "state": "planned",
+   "system": "story",
+   "build": "9",
+   "order": 1,
+   "steps": [
+    {
+     "text": "The rules on paper, checked by a second reader",
+     "done": false
+    },
+    {
+     "text": "Three things one can start",
+     "done": false
+    },
+    {
+     "text": "One dive and one return at the first port",
+     "done": false
+    },
+    {
+     "text": "Played by somebody who does not know it",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-24",
+     "time": "13:38",
+     "to": "planned",
+     "text": "Added."
+    }
+   ],
+   "date": "2026-12-24",
+   "time": "13:38"
+  },
+  {
+   "id": "time-at-home-waits-for-you",
+   "title": "Time at home waits for you",
+   "text": "Put the controller down as long as you like: after a minute without input the clocks stop, and that minute is given back. A dive has a limit, and the ship warns you before it.",
+   "state": "planned",
+   "system": "story",
+   "build": "9",
+   "order": 1,
+   "steps": [
+    {
+     "text": "The rule",
+     "done": false
+    },
+    {
+     "text": "In the code",
+     "done": false
+    },
+    {
+     "text": "Eight hours untouched on every ring cost nothing",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-24",
+     "time": "13:38",
+     "to": "planned",
+     "text": "Added."
+    }
+   ],
+   "date": "2026-12-24",
+   "time": "13:38"
+  },
+  {
+   "id": "a-settlement-of-your-own",
+   "title": "A settlement of your own",
+   "text": "Pick a spot, plant a light and build from there. People you bring home may ask to stay, and the place goes on growing while you are away. Whoever prefers to live on the ship can do that for the whole game.",
+   "state": "planned",
+   "system": "land",
+   "order": 2,
+   "needs": [
+    "build-a-base"
+   ],
+   "steps": [
+    {
+     "text": "Design checked by a second reader",
+     "done": false
+    },
+    {
+     "text": "One site on the desert world, bare and with the first lamp",
+     "done": false
+    },
+    {
+     "text": "Somebody moves in",
+     "done": false
+    },
+    {
+     "text": "The same place nine years later",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-24",
+     "time": "13:39",
+     "to": "planned",
+     "text": "Added."
+    }
+   ],
+   "date": "2026-12-24",
+   "time": "13:39"
   }
  ],
  "number": [

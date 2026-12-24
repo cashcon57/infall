@@ -1,0 +1,37 @@
+{
+  "id": "start-something-before-you-dive-collect-it-when",
+  "title": "Start something before you dive, collect it when you return",
+  "text": "Order, lend, build or plant before you fly down to the black hole. While hours pass for you, years pass at home, and what you began has gone on without you. Nobody has to dive: mining, trading and exploring work without it.",
+  "state": "planned",
+  "system": "story",
+  "build": "9",
+  "order": 1,
+  "steps": [
+    {
+      "text": "The rules on paper, checked by a second reader",
+      "done": false
+    },
+    {
+      "text": "Three things one can start",
+      "done": false
+    },
+    {
+      "text": "One dive and one return at the first port",
+      "done": false
+    },
+    {
+      "text": "Played by somebody who does not know it",
+      "done": false
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-24",
+      "time": "13:38",
+      "to": "planned",
+      "text": "Added."
+    }
+  ],
+  "date": "2026-12-24",
+  "time": "13:38"
+}

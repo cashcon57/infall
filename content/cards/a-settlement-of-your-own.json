@@ -1,0 +1,39 @@
+{
+  "id": "a-settlement-of-your-own",
+  "title": "A settlement of your own",
+  "text": "Pick a spot, plant a light and build from there. People you bring home may ask to stay, and the place goes on growing while you are away. Whoever prefers to live on the ship can do that for the whole game.",
+  "state": "planned",
+  "system": "land",
+  "order": 2,
+  "needs": [
+    "build-a-base"
+  ],
+  "steps": [
+    {
+      "text": "Design checked by a second reader",
+      "done": false
+    },
+    {
+      "text": "One site on the desert world, bare and with the first lamp",
+      "done": false
+    },
+    {
+      "text": "Somebody moves in",
+      "done": false
+    },
+    {
+      "text": "The same place nine years later",
+      "done": false
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-24",
+      "time": "13:39",
+      "to": "planned",
+      "text": "Added."
+    }
+  ],
+  "date": "2026-12-24",
+  "time": "13:39"
+}

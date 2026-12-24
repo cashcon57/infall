@@ -1,0 +1,33 @@
+{
+  "id": "time-at-home-waits-for-you",
+  "title": "Time at home waits for you",
+  "text": "Put the controller down as long as you like: after a minute without input the clocks stop, and that minute is given back. A dive has a limit, and the ship warns you before it.",
+  "state": "planned",
+  "system": "story",
+  "build": "9",
+  "order": 1,
+  "steps": [
+    {
+      "text": "The rule",
+      "done": false
+    },
+    {
+      "text": "In the code",
+      "done": false
+    },
+    {
+      "text": "Eight hours untouched on every ring cost nothing",
+      "done": false
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-24",
+      "time": "13:38",
+      "to": "planned",
+      "text": "Added."
+    }
+  ],
+  "date": "2026-12-24",
+  "time": "13:38"
+}
