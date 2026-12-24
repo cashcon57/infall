@@ -1,0 +1,41 @@
+{
+  "id": "the-repair-drone-that-has-not-flown-for-decades",
+  "title": "The repair drone that has not flown for decades",
+  "text": "Somewhere in your ship sits a small machine that once kept her in shape. It has been broken for a very long time, and nobody makes the part any more. Bring it back, and you will see it at work on the hull.",
+  "state": "planned",
+  "system": "ships",
+  "build": "9",
+  "order": 1,
+  "steps": [
+    {
+      "text": "The dead drone in its niche",
+      "done": false
+    },
+    {
+      "text": "The missing part and the mission it turns up in",
+      "done": false
+    },
+    {
+      "text": "Fitting it by hand",
+      "done": false
+    },
+    {
+      "text": "It repairs the hull where one can see it",
+      "done": false
+    },
+    {
+      "text": "It carries goods too",
+      "done": false
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-24",
+      "time": "11:28",
+      "to": "planned",
+      "text": "Added."
+    }
+  ],
+  "date": "2026-12-24",
+  "time": "11:28"
+}
