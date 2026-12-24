@@ -1,0 +1,41 @@
+{
+  "id": "a-new-cockpit-for-your-first-ship",
+  "title": "A new cockpit for your first ship",
+  "text": "A clear glass dome, two black leather seats, brass instruments that show real values, and a map drawn in light. Built new for this ship.",
+  "state": "planned",
+  "system": "ships",
+  "build": "9",
+  "order": 1,
+  "steps": [
+    {
+      "text": "Shape and view from the seat",
+      "done": false
+    },
+    {
+      "text": "Seats, console and instruments",
+      "done": false
+    },
+    {
+      "text": "Surfaces and lamps",
+      "done": false
+    },
+    {
+      "text": "Instruments show real values",
+      "done": false
+    },
+    {
+      "text": "Flown in the game",
+      "done": false
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-24",
+      "time": "11:19",
+      "to": "planned",
+      "text": "Added."
+    }
+  ],
+  "date": "2026-12-24",
+  "time": "11:19"
+}
