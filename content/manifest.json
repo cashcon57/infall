@@ -6751,7 +6751,7 @@
   {
    "id": "a-camera-that-behaves-indoors",
    "title": "A camera that behaves indoors",
-   "text": "Not solved yet; a second round is in work before the next build. The goal: one steady over-the-shoulder view per room, set by hand, that does not react to single objects. Still wrong: the figure's place and size in the picture keep changing, the figure disappears on the cockpit stairs, and too often one sees a bare wall.",
+   "text": "Not solved yet; a second round is in work before the next build. The goal: a steady over-the-shoulder view that does not react to single objects. The plan for round two: 2 m (6 ft 7 in) behind the figure in the hold and 1.15 m (3 ft 9 in) in all other rooms, so there is one visible change instead of many. This is calculated and not yet seen. Still wrong: the figure's place and size in the picture keep changing, the figure disappears on the cockpit stairs, and too often one sees a bare wall.",
    "state": "in work",
    "system": "movement",
    "order": 1,
@@ -6878,7 +6878,7 @@
   {
    "id": "days-and-nights",
    "title": "Days and nights",
-   "text": "The black hole rises, crosses the sky and sets, so each world has mornings, noon, evenings and dark nights. One day on Drouth takes about an hour of play. It is in the main project and becomes playable with the next build.",
+   "text": "The black hole rises, crosses the sky and sets, so each world has mornings, noon, evenings and dark nights. One day on Drouth takes about an hour of play. It is in the main project and becomes playable with the next build, which waits for a second round on the colours seen from above and at noon.",
    "state": "testing",
    "system": "sky",
    "order": 2,
