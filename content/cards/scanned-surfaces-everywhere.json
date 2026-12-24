@@ -1,7 +1,7 @@
 {
   "id": "scanned-surfaces-everywhere",
   "title": "Scanned surfaces everywhere",
-  "text": "Metal, wood and fabric that were calculated by formula look fake up close. We are replacing them with materials scanned from real surfaces. The player's ship has them in the project since 5:03 PM, part of the next version. Some round parts are built inside out and get repaired next. Not in a playable build yet.",
+  "text": "Metal, wood and fabric that were calculated by formula look fake up close. We are replacing them with materials scanned from real surfaces. The player's ship has them in the project since 8:23 PM with 27 tests passing. That newest ship work is not in build 8a. Some round parts are built inside out and get repaired next. Not in a playable build yet.",
   "state": "testing",
   "system": "rooms",
   "order": 1,

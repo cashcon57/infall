@@ -4806,7 +4806,7 @@
   {
    "id": "scanned-surfaces-everywhere",
    "title": "Scanned surfaces everywhere",
-   "text": "Metal, wood and fabric that were calculated by formula look fake up close. We are replacing them with materials scanned from real surfaces. The player's ship has them in the project since 5:03 PM, part of the next version. Some round parts are built inside out and get repaired next. Not in a playable build yet.",
+   "text": "Metal, wood and fabric that were calculated by formula look fake up close. We are replacing them with materials scanned from real surfaces. The player's ship has them in the project since 8:23 PM with 27 tests passing. That newest ship work is not in build 8a. Some round parts are built inside out and get repaired next. Not in a playable build yet.",
    "state": "testing",
    "system": "rooms",
    "order": 1,
@@ -4970,7 +4970,7 @@
   {
    "id": "mining-crafting-upgrades-and-trading",
    "title": "Crafting and upgrades",
-   "text": "This is about what you do with the ore you bring home. Cutting rock stays as it is. A furnace in the ship melts the ore, and you make parts by hand. Blueprints are found in wrecks, bought, or learned by taking devices apart. The cutter, suit, gun and ship get sockets for devices, and you can see each device on the model. The furnace and crafting are in the project since 6:14 PM, not in a playable build yet. The picture shows the furnace pouring steel in the engine. Still open: the skin on the liquid metal looks too even, and it needs more sparks.",
+   "text": "This is about what you do with the ore you bring home. Cutting rock stays as it is. A furnace in the ship melts the ore, and you make parts by hand. Blueprints are found in wrecks, bought, or learned by taking devices apart. The cutter, suit, gun and ship get sockets for devices, and you can see each device on the model. The furnace and crafting are in build 8a, which was packed tonight. Checks are still running. The picture shows the furnace pouring steel in the engine. Still open: the skin on the liquid metal looks too even, and it needs more sparks.",
    "state": "testing",
    "system": "mining",
    "build": "8",
