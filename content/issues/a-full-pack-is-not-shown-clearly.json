@@ -1,0 +1,12 @@
+{
+  "id": "a-full-pack-is-not-shown-clearly",
+  "category": "combat and controls",
+  "priority": "medium",
+  "title": "A full pack is not shown clearly",
+  "wrong": "The game does not show clearly that the pack is full.",
+  "seen": "In build 8a.",
+  "plan": "A clear sign when the pack is full.",
+  "time": "20:44",
+  "date": "2026-12-23",
+  "state": "open"
+}
