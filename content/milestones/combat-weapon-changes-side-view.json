@@ -1,0 +1,27 @@
+{
+  "id": "combat-weapon-changes-side-view",
+  "mark": "work",
+  "date": "2026-12-23",
+  "time": "18:33",
+  "kind": "engine",
+  "system": "combat",
+  "card": "weapon-changes-with-real-arm-movement",
+  "where": "test",
+  "title": "Weapon changes move the whole arm",
+  "text": "Putting a tool away and drawing the next one now moves both arms, body and head, and each tool has its own place on belt and pack. In the project since 6:32 PM and being tested, not in a playable build yet. Known fault: dark copies of the hose show for about 0.2 seconds when the cutter is drawn. No sound.",
+  "alt": "The character seen from the front side, aiming a gun in the desert",
+  "picture": {
+    "name": "combat-weapon-changes-side-view",
+    "widths": [
+      960,
+      1280
+    ],
+    "w": 1280,
+    "h": 720
+  },
+  "video": {
+    "name": "combat-weapon-changes-side-view",
+    "w": 1280,
+    "h": 720
+  }
+}
