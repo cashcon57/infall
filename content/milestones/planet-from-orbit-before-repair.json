@@ -1,0 +1,22 @@
+{
+  "id": "planet-from-orbit-before-repair",
+  "system": "land",
+  "mark": "none",
+  "kind": "engine",
+  "where": "test",
+  "title": "The desert planet from orbit, before the repair",
+  "alt": "A desert planet seen from orbit with smeared rectangular blocks, a long line across the ground and a pink haze",
+  "picture": {
+    "name": "planet-from-orbit-before-repair",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1080
+  },
+  "text": "Before the repair.",
+  "card": "planets-that-look-real-from-orbit",
+  "date": "2026-12-23",
+  "time": "22:12"
+}

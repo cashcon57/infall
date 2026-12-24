@@ -9548,6 +9548,60 @@
    "title": "Planned next: take-off and landing that feel flown, and a camera for rooms",
    "text": "Both are new cards on the roadmap. Take-off and landing have been calculated and tested outside the engine and are now going into it; there is no film yet. The camera work is for rooms and the inside of the ship.",
    "card": "take-off-and-landing-that-feel-flown"
+  },
+  {
+   "id": "guns-and-wounds-in-main-project",
+   "system": "combat",
+   "mark": "new",
+   "title": "Guns and wounds are in the main project",
+   "text": "They went in at 10:04 PM with 40 tests green. They are not in a playable build yet.",
+   "date": "2026-12-23",
+   "time": "22:12"
+  },
+  {
+   "id": "planet-from-orbit-after-repair",
+   "system": "land",
+   "mark": "fixed",
+   "kind": "engine",
+   "where": "test",
+   "before": "planet-from-orbit-before-repair",
+   "title": "Repair: the desert planet seen from orbit",
+   "alt": "The same view after the repair: orange ground with rock fields and thin clouds, a blue rim of air",
+   "picture": {
+    "name": "planet-from-orbit-after-repair",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1080
+   },
+   "text": "Same spot, about 50 miles up. The smeared blocks, the line across the ground and the pink haze are repaired. This is the repair, not the planet's new look. Still wrong: a blue band round the rim, green spots and flat clouds. Not in a playable build yet.",
+   "card": "planets-that-look-real-from-orbit",
+   "date": "2026-12-23",
+   "time": "22:12"
+  },
+  {
+   "id": "planet-from-orbit-before-repair",
+   "system": "land",
+   "mark": "none",
+   "kind": "engine",
+   "where": "test",
+   "title": "The desert planet from orbit, before the repair",
+   "alt": "A desert planet seen from orbit with smeared rectangular blocks, a long line across the ground and a pink haze",
+   "picture": {
+    "name": "planet-from-orbit-before-repair",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1080
+   },
+   "text": "Before the repair.",
+   "card": "planets-that-look-real-from-orbit",
+   "date": "2026-12-23",
+   "time": "22:12"
   }
  ]
 }
