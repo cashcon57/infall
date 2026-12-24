@@ -9757,16 +9757,6 @@
    "time": "22:30"
   },
   {
-   "id": "camera-indoors-smaller-jumps",
-   "date": "2026-12-23",
-   "time": "22:44",
-   "system": "movement",
-   "title": "The camera jumps far less inside the ship",
-   "text": "While walking through the ship, the largest jump from one picture to the next was 276 cm (9 ft) before. It is now between 19 and 36 cm (7 to 14 in), depending on the run. Tests are green. A film follows.",
-   "mark": "better",
-   "card": "a-camera-that-behaves-indoors"
-  },
-  {
    "id": "lagoon-first-look",
    "date": "2026-12-23",
    "time": "22:44",
@@ -10136,6 +10126,33 @@
     "h": 1200
    },
    "alt": "A wide lagoon with sandbanks, cliffs and rock towers under a large black hole with a bright ring in a blue sky"
+  },
+  {
+   "id": "camera-indoors-smaller-jumps",
+   "date": "2026-12-23",
+   "time": "23:27",
+   "system": "movement",
+   "mark": "better",
+   "card": "a-camera-that-behaves-indoors",
+   "kind": "engine",
+   "where": "test",
+   "title": "The camera jumps far less inside the ship",
+   "text": "The film shows the same walk from the ramp to the pilot's seat, before on the left and now on the right, without sound. In this walk the largest step of the camera between two pictures was 45 cm (18 in) before and is 17 cm (7 in) now; steps over 10 cm (4 in) went from 43 to 12. A harder test on another walk went from 276 cm (9 ft) to between 19 and 36 cm (7 to 14 in). Not in the main project yet. Known fault: on the cockpit stairs the figure is not drawn for about 0.7 seconds because the camera comes too near.",
+   "picture": {
+    "name": "camera-indoors-smaller-jumps",
+    "widths": [
+     960,
+     1280
+    ],
+    "w": 1280,
+    "h": 360
+   },
+   "alt": "Two views side by side, before and now, of a person with air tanks in a ship's cockpit facing a wide window",
+   "video": {
+    "name": "camera-indoors-smaller-jumps",
+    "w": 1280,
+    "h": 360
+   }
   }
  ]
 }
