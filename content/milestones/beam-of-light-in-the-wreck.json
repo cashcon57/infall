@@ -1,0 +1,21 @@
+{
+  "id": "beam-of-light-in-the-wreck",
+  "date": "2026-12-23",
+  "time": "23:16",
+  "kind": "engine",
+  "where": "test",
+  "mark": "work",
+  "system": "rooms",
+  "title": "A beam of light inside the wreck",
+  "text": "Daylight falls through a hole in the hull. Not in the main project yet. Known fault: the shadows are too purple; a fix is being built.",
+  "picture": {
+    "name": "beam-of-light-in-the-wreck",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1080
+  },
+  "alt": "A person with air tanks in a dark ship hold, a beam of light coming through a hole in the wall"
+}

@@ -1,0 +1,21 @@
+{
+  "id": "sell-a-ship-stand",
+  "date": "2026-12-23",
+  "time": "23:16",
+  "kind": "engine",
+  "where": "test",
+  "mark": "work",
+  "system": "ships",
+  "title": "A stand for selling your ship",
+  "text": "The papers for selling a ship get their own stand beside the trader's stall, so they no longer sit on the counter. Not in the main project yet. Known fault: the shadows are too purple; a fix is being built.",
+  "picture": {
+    "name": "sell-a-ship-stand",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1080
+  },
+  "alt": "A trader at a stall counter and, beside it, a board with drawings of parts over two wooden crates"
+}

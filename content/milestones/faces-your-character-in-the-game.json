@@ -3,7 +3,7 @@
   "date": "2026-12-23",
   "kind": "engine",
   "where": "test",
-  "time": "23:02",
+  "time": "23:14",
   "system": "people",
   "mark": "better",
   "card": "a-detailed-face-for-the-player",
@@ -11,8 +11,8 @@
     "faces-raider-goggles-hood",
     "faces-raider-red-hood"
   ],
-  "title": "Your character's face in the game",
-  "text": "The player's face is approved and goes into the next build. It is not in the main project yet.",
+  "title": "New faces and gear for you and the raiders",
+  "text": "The new faces and gear of your character and the raiders are in the main project, with 20 tests green, and are playable with the next build. Known faults: one mask strap end hangs loose and one ear is flattened.",
   "picture": {
     "name": "faces-your-character-in-the-game",
     "widths": [

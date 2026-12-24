@@ -9916,7 +9916,7 @@
    "mark": "none",
    "card": "a-detailed-face-for-the-player",
    "title": "A raider's hood and goggles",
-   "text": "A hooded raider close up. The raiders are still being finished.",
+   "text": "A hooded raider close up.",
    "picture": {
     "name": "faces-raider-goggles-hood",
     "widths": [
@@ -9927,32 +9927,6 @@
     "h": 1080
    },
    "alt": "Close view of a rust-red cloth hood and round metal goggles that reflect the desert"
-  },
-  {
-   "id": "faces-your-character-in-the-game",
-   "date": "2026-12-23",
-   "kind": "engine",
-   "where": "test",
-   "time": "23:02",
-   "system": "people",
-   "mark": "better",
-   "card": "a-detailed-face-for-the-player",
-   "shows": [
-    "faces-raider-goggles-hood",
-    "faces-raider-red-hood"
-   ],
-   "title": "Your character's face in the game",
-   "text": "The player's face is approved and goes into the next build. It is not in the main project yet.",
-   "picture": {
-    "name": "faces-your-character-in-the-game",
-    "widths": [
-     960,
-     1920
-    ],
-    "w": 1920,
-    "h": 1080
-   },
-   "alt": "A man's face with a knit cap and goggles pushed up, red cliffs behind"
   },
   {
    "id": "drouth-canyon-from-200-km",
@@ -10046,6 +10020,74 @@
     "h": 1200
    },
    "alt": "Two armed raiders in worn armour and masks beside a market stall in red desert"
+  },
+  {
+   "id": "faces-your-character-in-the-game",
+   "date": "2026-12-23",
+   "kind": "engine",
+   "where": "test",
+   "time": "23:14",
+   "system": "people",
+   "mark": "better",
+   "card": "a-detailed-face-for-the-player",
+   "shows": [
+    "faces-raider-goggles-hood",
+    "faces-raider-red-hood"
+   ],
+   "title": "New faces and gear for you and the raiders",
+   "text": "The new faces and gear of your character and the raiders are in the main project, with 20 tests green, and are playable with the next build. Known faults: one mask strap end hangs loose and one ear is flattened.",
+   "picture": {
+    "name": "faces-your-character-in-the-game",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1080
+   },
+   "alt": "A man's face with a knit cap and goggles pushed up, red cliffs behind"
+  },
+  {
+   "id": "beam-of-light-in-the-wreck",
+   "date": "2026-12-23",
+   "time": "23:16",
+   "kind": "engine",
+   "where": "test",
+   "mark": "work",
+   "system": "rooms",
+   "title": "A beam of light inside the wreck",
+   "text": "Daylight falls through a hole in the hull. Not in the main project yet. Known fault: the shadows are too purple; a fix is being built.",
+   "picture": {
+    "name": "beam-of-light-in-the-wreck",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1080
+   },
+   "alt": "A person with air tanks in a dark ship hold, a beam of light coming through a hole in the wall"
+  },
+  {
+   "id": "sell-a-ship-stand",
+   "date": "2026-12-23",
+   "time": "23:16",
+   "kind": "engine",
+   "where": "test",
+   "mark": "work",
+   "system": "ships",
+   "title": "A stand for selling your ship",
+   "text": "The papers for selling a ship get their own stand beside the trader's stall, so they no longer sit on the counter. Not in the main project yet. Known fault: the shadows are too purple; a fix is being built.",
+   "picture": {
+    "name": "sell-a-ship-stand",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1080
+   },
+   "alt": "A trader at a stall counter and, beside it, a board with drawings of parts over two wooden crates"
   }
  ]
 }
