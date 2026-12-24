@@ -2,7 +2,7 @@
 
 Every change is made in a throwaway worktree on top of the newest published state. The clone itself and the site
 change only after everything has passed, so a mistake leaves nothing behind."""
-import argparse, datetime, importlib.util, json, os, pathlib, re, subprocess, sys, tempfile, time, zoneinfo
+import argparse, datetime, importlib.util, json, os, pathlib, re, signal, subprocess, sys, tempfile, time, zoneinfo
 
 CLONE = pathlib.Path(__file__).resolve().parent.parent
 LOCK = CLONE / ".git" / "showcase.lock"
@@ -42,7 +42,29 @@ def run(*cmd, cwd=None, ok=False):
 
 
 def git(*a, cwd=CLONE, ok=False):
-    return run("git", *a, cwd=cwd, ok=ok)
+    """git with a time limit: 120 s for what talks to GitHub, 30 s for the rest, one repeat at most."""
+    limit = 120 if a[0] in ("push", "fetch", "pull") else 30
+    cmd = ["git", *map(str, a)]
+    for attempt in (1, 2):
+        # its own process group, so that a helper git started (ssh, https) is stopped with it
+        p = subprocess.Popen(cmd, cwd=cwd, stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True, start_new_session=True)
+        try:
+            out, err = p.communicate(timeout=limit)
+        except subprocess.TimeoutExpired:
+            try:
+                os.killpg(p.pid, signal.SIGKILL)
+            except ProcessLookupError:
+                pass
+            try:
+                p.communicate(timeout=5)
+            except subprocess.TimeoutExpired:
+                pass
+            print(f"`git {a[0]}` gave no answer in {limit} s (try {attempt} of 2).", file=sys.stderr)
+            continue
+        if p.returncode and not ok:
+            raise Stop(f"`{' '.join(cmd[:4])}` failed: {(err or out).strip()[-400:]}")
+        return subprocess.CompletedProcess(cmd, p.returncode, out, err)
+    raise Stop(f"`git {a[0]}` gave no answer twice. Look at the site before you try again: the change may or may not be online.")
 
 
 def now():
