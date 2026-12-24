@@ -6817,42 +6817,6 @@
    "shown_time": "23:08"
   },
   {
-   "id": "a-camera-that-behaves-indoors",
-   "title": "A camera that behaves indoors",
-   "text": "The first round is in the main project, but the camera is not solved yet; a second round is in work. Still wrong: the figure's place and size keep changing, the figure disappears on the cockpit stairs, and too often one sees a bare wall. Round two: of 15 places looked at as stills, the new framing is good at 10, one has a shelf post in the picture, and 4 could not be used because the camera stood outside the room. It is being rebuilt so that it never leaves the room.",
-   "state": "in work",
-   "system": "movement",
-   "order": 1,
-   "steps": [
-    {
-     "text": "No more lens inside walls and furniture",
-     "done": false
-    },
-    {
-     "text": "Closer and calmer in rooms",
-     "done": false
-    },
-    {
-     "text": "Doors, steps and corners without a jump",
-     "done": false
-    },
-    {
-     "text": "Walk through the ship and the camp measured",
-     "done": false
-    }
-   ],
-   "history": [
-    {
-     "date": "2026-12-23",
-     "time": "21:44",
-     "to": "in work",
-     "text": "Added."
-    }
-   ],
-   "date": "2026-12-23",
-   "time": "21:44"
-  },
-  {
    "id": "a-detailed-face-for-the-player",
    "title": "A detailed face for the player",
    "text": "The player, the trader and the raiders have new faces and gear, in the main project and playable with the next build. Still wrong: one mask strap end hangs loose, one ear is flattened, the sideburn and neck hair end in a hard edge and the ears are too smooth.",
@@ -7249,6 +7213,79 @@
    ],
    "date": "2026-12-24",
    "time": "01:04"
+  },
+  {
+   "id": "a-camera-that-behaves-indoors",
+   "title": "A camera that behaves indoors",
+   "text": "In the rooms of the ship the camera keeps one place over the right shoulder. It never leaves the room, comes nearer where a wall is close, and glides through doors and up the stairs. A seat back between it and the player thins out.",
+   "state": "testing",
+   "system": "movement",
+   "order": 1,
+   "kind": "engine",
+   "alt": "The player in the ship's cab, seen from behind his right shoulder, with a clear view of the side window",
+   "steps": [
+    {
+     "text": "No more lens inside walls and furniture",
+     "done": true
+    },
+    {
+     "text": "Closer and calmer in rooms",
+     "done": true
+    },
+    {
+     "text": "Doors, steps and corners without a jump",
+     "done": true
+    },
+    {
+     "text": "Walk through the ship and the camp measured",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-23",
+     "time": "21:44",
+     "to": "in work",
+     "text": "Added."
+    },
+    {
+     "date": "2026-12-24",
+     "time": "01:50",
+     "to": "in work",
+     "text": "Done: No more lens inside walls and furniture."
+    },
+    {
+     "date": "2026-12-24",
+     "time": "01:50",
+     "to": "in work",
+     "text": "Done: Closer and calmer in rooms."
+    },
+    {
+     "date": "2026-12-24",
+     "time": "01:50",
+     "to": "in work",
+     "text": "Done: Doors, steps and corners without a jump."
+    },
+    {
+     "date": "2026-12-24",
+     "time": "01:50",
+     "to": "testing",
+     "text": "The second round is ready: the camera stays inside the ship's rooms and glides through doors and stairs. The camp is not measured yet."
+    }
+   ],
+   "date": "2026-12-24",
+   "time": "01:50",
+   "picture": {
+    "name": "a-camera-that-behaves-indoors",
+    "widths": [
+     960
+    ],
+    "w": 960,
+    "h": 540
+   },
+   "look": "fa42bc5b1a2a",
+   "shown": "2026-12-24",
+   "shown_time": "01:50"
   }
  ],
  "number": [
