@@ -7217,7 +7217,7 @@
   {
    "id": "a-camera-that-behaves-indoors",
    "title": "A camera that behaves indoors",
-   "text": "In the rooms of the ship the camera keeps one place over the right shoulder. It never leaves the room, comes nearer where a wall is close, and glides through doors and up the stairs. A seat back between it and the player thins out.",
+   "text": "In rooms and inside the ship the camera comes closer and walls close to the view turn thin. Approved after a second round; in the main project, playable with the next build.",
    "state": "testing",
    "system": "movement",
    "order": 1,
