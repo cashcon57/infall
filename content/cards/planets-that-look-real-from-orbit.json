@@ -1,7 +1,7 @@
 {
   "id": "planets-that-look-real-from-orbit",
   "title": "Planets that look real from orbit",
-  "text": "From low orbit you see canyons, dune seas, plains, clouds with shadows and a thin glowing rim of air. The view stays continuous from takeoff to landing.",
+  "text": "The goal: from low orbit you see canyons, dune seas, plains, clouds with shadows and a thin glowing rim of air. The view stays continuous from takeoff to landing. In build 8a the planet shows smeared stripes from orbit. The cause is found and the fix is being worked on.",
   "state": "in work",
   "system": "land",
   "build": "8",
@@ -9,7 +9,7 @@
   "steps": [
     {
       "text": "Find the cause of the flakes and hard edges",
-      "done": false
+      "done": true
     },
     {
       "text": "Clean view at 50 miles",
@@ -34,8 +34,14 @@
       "time": "20:31",
       "to": "in work",
       "text": "Added."
+    },
+    {
+      "date": "2026-12-23",
+      "time": "20:43",
+      "to": "in work",
+      "text": "Done: Find the cause of the flakes and hard edges."
     }
   ],
   "date": "2026-12-23",
-  "time": "20:31"
+  "time": "20:43"
 }
