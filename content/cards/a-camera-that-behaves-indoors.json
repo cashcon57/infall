@@ -1,7 +1,7 @@
 {
   "id": "a-camera-that-behaves-indoors",
   "title": "A camera that behaves indoors",
-  "text": "The goal: in rooms and inside the ship the camera comes closer by itself, moves in quickly when a wall is near and back out slowly, and never ends up inside furniture or walls. In tests it now jumps far less; this is not in the main project yet.",
+  "text": "Not solved yet; a second round is in work before the next build. The goal: one steady over-the-shoulder view per room, set by hand, that does not react to single objects. Still wrong: the figure's place and size in the picture keep changing, the figure disappears on the cockpit stairs, and too often one sees a bare wall.",
   "state": "in work",
   "system": "movement",
   "order": 1,

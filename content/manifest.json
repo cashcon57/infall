@@ -6616,49 +6616,6 @@
    "time": "18:49"
   },
   {
-   "id": "two-camera-distances-one-key",
-   "title": "Two camera distances, one key",
-   "text": "A tap on V or D-pad left switches between a wide view and a close one while walking. Holding the same key shows the world through your own eyes. The game remembers the choice.",
-   "state": "in work",
-   "system": "movement",
-   "build": "8",
-   "order": 1,
-   "steps": [
-    {
-     "text": "tap switches wide and close with a short glide",
-     "done": false
-    },
-    {
-     "text": "hold shows your own eyes",
-     "done": false
-    },
-    {
-     "text": "aiming and sprinting follow the chosen view",
-     "done": false
-    },
-    {
-     "text": "the choice is saved",
-     "done": false
-    }
-   ],
-   "history": [
-    {
-     "date": "2026-12-23",
-     "time": "19:35",
-     "to": "planned",
-     "text": "Added."
-    },
-    {
-     "date": "2026-12-23",
-     "time": "19:35",
-     "to": "in work",
-     "text": "The switch is being built, with its own test."
-    }
-   ],
-   "date": "2026-12-23",
-   "time": "19:35"
-  },
-  {
    "id": "better-armor-for-the-heavy-raider",
    "title": "Better armor for the heavy raider",
    "text": "His helmet looks like a bucket and his plates look inflated. He gets armor that someone could have built from ship plate and mining gear, with thick edges, hinges, straps, a deep view slit and wear where metal rubs.",
@@ -6758,7 +6715,7 @@
   {
    "id": "a-camera-that-behaves-indoors",
    "title": "A camera that behaves indoors",
-   "text": "The goal: in rooms and inside the ship the camera comes closer by itself, moves in quickly when a wall is near and back out slowly, and never ends up inside furniture or walls. In tests it now jumps far less; this is not in the main project yet.",
+   "text": "Not solved yet; a second round is in work before the next build. The goal: one steady over-the-shoulder view per room, set by hand, that does not react to single objects. Still wrong: the figure's place and size in the picture keep changing, the figure disappears on the cockpit stairs, and too often one sees a bare wall.",
    "state": "in work",
    "system": "movement",
    "order": 1,
@@ -6935,6 +6892,79 @@
    ],
    "date": "2026-12-23",
    "time": "23:01"
+  },
+  {
+   "id": "two-camera-distances-one-key",
+   "title": "Two camera distances, one key",
+   "text": "A tap on V or D-pad left switches between a wide view and a close one while walking. Holding the same key shows the world through your own eyes. The game remembers the choice.",
+   "state": "testing",
+   "system": "movement",
+   "build": "8",
+   "order": 1,
+   "steps": [
+    {
+     "text": "tap switches wide and close with a short glide",
+     "done": true
+    },
+    {
+     "text": "hold shows your own eyes",
+     "done": true
+    },
+    {
+     "text": "aiming and sprinting follow the chosen view",
+     "done": true
+    },
+    {
+     "text": "the choice is saved",
+     "done": true
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-23",
+     "time": "19:35",
+     "to": "planned",
+     "text": "Added."
+    },
+    {
+     "date": "2026-12-23",
+     "time": "19:35",
+     "to": "in work",
+     "text": "The switch is being built, with its own test."
+    },
+    {
+     "date": "2026-12-23",
+     "time": "23:31",
+     "to": "in work",
+     "text": "Done: tap switches wide and close with a short glide."
+    },
+    {
+     "date": "2026-12-23",
+     "time": "23:31",
+     "to": "in work",
+     "text": "Done: hold shows your own eyes."
+    },
+    {
+     "date": "2026-12-23",
+     "time": "23:31",
+     "to": "in work",
+     "text": "Done: aiming and sprinting follow the chosen view."
+    },
+    {
+     "date": "2026-12-23",
+     "time": "23:31",
+     "to": "in work",
+     "text": "Done: the choice is saved."
+    },
+    {
+     "date": "2026-12-23",
+     "time": "23:31",
+     "to": "testing",
+     "text": "Tap for wide or close, hold for your own eyes: it works in the tests and waits for the next build."
+    }
+   ],
+   "date": "2026-12-23",
+   "time": "23:31"
   }
  ],
  "number": [
