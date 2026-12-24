@@ -6523,6 +6523,49 @@
    ],
    "date": "2026-12-23",
    "time": "18:36"
+  },
+  {
+   "id": "mountain-ranges-basins-and-rifts-you-can-recogni",
+   "title": "Mountain ranges, basins and rifts you can recognise from orbit",
+   "text": "Each world gets a few large landforms of its own, placed by hand and named: mountain ranges, basins, rifts and craters 50 to 200 km wide. Mountains follow the ranges and dunes gather in the basins, so you can tell a world by its outline and find your way from orbit.",
+   "state": "planned",
+   "system": "land",
+   "order": 2,
+   "needs": [
+    "curated-worlds"
+   ],
+   "steps": [
+    {
+     "text": "Every piece of land written down in a table that can be edited by hand",
+     "done": false
+    },
+    {
+     "text": "Large landforms for Drouth, judged on a map",
+     "done": false
+    },
+    {
+     "text": "New layout without repeated pieces near each other",
+     "done": false
+    },
+    {
+     "text": "The other five worlds",
+     "done": false
+    },
+    {
+     "text": "Seen from orbit in the game",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-23",
+     "time": "18:49",
+     "to": "planned",
+     "text": "Added."
+    }
+   ],
+   "date": "2026-12-23",
+   "time": "18:49"
   }
  ],
  "number": [
