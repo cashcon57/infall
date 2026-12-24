@@ -1,0 +1,18 @@
+{
+  "id": "raiders-clothes-look-smooth-and-spotty-while-the",
+  "title": "Raiders' clothes look smooth and spotty while they move",
+  "text": "Cloth and scarves on people keep their weave and folds while they walk and run, instead of turning into smooth cloth with dark spots.",
+  "state": "planned",
+  "system": "people",
+  "order": 2,
+  "history": [
+    {
+      "date": "2026-12-23",
+      "time": "18:36",
+      "to": "planned",
+      "text": "Added."
+    }
+  ],
+  "date": "2026-12-23",
+  "time": "18:36"
+}
