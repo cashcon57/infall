@@ -1,7 +1,7 @@
 {
   "id": "a-camera-that-behaves-indoors",
   "title": "A camera that behaves indoors",
-  "text": "In rooms and inside the ship the camera comes closer by itself, moves in quickly when a wall is near and back out slowly. It no longer ends up inside furniture or walls.",
+  "text": "The goal: in rooms and inside the ship the camera comes closer by itself, moves in quickly when a wall is near and back out slowly, and never ends up inside furniture or walls. In tests it now jumps far less; this is not in the main project yet.",
   "state": "in work",
   "system": "movement",
   "order": 1,
