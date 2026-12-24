@@ -2,7 +2,7 @@
   "id": "a-detailed-face-for-the-player",
   "title": "A detailed face for the player",
   "text": "The player and the trader have new faces with stubble and fine skin detail; the raiders come later. Still wrong: the sideburn and neck hair end in a hard edge and the ears are too smooth.",
-  "state": "in work",
+  "state": "testing",
   "system": "people",
   "build": "8",
   "order": 1,
@@ -38,8 +38,14 @@
       "time": "09:47",
       "to": "in work",
       "text": "First pictures in the engine."
+    },
+    {
+      "date": "2026-12-23",
+      "time": "22:11",
+      "to": "testing",
+      "text": "The new face has been seen in the game and approved. It goes into the next build."
     }
   ],
   "date": "2026-12-23",
-  "time": "09:47"
+  "time": "22:11"
 }

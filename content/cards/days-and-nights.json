@@ -2,7 +2,7 @@
   "id": "days-and-nights",
   "title": "Days and nights",
   "text": "The black hole rises, crosses the sky and sets. Each world has mornings, noon, evenings and dark nights. One day on Drouth takes about an hour of play.",
-  "state": "in work",
+  "state": "testing",
   "system": "sky",
   "build": "8",
   "order": 2,
@@ -30,8 +30,14 @@
       "time": "20:47",
       "to": "in work",
       "text": "Added."
+    },
+    {
+      "date": "2026-12-23",
+      "time": "22:11",
+      "to": "testing",
+      "text": "Built and in testing."
     }
   ],
   "date": "2026-12-23",
-  "time": "20:47"
+  "time": "22:11"
 }
