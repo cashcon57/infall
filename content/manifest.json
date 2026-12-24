@@ -7376,6 +7376,47 @@
    ],
    "date": "2026-12-24",
    "time": "09:29"
+  },
+  {
+   "id": "landing-gear-for-rough-ground",
+   "title": "Landing gear for rough ground",
+   "text": "Your ship gets strong jointed legs. Each one finds its own footing on slopes, rocks and sand, the hull stays level and its belly stays clear of the ground.",
+   "state": "planned",
+   "system": "ships",
+   "build": "9",
+   "order": 1,
+   "steps": [
+    {
+     "text": "Legs that each find their own ground",
+     "done": false
+    },
+    {
+     "text": "Belly stays clear",
+     "done": false
+    },
+    {
+     "text": "New legs and feet modelled",
+     "done": false
+    },
+    {
+     "text": "Ramp and steps reach the ground on a slope",
+     "done": false
+    },
+    {
+     "text": "Landed in five kinds of places",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-24",
+     "time": "09:32",
+     "to": "planned",
+     "text": "Added."
+    }
+   ],
+   "date": "2026-12-24",
+   "time": "09:32"
   }
  ],
  "number": [
