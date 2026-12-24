@@ -1,0 +1,26 @@
+{
+  "id": "clothes-motion-running",
+  "date": "2026-12-23",
+  "time": "22:10",
+  "kind": "engine",
+  "where": "test",
+  "system": "people",
+  "mark": "work",
+  "title": "New clothes in motion",
+  "text": "Jacket and trousers now move with the body. Tested, not in the build yet. Known faults: the jacket puffs out above the belt, and the twill weave turns into stripes at a distance.",
+  "picture": {
+    "name": "clothes-motion-running",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1080
+  },
+  "alt": "Close view of a running person's jacket, belt, pouch and trousers",
+  "shows": [
+    "clothes-motion-stopping",
+    "clothes-motion-knees"
+  ],
+  "card": "clothes-that-move"
+}

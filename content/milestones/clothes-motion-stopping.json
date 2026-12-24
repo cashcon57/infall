@@ -1,0 +1,22 @@
+{
+  "id": "clothes-motion-stopping",
+  "date": "2026-12-23",
+  "time": "22:10",
+  "kind": "engine",
+  "where": "test",
+  "system": "people",
+  "mark": "none",
+  "title": "New clothes when stopping",
+  "text": "Jacket and shirt as the player stops.",
+  "picture": {
+    "name": "clothes-motion-stopping",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1080
+  },
+  "alt": "A person in a work jacket with shoulder straps holding a tool, in front of a ship",
+  "card": "clothes-that-move"
+}

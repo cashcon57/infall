@@ -9388,6 +9388,166 @@
    },
    "mark": "none",
    "text": "A wide lens fitted to the cutter."
+  },
+  {
+   "id": "clothes-motion-knees",
+   "date": "2026-12-23",
+   "time": "22:10",
+   "kind": "engine",
+   "where": "test",
+   "system": "people",
+   "mark": "none",
+   "title": "New clothes in a sprint",
+   "text": "Trousers at the knees in a sprint.",
+   "picture": {
+    "name": "clothes-motion-knees",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1080
+   },
+   "alt": "Close view of a running person's legs in worn work trousers",
+   "card": "clothes-that-move"
+  },
+  {
+   "id": "clothes-motion-running",
+   "date": "2026-12-23",
+   "time": "22:10",
+   "kind": "engine",
+   "where": "test",
+   "system": "people",
+   "mark": "work",
+   "title": "New clothes in motion",
+   "text": "Jacket and trousers now move with the body. Tested, not in the build yet. Known faults: the jacket puffs out above the belt, and the twill weave turns into stripes at a distance.",
+   "picture": {
+    "name": "clothes-motion-running",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1080
+   },
+   "alt": "Close view of a running person's jacket, belt, pouch and trousers",
+   "shows": [
+    "clothes-motion-stopping",
+    "clothes-motion-knees"
+   ],
+   "card": "clothes-that-move"
+  },
+  {
+   "id": "clothes-motion-stopping",
+   "date": "2026-12-23",
+   "time": "22:10",
+   "kind": "engine",
+   "where": "test",
+   "system": "people",
+   "mark": "none",
+   "title": "New clothes when stopping",
+   "text": "Jacket and shirt as the player stops.",
+   "picture": {
+    "name": "clothes-motion-stopping",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1080
+   },
+   "alt": "A person in a work jacket with shoulder straps holding a tool, in front of a ship",
+   "card": "clothes-that-move"
+  },
+  {
+   "id": "days-and-nights-built-in-testing",
+   "date": "2026-12-23",
+   "time": "22:10",
+   "system": "sky",
+   "mark": "new",
+   "title": "Days and nights are built and in testing",
+   "text": "The black hole rises and sets, so a world has mornings, evenings and nights. There are no pictures of it yet.",
+   "card": "days-and-nights"
+  },
+  {
+   "id": "old-ships-hold",
+   "date": "2026-12-23",
+   "time": "22:10",
+   "kind": "engine",
+   "where": "test",
+   "system": "ships",
+   "mark": "none",
+   "title": "Second-hand ship: inside the hold",
+   "text": "The hold with the ramp open and air escaping through a hole.",
+   "picture": {
+    "name": "old-ships-hold",
+    "widths": [
+     960,
+     1520
+    ],
+    "w": 1520,
+    "h": 1080
+   },
+   "alt": "A person with air tanks in a ship hold, looking out of the open ramp, with a jet of air from a hole in the wall",
+   "card": "derelict-ships-you-can-repair-and-a-yard-that-se"
+  },
+  {
+   "id": "old-ships-long-weekend",
+   "date": "2026-12-23",
+   "time": "22:10",
+   "kind": "engine",
+   "where": "test",
+   "system": "ships",
+   "mark": "none",
+   "title": "Second-hand ship: Long Weekend",
+   "text": "A second ship of the same type, standing whole.",
+   "picture": {
+    "name": "old-ships-long-weekend",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1080
+   },
+   "alt": "A blue-green ship hull with the name Long Weekend, a side door with a ladder and a crane on top",
+   "card": "derelict-ships-you-can-repair-and-a-yard-that-se"
+  },
+  {
+   "id": "old-ships-second-hand",
+   "date": "2026-12-23",
+   "time": "22:10",
+   "kind": "engine",
+   "where": "test",
+   "system": "ships",
+   "mark": "new",
+   "title": "Second-hand ships: repair a wreck or buy one",
+   "text": "Approved and going into the next build. Honest Work is a dead ship you can bring back, shown here repaired. A second ship, Long Weekend, can be bought. Single ship parts cannot be bought yet.",
+   "picture": {
+    "name": "old-ships-second-hand",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1080
+   },
+   "alt": "An orange ship with the name Honest Work, its rear ramp open and a crane raised, standing on red ground below a cliff",
+   "shows": [
+    "old-ships-hold",
+    "old-ships-long-weekend"
+   ],
+   "card": "derelict-ships-you-can-repair-and-a-yard-that-se"
+  },
+  {
+   "id": "roadmap-flown-takeoff-and-indoor-camera",
+   "date": "2026-12-23",
+   "time": "22:10",
+   "system": "movement",
+   "mark": "new",
+   "title": "Planned next: take-off and landing that feel flown, and a camera for rooms",
+   "text": "Both are new cards on the roadmap. Take-off and landing have been calculated and tested outside the engine and are now going into it; there is no film yet. The camera work is for rooms and the inside of the ship.",
+   "card": "take-off-and-landing-that-feel-flown"
   }
  ]
 }

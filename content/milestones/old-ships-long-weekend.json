@@ -1,0 +1,22 @@
+{
+  "id": "old-ships-long-weekend",
+  "date": "2026-12-23",
+  "time": "22:10",
+  "kind": "engine",
+  "where": "test",
+  "system": "ships",
+  "mark": "none",
+  "title": "Second-hand ship: Long Weekend",
+  "text": "A second ship of the same type, standing whole.",
+  "picture": {
+    "name": "old-ships-long-weekend",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1080
+  },
+  "alt": "A blue-green ship hull with the name Long Weekend, a side door with a ladder and a crane on top",
+  "card": "derelict-ships-you-can-repair-and-a-yard-that-se"
+}

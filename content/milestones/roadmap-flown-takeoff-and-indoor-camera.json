@@ -1,0 +1,10 @@
+{
+  "id": "roadmap-flown-takeoff-and-indoor-camera",
+  "date": "2026-12-23",
+  "time": "22:10",
+  "system": "movement",
+  "mark": "new",
+  "title": "Planned next: take-off and landing that feel flown, and a camera for rooms",
+  "text": "Both are new cards on the roadmap. Take-off and landing have been calculated and tested outside the engine and are now going into it; there is no film yet. The camera work is for rooms and the inside of the ship.",
+  "card": "take-off-and-landing-that-feel-flown"
+}

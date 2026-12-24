@@ -1,0 +1,22 @@
+{
+  "id": "old-ships-hold",
+  "date": "2026-12-23",
+  "time": "22:10",
+  "kind": "engine",
+  "where": "test",
+  "system": "ships",
+  "mark": "none",
+  "title": "Second-hand ship: inside the hold",
+  "text": "The hold with the ramp open and air escaping through a hole.",
+  "picture": {
+    "name": "old-ships-hold",
+    "widths": [
+      960,
+      1520
+    ],
+    "w": 1520,
+    "h": 1080
+  },
+  "alt": "A person with air tanks in a ship hold, looking out of the open ramp, with a jet of air from a hole in the wall",
+  "card": "derelict-ships-you-can-repair-and-a-yard-that-se"
+}

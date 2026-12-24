@@ -1,0 +1,22 @@
+{
+  "id": "clothes-motion-knees",
+  "date": "2026-12-23",
+  "time": "22:10",
+  "kind": "engine",
+  "where": "test",
+  "system": "people",
+  "mark": "none",
+  "title": "New clothes in a sprint",
+  "text": "Trousers at the knees in a sprint.",
+  "picture": {
+    "name": "clothes-motion-knees",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1080
+  },
+  "alt": "Close view of a running person's legs in worn work trousers",
+  "card": "clothes-that-move"
+}
