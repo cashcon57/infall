@@ -1,14 +1,14 @@
 {
   "id": "camera-indoors-smaller-jumps",
   "date": "2026-12-23",
-  "time": "00:10",
+  "time": "02:36",
   "system": "movement",
-  "mark": "work",
+  "mark": "better",
   "card": "a-camera-that-behaves-indoors",
   "kind": "engine",
   "where": "test",
-  "title": "Indoor camera: smaller jumps, not solved",
-  "text": "The first round is in the main project and playable with the next build, but the camera is not solved; a second round is in work. Still wrong: the figure's place and size keep changing, the figure disappears on the cockpit stairs, and too often one sees a bare wall. Round two: of 15 places looked at as stills, the new framing is good at 10, one has a shelf post in the picture, and 4 could not be used because the camera stood outside the room. It is being rebuilt so that it never leaves the room. The film shows one walk, before left and now right, without sound: the largest camera step was 45 cm (18 in) and is 17 cm (7 in); steps over 10 cm (4 in) went from 43 to 12. A harder test on another walk went from 276 cm (9 ft) to between 19 and 36 cm (7 to 14 in).",
+  "title": "Indoor camera: approved after a second round",
+  "text": "The indoor camera is approved after a second round. Walls close to the view now turn thin. The film shows the first round only. In the main project and tested, playable with the next build.",
   "picture": {
     "name": "camera-indoors-smaller-jumps",
     "widths": [

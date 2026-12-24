@@ -2667,7 +2667,7 @@
    "title": "Drouth looks violet from above",
    "wrong": "Under the new sky the orange desert world looks violet with a glowing blue rim when seen from above, from about 3 miles (5 km) up. On the ground at dusk it is not affected.",
    "seen": "In the main project with the new sky, not in a playable build.",
-   "plan": "A first fix removed the violet, but from space the world then looked salmon pink, too bright and without clouds, and the sand at noon too pink. The cause of the salmon pink is found (orange light on red ground) and a fix is built, not yet seen in a picture. The next build waits for it.",
+   "plan": "Drouth's air seen from above is redone in the main project. New pictures from above are still to come.",
    "date": "2026-12-23",
    "time": "23:34",
    "state": "open"
@@ -2772,7 +2772,7 @@
    "title": "The picture stands for seconds after a raider dies",
    "wrong": "In one test evening the picture stood for 3 to 13 seconds at a time after a raider died.",
    "seen": "In testing. The current playable build still has the old boulders.",
-   "plan": "Likely cause found: two sand boulders used their full 260,000 triangles for physics, so a man or a gun landing on one could stop the game. A test reproduced steps of 2.4 to 2.8 seconds; with the repaired boulders the longest step in the same scene is 10 milliseconds. The repair is in the main project since 12:14 AM.",
+   "plan": "Cured: the freeze when someone falls is repaired in the main project. It comes with the next build.",
    "date": "2026-12-24",
    "time": "00:44",
    "state": "open"
@@ -7760,33 +7760,6 @@
    "mark": "none"
   },
   {
-   "id": "camera-indoors-smaller-jumps",
-   "date": "2026-12-23",
-   "time": "00:10",
-   "system": "movement",
-   "mark": "work",
-   "card": "a-camera-that-behaves-indoors",
-   "kind": "engine",
-   "where": "test",
-   "title": "Indoor camera: smaller jumps, not solved",
-   "text": "The first round is in the main project and playable with the next build, but the camera is not solved; a second round is in work. Still wrong: the figure's place and size keep changing, the figure disappears on the cockpit stairs, and too often one sees a bare wall. Round two: of 15 places looked at as stills, the new framing is good at 10, one has a shelf post in the picture, and 4 could not be used because the camera stood outside the room. It is being rebuilt so that it never leaves the room. The film shows one walk, before left and now right, without sound: the largest camera step was 45 cm (18 in) and is 17 cm (7 in); steps over 10 cm (4 in) went from 43 to 12. A harder test on another walk went from 276 cm (9 ft) to between 19 and 36 cm (7 to 14 in).",
-   "picture": {
-    "name": "camera-indoors-smaller-jumps",
-    "widths": [
-     960,
-     1280
-    ],
-    "w": 1280,
-    "h": 360
-   },
-   "alt": "Two views side by side, before and now, of a person with air tanks in a ship's cockpit facing a wide window",
-   "video": {
-    "name": "camera-indoors-smaller-jumps",
-    "w": 1280,
-    "h": 360
-   }
-  },
-  {
    "id": "work-on-build-7-continues",
    "date": "2026-12-23",
    "time": "00:10",
@@ -7947,6 +7920,33 @@
    "title": "All parts of build 7 are merged",
    "text": "The player and the ship are in the main version now, including the new stairs and the objects inside the ship. The new flight passed two test runs without stutter. Next we look at everything on screen, then build 7 gets packed.",
    "mark": "none"
+  },
+  {
+   "id": "camera-indoors-smaller-jumps",
+   "date": "2026-12-23",
+   "time": "02:36",
+   "system": "movement",
+   "mark": "better",
+   "card": "a-camera-that-behaves-indoors",
+   "kind": "engine",
+   "where": "test",
+   "title": "Indoor camera: approved after a second round",
+   "text": "The indoor camera is approved after a second round. Walls close to the view now turn thin. The film shows the first round only. In the main project and tested, playable with the next build.",
+   "picture": {
+    "name": "camera-indoors-smaller-jumps",
+    "widths": [
+     960,
+     1280
+    ],
+    "w": 1280,
+    "h": 360
+   },
+   "alt": "Two views side by side, before and now, of a person with air tanks in a ship's cockpit facing a wide window",
+   "video": {
+    "name": "camera-indoors-smaller-jumps",
+    "w": 1280,
+    "h": 360
+   }
   },
   {
    "id": "missing-gunshot-sounds-fixed-for-build-7",
@@ -10830,7 +10830,78 @@
    "card": "inventory-screen",
    "mark": "better",
    "title": "Inventory: final pictures and icons",
-   "text": "The inventory has its final pictures and icons. Clothes that cannot come off no longer offer it, and rock stays on the ground while the pack is full. In the main project with 81 tests passed, playable with build 8."
+   "text": "The inventory has its final pictures and icons. Clothes that cannot come off no longer offer it, and rock stays on the ground while the pack is full. In the main project with 81 tests passed, playable with build 8.",
+   "kind": "engine",
+   "where": "test",
+   "picture": {
+    "name": "inventory-final-pictures-and-icons",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1080
+   },
+   "alt": "The inventory screen: the character with a gun on the left, lists of clothes, tools and pack contents on the right"
+  },
+  {
+   "id": "night-air-and-haze",
+   "date": "2026-12-24",
+   "time": "02:36",
+   "system": "sky",
+   "mark": "better",
+   "title": "Each place has its own air",
+   "text": "Drouth's air seen from above is redone, and a dusty orange haze lies in the hollows. In the main project and tested, playable with the next build."
+  },
+  {
+   "id": "night-falls-no-freeze",
+   "date": "2026-12-24",
+   "time": "02:36",
+   "system": "performance",
+   "mark": "better",
+   "title": "The freeze when someone falls is cured",
+   "text": "A falling person also keeps their speed. In the main project and tested, playable with the next build."
+  },
+  {
+   "id": "night-ground-from-far",
+   "date": "2026-12-24",
+   "time": "02:36",
+   "system": "land",
+   "mark": "better",
+   "title": "Ground seen from far off redrawn",
+   "text": "The ground seen from far away is drawn again, and Drouth has its own face. In the main project and tested, playable with the next build."
+  },
+  {
+   "id": "night-lagoon-waves-shore",
+   "date": "2026-12-24",
+   "time": "02:36",
+   "system": "effects",
+   "mark": "better",
+   "title": "Waves and a shore you can wade into",
+   "text": "The lagoon and sea have waves. The picture is the lagoon by day in the game's engine; this place is not yet joined to Drouth. In the main project and tested, playable with the next build.",
+   "card": "water-that-reacts",
+   "kind": "engine",
+   "where": "test",
+   "picture": {
+    "name": "night-lagoon-waves-shore",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1200
+   },
+   "alt": "A wide lagoon with a sandbank and rock towers under a large black hole with a bright ring"
+  },
+  {
+   "id": "night-landing-end-takeoff",
+   "date": "2026-12-24",
+   "time": "02:36",
+   "system": "flight",
+   "mark": "better",
+   "title": "Last metres of a landing and take-off reworked",
+   "text": "The last metres of a landing and the nose at take-off are reworked. In the main project and tested, playable with the next build.",
+   "card": "take-off-and-landing-that-feel-flown"
   }
  ]
 }

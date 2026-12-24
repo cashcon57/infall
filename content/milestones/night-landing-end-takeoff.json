@@ -1,0 +1,10 @@
+{
+  "id": "night-landing-end-takeoff",
+  "date": "2026-12-24",
+  "time": "02:36",
+  "system": "flight",
+  "mark": "better",
+  "title": "Last metres of a landing and take-off reworked",
+  "text": "The last metres of a landing and the nose at take-off are reworked. In the main project and tested, playable with the next build.",
+  "card": "take-off-and-landing-that-feel-flown"
+}

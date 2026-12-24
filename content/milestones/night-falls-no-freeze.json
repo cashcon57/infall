@@ -1,0 +1,9 @@
+{
+  "id": "night-falls-no-freeze",
+  "date": "2026-12-24",
+  "time": "02:36",
+  "system": "performance",
+  "mark": "better",
+  "title": "The freeze when someone falls is cured",
+  "text": "A falling person also keeps their speed. In the main project and tested, playable with the next build."
+}

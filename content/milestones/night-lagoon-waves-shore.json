@@ -1,0 +1,22 @@
+{
+  "id": "night-lagoon-waves-shore",
+  "date": "2026-12-24",
+  "time": "02:36",
+  "system": "effects",
+  "mark": "better",
+  "title": "Waves and a shore you can wade into",
+  "text": "The lagoon and sea have waves. The picture is the lagoon by day in the game's engine; this place is not yet joined to Drouth. In the main project and tested, playable with the next build.",
+  "card": "water-that-reacts",
+  "kind": "engine",
+  "where": "test",
+  "picture": {
+    "name": "night-lagoon-waves-shore",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1200
+  },
+  "alt": "A wide lagoon with a sandbank and rock towers under a large black hole with a bright ring"
+}
