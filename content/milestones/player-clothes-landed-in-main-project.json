@@ -1,0 +1,10 @@
+{
+  "id": "player-clothes-landed-in-main-project",
+  "system": "people",
+  "mark": "new",
+  "title": "The player's clothes are in the main project",
+  "text": "The jacket and trousers with moving cloth went in at 10:25 PM with 34 tests green. They are not in a playable build yet.",
+  "card": "clothes-that-move",
+  "date": "2026-12-23",
+  "time": "22:30"
+}

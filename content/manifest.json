@@ -9616,35 +9616,11 @@
    "time": "22:12"
   },
   {
-   "id": "faces-raider-green-hood",
-   "date": "2026-12-23",
-   "time": "22:24",
-   "kind": "engine",
-   "where": "test",
-   "system": "people",
-   "mark": "none",
-   "title": "A raider in a green hood",
-   "text": "Raiders are still being finished.",
-   "alt": "A raider in a green hood with goggles and a cloth over the mouth",
-   "picture": {
-    "name": "faces-raider-green-hood",
-    "widths": [
-     960,
-     1320
-    ],
-    "w": 1320,
-    "h": 778
-   },
-   "card": "a-detailed-face-for-the-player"
-  },
-  {
    "id": "faces-raider-red-hood",
-   "date": "2026-12-23",
-   "time": "22:24",
-   "kind": "engine",
-   "where": "test",
    "system": "people",
    "mark": "none",
+   "kind": "engine",
+   "where": "test",
    "title": "A raider in a red hood",
    "text": "Raiders are still being finished.",
    "alt": "Close view of a red cloth hood with a buckled strap and round goggles",
@@ -9657,33 +9633,22 @@
     "w": 1920,
     "h": 1080
    },
-   "card": "a-detailed-face-for-the-player"
+   "card": "a-detailed-face-for-the-player",
+   "date": "2026-12-23",
+   "time": "22:24"
   },
   {
    "id": "faces-your-character-in-the-game",
-   "date": "2026-12-23",
-   "time": "22:24",
-   "kind": "engine",
-   "where": "test",
    "system": "people",
    "mark": "better",
    "title": "Your character's face in the game",
    "text": "The player's face is approved and goes into the next build. The raiders are still being finished.",
-   "alt": "A man's face down to the nose, with a knit cap and goggles pushed up, red cliffs behind",
-   "picture": {
-    "name": "faces-your-character-in-the-game",
-    "widths": [
-     960,
-     1320
-    ],
-    "w": 1320,
-    "h": 778
-   },
    "shows": [
-    "faces-raider-red-hood",
-    "faces-raider-green-hood"
+    "faces-raider-red-hood"
    ],
-   "card": "a-detailed-face-for-the-player"
+   "card": "a-detailed-face-for-the-player",
+   "date": "2026-12-23",
+   "time": "22:24"
   },
   {
    "id": "pack-full-and-counter-reason",
@@ -9752,6 +9717,43 @@
     "h": 1436
    },
    "card": "a-better-shape-for-your-ship"
+  },
+  {
+   "id": "player-clothes-landed-in-main-project",
+   "system": "people",
+   "mark": "new",
+   "title": "The player's clothes are in the main project",
+   "text": "The jacket and trousers with moving cloth went in at 10:25 PM with 34 tests green. They are not in a playable build yet.",
+   "card": "clothes-that-move",
+   "date": "2026-12-23",
+   "time": "22:30"
+  },
+  {
+   "id": "star-map-opening-in-the-engine-film",
+   "system": "menus",
+   "mark": "better",
+   "kind": "engine",
+   "where": "test",
+   "title": "The opening of the star map, seen in the engine",
+   "text": "The map now opens with one big rock, dust and the ring instead of static. The movement at the end is still being made stronger. The film has no sound.",
+   "alt": "The star map: a black hole with its bright disc, named worlds with their distances and a field of rocks",
+   "picture": {
+    "name": "star-map-opening-in-the-engine-film",
+    "widths": [
+     960,
+     1280
+    ],
+    "w": 1280,
+    "h": 800
+   },
+   "video": {
+    "name": "star-map-opening-in-the-engine-film",
+    "w": 1280,
+    "h": 800
+   },
+   "card": "system-view",
+   "date": "2026-12-23",
+   "time": "22:30"
   }
  ]
 }

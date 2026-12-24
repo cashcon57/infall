@@ -1,0 +1,27 @@
+{
+  "id": "star-map-opening-in-the-engine-film",
+  "system": "menus",
+  "mark": "better",
+  "kind": "engine",
+  "where": "test",
+  "title": "The opening of the star map, seen in the engine",
+  "text": "The map now opens with one big rock, dust and the ring instead of static. The movement at the end is still being made stronger. The film has no sound.",
+  "alt": "The star map: a black hole with its bright disc, named worlds with their distances and a field of rocks",
+  "picture": {
+    "name": "star-map-opening-in-the-engine-film",
+    "widths": [
+      960,
+      1280
+    ],
+    "w": 1280,
+    "h": 800
+  },
+  "video": {
+    "name": "star-map-opening-in-the-engine-film",
+    "w": 1280,
+    "h": 800
+  },
+  "card": "system-view",
+  "date": "2026-12-23",
+  "time": "22:30"
+}

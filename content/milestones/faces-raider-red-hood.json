@@ -1,11 +1,9 @@
 {
   "id": "faces-raider-red-hood",
-  "date": "2026-12-23",
-  "time": "22:24",
-  "kind": "engine",
-  "where": "test",
   "system": "people",
   "mark": "none",
+  "kind": "engine",
+  "where": "test",
   "title": "A raider in a red hood",
   "text": "Raiders are still being finished.",
   "alt": "Close view of a red cloth hood with a buckled strap and round goggles",
@@ -18,5 +16,7 @@
     "w": 1920,
     "h": 1080
   },
-  "card": "a-detailed-face-for-the-player"
+  "card": "a-detailed-face-for-the-player",
+  "date": "2026-12-23",
+  "time": "22:24"
 }
