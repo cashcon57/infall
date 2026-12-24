@@ -1,0 +1,32 @@
+{
+  "id": "everything-gets-better-in-every-build",
+  "title": "Everything gets better in every build",
+  "text": "Every animation, every interaction and every visual detail is improved again while new things are built. Same place, same action, old and new side by side.",
+  "state": "in work",
+  "system": "play",
+  "order": 1,
+  "steps": [
+    {
+      "text": "The list of everything that moves, can be used or is seen",
+      "done": false
+    },
+    {
+      "text": "The weakest things of the first hour",
+      "done": false
+    },
+    {
+      "text": "Side by side in every build",
+      "done": false
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-24",
+      "time": "01:04",
+      "to": "in work",
+      "text": "Added."
+    }
+  ],
+  "date": "2026-12-24",
+  "time": "01:04"
+}
