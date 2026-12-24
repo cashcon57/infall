@@ -4349,7 +4349,7 @@
   {
    "id": "clothes-that-move",
    "title": "Clothes that move",
-   "text": "Jackets and pants react to walking, turning, wind and gravity while you play. The player's outfit is ready and passes its first tests. The fabric still crumples under raised arms and forms a small spike at the elbow in a sprint. It is not in the game yet, and we have not measured what it costs.",
+   "text": "Jackets and pants react to walking, turning, wind and gravity while you play. The player's outfit is ready and passes its first tests. The fabric still crumples under raised arms and forms a small spike at the elbow in a sprint. It is in the main project since 10:25 PM with 34 tests green, not in a playable build yet, and we have not measured what it costs.",
    "state": "testing",
    "system": "people",
    "build": "8",
@@ -5533,7 +5533,7 @@
   {
    "id": "system-view",
    "title": "System view",
-   "text": "A live view of the whole planetary system, from the black hole down to a single landing place. It shows your course, prices, news and places nobody has explored yet. The camera sits low and close, so near worlds are huge and far ones small, with the black hole behind them. The map now runs in the game engine, and the picture is from there. Still open: the opening inside the engine is less clear than in the film made outside it, and the land of the planets needs work up close.",
+   "text": "A live view of the whole planetary system, from the black hole down to a single landing place. It shows your course, prices, news and places nobody has explored yet. The camera sits low and close, so near worlds are huge and far ones small, with the black hole behind them. The map now runs in the game engine, and the picture is from there. In the engine the opening now has one big rock, dust and the ring instead of static. Still open: the movement at the end is being made stronger, and the land of the planets needs work up close.",
    "state": "in work",
    "system": "menus",
    "order": 2,
@@ -5686,7 +5686,7 @@
    "system": "ships",
    "order": 1,
    "kind": "mockup",
-   "alt": "The back of the yellow ship with its hold open, a ramp down to red sand and the crane holding a crate",
+   "alt": "The rear of a yellow ship with an open hold, a ramp and a crane lifting a crate, rendered in Blender",
    "steps": [
     {
      "text": "Three different outlines",
@@ -5730,9 +5730,9 @@
     "w": 2553,
     "h": 1436
    },
-   "look": "d1b5e1f8a728",
+   "look": "4ac29137c887",
    "shown": "2026-12-23",
-   "shown_time": "19:35"
+   "shown_time": "22:29"
   },
   {
    "id": "a-device-that-heals-wounds",

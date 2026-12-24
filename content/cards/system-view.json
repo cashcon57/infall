@@ -1,7 +1,7 @@
 {
   "id": "system-view",
   "title": "System view",
-  "text": "A live view of the whole planetary system, from the black hole down to a single landing place. It shows your course, prices, news and places nobody has explored yet. The camera sits low and close, so near worlds are huge and far ones small, with the black hole behind them. The map now runs in the game engine, and the picture is from there. Still open: the opening inside the engine is less clear than in the film made outside it, and the land of the planets needs work up close.",
+  "text": "A live view of the whole planetary system, from the black hole down to a single landing place. It shows your course, prices, news and places nobody has explored yet. The camera sits low and close, so near worlds are huge and far ones small, with the black hole behind them. The map now runs in the game engine, and the picture is from there. In the engine the opening now has one big rock, dust and the ring instead of static. Still open: the movement at the end is being made stronger, and the land of the planets needs work up close.",
   "state": "in work",
   "system": "menus",
   "order": 2,

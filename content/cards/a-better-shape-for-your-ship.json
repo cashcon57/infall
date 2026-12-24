@@ -6,7 +6,7 @@
   "system": "ships",
   "order": 1,
   "kind": "mockup",
-  "alt": "The back of the yellow ship with its hold open, a ramp down to red sand and the crane holding a crate",
+  "alt": "The rear of a yellow ship with an open hold, a ramp and a crane lifting a crate, rendered in Blender",
   "steps": [
     {
       "text": "Three different outlines",
@@ -50,7 +50,7 @@
     "w": 2553,
     "h": 1436
   },
-  "look": "d1b5e1f8a728",
+  "look": "4ac29137c887",
   "shown": "2026-12-23",
-  "shown_time": "19:35"
+  "shown_time": "22:29"
 }
