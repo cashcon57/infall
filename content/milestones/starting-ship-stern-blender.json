@@ -1,0 +1,22 @@
+{
+  "id": "starting-ship-stern-blender",
+  "date": "2026-12-23",
+  "time": "22:24",
+  "kind": "mockup",
+  "where": "render",
+  "system": "ships",
+  "mark": "none",
+  "title": "The starting ship from behind",
+  "text": "The open hold, the ramp and the crane. Rendered in Blender.",
+  "alt": "The rear of a yellow ship with an open hold, a ramp and a crane lifting a crate",
+  "picture": {
+    "name": "starting-ship-stern-blender",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 2553,
+    "h": 1436
+  },
+  "card": "a-better-shape-for-your-ship"
+}

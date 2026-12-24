@@ -1,0 +1,26 @@
+{
+  "id": "faces-your-character-in-the-game",
+  "date": "2026-12-23",
+  "time": "22:24",
+  "kind": "engine",
+  "where": "test",
+  "system": "people",
+  "mark": "better",
+  "title": "Your character's face in the game",
+  "text": "The player's face is approved and goes into the next build. The raiders are still being finished.",
+  "alt": "A man's face down to the nose, with a knit cap and goggles pushed up, red cliffs behind",
+  "picture": {
+    "name": "faces-your-character-in-the-game",
+    "widths": [
+      960,
+      1320
+    ],
+    "w": 1320,
+    "h": 778
+  },
+  "shows": [
+    "faces-raider-red-hood",
+    "faces-raider-green-hood"
+  ],
+  "card": "a-detailed-face-for-the-player"
+}

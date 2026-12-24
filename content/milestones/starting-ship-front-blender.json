@@ -1,0 +1,25 @@
+{
+  "id": "starting-ship-front-blender",
+  "date": "2026-12-23",
+  "time": "22:24",
+  "kind": "mockup",
+  "where": "render",
+  "system": "ships",
+  "mark": "work",
+  "title": "The starting ship: an old luxury ship turned work ship",
+  "text": "The ship you start with is an 80 year old luxury ship that somebody turned into a work ship. Rendered in Blender, not in the game yet, and the paint is still changing. The playable build has a simpler truck.",
+  "alt": "A yellow patched ship with the name Second Mortgage, a glass cockpit and an engine pod, standing on red ground",
+  "picture": {
+    "name": "starting-ship-front-blender",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 2553,
+    "h": 1436
+  },
+  "shows": [
+    "starting-ship-stern-blender"
+  ],
+  "card": "a-better-shape-for-your-ship"
+}

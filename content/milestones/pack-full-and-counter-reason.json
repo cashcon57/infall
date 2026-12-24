@@ -1,0 +1,21 @@
+{
+  "id": "pack-full-and-counter-reason",
+  "date": "2026-12-23",
+  "time": "22:24",
+  "kind": "engine",
+  "where": "test",
+  "system": "trade",
+  "mark": "better",
+  "title": "The game says when your pack or belt is full",
+  "text": "This came out of play testing. A full pack now gets a PACK FULL sign, and the ore buyer's counter gives the reason when you cannot buy, here a full belt. It is not in build 8a.",
+  "alt": "The ore buyer's shop screen with the line \"Your belt is full\"",
+  "picture": {
+    "name": "pack-full-and-counter-reason",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1080
+  }
+}
