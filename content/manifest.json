@@ -6735,7 +6735,7 @@
   {
    "id": "a-camera-that-behaves-indoors",
    "title": "A camera that behaves indoors",
-   "text": "The first round is in the main project, but the camera is not solved yet; a second round is in work. The goal: a steady over-the-shoulder view that does not react to single objects. The plan: 2 m (6 ft 7 in) behind the figure in the hold and 1.15 m (3 ft 9 in) in all other rooms, calculated and not yet seen. Still wrong: the figure's place and size keep changing, the figure disappears on the cockpit stairs, and too often one sees a bare wall.",
+   "text": "The first round is in the main project, but the camera is not solved yet; a second round is in work. Still wrong: the figure's place and size keep changing, the figure disappears on the cockpit stairs, and too often one sees a bare wall. Round two: of 15 places looked at as stills, the new framing is good at 10, one has a shelf post in the picture, and 4 could not be used because the camera stood outside the room. It is being rebuilt so that it never leaves the room.",
    "state": "in work",
    "system": "movement",
    "order": 1,
