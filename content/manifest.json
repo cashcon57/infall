@@ -2648,7 +2648,7 @@
    "title": "Drouth looks violet from above",
    "wrong": "Under the new sky the orange desert world looks violet with a glowing blue rim when seen from above, from about 3 miles (5 km) up. On the ground at dusk it is not affected.",
    "seen": "In the main project with the new sky, not in a playable build.",
-   "plan": "A first fix removed the violet, but from space the world now looks salmon pink, too bright and without clouds, and the sand at noon is too pink. A second round is in work, and the next build waits for it.",
+   "plan": "A first fix removed the violet, but from space the world then looked salmon pink, too bright and without clouds, and the sand at noon too pink. The cause of the salmon pink is found (orange light on red ground) and a fix is built, not yet seen in a picture. The next build waits for it.",
    "date": "2026-12-23",
    "time": "23:34",
    "state": "open"
@@ -2696,7 +2696,7 @@
    "title": "The game froze for two minutes after a raider died",
    "wrong": "A raider who was shot dead froze the game for about two minutes.",
    "seen": "In the one full test run made since the new raiders and their new behaviour landed.",
-   "plan": "The cause is not known yet. The length of the freeze, about two minutes, is an estimate from the log. Test runs now fail when one picture takes over two seconds. It is being looked into, and the next build waits for it.",
+   "plan": "The cause is not known yet. The length of the freeze, about two minutes, is an estimate from the log. Test runs now fail when one picture takes over two seconds, proven with a freeze made on purpose. It is being looked into, and the next build waits for it.",
    "date": "2026-12-23",
    "time": "23:46",
    "state": "open"
@@ -10239,28 +10239,6 @@
    "text": "Two cracked boulders are repaired and tested, and each went from 260,000 to 12,000 triangles for lighting and physics. The pictures are still to be checked, and this is not in the main project yet."
   },
   {
-   "id": "lagoon-from-above",
-   "date": "2026-12-23",
-   "time": "23:39",
-   "system": "land",
-   "card": "a-second-world-brine",
-   "kind": "engine",
-   "where": "test",
-   "mark": "none",
-   "title": "The lagoon from above",
-   "text": "Sand bars, rock towers and a parked truck seen from high up.",
-   "picture": {
-    "name": "lagoon-from-above",
-    "widths": [
-     960,
-     1920
-    ],
-    "w": 1920,
-    "h": 1200
-   },
-   "alt": "A lagoon seen from high up with sand bars, green rock towers, a small truck on the shore and a black hole with a bright ring above"
-  },
-  {
    "id": "lagoon-rocks-mirrored",
    "date": "2026-12-23",
    "time": "23:39",
@@ -10274,7 +10252,7 @@
     "lagoon-from-above"
    ],
    "title": "The rocks now stand in the water",
-   "text": "The cliff and the far rocks now have their mirror image. Not in the main project yet, and the cost in speed has not been measured. Known faults: a bare twig in the front of the view from above, gravel on the sand bars that looks like a carpet with a hard edge, grass that throws solid shadows, and boulders on the beach that are too dark.",
+   "text": "The cliff and the far rocks now have their mirror image. Not in the main project yet, and the cost in speed has not been measured. Known faults: gravel on the sand bars that looks like a carpet with a hard edge, grass that throws solid shadows, and boulders on the beach that are too dark.",
    "picture": {
     "name": "lagoon-rocks-mirrored",
     "widths": [
@@ -10370,6 +10348,56 @@
    "mark": "new",
    "title": "Two walking views on one key",
    "text": "A tap on V or D-pad left switches between a wide view and a close one while walking. Holding it shows the world through your character's own eyes. In the main project and playable with the next build."
+  },
+  {
+   "id": "lagoon-from-above",
+   "date": "2026-12-23",
+   "time": "23:57",
+   "system": "land",
+   "card": "a-second-world-brine",
+   "kind": "engine",
+   "where": "test",
+   "mark": "none",
+   "title": "The lagoon from above",
+   "text": "Sand bars, rock towers and a parked truck seen from high up, now without the bare twig in the front.",
+   "picture": {
+    "name": "lagoon-from-above",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1200
+   },
+   "alt": "A lagoon seen from high up with sand bars, green rock towers, a small truck on the shore and a black hole with a bright ring above"
+  },
+  {
+   "id": "star-map-names-stay-put",
+   "date": "2026-12-23",
+   "time": "23:57",
+   "system": "menus",
+   "mark": "fixed",
+   "title": "Names on the star map stay put",
+   "text": "The names of the worlds no longer jump at a click, with 16 tests passed. A new film is being recorded. Not in the main project yet."
+  },
+  {
+   "id": "test-runs-catch-freezes",
+   "date": "2026-12-23",
+   "time": "23:57",
+   "system": "tools",
+   "mark": "better",
+   "title": "Test runs now catch a freeze",
+   "text": "Proven with a freeze made on purpose. The freeze seen with the new raiders is still unsolved."
+  },
+  {
+   "id": "water-glows-blue-when-waded",
+   "date": "2026-12-23",
+   "time": "23:57",
+   "system": "effects",
+   "card": "glowing-surf",
+   "mark": "better",
+   "title": "Water that glows blue where someone wades",
+   "text": "It works in the test scene, not yet in the main project. A picture is being taken again. Being fixed: open water behind the sandbar glows evenly although nothing moves there, spray under a hovering ship looks like cotton, and clouds at night are far too bright. Accepted for now: the ship's reflection has one hard straight edge."
   }
  ]
 }

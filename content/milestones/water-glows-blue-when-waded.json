@@ -1,0 +1,10 @@
+{
+  "id": "water-glows-blue-when-waded",
+  "date": "2026-12-23",
+  "time": "23:57",
+  "system": "effects",
+  "card": "glowing-surf",
+  "mark": "better",
+  "title": "Water that glows blue where someone wades",
+  "text": "It works in the test scene, not yet in the main project. A picture is being taken again. Being fixed: open water behind the sandbar glows evenly although nothing moves there, spray under a hovering ship looks like cotton, and clouds at night are far too bright. Accepted for now: the ship's reflection has one hard straight edge."
+}

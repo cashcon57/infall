@@ -1,0 +1,9 @@
+{
+  "id": "test-runs-catch-freezes",
+  "date": "2026-12-23",
+  "time": "23:57",
+  "system": "tools",
+  "mark": "better",
+  "title": "Test runs now catch a freeze",
+  "text": "Proven with a freeze made on purpose. The freeze seen with the new raiders is still unsolved."
+}
