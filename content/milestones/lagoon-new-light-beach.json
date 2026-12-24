@@ -1,0 +1,27 @@
+{
+  "id": "lagoon-new-light-beach",
+  "date": "2026-12-23",
+  "time": "22:44",
+  "system": "land",
+  "title": "The lagoon with the black hole as its only sun",
+  "text": "A new light in which the black hole is the only sun, and a shore with plants and rocks. Not in a playable build yet. Known and being fixed: one rock pillar does not touch the water properly, and the sand ripples are too large.",
+  "mark": "better",
+  "before": "lagoon-first-look",
+  "shows": [
+    "lagoon-new-light-cliff",
+    "lagoon-new-water-ship"
+  ],
+  "card": "a-second-world-brine",
+  "kind": "engine",
+  "where": "test",
+  "picture": {
+    "name": "lagoon-new-light-beach",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1200
+  },
+  "alt": "A beach with rocks and grass tufts beside still water, limestone cliffs and the black hole above"
+}

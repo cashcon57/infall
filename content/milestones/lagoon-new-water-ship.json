@@ -1,0 +1,22 @@
+{
+  "id": "lagoon-new-water-ship",
+  "date": "2026-12-23",
+  "time": "22:44",
+  "system": "land",
+  "title": "New water, still old light",
+  "text": "A ship flying over the new water. The light in this picture is the old one.",
+  "mark": "none",
+  "card": "a-second-world-brine",
+  "kind": "engine",
+  "where": "test",
+  "picture": {
+    "name": "lagoon-new-water-ship",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1020
+  },
+  "alt": "A small ship flying low over clear green water, the black hole low on the horizon"
+}

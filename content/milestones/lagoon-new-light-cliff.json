@@ -1,0 +1,22 @@
+{
+  "id": "lagoon-new-light-cliff",
+  "date": "2026-12-23",
+  "time": "22:44",
+  "system": "land",
+  "title": "The lagoon from the cliff, new light",
+  "text": "Morning, seen from a cliff.",
+  "mark": "none",
+  "card": "a-second-world-brine",
+  "kind": "engine",
+  "where": "test",
+  "picture": {
+    "name": "lagoon-new-light-cliff",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1200
+  },
+  "alt": "A lagoon with many green limestone towers and sandbanks under a black hole with a bright ring"
+}

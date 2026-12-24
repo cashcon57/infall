@@ -9754,6 +9754,109 @@
    "card": "system-view",
    "date": "2026-12-23",
    "time": "22:30"
+  },
+  {
+   "id": "camera-indoors-smaller-jumps",
+   "date": "2026-12-23",
+   "time": "22:44",
+   "system": "movement",
+   "title": "The camera jumps far less inside the ship",
+   "text": "While walking through the ship, the largest jump from one picture to the next was 276 cm (9 ft) before and is 28 cm (11 in) now. Tests are green. A film follows.",
+   "mark": "better",
+   "card": "a-camera-that-behaves-indoors"
+  },
+  {
+   "id": "lagoon-first-look",
+   "date": "2026-12-23",
+   "time": "22:44",
+   "system": "land",
+   "title": "The first look at the lagoon",
+   "text": "An earlier picture of the same lagoon, seen from the ramp of the ship.",
+   "mark": "none",
+   "card": "a-second-world-brine",
+   "kind": "engine",
+   "where": "test",
+   "picture": {
+    "name": "lagoon-first-look",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1200
+   },
+   "alt": "A calm lagoon between limestone towers with the black hole on the horizon, seen from a ship ramp"
+  },
+  {
+   "id": "lagoon-new-light-beach",
+   "date": "2026-12-23",
+   "time": "22:44",
+   "system": "land",
+   "title": "The lagoon with the black hole as its only sun",
+   "text": "A new light in which the black hole is the only sun, and a shore with plants and rocks. Not in a playable build yet. Known and being fixed: one rock pillar does not touch the water properly, and the sand ripples are too large.",
+   "mark": "better",
+   "before": "lagoon-first-look",
+   "shows": [
+    "lagoon-new-light-cliff",
+    "lagoon-new-water-ship"
+   ],
+   "card": "a-second-world-brine",
+   "kind": "engine",
+   "where": "test",
+   "picture": {
+    "name": "lagoon-new-light-beach",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1200
+   },
+   "alt": "A beach with rocks and grass tufts beside still water, limestone cliffs and the black hole above"
+  },
+  {
+   "id": "lagoon-new-light-cliff",
+   "date": "2026-12-23",
+   "time": "22:44",
+   "system": "land",
+   "title": "The lagoon from the cliff, new light",
+   "text": "Morning, seen from a cliff.",
+   "mark": "none",
+   "card": "a-second-world-brine",
+   "kind": "engine",
+   "where": "test",
+   "picture": {
+    "name": "lagoon-new-light-cliff",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1200
+   },
+   "alt": "A lagoon with many green limestone towers and sandbanks under a black hole with a bright ring"
+  },
+  {
+   "id": "lagoon-new-water-ship",
+   "date": "2026-12-23",
+   "time": "22:44",
+   "system": "land",
+   "title": "New water, still old light",
+   "text": "A ship flying over the new water. The light in this picture is the old one.",
+   "mark": "none",
+   "card": "a-second-world-brine",
+   "kind": "engine",
+   "where": "test",
+   "picture": {
+    "name": "lagoon-new-water-ship",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1020
+   },
+   "alt": "A small ship flying low over clear green water, the black hole low on the horizon"
   }
  ]
 }

@@ -1,0 +1,22 @@
+{
+  "id": "lagoon-first-look",
+  "date": "2026-12-23",
+  "time": "22:44",
+  "system": "land",
+  "title": "The first look at the lagoon",
+  "text": "An earlier picture of the same lagoon, seen from the ramp of the ship.",
+  "mark": "none",
+  "card": "a-second-world-brine",
+  "kind": "engine",
+  "where": "test",
+  "picture": {
+    "name": "lagoon-first-look",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1200
+  },
+  "alt": "A calm lagoon between limestone towers with the black hole on the horizon, seen from a ship ramp"
+}
