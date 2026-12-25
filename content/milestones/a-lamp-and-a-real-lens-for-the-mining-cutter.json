@@ -1,0 +1,22 @@
+{
+  "id": "a-lamp-and-a-real-lens-for-the-mining-cutter",
+  "picture": {
+    "name": "a-lamp-and-a-real-lens-for-the-mining-cutter",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1080
+  },
+  "kind": "engine",
+  "alt": "A miner in a cap with goggles aims a cutter at a rock. A bright beam leaves the tool along its barrel, sparks fly, and orange desert lies behind.",
+  "title": "A lamp and a real lens for the mining cutter",
+  "text": "The cutter now points where it cuts. The arms and upper body aim it, and the beam leaves along the barrel. It starts at a lamp behind a glass lens, and the metal ring around the lens heats up while cutting. How the rock is cut has not changed. This is in the project and comes with the next build.",
+  "system": "mining",
+  "card": "the-mining-beam-follows-the-tool",
+  "where": "game",
+  "mark": "better",
+  "time": "17:47",
+  "date": "2026-12-25"
+}
