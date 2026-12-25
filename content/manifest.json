@@ -11866,6 +11866,28 @@
    "text": "Leaving Drouth, under the ring of the black hole. Colors graded.",
    "time": "15:35",
    "date": "2026-12-25"
+  },
+  {
+   "id": "copper-and-silicon-take-over-from-volt-and-glass",
+   "picture": {
+    "name": "copper-and-silicon-take-over-from-volt-and-glass",
+    "widths": [
+     960,
+     1280
+    ],
+    "w": 1280,
+    "h": 700
+   },
+   "kind": "engine",
+   "alt": "Five blocks of brown rock with patches of dull green crust on stony red ground",
+   "title": "Copper and silicon take over from volt and glass",
+   "text": "Resources are real elements now. Volt became copper, raw glass became silicon. Copper ore is brown rock with a dull green crust, and shows red metal where it breaks. Amounts, prices and mining times are unchanged, and old saves load as before. The block shapes are still too smooth and are on the roadmap.",
+   "system": "mining",
+   "card": "resources-that-follow-the-land",
+   "where": "test",
+   "mark": "better",
+   "time": "17:13",
+   "date": "2026-12-25"
   }
  ]
 }
