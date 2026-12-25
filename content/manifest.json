@@ -11611,6 +11611,73 @@
    "text": "The bones on Drouth at low light. Taken in the game, colors graded.",
    "time": "15:05",
    "date": "2026-12-25"
+  },
+  {
+   "id": "promo-buyer-traced",
+   "kind": "engine",
+   "system": "people",
+   "mark": "none",
+   "where": "test",
+   "picture": {
+    "name": "promo-buyer-traced",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 3840,
+    "h": 2160
+   },
+   "alt": "Close portrait of an older man with round glasses, looking to the right in warm side light",
+   "title": "The parts buyer, path traced",
+   "text": "The same man in a path traced render from the engine: 17 minutes for one picture, not real time.",
+   "time": "15:35",
+   "date": "2026-12-25"
+  },
+  {
+   "id": "promo-pictures-2",
+   "kind": "engine",
+   "system": "graphics",
+   "mark": "new",
+   "build": "9",
+   "picture": {
+    "name": "promo-pictures-2",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 3840,
+    "h": 2160
+   },
+   "alt": "A miner cuts rock with a glowing beam, sparks fly, mesas and the ring of the black hole behind",
+   "shows": [
+    "promo-way-up",
+    "promo-buyer-traced"
+   ],
+   "title": "Three more promo pictures",
+   "text": "Mining on Drouth, the climb into orbit, and the first path traced portrait. The portrait is an engine render, not gameplay. Colors and contrast were changed afterwards.",
+   "time": "15:35",
+   "date": "2026-12-25"
+  },
+  {
+   "id": "promo-way-up",
+   "kind": "engine",
+   "system": "sky",
+   "mark": "none",
+   "build": "9",
+   "picture": {
+    "name": "promo-way-up",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 3840,
+    "h": 2160
+   },
+   "alt": "A tiny ship with two blue engine flames between a cloudy planet and the burning ring of the black hole",
+   "title": "The way up",
+   "text": "Leaving Drouth, under the ring of the black hole. Colors graded.",
+   "time": "15:35",
+   "date": "2026-12-25"
   }
  ]
 }

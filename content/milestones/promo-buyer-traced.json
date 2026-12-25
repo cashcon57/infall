@@ -1,0 +1,21 @@
+{
+  "id": "promo-buyer-traced",
+  "kind": "engine",
+  "system": "people",
+  "mark": "none",
+  "where": "test",
+  "picture": {
+    "name": "promo-buyer-traced",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 3840,
+    "h": 2160
+  },
+  "alt": "Close portrait of an older man with round glasses, looking to the right in warm side light",
+  "title": "The parts buyer, path traced",
+  "text": "The same man in a path traced render from the engine: 17 minutes for one picture, not real time.",
+  "time": "15:35",
+  "date": "2026-12-25"
+}

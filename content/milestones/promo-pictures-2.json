@@ -1,0 +1,25 @@
+{
+  "id": "promo-pictures-2",
+  "kind": "engine",
+  "system": "graphics",
+  "mark": "new",
+  "build": "9",
+  "picture": {
+    "name": "promo-pictures-2",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 3840,
+    "h": 2160
+  },
+  "alt": "A miner cuts rock with a glowing beam, sparks fly, mesas and the ring of the black hole behind",
+  "shows": [
+    "promo-way-up",
+    "promo-buyer-traced"
+  ],
+  "title": "Three more promo pictures",
+  "text": "Mining on Drouth, the climb into orbit, and the first path traced portrait. The portrait is an engine render, not gameplay. Colors and contrast were changed afterwards.",
+  "time": "15:35",
+  "date": "2026-12-25"
+}
