@@ -1,0 +1,36 @@
+{
+  "id": "explosions-and-muzzle-flashes-that-look-real",
+  "title": "Explosions and muzzle flashes that look real",
+  "text": "Shots with a small white-hot core, sparks and lit smoke. Explosions that throw dirt, splinters and light onto everything around them.",
+  "state": "planned",
+  "system": "effects",
+  "order": 1,
+  "steps": [
+    {
+      "text": "Muzzle flash: white core, sparks, lit smoke",
+      "done": false
+    },
+    {
+      "text": "Explosion: flash, dirt, debris, smoke that light falls into",
+      "done": false
+    },
+    {
+      "text": "Light on faces, ground and dust around it",
+      "done": false
+    },
+    {
+      "text": "Raiders move and take cover while shot at",
+      "done": false
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-25",
+      "time": "14:33",
+      "to": "planned",
+      "text": "Added."
+    }
+  ],
+  "date": "2026-12-25",
+  "time": "14:33"
+}
