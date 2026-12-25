@@ -7817,38 +7817,6 @@
    "time": "15:48"
   },
   {
-   "id": "smooth-straps-and-shoulders",
-   "title": "Smooth straps and shoulders",
-   "text": "Straps and jackets curve around the body instead of bending in steps.",
-   "state": "planned",
-   "system": "people",
-   "order": 1,
-   "steps": [
-    {
-     "text": "Smooth shoulder on the jacket",
-     "done": false
-    },
-    {
-     "text": "Straps follow it",
-     "done": false
-    },
-    {
-     "text": "Same for everybody who wears them",
-     "done": false
-    }
-   ],
-   "history": [
-    {
-     "date": "2026-12-25",
-     "time": "15:48",
-     "to": "planned",
-     "text": "Added."
-    }
-   ],
-   "date": "2026-12-25",
-   "time": "15:48"
-  },
-  {
    "id": "the-mining-beam-follows-the-tool",
    "title": "The mining beam follows the tool",
    "text": "The cutter points where it cuts. The beam comes out of a lens with a lamp inside, and the ring around it heats up.",
@@ -8005,6 +7973,56 @@
    ],
    "date": "2026-12-25",
    "time": "17:13"
+  },
+  {
+   "id": "smooth-straps-and-shoulders",
+   "title": "Smooth straps and shoulders",
+   "text": "Straps and jackets curve around the body instead of bending in steps.",
+   "state": "in work",
+   "system": "people",
+   "order": 1,
+   "steps": [
+    {
+     "text": "Smooth shoulder on the jacket",
+     "done": true
+    },
+    {
+     "text": "Straps follow it",
+     "done": true
+    },
+    {
+     "text": "Same for everybody who wears them",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-25",
+     "time": "15:48",
+     "to": "planned",
+     "text": "Added."
+    },
+    {
+     "date": "2026-12-25",
+     "time": "17:28",
+     "to": "in work",
+     "text": "The parts buyer's jacket and straps now bend smoothly over his shoulders. The raiders are next."
+    },
+    {
+     "date": "2026-12-25",
+     "time": "17:28",
+     "to": "in work",
+     "text": "Done: Smooth shoulder on the jacket."
+    },
+    {
+     "date": "2026-12-25",
+     "time": "17:28",
+     "to": "in work",
+     "text": "Done: Straps follow it."
+    }
+   ],
+   "date": "2026-12-25",
+   "time": "17:28"
   }
  ],
  "number": [
