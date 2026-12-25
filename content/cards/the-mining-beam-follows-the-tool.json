@@ -2,25 +2,25 @@
   "id": "the-mining-beam-follows-the-tool",
   "title": "The mining beam follows the tool",
   "text": "The cutter points where it cuts. The beam comes out of a lens with a lamp inside, and the ring around it heats up.",
-  "state": "planned",
+  "state": "testing",
   "system": "mining",
   "order": 1,
   "steps": [
     {
       "text": "Arms and body aim the cutter",
-      "done": false
+      "done": true
     },
     {
       "text": "Lens with a lamp inside",
-      "done": false
+      "done": true
     },
     {
       "text": "Ring heats up and cools down",
-      "done": false
+      "done": true
     },
     {
       "text": "Checked from every angle",
-      "done": false
+      "done": true
     }
   ],
   "history": [
@@ -29,8 +29,38 @@
       "time": "15:48",
       "to": "planned",
       "text": "Added."
+    },
+    {
+      "date": "2026-12-25",
+      "time": "17:46",
+      "to": "planned",
+      "text": "Done: Arms and body aim the cutter."
+    },
+    {
+      "date": "2026-12-25",
+      "time": "17:46",
+      "to": "planned",
+      "text": "Done: Lens with a lamp inside."
+    },
+    {
+      "date": "2026-12-25",
+      "time": "17:46",
+      "to": "planned",
+      "text": "Done: Ring heats up and cools down."
+    },
+    {
+      "date": "2026-12-25",
+      "time": "17:46",
+      "to": "planned",
+      "text": "Done: Checked from every angle."
+    },
+    {
+      "date": "2026-12-25",
+      "time": "17:46",
+      "to": "testing",
+      "text": "The beam leaves along the barrel, from a lamp behind the lens. It comes with the next build."
     }
   ],
   "date": "2026-12-25",
-  "time": "15:48"
+  "time": "17:46"
 }
