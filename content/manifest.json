@@ -11420,6 +11420,28 @@
    "mark": "none",
    "time": "14:35",
    "date": "2026-12-24"
+  },
+  {
+   "id": "build-9",
+   "picture": {
+    "name": "build-9",
+    "widths": [
+     960,
+     1280
+    ],
+    "w": 1280,
+    "h": 800
+   },
+   "kind": "engine",
+   "alt": "View from the pilot's seat: the bow of the ship, a canyon in evening light and the black hole above the cliffs",
+   "title": "Build 9",
+   "text": "The rebuilt starting ship is in. In a new game it is broken, and you repair power, hull and engine by hand before the first take-off. The view from the pilot's seat is clear. Changing the picture mode no longer freezes the game. A ship parked on a slope stays where it is after loading. Time stands still when you put the controller down. Dust is softer, and people shift, stretch and catch themselves when they trip. Still open: on very uneven ground one landing leg can hang in the air, and saving is only tested on Drouth.",
+   "system": "play",
+   "release": true,
+   "build": "9",
+   "mark": "new",
+   "time": "12:15",
+   "date": "2026-12-25"
   }
  ]
 }
