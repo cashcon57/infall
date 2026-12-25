@@ -7775,6 +7775,154 @@
    ],
    "date": "2026-12-25",
    "time": "14:33"
+  },
+  {
+   "id": "a-better-looking-player-character",
+   "title": "A better looking player character",
+   "text": "Skin, eyes, hair and clothes of the player brought up to the level of the parts buyer.",
+   "state": "planned",
+   "system": "people",
+   "order": 1,
+   "steps": [
+    {
+     "text": "Skin and eyes",
+     "done": false
+    },
+    {
+     "text": "Hair, brows and stubble",
+     "done": false
+    },
+    {
+     "text": "Clothes and their wear",
+     "done": false
+    },
+    {
+     "text": "Belt and tools",
+     "done": false
+    },
+    {
+     "text": "Compared side by side with the parts buyer",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-25",
+     "time": "15:48",
+     "to": "planned",
+     "text": "Added."
+    }
+   ],
+   "date": "2026-12-25",
+   "time": "15:48"
+  },
+  {
+   "id": "every-light-has-a-real-source",
+   "title": "Every light has a real source",
+   "text": "Bulbs have a filament, LED lamps have chips, engines have a hot throat. You can look into every lamp and see where the light is made.",
+   "state": "planned",
+   "system": "effects",
+   "order": 2,
+   "steps": [
+    {
+     "text": "Lamps in the ship",
+     "done": false
+    },
+    {
+     "text": "Lamps in the Berth",
+     "done": false
+    },
+    {
+     "text": "Headlamp and tools",
+     "done": false
+    },
+    {
+     "text": "Engines",
+     "done": false
+    },
+    {
+     "text": "Weapons and fire",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-25",
+     "time": "15:48",
+     "to": "planned",
+     "text": "Added."
+    }
+   ],
+   "date": "2026-12-25",
+   "time": "15:48"
+  },
+  {
+   "id": "smooth-straps-and-shoulders",
+   "title": "Smooth straps and shoulders",
+   "text": "Straps and jackets curve around the body instead of bending in steps.",
+   "state": "planned",
+   "system": "people",
+   "order": 1,
+   "steps": [
+    {
+     "text": "Smooth shoulder on the jacket",
+     "done": false
+    },
+    {
+     "text": "Straps follow it",
+     "done": false
+    },
+    {
+     "text": "Same for everybody who wears them",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-25",
+     "time": "15:48",
+     "to": "planned",
+     "text": "Added."
+    }
+   ],
+   "date": "2026-12-25",
+   "time": "15:48"
+  },
+  {
+   "id": "the-mining-beam-follows-the-tool",
+   "title": "The mining beam follows the tool",
+   "text": "The cutter points where it cuts. The beam comes out of a lens with a lamp inside, and the ring around it heats up.",
+   "state": "planned",
+   "system": "mining",
+   "order": 1,
+   "steps": [
+    {
+     "text": "Arms and body aim the cutter",
+     "done": false
+    },
+    {
+     "text": "Lens with a lamp inside",
+     "done": false
+    },
+    {
+     "text": "Ring heats up and cools down",
+     "done": false
+    },
+    {
+     "text": "Checked from every angle",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-25",
+     "time": "15:48",
+     "to": "planned",
+     "text": "Added."
+    }
+   ],
+   "date": "2026-12-25",
+   "time": "15:48"
   }
  ],
  "number": [

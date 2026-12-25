@@ -1,0 +1,36 @@
+{
+  "id": "the-mining-beam-follows-the-tool",
+  "title": "The mining beam follows the tool",
+  "text": "The cutter points where it cuts. The beam comes out of a lens with a lamp inside, and the ring around it heats up.",
+  "state": "planned",
+  "system": "mining",
+  "order": 1,
+  "steps": [
+    {
+      "text": "Arms and body aim the cutter",
+      "done": false
+    },
+    {
+      "text": "Lens with a lamp inside",
+      "done": false
+    },
+    {
+      "text": "Ring heats up and cools down",
+      "done": false
+    },
+    {
+      "text": "Checked from every angle",
+      "done": false
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-25",
+      "time": "15:48",
+      "to": "planned",
+      "text": "Added."
+    }
+  ],
+  "date": "2026-12-25",
+  "time": "15:48"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "every-light-has-a-real-source",
+  "title": "Every light has a real source",
+  "text": "Bulbs have a filament, LED lamps have chips, engines have a hot throat. You can look into every lamp and see where the light is made.",
+  "state": "planned",
+  "system": "effects",
+  "order": 2,
+  "steps": [
+    {
+      "text": "Lamps in the ship",
+      "done": false
+    },
+    {
+      "text": "Lamps in the Berth",
+      "done": false
+    },
+    {
+      "text": "Headlamp and tools",
+      "done": false
+    },
+    {
+      "text": "Engines",
+      "done": false
+    },
+    {
+      "text": "Weapons and fire",
+      "done": false
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-25",
+      "time": "15:48",
+      "to": "planned",
+      "text": "Added."
+    }
+  ],
+  "date": "2026-12-25",
+  "time": "15:48"
+}

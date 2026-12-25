@@ -1,0 +1,32 @@
+{
+  "id": "smooth-straps-and-shoulders",
+  "title": "Smooth straps and shoulders",
+  "text": "Straps and jackets curve around the body instead of bending in steps.",
+  "state": "planned",
+  "system": "people",
+  "order": 1,
+  "steps": [
+    {
+      "text": "Smooth shoulder on the jacket",
+      "done": false
+    },
+    {
+      "text": "Straps follow it",
+      "done": false
+    },
+    {
+      "text": "Same for everybody who wears them",
+      "done": false
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-25",
+      "time": "15:48",
+      "to": "planned",
+      "text": "Added."
+    }
+  ],
+  "date": "2026-12-25",
+  "time": "15:48"
+}

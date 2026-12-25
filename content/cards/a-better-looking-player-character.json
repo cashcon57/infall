@@ -1,0 +1,40 @@
+{
+  "id": "a-better-looking-player-character",
+  "title": "A better looking player character",
+  "text": "Skin, eyes, hair and clothes of the player brought up to the level of the parts buyer.",
+  "state": "planned",
+  "system": "people",
+  "order": 1,
+  "steps": [
+    {
+      "text": "Skin and eyes",
+      "done": false
+    },
+    {
+      "text": "Hair, brows and stubble",
+      "done": false
+    },
+    {
+      "text": "Clothes and their wear",
+      "done": false
+    },
+    {
+      "text": "Belt and tools",
+      "done": false
+    },
+    {
+      "text": "Compared side by side with the parts buyer",
+      "done": false
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-25",
+      "time": "15:48",
+      "to": "planned",
+      "text": "Added."
+    }
+  ],
+  "date": "2026-12-25",
+  "time": "15:48"
+}
