@@ -1,0 +1,36 @@
+{
+  "id": "ore-rocks-that-look-like-broken-stone",
+  "title": "Ore rocks that look like broken stone",
+  "text": "Ore chunks get real broken edges, cracks and rubble at their foot, in place of the smooth cut faces they have now.",
+  "state": "planned",
+  "system": "mining",
+  "order": 2,
+  "steps": [
+    {
+      "text": "Shapes from scanned rock",
+      "done": false
+    },
+    {
+      "text": "One set for each ore",
+      "done": false
+    },
+    {
+      "text": "Fits the ground it stands on",
+      "done": false
+    },
+    {
+      "text": "Mining feels the same as before",
+      "done": false
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-25",
+      "time": "17:13",
+      "to": "planned",
+      "text": "Added."
+    }
+  ],
+  "date": "2026-12-25",
+  "time": "17:13"
+}

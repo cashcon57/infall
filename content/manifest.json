@@ -7697,50 +7697,6 @@
    "time": "13:39"
   },
   {
-   "id": "resources-that-follow-the-land",
-   "title": "Resources that follow the land",
-   "text": "Iron, glass, ice and everything else lie where the land says they should, on whole planets: iron in the red bands of a cliff, ice where the light never reaches, wreckage along a crash trail. Learn to read a landscape and you find more.",
-   "state": "planned",
-   "system": "mining",
-   "order": 2,
-   "steps": [
-    {
-     "text": "Rules for each resource: biome, height, slope, rock",
-     "done": false
-    },
-    {
-     "text": "One region of Drouth",
-     "done": false
-    },
-    {
-     "text": "All of Drouth",
-     "done": false
-    },
-    {
-     "text": "The other planets",
-     "done": false
-    },
-    {
-     "text": "The scanner shows them",
-     "done": false
-    },
-    {
-     "text": "Real elements: copper instead of volt, silicon instead of raw glass",
-     "done": false
-    }
-   ],
-   "history": [
-    {
-     "date": "2026-12-25",
-     "time": "12:39",
-     "to": "planned",
-     "text": "Added."
-    }
-   ],
-   "date": "2026-12-25",
-   "time": "12:39"
-  },
-  {
    "id": "explosions-and-muzzle-flashes-that-look-real",
    "title": "Explosions and muzzle flashes that look real",
    "text": "Shots with a small white-hot core, sparks and lit smoke. Explosions that throw dirt, splinters and light onto everything around them.",
@@ -7963,6 +7919,92 @@
    ],
    "date": "2026-12-25",
    "time": "16:22"
+  },
+  {
+   "id": "ore-rocks-that-look-like-broken-stone",
+   "title": "Ore rocks that look like broken stone",
+   "text": "Ore chunks get real broken edges, cracks and rubble at their foot, in place of the smooth cut faces they have now.",
+   "state": "planned",
+   "system": "mining",
+   "order": 2,
+   "steps": [
+    {
+     "text": "Shapes from scanned rock",
+     "done": false
+    },
+    {
+     "text": "One set for each ore",
+     "done": false
+    },
+    {
+     "text": "Fits the ground it stands on",
+     "done": false
+    },
+    {
+     "text": "Mining feels the same as before",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-25",
+     "time": "17:13",
+     "to": "planned",
+     "text": "Added."
+    }
+   ],
+   "date": "2026-12-25",
+   "time": "17:13"
+  },
+  {
+   "id": "resources-that-follow-the-land",
+   "title": "Resources that follow the land",
+   "text": "Iron, glass, ice and everything else lie where the land says they should, on whole planets: iron in the red bands of a cliff, ice where the light never reaches, wreckage along a crash trail. Learn to read a landscape and you find more.",
+   "state": "planned",
+   "system": "mining",
+   "order": 2,
+   "steps": [
+    {
+     "text": "Rules for each resource: biome, height, slope, rock",
+     "done": false
+    },
+    {
+     "text": "One region of Drouth",
+     "done": false
+    },
+    {
+     "text": "All of Drouth",
+     "done": false
+    },
+    {
+     "text": "The other planets",
+     "done": false
+    },
+    {
+     "text": "The scanner shows them",
+     "done": false
+    },
+    {
+     "text": "Real elements: copper instead of volt, silicon instead of raw glass",
+     "done": true
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-25",
+     "time": "12:39",
+     "to": "planned",
+     "text": "Added."
+    },
+    {
+     "date": "2026-12-25",
+     "time": "17:13",
+     "to": "planned",
+     "text": "Done: Real elements: copper instead of volt, silicon instead of raw glass."
+    }
+   ],
+   "date": "2026-12-25",
+   "time": "17:13"
   }
  ],
  "number": [

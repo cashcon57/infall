@@ -28,7 +28,7 @@
     },
     {
       "text": "Real elements: copper instead of volt, silicon instead of raw glass",
-      "done": false
+      "done": true
     }
   ],
   "history": [
@@ -37,8 +37,14 @@
       "time": "12:39",
       "to": "planned",
       "text": "Added."
+    },
+    {
+      "date": "2026-12-25",
+      "time": "17:13",
+      "to": "planned",
+      "text": "Done: Real elements: copper instead of volt, silicon instead of raw glass."
     }
   ],
   "date": "2026-12-25",
-  "time": "12:39"
+  "time": "17:13"
 }
