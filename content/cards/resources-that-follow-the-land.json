@@ -1,0 +1,40 @@
+{
+  "id": "resources-that-follow-the-land",
+  "title": "Resources that follow the land",
+  "text": "Iron, glass, ice and everything else lie where the land says they should, on whole planets: iron in the red bands of a cliff, ice where the light never reaches, wreckage along a crash trail. Learn to read a landscape and you find more.",
+  "state": "planned",
+  "system": "mining",
+  "order": 2,
+  "steps": [
+    {
+      "text": "Rules for each resource: biome, height, slope, rock",
+      "done": false
+    },
+    {
+      "text": "One region of Drouth",
+      "done": false
+    },
+    {
+      "text": "All of Drouth",
+      "done": false
+    },
+    {
+      "text": "The other planets",
+      "done": false
+    },
+    {
+      "text": "The scanner shows them",
+      "done": false
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-25",
+      "time": "12:39",
+      "to": "planned",
+      "text": "Added."
+    }
+  ],
+  "date": "2026-12-25",
+  "time": "12:39"
+}
