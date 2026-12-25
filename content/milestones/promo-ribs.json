@@ -1,0 +1,21 @@
+{
+  "id": "promo-ribs",
+  "kind": "engine",
+  "system": "graphics",
+  "mark": "none",
+  "build": "9",
+  "picture": {
+    "name": "promo-ribs",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 3840,
+    "h": 2160
+  },
+  "alt": "A small figure runs towards the giant ribs of a dead animal, the black hole behind them",
+  "title": "The ribs",
+  "text": "The bones on Drouth at low light. Taken in the game, colors graded.",
+  "time": "15:05",
+  "date": "2026-12-25"
+}

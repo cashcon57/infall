@@ -1,0 +1,21 @@
+{
+  "id": "promo-buyer",
+  "kind": "engine",
+  "system": "people",
+  "mark": "none",
+  "build": "9",
+  "picture": {
+    "name": "promo-buyer",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 3840,
+    "h": 2160
+  },
+  "alt": "Portrait of an older man with round glasses and a grey moustache in side light",
+  "title": "The parts buyer",
+  "text": "He buys ore and ship parts at the Berth. Taken in the game, colors graded.",
+  "time": "15:05",
+  "date": "2026-12-25"
+}

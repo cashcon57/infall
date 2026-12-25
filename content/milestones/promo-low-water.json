@@ -1,0 +1,21 @@
+{
+  "id": "promo-low-water",
+  "kind": "engine",
+  "system": "graphics",
+  "mark": "none",
+  "where": "test",
+  "picture": {
+    "name": "promo-low-water",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 3840,
+    "h": 2160
+  },
+  "alt": "A still turquoise lagoon with a rock tower, the black hole above the horizon and white clouds",
+  "title": "Low water",
+  "text": "The lagoon on Brine at dusk. Taken in a test scene in the engine, colors graded.",
+  "time": "15:05",
+  "date": "2026-12-25"
+}

@@ -11522,6 +11522,95 @@
    "mark": "new",
    "time": "12:15",
    "date": "2026-12-25"
+  },
+  {
+   "id": "promo-buyer",
+   "kind": "engine",
+   "system": "people",
+   "mark": "none",
+   "build": "9",
+   "picture": {
+    "name": "promo-buyer",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 3840,
+    "h": 2160
+   },
+   "alt": "Portrait of an older man with round glasses and a grey moustache in side light",
+   "title": "The parts buyer",
+   "text": "He buys ore and ship parts at the Berth. Taken in the game, colors graded.",
+   "time": "15:05",
+   "date": "2026-12-25"
+  },
+  {
+   "id": "promo-low-water",
+   "kind": "engine",
+   "system": "graphics",
+   "mark": "none",
+   "where": "test",
+   "picture": {
+    "name": "promo-low-water",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 3840,
+    "h": 2160
+   },
+   "alt": "A still turquoise lagoon with a rock tower, the black hole above the horizon and white clouds",
+   "title": "Low water",
+   "text": "The lagoon on Brine at dusk. Taken in a test scene in the engine, colors graded.",
+   "time": "15:05",
+   "date": "2026-12-25"
+  },
+  {
+   "id": "promo-pictures",
+   "kind": "engine",
+   "system": "graphics",
+   "mark": "new",
+   "build": "9",
+   "picture": {
+    "name": "promo-pictures",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 3840,
+    "h": 2160
+   },
+   "alt": "The silhouette of a lone figure on a sand crest in front of the huge black hole",
+   "shows": [
+    "promo-ribs",
+    "promo-low-water",
+    "promo-buyer"
+   ],
+   "title": "First promo pictures",
+   "text": "Four pictures made for posters and store pages. Three were taken in build 9, the lagoon in a test scene. Only colors and contrast were changed afterwards.",
+   "time": "15:05",
+   "date": "2026-12-25"
+  },
+  {
+   "id": "promo-ribs",
+   "kind": "engine",
+   "system": "graphics",
+   "mark": "none",
+   "build": "9",
+   "picture": {
+    "name": "promo-ribs",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 3840,
+    "h": 2160
+   },
+   "alt": "A small figure runs towards the giant ribs of a dead animal, the black hole behind them",
+   "title": "The ribs",
+   "text": "The bones on Drouth at low light. Taken in the game, colors graded.",
+   "time": "15:05",
+   "date": "2026-12-25"
   }
  ]
 }

@@ -1,0 +1,26 @@
+{
+  "id": "promo-pictures",
+  "kind": "engine",
+  "system": "graphics",
+  "mark": "new",
+  "build": "9",
+  "picture": {
+    "name": "promo-pictures",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 3840,
+    "h": 2160
+  },
+  "alt": "The silhouette of a lone figure on a sand crest in front of the huge black hole",
+  "shows": [
+    "promo-ribs",
+    "promo-low-water",
+    "promo-buyer"
+  ],
+  "title": "First promo pictures",
+  "text": "Four pictures made for posters and store pages. Three were taken in build 9, the lagoon in a test scene. Only colors and contrast were changed afterwards.",
+  "time": "15:05",
+  "date": "2026-12-25"
+}
