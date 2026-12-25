@@ -7927,6 +7927,42 @@
    ],
    "date": "2026-12-25",
    "time": "15:48"
+  },
+  {
+   "id": "the-song-of-the-first-takeoff",
+   "title": "The song of the first takeoff",
+   "text": "The ship's old radio plays The Call by Karl Casey. The music waits with you on the ground and opens up when you lift off.",
+   "state": "planned",
+   "system": "sound",
+   "order": 1,
+   "steps": [
+    {
+     "text": "Cut the song on its beats",
+     "done": false
+    },
+    {
+     "text": "Radio in the cockpit with real speakers",
+     "done": false
+    },
+    {
+     "text": "Song follows engine start, lift-off and orbit",
+     "done": false
+    },
+    {
+     "text": "Checked by ear with the owner",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-25",
+     "time": "16:22",
+     "to": "planned",
+     "text": "Added."
+    }
+   ],
+   "date": "2026-12-25",
+   "time": "16:22"
   }
  ],
  "number": [
