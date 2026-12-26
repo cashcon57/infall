@@ -27,11 +27,19 @@
     },
     {
       "text": "Cockpit in the middle of the ship, reaching further into the nose",
-      "done": false
+      "done": true
     },
     {
       "text": "The new ship stands in the game engine: first look, outside only",
       "done": true
+    },
+    {
+      "text": "Lounge, stairs to the cockpit and bar built and furnished in Blender",
+      "done": true
+    },
+    {
+      "text": "Lounge, cockpit and engine room in the game engine, walkable",
+      "done": false
     }
   ],
   "history": [
@@ -52,10 +60,22 @@
       "time": "19:52",
       "to": "in work",
       "text": "Done: The new ship stands in the game engine: first look, outside only."
+    },
+    {
+      "date": "2026-12-25",
+      "time": "21:15",
+      "to": "in work",
+      "text": "Done: Lounge, stairs to the cockpit and bar built and furnished in Blender."
+    },
+    {
+      "date": "2026-12-25",
+      "time": "21:15",
+      "to": "in work",
+      "text": "Done: Cockpit in the middle of the ship, reaching further into the nose."
     }
   ],
   "date": "2026-12-25",
-  "time": "19:52",
+  "time": "21:15",
   "picture": {
     "name": "a-better-shape-for-your-ship",
     "widths": [
