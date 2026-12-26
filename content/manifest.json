@@ -8137,6 +8137,46 @@
    "look": "4ac29137c887",
    "shown": "2026-12-23",
    "shown_time": "22:29"
+  },
+  {
+   "id": "a-real-airlock",
+   "title": "A real airlock",
+   "text": "Your starting ship gets a working airlock behind the side door. On a planet with air you walk straight through. Without air the outer door closes, the pumps run for a few seconds and the sound comes back as the room fills.",
+   "state": "in work",
+   "system": "ships",
+   "order": 1,
+   "steps": [
+    {
+     "text": "Room built and furnished in Blender",
+     "done": false
+    },
+    {
+     "text": "In the game engine with the other rooms",
+     "done": false
+    },
+    {
+     "text": "Doors, pumps and pressure work",
+     "done": false
+    },
+    {
+     "text": "Sound and lamps follow the pressure",
+     "done": false
+    },
+    {
+     "text": "The cargo hold works as a second, large airlock",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-25",
+     "time": "21:40",
+     "to": "in work",
+     "text": "Added."
+    }
+   ],
+   "date": "2026-12-25",
+   "time": "21:40"
   }
  ],
  "number": [
