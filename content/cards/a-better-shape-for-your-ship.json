@@ -28,6 +28,10 @@
     {
       "text": "Cockpit in the middle of the ship, reaching further into the nose",
       "done": false
+    },
+    {
+      "text": "The new ship stands in the game engine: first look, outside only",
+      "done": true
     }
   ],
   "history": [
@@ -42,10 +46,16 @@
       "time": "12:39",
       "to": "in work",
       "text": "Done: Three different outlines."
+    },
+    {
+      "date": "2026-12-25",
+      "time": "19:52",
+      "to": "in work",
+      "text": "Done: The new ship stands in the game engine: first look, outside only."
     }
   ],
-  "date": "2026-12-23",
-  "time": "12:39",
+  "date": "2026-12-25",
+  "time": "19:52",
   "picture": {
     "name": "a-better-shape-for-your-ship",
     "widths": [

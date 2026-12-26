@@ -5785,67 +5785,6 @@
    "shown_time": "19:33"
   },
   {
-   "id": "a-better-shape-for-your-ship",
-   "title": "A better shape for your ship",
-   "text": "The ship you start with is an old luxury ship, 150 feet long, with a curved hull and a hold that people can walk into. New design since 24 December: cream white paint, black lacquer, brass seams and rims. The crane on its back is removed. Next come sturdier landing legs and a round, lit cargo hold. The picture shows the earlier yellow version, rendered in Blender. This ship is not in the playable build yet.",
-   "state": "in work",
-   "system": "ships",
-   "build": "9",
-   "order": 1,
-   "kind": "mockup",
-   "alt": "The rear of a yellow ship with an open hold, a ramp and a crane lifting a crate, rendered in Blender",
-   "steps": [
-    {
-     "text": "Three different outlines",
-     "done": true
-    },
-    {
-     "text": "Three finished pictures to choose from",
-     "done": false
-    },
-    {
-     "text": "Hull in the game",
-     "done": false
-    },
-    {
-     "text": "Damage and add-on parts fitted",
-     "done": false
-    },
-    {
-     "text": "Cockpit in the middle of the ship, reaching further into the nose",
-     "done": false
-    }
-   ],
-   "history": [
-    {
-     "date": "2026-12-23",
-     "time": "12:31",
-     "to": "in work",
-     "text": "Added."
-    },
-    {
-     "date": "2026-12-23",
-     "time": "12:39",
-     "to": "in work",
-     "text": "Done: Three different outlines."
-    }
-   ],
-   "date": "2026-12-23",
-   "time": "12:39",
-   "picture": {
-    "name": "a-better-shape-for-your-ship",
-    "widths": [
-     960,
-     1920
-    ],
-    "w": 2553,
-    "h": 1436
-   },
-   "look": "4ac29137c887",
-   "shown": "2026-12-23",
-   "shown_time": "22:29"
-  },
-  {
    "id": "a-device-that-heals-wounds",
    "title": "A handheld tool that heals wounds",
    "text": "A handheld tool replaces bandages. It closes small wounds completely in one to four seconds, layer by layer. Deep wounds are only held shut with a pale, half clear skin, so you can fight on in worse shape until you reach your ship. It hurts, and it uses up cartridges.",
@@ -8085,6 +8024,77 @@
    ],
    "date": "2026-12-25",
    "time": "18:11"
+  },
+  {
+   "id": "a-better-shape-for-your-ship",
+   "title": "A better shape for your ship",
+   "text": "The ship you start with is an old luxury ship, 150 feet long, with a curved hull and a hold that people can walk into. New design since 24 December: cream white paint, black lacquer, brass seams and rims. The crane on its back is removed. Next come sturdier landing legs and a round, lit cargo hold. The picture shows the earlier yellow version, rendered in Blender. This ship is not in the playable build yet.",
+   "state": "in work",
+   "system": "ships",
+   "build": "9",
+   "order": 1,
+   "kind": "mockup",
+   "alt": "The rear of a yellow ship with an open hold, a ramp and a crane lifting a crate, rendered in Blender",
+   "steps": [
+    {
+     "text": "Three different outlines",
+     "done": true
+    },
+    {
+     "text": "Three finished pictures to choose from",
+     "done": false
+    },
+    {
+     "text": "Hull in the game",
+     "done": false
+    },
+    {
+     "text": "Damage and add-on parts fitted",
+     "done": false
+    },
+    {
+     "text": "Cockpit in the middle of the ship, reaching further into the nose",
+     "done": false
+    },
+    {
+     "text": "The new ship stands in the game engine: first look, outside only",
+     "done": true
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-23",
+     "time": "12:31",
+     "to": "in work",
+     "text": "Added."
+    },
+    {
+     "date": "2026-12-23",
+     "time": "12:39",
+     "to": "in work",
+     "text": "Done: Three different outlines."
+    },
+    {
+     "date": "2026-12-25",
+     "time": "19:52",
+     "to": "in work",
+     "text": "Done: The new ship stands in the game engine: first look, outside only."
+    }
+   ],
+   "date": "2026-12-25",
+   "time": "19:52",
+   "picture": {
+    "name": "a-better-shape-for-your-ship",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 2553,
+    "h": 1436
+   },
+   "look": "4ac29137c887",
+   "shown": "2026-12-23",
+   "shown_time": "22:29"
   }
  ],
  "number": [
