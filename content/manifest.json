@@ -8141,7 +8141,7 @@
   {
    "id": "a-real-airlock",
    "title": "A real airlock",
-   "text": "Your starting ship gets a working airlock behind the side door. On a planet with air you walk straight through. Without air the outer door closes, the pumps run for a few seconds and the sound comes back as the room fills.",
+   "text": "Your starting ship gets a working airlock behind the side door. The right way: the outer door closes, the pumps run for a few seconds and the sound comes back as the room fills. The wrong way: force the door while the air is still in, and everything that is not tied down flies out. That can include you.",
    "state": "in work",
    "system": "ships",
    "order": 1,
@@ -8164,6 +8164,10 @@
     },
     {
      "text": "The cargo hold works as a second, large airlock",
+     "done": false
+    },
+    {
+     "text": "Forcing a door open the wrong way, with everything that follows",
      "done": false
     }
    ],
