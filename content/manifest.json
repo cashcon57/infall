@@ -11873,7 +11873,9 @@
    "title": "Low water",
    "text": "The lagoon on Brine at dusk. Taken in a test scene in the engine, colors graded.",
    "time": "15:05",
-   "date": "2026-12-25"
+   "date": "2026-12-25",
+   "gallery": "5 Low water",
+   "gallery_text": "The lagoon on Brine at dusk. A test scene, not yet in the playable build."
   },
   {
    "id": "promo-pictures",
@@ -11899,7 +11901,9 @@
    "title": "First promo pictures",
    "text": "Four pictures made for posters and store pages. Three were taken in build 9, the lagoon in a test scene. Only colors and contrast were changed afterwards.",
    "time": "15:05",
-   "date": "2026-12-25"
+   "date": "2026-12-25",
+   "gallery": "1 The edge",
+   "gallery_text": "A lone figure in front of the black hole, on Drouth. Taken in build 9."
   },
   {
    "id": "promo-ribs",
@@ -11920,7 +11924,9 @@
    "title": "The ribs",
    "text": "The bones on Drouth at low light. Taken in the game, colors graded.",
    "time": "15:05",
-   "date": "2026-12-25"
+   "date": "2026-12-25",
+   "gallery": "4 The ribs",
+   "gallery_text": "The bones on Drouth at low light. Taken in build 9."
   },
   {
    "id": "promo-buyer-traced",
@@ -11966,7 +11972,9 @@
    "title": "Three more promo pictures",
    "text": "Mining on Drouth, the climb into orbit, and the first path traced portrait. The portrait is an engine render, not gameplay. Colors and contrast were changed afterwards.",
    "time": "15:35",
-   "date": "2026-12-25"
+   "date": "2026-12-25",
+   "gallery": "2 The cut",
+   "gallery_text": "Mining on Drouth. Taken in build 9."
   },
   {
    "id": "promo-way-up",
@@ -11987,7 +11995,9 @@
    "title": "The way up",
    "text": "Leaving Drouth, under the ring of the black hole. Colors graded.",
    "time": "15:35",
-   "date": "2026-12-25"
+   "date": "2026-12-25",
+   "gallery": "3 The way up",
+   "gallery_text": "Leaving Drouth, under the ring of the black hole. Taken in build 9."
   },
   {
    "id": "copper-and-silicon-take-over-from-volt-and-glass",

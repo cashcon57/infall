@@ -31,6 +31,9 @@ Every state, solved issue, finished card and marked milestone stands there. Noth
 `--before ID` puts the older picture beside the new one. `--shows ID,ID` folds entries that are the same thing into one. `--release` makes a build a large heading. Clips: at most 8 MB, the tool shrinks them.
 A solved issue shows its picture as "Before the fix"; if the picture is newer than the fix, `edit ID after=true`.
 
+## The Gallery page (gallery.html)
+Only finished pictures that the lead has judged. An entry comes in with `tools/showcase.sh edit ID 'gallery=2 The cut' 'gallery_text=Mining on Drouth, build 9.'` (place and name; text only if the entry's own does not fit) and leaves with `edit ID gallery=`. Test scenes and path traced pictures have to say so in the text.
+
 ## Change, remove, many at once
     tools/showcase.sh edit first-playtest 'text=Build 5, played with a trackpad.'
     tools/showcase.sh remove some-id

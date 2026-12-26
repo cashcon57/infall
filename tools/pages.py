@@ -3,7 +3,7 @@ import datetime, hashlib, html, json, re
 
 KIND = {"engine": "In engine", "mockup": "Mock-up, not in the game", "goal": "Goal, not in the game", "old": "Old version in Godot"}
 KIND_SHORT = {"engine": "In engine", "mockup": "Mock-up", "goal": "Goal", "old": "Old version"}
-PAGES = [("index", "Now"), ("progress", "Progress"), ("then", "Then and now"), ("issues", "Issues"), ("roadmap", "Roadmap"), ("numbers", "Numbers"), ("credits", "Credits")]
+PAGES = [("index", "Now"), ("gallery", "Gallery"), ("progress", "Progress"), ("then", "Then and now"), ("issues", "Issues"), ("roadmap", "Roadmap"), ("numbers", "Numbers"), ("credits", "Credits")]
 PRIO = ["critical", "high", "medium", "low"]
 STATE = {"open": "Open", "in work": "In progress", "solved": "Solved"}
 MARK = {"new": "New", "fixed": "Fixed", "better": "Better", "work": "In work"}
@@ -454,6 +454,18 @@ def page_numbers(data, names, stamp):
     return shell("numbers", "Numbers", body, "Measured frame times for INFALL.", stamp)
 
 
+def page_gallery(data, names, stamp):
+    """Entries with a `gallery` field: "2 The cut" = second place and the name under the picture."""
+    rows = sorted((e for k in ("state", "milestone") for e in data[k] if e.get("gallery") and e.get("picture")), key=lambda e: int(e["gallery"].split(" ", 1)[0]))
+    def piece(i, e):
+        name = e["gallery"].split(" ", 1)[1]
+        text = e.get("gallery_text") or e["text"]
+        return f'<li id="{e["id"]}">{shot(e, "100vw" if i == 0 else "(min-width: 900px) 50vw, 100vw", f"<b>{x(name)}</b> {x(text)}")}</li>'
+    body = f"""<header class="head"><h1>Gallery</h1><p>Pictures made for posters and store pages. All of them come out of the engine; only colors and contrast were changed afterwards. Click one to see it large.</p></header>
+<ul class="wall">{"".join(piece(i, e) for i, e in enumerate(rows))}</ul>"""
+    return shell("gallery", "Gallery", body, "Pictures from INFALL, a space game in the making.", stamp)
+
+
 def page_credits(data, names, stamp):
     body = """<header class="head"><h1>Credits</h1></header>
 <div class="credits">
@@ -474,7 +486,7 @@ def write(root, data, systems):
     CHANGED = json.loads(f.read_text())["changed"] if f.exists() else None
     names = {i: s["name"] for i, s in systems.items()}
     stamp = hashlib.sha256((root / "css/site.css").read_bytes() + (root / "js/site.js").read_bytes() + (root / "js/hero.js").read_bytes()).hexdigest()[:8]
-    for name, make in (("index", page_now), ("progress", page_progress), ("then", page_then), ("issues", page_issues), ("roadmap", page_roadmap), ("next", page_next), ("numbers", page_numbers), ("credits", page_credits)):
+    for name, make in (("index", page_now), ("gallery", page_gallery), ("progress", page_progress), ("then", page_then), ("issues", page_issues), ("roadmap", page_roadmap), ("next", page_next), ("numbers", page_numbers), ("credits", page_credits)):
         (root / f"{name}.html").write_text(make(data, names, stamp))
     (root / "roadmap.json").write_text(json.dumps({"version": road_version(data), "changed": road_changed(data), "cards": [
         {k: c[k] for k in ("id", "title", "text", "state", "system", "build", "order", "needs", "steps", "history", "date", "time") if k in c} for c in data["card"]]}, ensure_ascii=False) + "\n")

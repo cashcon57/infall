@@ -27,6 +27,8 @@ FIELDS = {  # needed, allowed besides
     "milestone": ({"title", "text", "date", "time", "mark"}, {"system", "kind", "picture", "alt", "sensitive", "video", "release"} | LOG),
 }
 for _k in ("state", "issue", "milestone"):
+    if _k != "issue":
+        FIELDS[_k][1].update(("gallery", "gallery_text"))      # "2 The cut": second place on the Gallery page, and the name there
     FIELDS[_k][1].add("card")      # id of the card on the Roadmap page it belongs to
 
 
@@ -208,6 +210,8 @@ def check_entry(root, kind, e, where=None):
             raise Stop(f"{where} has a picture, so it needs --kind: {', '.join(KINDS)}.")
     elif e.get("kind"):
         raise Stop(f"{where} has a kind but no picture. Leave --kind out: the page then says \"No picture yet\".")
+    if e.get("gallery") and (not re.fullmatch(r"\d{1,2} \S.{0,59}", e["gallery"]) or not e.get("picture") or e.get("sensitive")):
+        raise Stop(f"{where}: gallery has to look like \"2 The cut\" (place and name), on an entry with a picture that is not sensitive.")
     if e.get("video") and (not e.get("picture") or e.get("sensitive")):
         raise Stop(f"{where} has a video, so it needs --picture as its still frame, and it cannot be sensitive.")
     refuse_private(json.dumps({k: v for k, v in e.items() if k not in ("picture", "video")}, ensure_ascii=False), where)

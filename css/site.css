@@ -349,3 +349,12 @@ footer .dim{max-width:52em}
 .slider:has(.veil) .grip{display:none}
 .slider:has(.veil) .tag{z-index:5}
 @media(max-width:899px){.mark .dim{width:100%}}
+
+/* Gallery */
+.gallery .head p{max-width:42em}
+.wall{list-style:none;display:grid;grid-template-columns:minmax(0,1fr);gap:clamp(1.6rem,3vw,2.8rem) 1.2rem;padding:0 var(--pad) clamp(3rem,6vw,6rem)}
+.wall .pic img{width:100%;height:auto;display:block;aspect-ratio:16/9;object-fit:cover}
+.wall .tag{display:none}
+.wall figcaption{color:var(--dim);padding-top:.6rem;max-width:42em}
+.wall figcaption b{color:var(--bone);display:block;font-size:1.2rem}
+@media(min-width:900px){.wall{grid-template-columns:1fr 1fr}.wall li:first-child{grid-column:1/-1}}
