@@ -16,11 +16,11 @@
     },
     {
       "text": "Thin falls from real ledges, bent by the wind",
-      "done": false
+      "done": true
     },
     {
       "text": "Low sheets of sand over flat ground",
-      "done": false
+      "done": true
     },
     {
       "text": "Steps and landing engines disturb it",
@@ -39,8 +39,20 @@
       "time": "04:10",
       "to": "in work",
       "text": "Done: No more streaks on steep rock."
+    },
+    {
+      "date": "2026-12-26",
+      "time": "13:42",
+      "to": "in work",
+      "text": "Done: Thin falls from real ledges, bent by the wind."
+    },
+    {
+      "date": "2026-12-26",
+      "time": "13:42",
+      "to": "in work",
+      "text": "Done: Low sheets of sand over flat ground."
     }
   ],
   "date": "2026-12-26",
-  "time": "04:10"
+  "time": "13:42"
 }
