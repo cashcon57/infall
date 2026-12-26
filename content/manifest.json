@@ -8208,6 +8208,10 @@
     {
      "text": "The ship's AI looks after him and will not say why",
      "done": false
+    },
+    {
+     "text": "Close calls: he always survives, even when it looks like the end",
+     "done": false
     }
    ],
    "history": [
@@ -8220,6 +8224,54 @@
    ],
    "date": "2026-12-25",
    "time": "21:45"
+  },
+  {
+   "id": "cupboards-as-a-weapon",
+   "title": "Cupboards as a weapon",
+   "text": "When raiders board your ship, its AI has one thing left to throw at them: the kitchen. It opens every cupboard on one side, warns you to grab something and jerks the whole ship sideways. Plates, bottles and pans fly across the room. If that was not enough, the other side is still full.",
+   "state": "planned",
+   "system": "ships",
+   "order": 2,
+   "needs": [
+    "a-real-airlock",
+    "gerald-the-coffee-cup"
+   ],
+   "steps": [
+    {
+     "text": "Cupboards on both sides of the lounge, filled with loose things",
+     "done": false
+    },
+    {
+     "text": "The AI controls the latches",
+     "done": false
+    },
+    {
+     "text": "A hard push sideways throws everything that is loose",
+     "done": false
+    },
+    {
+     "text": "Raiders get hit, you can grab a handle",
+     "done": false
+    },
+    {
+     "text": "Second round from the other side",
+     "done": false
+    },
+    {
+     "text": "Broken things stay broken and have to be replaced",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-25",
+     "time": "21:49",
+     "to": "planned",
+     "text": "Added."
+    }
+   ],
+   "date": "2026-12-25",
+   "time": "21:49"
   }
  ],
  "number": [
