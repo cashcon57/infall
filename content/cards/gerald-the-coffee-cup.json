@@ -1,0 +1,39 @@
+{
+  "id": "gerald-the-coffee-cup",
+  "title": "Gerald the coffee cup",
+  "text": "The coffee cup on the table in your ship's lounge is called Gerald. The name is engraved on the bottom. If you force the airlock open, he flies out with everything else, and you can go outside and bring him back. The ship's AI cares about him more than it should.",
+  "state": "planned",
+  "system": "ships",
+  "order": 2,
+  "needs": [
+    "a-real-airlock"
+  ],
+  "steps": [
+    {
+      "text": "Cup with the name on the bottom",
+      "done": false
+    },
+    {
+      "text": "Loose, flies out with the air, can be picked up",
+      "done": false
+    },
+    {
+      "text": "The ship notices when he is gone and when he is back",
+      "done": false
+    },
+    {
+      "text": "The ship's AI looks after him and will not say why",
+      "done": false
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-25",
+      "time": "21:45",
+      "to": "planned",
+      "text": "Added."
+    }
+  ],
+  "date": "2026-12-25",
+  "time": "21:45"
+}
