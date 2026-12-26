@@ -7978,76 +7978,6 @@
    "time": "18:11"
   },
   {
-   "id": "a-score-that-follows-you",
-   "title": "Music that reacts to the game",
-   "text": "Orchestra and synths in layers, mixed with small sounds taken from the game itself. The mix changes when you hide, run, fight or drift near the black hole. So far there is music on the title screen and in fights.",
-   "state": "in work",
-   "system": "sound",
-   "order": 2,
-   "steps": [
-    {
-     "text": "Music on the title screen and in fights",
-     "done": true
-    },
-    {
-     "text": "One piece in layers that stay on the beat",
-     "done": false
-    },
-    {
-     "text": "Layers that follow danger, speed and calm",
-     "done": false
-    },
-    {
-     "text": "Small sounds cut from the game itself",
-     "done": false
-    },
-    {
-     "text": "A main theme that is easy to hum and has one daring moment",
-     "done": false
-    },
-    {
-     "text": "Real strings, played like people play them",
-     "done": false
-    },
-    {
-     "text": "Electronic drums and bass under the orchestra for fights",
-     "done": false
-    },
-    {
-     "text": "A pipe organ for space and the black hole",
-     "done": false
-    }
-   ],
-   "history": [
-    {
-     "date": "2026-12-22",
-     "time": "12:20",
-     "to": "planned",
-     "text": "Added."
-    },
-    {
-     "date": "2026-12-22",
-     "time": "22:35",
-     "to": "in work",
-     "text": "Work started."
-    },
-    {
-     "date": "2026-12-23",
-     "time": "11:05",
-     "to": "planned",
-     "text": "Back to planned: nobody is working on it at the moment."
-    },
-    {
-     "date": "2026-12-25",
-     "time": "20:27",
-     "to": "in work",
-     "text": "The main theme is being written, with real strings and piano."
-    }
-   ],
-   "date": "2026-12-25",
-   "time": "20:27"
-  },
-  {
    "id": "a-better-shape-for-your-ship",
    "title": "A better shape for your ship",
    "text": "The ship you start with is an old luxury ship, 150 feet long, with a curved hull and a hold that people can walk into. New design since 24 December: cream white paint, black lacquer, brass seams and rims. The crane on its back is removed. Next come sturdier landing legs and a round, lit cargo hold. The picture shows the earlier yellow version, rendered in Blender. This ship is not in the playable build yet.",
@@ -8338,6 +8268,86 @@
    ],
    "date": "2026-12-26",
    "time": "00:22"
+  },
+  {
+   "id": "a-score-that-follows-you",
+   "title": "Music that reacts to the game",
+   "text": "Orchestra and synths in layers, mixed with small sounds taken from the game itself. The mix changes when you hide, run, fight or drift near the black hole. So far there is music on the title screen and in fights.",
+   "state": "in work",
+   "system": "sound",
+   "order": 2,
+   "steps": [
+    {
+     "text": "Music on the title screen and in fights",
+     "done": true
+    },
+    {
+     "text": "One piece in layers that stay on the beat",
+     "done": false
+    },
+    {
+     "text": "Layers that follow danger, speed and calm",
+     "done": false
+    },
+    {
+     "text": "Small sounds cut from the game itself",
+     "done": false
+    },
+    {
+     "text": "A main theme that is easy to hum and has one daring moment",
+     "done": false
+    },
+    {
+     "text": "Real strings, played like people play them",
+     "done": false
+    },
+    {
+     "text": "Electronic drums and bass under the orchestra for fights",
+     "done": false
+    },
+    {
+     "text": "A pipe organ for space and the black hole",
+     "done": false
+    },
+    {
+     "text": "The melody of the main theme and its rhythm",
+     "done": true
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-22",
+     "time": "12:20",
+     "to": "planned",
+     "text": "Added."
+    },
+    {
+     "date": "2026-12-22",
+     "time": "22:35",
+     "to": "in work",
+     "text": "Work started."
+    },
+    {
+     "date": "2026-12-23",
+     "time": "11:05",
+     "to": "planned",
+     "text": "Back to planned: nobody is working on it at the moment."
+    },
+    {
+     "date": "2026-12-25",
+     "time": "20:27",
+     "to": "in work",
+     "text": "The main theme is being written, with real strings and piano."
+    },
+    {
+     "date": "2026-12-26",
+     "time": "01:00",
+     "to": "in work",
+     "text": "Done: The melody of the main theme and its rhythm."
+    }
+   ],
+   "date": "2026-12-26",
+   "time": "01:00"
   }
  ],
  "number": [
