@@ -8139,50 +8139,6 @@
    "shown_time": "22:29"
   },
   {
-   "id": "a-real-airlock",
-   "title": "A real airlock",
-   "text": "Your starting ship gets a working airlock behind the side door. The right way: the outer door closes, the pumps run for a few seconds and the sound comes back as the room fills. The wrong way: force the door while the air is still in, and everything that is not tied down flies out. That can include you.",
-   "state": "in work",
-   "system": "ships",
-   "order": 1,
-   "steps": [
-    {
-     "text": "Room built and furnished in Blender",
-     "done": false
-    },
-    {
-     "text": "In the game engine with the other rooms",
-     "done": false
-    },
-    {
-     "text": "Doors, pumps and pressure work",
-     "done": false
-    },
-    {
-     "text": "Sound and lamps follow the pressure",
-     "done": false
-    },
-    {
-     "text": "The cargo hold works as a second, large airlock",
-     "done": false
-    },
-    {
-     "text": "Forcing a door open the wrong way, with everything that follows",
-     "done": false
-    }
-   ],
-   "history": [
-    {
-     "date": "2026-12-25",
-     "time": "21:40",
-     "to": "in work",
-     "text": "Added."
-    }
-   ],
-   "date": "2026-12-25",
-   "time": "21:40"
-  },
-  {
    "id": "gerald-the-coffee-cup",
    "title": "Gerald the coffee cup",
    "text": "The coffee cup on the table in your ship's lounge is called Gerald. The name is engraved on the bottom. If you force the airlock open, he flies out with everything else, and you can go outside and bring him back. The ship's AI cares about him more than it should.",
@@ -8320,6 +8276,56 @@
    ],
    "date": "2026-12-25",
    "time": "22:58"
+  },
+  {
+   "id": "a-real-airlock",
+   "title": "A real airlock",
+   "text": "Your starting ship gets a working airlock behind the side door. The right way: the outer door closes, the pumps run for a few seconds and the sound comes back as the room fills. The wrong way: force the door while the air is still in, and everything that is not tied down flies out. That can include you.",
+   "state": "in work",
+   "system": "ships",
+   "order": 1,
+   "steps": [
+    {
+     "text": "Room built and furnished in Blender",
+     "done": true
+    },
+    {
+     "text": "In the game engine with the other rooms",
+     "done": false
+    },
+    {
+     "text": "Doors, pumps and pressure work",
+     "done": false
+    },
+    {
+     "text": "Sound and lamps follow the pressure",
+     "done": false
+    },
+    {
+     "text": "The cargo hold works as a second, large airlock",
+     "done": false
+    },
+    {
+     "text": "Forcing a door open the wrong way, with everything that follows",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-25",
+     "time": "21:40",
+     "to": "in work",
+     "text": "Added."
+    },
+    {
+     "date": "2026-12-26",
+     "time": "00:01",
+     "to": "in work",
+     "text": "Done: Room built and furnished in Blender."
+    }
+   ],
+   "date": "2026-12-26",
+   "time": "00:01"
   }
  ],
  "number": [

@@ -8,7 +8,7 @@
   "steps": [
     {
       "text": "Room built and furnished in Blender",
-      "done": false
+      "done": true
     },
     {
       "text": "In the game engine with the other rooms",
@@ -37,8 +37,14 @@
       "time": "21:40",
       "to": "in work",
       "text": "Added."
+    },
+    {
+      "date": "2026-12-26",
+      "time": "00:01",
+      "to": "in work",
+      "text": "Done: Room built and furnished in Blender."
     }
   ],
-  "date": "2026-12-25",
-  "time": "21:40"
+  "date": "2026-12-26",
+  "time": "00:01"
 }
