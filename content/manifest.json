@@ -12371,6 +12371,27 @@
    "mark": "better",
    "time": "17:47",
    "date": "2026-12-25"
+  },
+  {
+   "id": "sand-that-pours-off-the-cliffs",
+   "picture": {
+    "name": "sand-that-pours-off-the-cliffs",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1080
+   },
+   "kind": "engine",
+   "alt": "A person with air tanks stands in front of a tall cliff; several thin curtains of pale sand run down the rock into a haze of dust",
+   "title": "Sand that pours off the cliffs",
+   "text": "Sand now falls from real ledges, thickens in a gust, thins out when the wind drops and leaves drifting dust at the foot of the wall. The glowing streaks that used to run down steep rock are gone. In the evening light the falls are hard to see against the bright rock. Not in a build yet.",
+   "system": "effects",
+   "where": "test",
+   "mark": "new",
+   "time": "13:42",
+   "date": "2026-12-26"
   }
  ]
 }
