@@ -11,7 +11,7 @@
   "steps": [
     {
       "text": "Cup with the name on the bottom",
-      "done": false
+      "done": true
     },
     {
       "text": "Loose, flies out with the air, can be picked up",
@@ -31,7 +31,7 @@
     },
     {
       "text": "A makeover: enamel, brass and one honest chip",
-      "done": false
+      "done": true
     }
   ],
   "history": [
@@ -40,8 +40,20 @@
       "time": "21:45",
       "to": "planned",
       "text": "Added."
+    },
+    {
+      "date": "2026-12-26",
+      "time": "00:22",
+      "to": "planned",
+      "text": "Done: Cup with the name on the bottom."
+    },
+    {
+      "date": "2026-12-26",
+      "time": "00:22",
+      "to": "planned",
+      "text": "Done: A makeover: enamel, brass and one honest chip."
     }
   ],
-  "date": "2026-12-25",
-  "time": "21:45"
+  "date": "2026-12-26",
+  "time": "00:22"
 }

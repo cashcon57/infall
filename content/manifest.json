@@ -8139,53 +8139,6 @@
    "shown_time": "22:29"
   },
   {
-   "id": "gerald-the-coffee-cup",
-   "title": "Gerald the coffee cup",
-   "text": "The coffee cup on the table in your ship's lounge is called Gerald. The name is engraved on the bottom. If you force the airlock open, he flies out with everything else, and you can go outside and bring him back. The ship's AI cares about him more than it should.",
-   "state": "planned",
-   "system": "ships",
-   "order": 2,
-   "needs": [
-    "a-real-airlock"
-   ],
-   "steps": [
-    {
-     "text": "Cup with the name on the bottom",
-     "done": false
-    },
-    {
-     "text": "Loose, flies out with the air, can be picked up",
-     "done": false
-    },
-    {
-     "text": "The ship notices when he is gone and when he is back",
-     "done": false
-    },
-    {
-     "text": "The ship's AI looks after him and will not say why",
-     "done": false
-    },
-    {
-     "text": "Close calls: he always survives, even when it looks like the end",
-     "done": false
-    },
-    {
-     "text": "A makeover: enamel, brass and one honest chip",
-     "done": false
-    }
-   ],
-   "history": [
-    {
-     "date": "2026-12-25",
-     "time": "21:45",
-     "to": "planned",
-     "text": "Added."
-    }
-   ],
-   "date": "2026-12-25",
-   "time": "21:45"
-  },
-  {
    "id": "cupboards-as-a-weapon",
    "title": "Cupboards as a weapon",
    "text": "When raiders board your ship, its AI has one thing left to throw at them: the kitchen. It opens every cupboard on one side, warns you to grab something and jerks the whole ship sideways. Plates, bottles and pans fly across the room. If that was not enough, the other side is still full.",
@@ -8326,6 +8279,65 @@
    ],
    "date": "2026-12-26",
    "time": "00:01"
+  },
+  {
+   "id": "gerald-the-coffee-cup",
+   "title": "Gerald the coffee cup",
+   "text": "The coffee cup on the table in your ship's lounge is called Gerald. The name is engraved on the bottom. If you force the airlock open, he flies out with everything else, and you can go outside and bring him back. The ship's AI cares about him more than it should.",
+   "state": "planned",
+   "system": "ships",
+   "order": 2,
+   "needs": [
+    "a-real-airlock"
+   ],
+   "steps": [
+    {
+     "text": "Cup with the name on the bottom",
+     "done": true
+    },
+    {
+     "text": "Loose, flies out with the air, can be picked up",
+     "done": false
+    },
+    {
+     "text": "The ship notices when he is gone and when he is back",
+     "done": false
+    },
+    {
+     "text": "The ship's AI looks after him and will not say why",
+     "done": false
+    },
+    {
+     "text": "Close calls: he always survives, even when it looks like the end",
+     "done": false
+    },
+    {
+     "text": "A makeover: enamel, brass and one honest chip",
+     "done": true
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-25",
+     "time": "21:45",
+     "to": "planned",
+     "text": "Added."
+    },
+    {
+     "date": "2026-12-26",
+     "time": "00:22",
+     "to": "planned",
+     "text": "Done: Cup with the name on the bottom."
+    },
+    {
+     "date": "2026-12-26",
+     "time": "00:22",
+     "to": "planned",
+     "text": "Done: A makeover: enamel, brass and one honest chip."
+    }
+   ],
+   "date": "2026-12-26",
+   "time": "00:22"
   }
  ],
  "number": [
