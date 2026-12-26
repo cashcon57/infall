@@ -8310,46 +8310,6 @@
    "time": "01:00"
   },
   {
-   "id": "sand-that-really-blows-and-pours",
-   "title": "Sand that really blows and pours",
-   "text": "Plumes torn off the rims, thin falls from ledges and low sheets over flat ground, moved by the wind and lit by the black hole. The old streaks on the cliffs go away.",
-   "state": "in work",
-   "system": "effects",
-   "order": 1,
-   "steps": [
-    {
-     "text": "No more streaks on steep rock",
-     "done": false
-    },
-    {
-     "text": "Plumes off rims in the low light",
-     "done": false
-    },
-    {
-     "text": "Thin falls from real ledges, bent by the wind",
-     "done": false
-    },
-    {
-     "text": "Low sheets of sand over flat ground",
-     "done": false
-    },
-    {
-     "text": "Steps and landing engines disturb it",
-     "done": false
-    }
-   ],
-   "history": [
-    {
-     "date": "2026-12-26",
-     "time": "01:12",
-     "to": "in work",
-     "text": "Added."
-    }
-   ],
-   "date": "2026-12-26",
-   "time": "01:12"
-  },
-  {
    "id": "real-detail-in-every-room-of-your-ship",
    "title": "Real detail in every room of your ship",
    "text": "Pipes in clamps, cables that lead somewhere, rivets, engraved plates, worn edges: the engine room gets it first, then the lounge, the airlock, the cockpit and the outside.",
@@ -8410,6 +8370,52 @@
    ],
    "date": "2026-12-26",
    "time": "01:20"
+  },
+  {
+   "id": "sand-that-really-blows-and-pours",
+   "title": "Sand that really blows and pours",
+   "text": "Plumes torn off the rims, thin falls from ledges and low sheets over flat ground, moved by the wind and lit by the black hole. The old streaks on the cliffs go away.",
+   "state": "in work",
+   "system": "effects",
+   "order": 1,
+   "steps": [
+    {
+     "text": "No more streaks on steep rock",
+     "done": true
+    },
+    {
+     "text": "Plumes off rims in the low light",
+     "done": false
+    },
+    {
+     "text": "Thin falls from real ledges, bent by the wind",
+     "done": false
+    },
+    {
+     "text": "Low sheets of sand over flat ground",
+     "done": false
+    },
+    {
+     "text": "Steps and landing engines disturb it",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-26",
+     "time": "01:12",
+     "to": "in work",
+     "text": "Added."
+    },
+    {
+     "date": "2026-12-26",
+     "time": "04:10",
+     "to": "in work",
+     "text": "Done: No more streaks on steep rock."
+    }
+   ],
+   "date": "2026-12-26",
+   "time": "04:10"
   }
  ],
  "number": [
