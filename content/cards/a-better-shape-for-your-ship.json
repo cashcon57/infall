@@ -39,11 +39,11 @@
     },
     {
       "text": "Lounge, cockpit and engine room in the game engine, walkable",
-      "done": false
+      "done": true
     },
     {
       "text": "Sharp paint on the hull, seen from one step away",
-      "done": false
+      "done": true
     }
   ],
   "history": [
@@ -76,10 +76,22 @@
       "time": "21:15",
       "to": "in work",
       "text": "Done: Cockpit in the middle of the ship, reaching further into the nose."
+    },
+    {
+      "date": "2026-12-26",
+      "time": "14:20",
+      "to": "in work",
+      "text": "Done: Lounge, cockpit and engine room in the game engine, walkable."
+    },
+    {
+      "date": "2026-12-26",
+      "time": "14:20",
+      "to": "in work",
+      "text": "Done: Sharp paint on the hull, seen from one step away."
     }
   ],
-  "date": "2026-12-25",
-  "time": "21:15",
+  "date": "2026-12-26",
+  "time": "14:20",
   "picture": {
     "name": "a-better-shape-for-your-ship",
     "widths": [
