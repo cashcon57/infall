@@ -8276,6 +8276,50 @@
    ],
    "date": "2026-12-25",
    "time": "21:49"
+  },
+  {
+   "id": "real-detail-in-every-room-of-your-ship",
+   "title": "Real detail in every room of your ship",
+   "text": "Pipes in clamps, cables that lead somewhere, rivets, engraved plates, worn edges: the engine room gets it first, then the lounge, the airlock, the cockpit and the outside.",
+   "state": "in work",
+   "system": "ships",
+   "order": 2,
+   "steps": [
+    {
+     "text": "A shared kit of small parts",
+     "done": false
+    },
+    {
+     "text": "The engine room",
+     "done": false
+    },
+    {
+     "text": "The lounge",
+     "done": false
+    },
+    {
+     "text": "The airlock",
+     "done": false
+    },
+    {
+     "text": "The cockpit",
+     "done": false
+    },
+    {
+     "text": "Stairs, hold and the outside",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-25",
+     "time": "22:58",
+     "to": "in work",
+     "text": "Added."
+    }
+   ],
+   "date": "2026-12-25",
+   "time": "22:58"
   }
  ],
  "number": [
