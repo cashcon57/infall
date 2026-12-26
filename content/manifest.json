@@ -4850,54 +4850,6 @@
    }
   },
   {
-   "id": "a-score-that-follows-you",
-   "title": "Music that reacts to the game",
-   "text": "Orchestra and synths in layers, mixed with small sounds taken from the game itself. The mix changes when you hide, run, fight or drift near the black hole. So far there is music on the title screen and in fights.",
-   "state": "planned",
-   "system": "sound",
-   "order": 2,
-   "steps": [
-    {
-     "text": "Music on the title screen and in fights",
-     "done": true
-    },
-    {
-     "text": "One piece in layers that stay on the beat",
-     "done": false
-    },
-    {
-     "text": "Layers that follow danger, speed and calm",
-     "done": false
-    },
-    {
-     "text": "Small sounds cut from the game itself",
-     "done": false
-    }
-   ],
-   "history": [
-    {
-     "date": "2026-12-22",
-     "time": "12:20",
-     "to": "planned",
-     "text": "Added."
-    },
-    {
-     "date": "2026-12-22",
-     "time": "22:35",
-     "to": "in work",
-     "text": "Work started."
-    },
-    {
-     "date": "2026-12-23",
-     "time": "11:05",
-     "to": "planned",
-     "text": "Back to planned: nobody is working on it at the moment."
-    }
-   ],
-   "date": "2026-12-23",
-   "time": "11:05"
-  },
-  {
    "id": "dying-and-waking-up-in-your-ship",
    "title": "Dying and waking up in your ship",
    "text": "When you die, a machine in your ship builds you a new body, and you wake up while it is still working. It is graphic and it hurts. Everything you carried stays on the old body until you fetch it. So does the skill progress you made since you last entered your ship: scanning the chip in the old body takes 5 to 10 seconds. The machine always makes a crude gun with a few strong shots, enough to win one fight and take a better weapon. Ordinary enemies stay dead.",
@@ -8095,6 +8047,76 @@
    "look": "4ac29137c887",
    "shown": "2026-12-23",
    "shown_time": "22:29"
+  },
+  {
+   "id": "a-score-that-follows-you",
+   "title": "Music that reacts to the game",
+   "text": "Orchestra and synths in layers, mixed with small sounds taken from the game itself. The mix changes when you hide, run, fight or drift near the black hole. So far there is music on the title screen and in fights.",
+   "state": "in work",
+   "system": "sound",
+   "order": 2,
+   "steps": [
+    {
+     "text": "Music on the title screen and in fights",
+     "done": true
+    },
+    {
+     "text": "One piece in layers that stay on the beat",
+     "done": false
+    },
+    {
+     "text": "Layers that follow danger, speed and calm",
+     "done": false
+    },
+    {
+     "text": "Small sounds cut from the game itself",
+     "done": false
+    },
+    {
+     "text": "A main theme that is easy to hum and has one daring moment",
+     "done": false
+    },
+    {
+     "text": "Real strings, played like people play them",
+     "done": false
+    },
+    {
+     "text": "Electronic drums and bass under the orchestra for fights",
+     "done": false
+    },
+    {
+     "text": "A pipe organ for space and the black hole",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-22",
+     "time": "12:20",
+     "to": "planned",
+     "text": "Added."
+    },
+    {
+     "date": "2026-12-22",
+     "time": "22:35",
+     "to": "in work",
+     "text": "Work started."
+    },
+    {
+     "date": "2026-12-23",
+     "time": "11:05",
+     "to": "planned",
+     "text": "Back to planned: nobody is working on it at the moment."
+    },
+    {
+     "date": "2026-12-25",
+     "time": "20:27",
+     "to": "in work",
+     "text": "The main theme is being written, with real strings and piano."
+    }
+   ],
+   "date": "2026-12-25",
+   "time": "20:27"
   }
  ],
  "number": [
