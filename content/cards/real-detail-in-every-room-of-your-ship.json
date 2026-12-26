@@ -12,7 +12,7 @@
     },
     {
       "text": "The engine room",
-      "done": false
+      "done": true
     },
     {
       "text": "The lounge",
@@ -37,8 +37,26 @@
       "time": "22:58",
       "to": "in work",
       "text": "Added."
+    },
+    {
+      "date": "2026-12-26",
+      "time": "01:19",
+      "to": "in work",
+      "text": "Done: A shared kit of small parts."
+    },
+    {
+      "date": "2026-12-26",
+      "time": "01:20",
+      "to": "in work",
+      "text": "Open again: A shared kit of small parts."
+    },
+    {
+      "date": "2026-12-26",
+      "time": "01:20",
+      "to": "in work",
+      "text": "Done: The engine room."
     }
   ],
-  "date": "2026-12-25",
-  "time": "22:58"
+  "date": "2026-12-26",
+  "time": "01:20"
 }

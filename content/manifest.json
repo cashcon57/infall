@@ -8117,50 +8117,6 @@
    "time": "21:49"
   },
   {
-   "id": "real-detail-in-every-room-of-your-ship",
-   "title": "Real detail in every room of your ship",
-   "text": "Pipes in clamps, cables that lead somewhere, rivets, engraved plates, worn edges: the engine room gets it first, then the lounge, the airlock, the cockpit and the outside.",
-   "state": "in work",
-   "system": "ships",
-   "order": 2,
-   "steps": [
-    {
-     "text": "A shared kit of small parts",
-     "done": false
-    },
-    {
-     "text": "The engine room",
-     "done": false
-    },
-    {
-     "text": "The lounge",
-     "done": false
-    },
-    {
-     "text": "The airlock",
-     "done": false
-    },
-    {
-     "text": "The cockpit",
-     "done": false
-    },
-    {
-     "text": "Stairs, hold and the outside",
-     "done": false
-    }
-   ],
-   "history": [
-    {
-     "date": "2026-12-25",
-     "time": "22:58",
-     "to": "in work",
-     "text": "Added."
-    }
-   ],
-   "date": "2026-12-25",
-   "time": "22:58"
-  },
-  {
    "id": "a-real-airlock",
    "title": "A real airlock",
    "text": "Your starting ship gets a working airlock behind the side door. The right way: the outer door closes, the pumps run for a few seconds and the sound comes back as the room fills. The wrong way: force the door while the air is still in, and everything that is not tied down flies out. That can include you.",
@@ -8388,6 +8344,68 @@
    ],
    "date": "2026-12-26",
    "time": "01:12"
+  },
+  {
+   "id": "real-detail-in-every-room-of-your-ship",
+   "title": "Real detail in every room of your ship",
+   "text": "Pipes in clamps, cables that lead somewhere, rivets, engraved plates, worn edges: the engine room gets it first, then the lounge, the airlock, the cockpit and the outside.",
+   "state": "in work",
+   "system": "ships",
+   "order": 2,
+   "steps": [
+    {
+     "text": "A shared kit of small parts",
+     "done": false
+    },
+    {
+     "text": "The engine room",
+     "done": true
+    },
+    {
+     "text": "The lounge",
+     "done": false
+    },
+    {
+     "text": "The airlock",
+     "done": false
+    },
+    {
+     "text": "The cockpit",
+     "done": false
+    },
+    {
+     "text": "Stairs, hold and the outside",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-25",
+     "time": "22:58",
+     "to": "in work",
+     "text": "Added."
+    },
+    {
+     "date": "2026-12-26",
+     "time": "01:19",
+     "to": "in work",
+     "text": "Done: A shared kit of small parts."
+    },
+    {
+     "date": "2026-12-26",
+     "time": "01:20",
+     "to": "in work",
+     "text": "Open again: A shared kit of small parts."
+    },
+    {
+     "date": "2026-12-26",
+     "time": "01:20",
+     "to": "in work",
+     "text": "Done: The engine room."
+    }
+   ],
+   "date": "2026-12-26",
+   "time": "01:20"
   }
  ],
  "number": [
