@@ -8053,6 +8053,38 @@
    ],
    "date": "2026-12-25",
    "time": "17:46"
+  },
+  {
+   "id": "glasses-that-sit-right",
+   "title": "Glasses that sit right",
+   "text": "The parts buyer's glasses rest on his nose and go over his ears.",
+   "state": "idea",
+   "system": "people",
+   "order": 1,
+   "steps": [
+    {
+     "text": "Arms go over and behind both ears",
+     "done": false
+    },
+    {
+     "text": "Nose pads rest on the nose",
+     "done": false
+    },
+    {
+     "text": "Same check for goggles, hoods and caps",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-25",
+     "time": "18:11",
+     "to": "idea",
+     "text": "Added."
+    }
+   ],
+   "date": "2026-12-25",
+   "time": "18:11"
   }
  ],
  "number": [
