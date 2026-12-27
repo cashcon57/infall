@@ -1,0 +1,10 @@
+{
+  "id": "your-ship-keeps-flying-when-you-let-go-of-the-co",
+  "title": "Your ship keeps flying when you let go of the controls",
+  "text": "Until now a ship stopped in mid-air after about a minute without a key press. Now it holds its course and speed. In the test it flew about 31 km with nobody touching the controls, and it answered again at the first key. It is in the main game now and comes with the next playable version.",
+  "system": "flight",
+  "where": "test",
+  "mark": "fixed",
+  "time": "23:13",
+  "date": "2026-12-26"
+}
