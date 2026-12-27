@@ -12,15 +12,15 @@
     },
     {
       "text": "In the game engine with the other rooms",
-      "done": false
+      "done": true
     },
     {
       "text": "Doors, pumps and pressure work",
-      "done": false
+      "done": true
     },
     {
       "text": "Sound and lamps follow the pressure",
-      "done": false
+      "done": true
     },
     {
       "text": "The cargo hold works as a second, large airlock",
@@ -28,7 +28,7 @@
     },
     {
       "text": "Forcing a door open the wrong way, with everything that follows",
-      "done": false
+      "done": true
     }
   ],
   "history": [
@@ -43,8 +43,32 @@
       "time": "00:01",
       "to": "in work",
       "text": "Done: Room built and furnished in Blender."
+    },
+    {
+      "date": "2026-12-27",
+      "time": "06:55",
+      "to": "in work",
+      "text": "Done: In the game engine with the other rooms."
+    },
+    {
+      "date": "2026-12-27",
+      "time": "06:55",
+      "to": "in work",
+      "text": "Done: Doors, pumps and pressure work."
+    },
+    {
+      "date": "2026-12-27",
+      "time": "06:55",
+      "to": "in work",
+      "text": "Done: Sound and lamps follow the pressure."
+    },
+    {
+      "date": "2026-12-27",
+      "time": "06:55",
+      "to": "in work",
+      "text": "Done: Forcing a door open the wrong way, with everything that follows."
     }
   ],
-  "date": "2026-12-26",
-  "time": "00:01"
+  "date": "2026-12-27",
+  "time": "06:55"
 }
