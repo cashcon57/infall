@@ -2,7 +2,7 @@
   "id": "a-better-looking-player-character",
   "title": "A better looking player character",
   "text": "Skin, eyes, hair and clothes of the player brought up to the level of the parts buyer.",
-  "state": "planned",
+  "state": "in work",
   "system": "people",
   "order": 1,
   "steps": [
@@ -33,8 +33,14 @@
       "time": "15:48",
       "to": "planned",
       "text": "Added."
+    },
+    {
+      "date": "2026-12-27",
+      "time": "08:28",
+      "to": "in work",
+      "text": "Face, cap, goggles, jacket and belt are done; the tools at the hips are being fitted closer to the body."
     }
   ],
-  "date": "2026-12-25",
-  "time": "15:48"
+  "date": "2026-12-27",
+  "time": "08:28"
 }
