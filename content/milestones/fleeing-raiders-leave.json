@@ -1,0 +1,10 @@
+{
+  "id": "fleeing-raiders-leave",
+  "mark": "fixed",
+  "system": "combat",
+  "where": "test",
+  "title": "Fleeing raiders leave",
+  "text": "Raiders who gave up a fight ran back to where they had started and stood there in the open. They now keep running, look for a place out of sight, and are removed only when hidden, far away or not being looked at.",
+  "time": "13:42",
+  "date": "2026-12-27"
+}

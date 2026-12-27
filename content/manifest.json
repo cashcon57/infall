@@ -12940,6 +12940,26 @@
    "text": "Tools hang on hinged holders and rest against the hip while standing, walking, running and crouching. Before, they stood 1.5 to 4 cm away. Belt pouches keep their shape in a deep crouch.",
    "time": "11:07",
    "date": "2026-12-27"
+  },
+  {
+   "id": "fleeing-raiders-leave",
+   "mark": "fixed",
+   "system": "combat",
+   "where": "test",
+   "title": "Fleeing raiders leave",
+   "text": "Raiders who gave up a fight ran back to where they had started and stood there in the open. They now keep running, look for a place out of sight, and are removed only when hidden, far away or not being looked at.",
+   "time": "13:42",
+   "date": "2026-12-27"
+  },
+  {
+   "id": "raiders-shoot-back-while-running",
+   "mark": "better",
+   "system": "combat",
+   "where": "test",
+   "title": "Raiders shoot back while running",
+   "text": "Raiders under fire now answer with short, wild bursts on the move, and run instead of walking across open ground. In twelve test raids against a beginner, 21 of 42 shot back; before it was 5 of 42. They are still easy to beat.",
+   "time": "13:42",
+   "date": "2026-12-27"
   }
  ]
 }
