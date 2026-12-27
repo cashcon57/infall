@@ -1,0 +1,10 @@
+{
+  "id": "walls-in-front-of-the-camera-disappear-cleanly",
+  "mark": "fixed",
+  "system": "rooms",
+  "where": "test",
+  "title": "Walls in front of the camera disappear cleanly",
+  "text": "Inside the starting ship, a wall between the camera and the player now fades out completely. Before, a grainy tenth of it stayed visible. Gaps behind the airlock walls that let daylight through are closed. In the test version, comes with build 15.",
+  "time": "08:27",
+  "date": "2026-12-27"
+}

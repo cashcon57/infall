@@ -1,0 +1,10 @@
+{
+  "id": "goals-after-an-airlock-accident-come-in-the-righ",
+  "mark": "fixed",
+  "system": "ships",
+  "where": "test",
+  "title": "Goals after an airlock accident come in the right order",
+  "text": "After the wrong door is opened in space, the game waits until the air has settled before it shows a goal. The repair goal no longer appears for a moment before the search for a lost item. In the test version, comes with build 15.",
+  "time": "08:27",
+  "date": "2026-12-27"
+}
