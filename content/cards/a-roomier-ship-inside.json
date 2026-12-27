@@ -1,0 +1,44 @@
+{
+  "id": "a-roomier-ship-inside",
+  "title": "A roomier ship inside",
+  "text": "The starting ship gets a tall hall amidships with a wide straight stair up to the cockpit and two broad openings into the lounge. The narrow side passage and the spiral stair go.",
+  "state": "in work",
+  "system": "ships",
+  "order": 1,
+  "steps": [
+    {
+      "text": "Tall hall in the empty middle of the ship",
+      "done": false
+    },
+    {
+      "text": "Wide stair in line with the cockpit",
+      "done": false
+    },
+    {
+      "text": "Two broad openings into the lounge",
+      "done": false
+    },
+    {
+      "text": "Landing with a railing",
+      "done": false
+    },
+    {
+      "text": "A better walking pace indoors",
+      "done": false
+    },
+    {
+      "text": "Walked from the ramp to the seat without a detour",
+      "done": false
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-27",
+      "time": "13:20",
+      "to": "in work",
+      "text": "Added."
+    }
+  ],
+  "date": "2026-12-27",
+  "time": "13:20"
+}
