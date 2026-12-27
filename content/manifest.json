@@ -13018,6 +13018,16 @@
    "text": "Raiders under fire now answer with short, wild bursts on the move, and run instead of walking across open ground. In twelve test raids against a beginner, 21 of 42 shot back; before it was 5 of 42. They are still easy to beat.",
    "time": "13:42",
    "date": "2026-12-27"
+  },
+  {
+   "id": "raiders-aim-while-they-run",
+   "title": "Raiders aim while they run",
+   "text": "The first burst from a running raider still goes past you as a warning. The ones after it are aimed. In 12 test raids of five the player was hit 20 times, up from 6 before, and won all of them.",
+   "system": "combat",
+   "where": "test",
+   "mark": "better",
+   "time": "17:26",
+   "date": "2026-12-27"
   }
  ]
 }

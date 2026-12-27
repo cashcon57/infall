@@ -1,0 +1,10 @@
+{
+  "id": "raiders-aim-while-they-run",
+  "title": "Raiders aim while they run",
+  "text": "The first burst from a running raider still goes past you as a warning. The ones after it are aimed. In 12 test raids of five the player was hit 20 times, up from 6 before, and won all of them.",
+  "system": "combat",
+  "where": "test",
+  "mark": "better",
+  "time": "17:26",
+  "date": "2026-12-27"
+}
