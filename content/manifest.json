@@ -12634,6 +12634,16 @@
    "mark": "fixed",
    "time": "02:15",
    "date": "2026-12-27"
+  },
+  {
+   "id": "bolts-no-longer-hang-in-the-open-doorway",
+   "title": "Bolts no longer hang in the open doorway",
+   "text": "Sixty bolts and washers of the outer airlock door belonged to the hull, so they stayed behind in the air when the door opened. They now move with the door.",
+   "system": "ships",
+   "where": "test",
+   "mark": "fixed",
+   "time": "02:27",
+   "date": "2026-12-27"
   }
  ]
 }
