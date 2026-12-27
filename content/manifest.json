@@ -12815,6 +12815,27 @@
    "mark": "better",
    "time": "09:32",
    "date": "2026-12-27"
+  },
+  {
+   "id": "new-picture-of-the-mining-cutter",
+   "picture": {
+    "name": "new-picture-of-the-mining-cutter",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 3840,
+    "h": 2160
+   },
+   "kind": "engine",
+   "alt": "The player cuts a rock with a bright beam, sparks fly over red sand in front of tall mesas",
+   "title": "New picture of the mining cutter",
+   "text": "Cutting a rock on Drouth in the test version for build 15. The beam leaves the tool straight and meets the rock where the sparks start.",
+   "system": "mining",
+   "where": "test",
+   "mark": "better",
+   "time": "09:32",
+   "date": "2026-12-27"
   }
  ]
 }
