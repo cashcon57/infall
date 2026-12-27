@@ -8391,7 +8391,7 @@
     },
     {
      "text": "Landing legs fold flat into the hull in flight",
-     "done": false
+     "done": true
     }
    ],
    "history": [
@@ -8448,10 +8448,16 @@
      "time": "21:30",
      "to": "in work",
      "text": "Done: A large window for the lounge."
+    },
+    {
+     "date": "2026-12-26",
+     "time": "23:29",
+     "to": "in work",
+     "text": "Done: Landing legs fold flat into the hull in flight."
     }
    ],
    "date": "2026-12-26",
-   "time": "21:30",
+   "time": "23:29",
    "picture": {
     "name": "a-better-shape-for-your-ship",
     "widths": [
