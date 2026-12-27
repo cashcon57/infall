@@ -12540,6 +12540,27 @@
    "mark": "better",
    "time": "23:29",
    "date": "2026-12-26"
+  },
+  {
+   "id": "entry-stairs-and-door-of-the-starting-ship-close",
+   "picture": {
+    "name": "entry-stairs-and-door-of-the-starting-ship-close",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1080
+   },
+   "kind": "engine",
+   "alt": "The cream colored starting ship in flight with its entry door closed and its legs folded away",
+   "title": "Entry stairs and door of the starting ship close in flight",
+   "text": "The entry stairs used to stand straight up beside the hull in flight, with the doorway open behind them. Now the steps stack up and go inside, and a door closes flush with the hull. Some labels in the cockpit were printed twice, and that is fixed too. Both come with the next playable version.",
+   "system": "ships",
+   "where": "test",
+   "mark": "fixed",
+   "time": "23:54",
+   "date": "2026-12-26"
   }
  ]
 }
