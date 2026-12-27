@@ -12416,6 +12416,27 @@
    "mark": "new",
    "time": "13:42",
    "date": "2026-12-26"
+  },
+  {
+   "id": "build-10-the-new-starting-ship",
+   "picture": {
+    "name": "build-10-the-new-starting-ship",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1200
+   },
+   "kind": "engine",
+   "alt": "The new ship seen from behind, climbing over a red desert with pale cliffs",
+   "title": "Build 10: the new starting ship",
+   "text": "The starting ship has been replaced. It has a cream hull with black lacquer and brass, rooms you can walk through from the rear bay to the cockpit, and two engine pods. Old saves keep their place. Sand that falls off cliffs is lit by the black hole and fades in the shade.",
+   "system": "ships",
+   "build": "10",
+   "mark": "new",
+   "time": "19:14",
+   "date": "2026-12-26"
   }
  ]
 }
