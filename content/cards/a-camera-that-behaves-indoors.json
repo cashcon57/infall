@@ -1,7 +1,7 @@
 {
   "id": "a-camera-that-behaves-indoors",
   "title": "A camera that behaves indoors",
-  "text": "In rooms and inside the ship the camera comes closer and walls close to the view turn thin. Approved after a second round; in the main project, playable with the next build.",
+  "text": "In rooms and inside the ship the camera keeps its own distance for every room, stays on the inside of the walls, and walls close to the view turn thin. Walking indoors is slower than outside. Playable with the next build.",
   "state": "testing",
   "system": "movement",
   "order": 1,
