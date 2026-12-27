@@ -12561,6 +12561,27 @@
    "mark": "fixed",
    "time": "23:54",
    "date": "2026-12-26"
+  },
+  {
+   "id": "walking-pace-and-a-wider-camera-inside-the-ship",
+   "picture": {
+    "name": "walking-pace-and-a-wider-camera-inside-the-ship",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1080
+   },
+   "kind": "engine",
+   "alt": "The player stands in the ship's lounge, seen from about two metres behind",
+   "title": "Walking pace and a wider camera inside the ship",
+   "text": "Inside the ship you now walk by default and hurry while the run button is held. The camera stays about two metres behind you in the lounge, and in narrow passages it moves behind and slightly above your head.",
+   "system": "movement",
+   "where": "test",
+   "mark": "better",
+   "time": "01:13",
+   "date": "2026-12-27"
   }
  ]
 }
