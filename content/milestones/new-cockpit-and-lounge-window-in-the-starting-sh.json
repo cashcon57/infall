@@ -1,0 +1,21 @@
+{
+  "id": "new-cockpit-and-lounge-window-in-the-starting-sh",
+  "picture": {
+    "name": "new-cockpit-and-lounge-window-in-the-starting-sh",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1080
+  },
+  "kind": "engine",
+  "alt": "Cockpit with two leather seats, a glowing star globe and a curved dashboard",
+  "title": "New cockpit and lounge window in the starting ship",
+  "text": "The starting ship has a new cockpit with a glowing star globe, dials, two map screens and 20 small readouts that each show their own value. The lounge has a large window. A filmed test landing touched down 15 cm from its mark. Known fault: the landing legs still stick out in flight.",
+  "system": "ships",
+  "where": "test",
+  "mark": "new",
+  "time": "21:30",
+  "date": "2026-12-26"
+}
