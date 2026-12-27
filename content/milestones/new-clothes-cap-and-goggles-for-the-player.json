@@ -1,0 +1,21 @@
+{
+  "id": "new-clothes-cap-and-goggles-for-the-player",
+  "picture": {
+    "name": "new-clothes-cap-and-goggles-for-the-player",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 3840,
+    "h": 2160
+  },
+  "kind": "engine",
+  "alt": "The player in a knitted cap with goggles pushed up, in low orange light",
+  "title": "New clothes, cap and goggles for the player",
+  "text": "The player has a new denim jacket, work trousers, gloves, a knitted cap with goggles, and redone skin and hair. Tools hang on hinged leather holders at the hips and rest against the leg while walking, running and crouching. In the test version, comes with build 15.",
+  "system": "people",
+  "where": "test",
+  "mark": "better",
+  "time": "09:32",
+  "date": "2026-12-27"
+}
