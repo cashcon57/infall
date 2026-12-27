@@ -1,0 +1,21 @@
+{
+  "id": "the-starting-ship-folds-its-legs-away",
+  "picture": {
+    "name": "the-starting-ship-folds-its-legs-away",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1080
+  },
+  "kind": "engine",
+  "alt": "The cream colored starting ship seen from behind, flying above a red desert with its legs folded away",
+  "title": "The starting ship folds its legs away",
+  "text": "In flight the four landing legs now slide into bays in the hull, and doors close flush over them. They come out again before landing. Until now they stuck out to the sides all the time. This is in the main game and comes with the next playable version. One fault is still being repaired: the entry stairs stay up beside the hull in flight.",
+  "system": "ships",
+  "where": "test",
+  "mark": "better",
+  "time": "23:29",
+  "date": "2026-12-26"
+}
