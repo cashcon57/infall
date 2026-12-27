@@ -12809,12 +12809,13 @@
    "kind": "engine",
    "alt": "The player in a knitted cap with goggles pushed up, in low orange light",
    "title": "New clothes, cap and goggles for the player",
-   "text": "The player has a new denim jacket, work trousers, gloves, a knitted cap with goggles, and redone skin and hair. Tools hang on hinged leather holders at the hips and rest against the leg while walking, running and crouching. In the test version, comes with build 15.",
+   "text": "The player has a new denim jacket, work trousers, gloves, a knitted cap with goggles, and redone skin and hair. Tools hang on hinged leather holders at the hips and rest against the leg while walking, running and crouching. In the test version, comes with build 15. Exposure, contrast and colors were adjusted afterwards.",
    "system": "people",
    "where": "test",
    "mark": "better",
    "time": "09:32",
-   "date": "2026-12-27"
+   "date": "2026-12-27",
+   "gallery": "6 The player"
   },
   {
    "id": "new-picture-of-the-mining-cutter",
@@ -12830,12 +12831,13 @@
    "kind": "engine",
    "alt": "The player cuts a rock with a bright beam, sparks fly over red sand in front of tall mesas",
    "title": "New picture of the mining cutter",
-   "text": "Cutting a rock on Drouth in the test version for build 15. The beam leaves the tool straight and meets the rock where the sparks start.",
+   "text": "Cutting a rock on Drouth in the test version for build 15. The beam leaves the tool straight and meets the rock where the sparks start. Exposure, contrast and colors were adjusted afterwards.",
    "system": "mining",
    "where": "test",
    "mark": "better",
    "time": "09:32",
-   "date": "2026-12-27"
+   "date": "2026-12-27",
+   "gallery": "2 The cut"
   },
   {
    "id": "the-parts-buyer-with-better-straps-and-glasses",
@@ -12851,12 +12853,13 @@
    "kind": "engine",
    "alt": "An older man with round wire glasses looks down in a stall with a light bulb behind him",
    "title": "The parts buyer with better straps and glasses",
-   "text": "Leather straps with real thickness, glasses that sit over the ears and a redone breast pocket. In the test version, comes with build 15.",
+   "text": "Leather straps with real thickness, glasses that sit over the ears and a redone breast pocket. In the test version, comes with build 15. Exposure, contrast and colors were adjusted afterwards.",
    "system": "people",
    "where": "test",
    "mark": "better",
    "time": "09:32",
-   "date": "2026-12-27"
+   "date": "2026-12-27",
+   "gallery": "7 The parts buyer"
   }
  ]
 }
