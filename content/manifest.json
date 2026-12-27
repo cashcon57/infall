@@ -12603,6 +12603,27 @@
    "mark": "fixed",
    "time": "01:13",
    "date": "2026-12-27"
+  },
+  {
+   "id": "build-12-is-playable",
+   "picture": {
+    "name": "build-12-is-playable",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1080
+   },
+   "kind": "engine",
+   "alt": "The starting ship in flight over a red desert, seen from behind, with legs folded",
+   "title": "Build 12 is playable",
+   "text": "The landing legs fold into the hull, the entry stairs stow behind a flush door, and the ship keeps flying when you let go of the controls. The new blowing sand is in this build too.",
+   "system": "ships",
+   "build": "12",
+   "mark": "new",
+   "time": "01:14",
+   "date": "2026-12-27"
   }
  ]
 }
