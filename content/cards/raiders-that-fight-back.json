@@ -1,0 +1,58 @@
+{
+  "id": "raiders-that-fight-back",
+  "title": "Raiders that fight back",
+  "text": "Raiders under fire answer on the move, use cover, press the attack together and leave for good once they give up.",
+  "state": "in work",
+  "system": "combat",
+  "order": 1,
+  "steps": [
+    {
+      "text": "They shoot back while running",
+      "done": true
+    },
+    {
+      "text": "Nobody freezes where he appears",
+      "done": true
+    },
+    {
+      "text": "Whoever flees really leaves",
+      "done": true
+    },
+    {
+      "text": "A fight that is a danger to a beginner",
+      "done": false
+    },
+    {
+      "text": "Clothes that look like cloth",
+      "done": false
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-27",
+      "time": "13:42",
+      "to": "in work",
+      "text": "Added."
+    },
+    {
+      "date": "2026-12-27",
+      "time": "13:42",
+      "to": "in work",
+      "text": "Done: They shoot back while running."
+    },
+    {
+      "date": "2026-12-27",
+      "time": "13:42",
+      "to": "in work",
+      "text": "Done: Nobody freezes where he appears."
+    },
+    {
+      "date": "2026-12-27",
+      "time": "13:42",
+      "to": "in work",
+      "text": "Done: Whoever flees really leaves."
+    }
+  ],
+  "date": "2026-12-27",
+  "time": "13:42"
+}
