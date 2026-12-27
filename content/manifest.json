@@ -8459,8 +8459,9 @@
    "id": "a-better-looking-player-character",
    "title": "A better looking player character",
    "text": "Skin, eyes, hair and clothes of the player brought up to the level of the parts buyer.",
-   "state": "testing",
+   "state": "in the game",
    "system": "people",
+   "build": "15",
    "order": 1,
    "steps": [
     {
@@ -8526,10 +8527,16 @@
      "time": "09:33",
      "to": "testing",
      "text": "New clothes, cap, goggles, skin and hair are in the test version."
+    },
+    {
+     "date": "2026-12-27",
+     "time": "11:09",
+     "to": "in the game",
+     "text": "The new look is in build 15."
     }
    ],
    "date": "2026-12-27",
-   "time": "09:33"
+   "time": "11:09"
   }
  ],
  "number": [
