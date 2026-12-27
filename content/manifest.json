@@ -8383,10 +8383,14 @@
     },
     {
      "text": "The new cockpit with working dials, leather armchairs and a round hold",
-     "done": false
+     "done": true
     },
     {
      "text": "A large window for the lounge",
+     "done": true
+    },
+    {
+     "text": "Landing legs fold flat into the hull in flight",
      "done": false
     }
    ],
@@ -8432,10 +8436,22 @@
      "time": "14:20",
      "to": "in work",
      "text": "Done: Sharp paint on the hull, seen from one step away."
+    },
+    {
+     "date": "2026-12-26",
+     "time": "21:30",
+     "to": "in work",
+     "text": "Done: The new cockpit with working dials, leather armchairs and a round hold."
+    },
+    {
+     "date": "2026-12-26",
+     "time": "21:30",
+     "to": "in work",
+     "text": "Done: A large window for the lounge."
     }
    ],
    "date": "2026-12-26",
-   "time": "14:20",
+   "time": "21:30",
    "picture": {
     "name": "a-better-shape-for-your-ship",
     "widths": [
