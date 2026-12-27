@@ -12624,6 +12624,16 @@
    "mark": "new",
    "time": "01:14",
    "date": "2026-12-27"
+  },
+  {
+   "id": "the-indoor-camera-stays-inside-the-ship",
+   "title": "The indoor camera stays inside the ship",
+   "text": "On stairs, in the airlock and in narrow doorways the camera could slip behind a wall and show nothing but its back. It now knows every wall and door of the starting ship. Where there is no room behind the player, the view moves briefly to the player's eyes.",
+   "system": "play",
+   "where": "test",
+   "mark": "fixed",
+   "time": "02:15",
+   "date": "2026-12-27"
   }
  ]
 }
