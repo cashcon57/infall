@@ -1,0 +1,10 @@
+{
+  "id": "build-14-is-playable",
+  "mark": "new",
+  "system": "play",
+  "build": "14",
+  "title": "Build 14 is playable",
+  "text": "Adds the working airlock and walks outside the ship in space. The automatic run through a new game passes all 20 steps. A walk in space has no air limit yet.",
+  "time": "07:40",
+  "date": "2026-12-27"
+}

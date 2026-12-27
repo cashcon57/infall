@@ -1,0 +1,10 @@
+{
+  "id": "camera-inside-the-lounge-wall",
+  "mark": "fixed",
+  "system": "movement",
+  "build": "14",
+  "title": "Camera inside the lounge wall",
+  "text": "The camera and the face could enter the walls around the lounge window, galley, tunnel and cockpit. These walls are solid now.",
+  "time": "07:40",
+  "date": "2026-12-27"
+}

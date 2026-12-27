@@ -1,0 +1,10 @@
+{
+  "id": "weightless-on-the-cockpit-stairs",
+  "mark": "fixed",
+  "system": "movement",
+  "build": "14",
+  "title": "Weightless on the cockpit stairs",
+  "text": "In space the upper steps turned the player weightless. They have gravity now, and running up them no longer starts a climb.",
+  "time": "07:40",
+  "date": "2026-12-27"
+}

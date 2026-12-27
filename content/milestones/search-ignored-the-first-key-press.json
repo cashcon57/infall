@@ -1,0 +1,10 @@
+{
+  "id": "search-ignored-the-first-key-press",
+  "mark": "fixed",
+  "system": "menus",
+  "build": "14",
+  "title": "Search ignored the first key press",
+  "text": "A press during another movement was sometimes lost when searching a body. It is now kept for a moment, and a message says why a search is not possible.",
+  "time": "07:40",
+  "date": "2026-12-27"
+}

@@ -1,0 +1,10 @@
+{
+  "id": "engine-nozzle-separated-from-its-housing",
+  "mark": "fixed",
+  "system": "ships",
+  "build": "14",
+  "title": "Engine nozzle separated from its housing",
+  "text": "The nozzle stayed behind when an engine tilted for take-off. Housing and nozzle now move together.",
+  "time": "07:40",
+  "date": "2026-12-27"
+}

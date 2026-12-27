@@ -1,0 +1,10 @@
+{
+  "id": "opening-the-wrong-airlock-door-in-space",
+  "mark": "new",
+  "system": "ships",
+  "build": "14",
+  "title": "Opening the wrong airlock door in space",
+  "text": "The emergency lever opens the outer door even while the inner one stands open. The air rushes out and takes loose things with it, and the door tears. It can be repaired in about four seconds, and the ship then refills her air by herself.",
+  "time": "07:40",
+  "date": "2026-12-27"
+}

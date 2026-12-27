@@ -12678,6 +12678,96 @@
    "mark": "new",
    "time": "02:47",
    "date": "2026-12-27"
+  },
+  {
+   "id": "build-14-is-playable",
+   "mark": "new",
+   "system": "play",
+   "build": "14",
+   "title": "Build 14 is playable",
+   "text": "Adds the working airlock and walks outside the ship in space. The automatic run through a new game passes all 20 steps. A walk in space has no air limit yet.",
+   "time": "07:40",
+   "date": "2026-12-27"
+  },
+  {
+   "id": "camera-inside-the-lounge-wall",
+   "mark": "fixed",
+   "system": "movement",
+   "build": "14",
+   "title": "Camera inside the lounge wall",
+   "text": "The camera and the face could enter the walls around the lounge window, galley, tunnel and cockpit. These walls are solid now.",
+   "time": "07:40",
+   "date": "2026-12-27"
+  },
+  {
+   "id": "engine-nozzle-separated-from-its-housing",
+   "mark": "fixed",
+   "system": "ships",
+   "build": "14",
+   "title": "Engine nozzle separated from its housing",
+   "text": "The nozzle stayed behind when an engine tilted for take-off. Housing and nozzle now move together.",
+   "time": "07:40",
+   "date": "2026-12-27"
+  },
+  {
+   "id": "leaving-and-entering-the-ship-in-space",
+   "mark": "fixed",
+   "system": "movement",
+   "build": "14",
+   "title": "Leaving and entering the ship in space",
+   "text": "Leaving by the airlock, floating around the ship and coming back in now work. The picture stays level with the ship while floating.",
+   "time": "07:40",
+   "date": "2026-12-27"
+  },
+  {
+   "id": "marker-for-a-coffee-cup-lost-in-space",
+   "mark": "new",
+   "system": "ships",
+   "build": "14",
+   "title": "Marker for a coffee cup lost in space",
+   "text": "If the cup from the lounge table is blown out, a marker leads to it. Picking it up returns it to the table.",
+   "time": "07:40",
+   "date": "2026-12-27"
+  },
+  {
+   "id": "opening-the-wrong-airlock-door-in-space",
+   "mark": "new",
+   "system": "ships",
+   "build": "14",
+   "title": "Opening the wrong airlock door in space",
+   "text": "The emergency lever opens the outer door even while the inner one stands open. The air rushes out and takes loose things with it, and the door tears. It can be repaired in about four seconds, and the ship then refills her air by herself.",
+   "time": "07:40",
+   "date": "2026-12-27"
+  },
+  {
+   "id": "search-ignored-the-first-key-press",
+   "mark": "fixed",
+   "system": "menus",
+   "build": "14",
+   "title": "Search ignored the first key press",
+   "text": "A press during another movement was sometimes lost when searching a body. It is now kept for a moment, and a message says why a search is not possible.",
+   "time": "07:40",
+   "date": "2026-12-27"
+  },
+  {
+   "id": "weightless-on-the-cockpit-stairs",
+   "mark": "fixed",
+   "system": "movement",
+   "build": "14",
+   "title": "Weightless on the cockpit stairs",
+   "text": "In space the upper steps turned the player weightless. They have gravity now, and running up them no longer starts a climb.",
+   "time": "07:40",
+   "date": "2026-12-27"
+  },
+  {
+   "id": "working-airlock-on-the-starting-ship",
+   "mark": "new",
+   "system": "ships",
+   "build": "14",
+   "title": "Working airlock on the starting ship",
+   "text": "The side door leads through two pressure doors with a gauge, valves, a pump, signal lamps and wheels that turn. The outer door shuts, the pumps run, and sound returns as the room fills.",
+   "time": "07:40",
+   "date": "2026-12-27"
   }
  ]
 }

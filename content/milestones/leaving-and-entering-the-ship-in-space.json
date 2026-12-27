@@ -1,0 +1,10 @@
+{
+  "id": "leaving-and-entering-the-ship-in-space",
+  "mark": "fixed",
+  "system": "movement",
+  "build": "14",
+  "title": "Leaving and entering the ship in space",
+  "text": "Leaving by the airlock, floating around the ship and coming back in now work. The picture stays level with the ship while floating.",
+  "time": "07:40",
+  "date": "2026-12-27"
+}
