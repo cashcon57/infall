@@ -1,0 +1,21 @@
+{
+  "id": "wheel-tracks-no-longer-show-striped-bars",
+  "picture": {
+    "name": "wheel-tracks-no-longer-show-striped-bars",
+    "widths": [
+      960,
+      1816
+    ],
+    "w": 1816,
+    "h": 1099
+  },
+  "kind": "engine",
+  "alt": "Wheel tracks in red sand, before on the left and after on the right",
+  "title": "Wheel tracks no longer show striped bars",
+  "text": "The edges of ground pieces showed through wheel tracks as striped bars. They are hidden now, and the sides of the tracks look like slumped sand.",
+  "system": "land",
+  "where": "test",
+  "mark": "fixed",
+  "time": "01:13",
+  "date": "2026-12-27"
+}
