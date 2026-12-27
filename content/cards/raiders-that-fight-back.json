@@ -25,6 +25,10 @@
     {
       "text": "Clothes that look like cloth",
       "done": false
+    },
+    {
+      "text": "Shots from the run that hit",
+      "done": true
     }
   ],
   "history": [
@@ -51,8 +55,14 @@
       "time": "13:42",
       "to": "in work",
       "text": "Done: Whoever flees really leaves."
+    },
+    {
+      "date": "2026-12-27",
+      "time": "17:26",
+      "to": "in work",
+      "text": "Done: Shots from the run that hit."
     }
   ],
   "date": "2026-12-27",
-  "time": "13:42"
+  "time": "17:26"
 }
