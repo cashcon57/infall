@@ -17,5 +17,6 @@
   "build": "12",
   "mark": "new",
   "time": "01:14",
-  "date": "2026-12-27"
+  "date": "2026-12-27",
+  "release": true
 }

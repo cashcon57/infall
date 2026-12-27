@@ -12658,7 +12658,8 @@
    "build": "12",
    "mark": "new",
    "time": "01:14",
-   "date": "2026-12-27"
+   "date": "2026-12-27",
+   "release": true
   },
   {
    "id": "the-indoor-camera-stays-inside-the-ship",
@@ -12688,7 +12689,8 @@
    "build": "13",
    "mark": "new",
    "time": "02:47",
-   "date": "2026-12-27"
+   "date": "2026-12-27",
+   "release": true
   },
   {
    "id": "build-14-is-playable",
@@ -12698,7 +12700,8 @@
    "title": "Build 14 is playable",
    "text": "Adds the working airlock and walks outside the ship in space. The automatic run through a new game passes all 20 steps. A walk in space has no air limit yet.",
    "time": "07:40",
-   "date": "2026-12-27"
+   "date": "2026-12-27",
+   "release": true
   },
   {
    "id": "camera-inside-the-lounge-wall",
@@ -12874,7 +12877,8 @@
    "title": "Build 15 is playable",
    "text": "The player's new look, cleaner walls inside the ship and goals in the right order after an airlock accident. An older save loads and flies, all 20 automatic play steps passed, and a full trip to space with a blow-out and a repair ran without slowing down.",
    "time": "11:07",
-   "date": "2026-12-27"
+   "date": "2026-12-27",
+   "release": true
   },
   {
    "id": "tools-and-pouches-stay-on-the-hips",
