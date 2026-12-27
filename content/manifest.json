@@ -8459,25 +8459,25 @@
    "id": "a-better-looking-player-character",
    "title": "A better looking player character",
    "text": "Skin, eyes, hair and clothes of the player brought up to the level of the parts buyer.",
-   "state": "in work",
+   "state": "testing",
    "system": "people",
    "order": 1,
    "steps": [
     {
      "text": "Skin and eyes",
-     "done": false
+     "done": true
     },
     {
      "text": "Hair, brows and stubble",
-     "done": false
+     "done": true
     },
     {
      "text": "Clothes and their wear",
-     "done": false
+     "done": true
     },
     {
      "text": "Belt and tools",
-     "done": false
+     "done": true
     },
     {
      "text": "Compared side by side with the parts buyer",
@@ -8496,10 +8496,40 @@
      "time": "08:28",
      "to": "in work",
      "text": "Face, cap, goggles, jacket and belt are done; the tools at the hips are being fitted closer to the body."
+    },
+    {
+     "date": "2026-12-27",
+     "time": "09:33",
+     "to": "in work",
+     "text": "Done: Skin and eyes."
+    },
+    {
+     "date": "2026-12-27",
+     "time": "09:33",
+     "to": "in work",
+     "text": "Done: Hair, brows and stubble."
+    },
+    {
+     "date": "2026-12-27",
+     "time": "09:33",
+     "to": "in work",
+     "text": "Done: Clothes and their wear."
+    },
+    {
+     "date": "2026-12-27",
+     "time": "09:33",
+     "to": "in work",
+     "text": "Done: Belt and tools."
+    },
+    {
+     "date": "2026-12-27",
+     "time": "09:33",
+     "to": "testing",
+     "text": "New clothes, cap, goggles, skin and hair are in the test version."
     }
    ],
    "date": "2026-12-27",
-   "time": "08:28"
+   "time": "09:33"
   }
  ],
  "number": [
