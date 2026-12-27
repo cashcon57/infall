@@ -1,0 +1,21 @@
+{
+  "id": "version-11-the-starting-ship-rebuilt-inside-and",
+  "picture": {
+    "name": "version-11-the-starting-ship-rebuilt-inside-and",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1080
+  },
+  "kind": "engine",
+  "alt": "Cream white ship with black and brass trim standing in a red desert",
+  "title": "Version 11: the starting ship, rebuilt inside and out",
+  "text": "The new cockpit, the large lounge window and the rebuilt hull are in the playable game. An older save loads, sits down at the controls and takes off. An automatic walk through the whole ship passed all 20 steps. Known faults: landing legs stick out in flight, a few cockpit labels are printed twice, explosions and muzzle flashes still need work.",
+  "system": "play",
+  "build": "11",
+  "mark": "work",
+  "time": "21:44",
+  "date": "2026-12-26"
+}
