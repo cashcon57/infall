@@ -8600,46 +8600,6 @@
    "shown_time": "18:20"
   },
   {
-   "id": "clean-ray-tracing-without-grain",
-   "title": "Clean ray tracing without grain",
-   "text": "A learned denoiser from Apple cleans up the grain of ray traced light and reflections and scales the picture up in the same step. It is compared with today's picture while moving, and its cost is measured.",
-   "state": "in work",
-   "system": "effects",
-   "order": 1,
-   "steps": [
-    {
-     "text": "Find out which light makes the grain",
-     "done": false
-    },
-    {
-     "text": "Apple's denoiser runs in the game",
-     "done": false
-    },
-    {
-     "text": "Compared in motion in ship, night settlement and reflections",
-     "done": false
-    },
-    {
-     "text": "Cost measured on the MacBook",
-     "done": false
-    },
-    {
-     "text": "Same look checked on the desktop PC",
-     "done": false
-    }
-   ],
-   "history": [
-    {
-     "date": "2026-12-27",
-     "time": "19:38",
-     "to": "in work",
-     "text": "Added."
-    }
-   ],
-   "date": "2026-12-27",
-   "time": "19:38"
-  },
-  {
    "id": "raiders-that-fight-back",
    "title": "Raiders that fight back",
    "text": "Raiders under fire answer on the move, use cover, press the attack together and leave for good once they give up.",
@@ -8878,6 +8838,52 @@
    ],
    "date": "2026-12-28",
    "time": "00:38"
+  },
+  {
+   "id": "clean-ray-tracing-without-grain",
+   "title": "Clean ray tracing without grain",
+   "text": "A learned denoiser from Apple cleans up the grain of ray traced light and reflections and scales the picture up in the same step. It is compared with today's picture while moving, and its cost is measured.",
+   "state": "in work",
+   "system": "effects",
+   "order": 1,
+   "steps": [
+    {
+     "text": "Find out which light makes the grain",
+     "done": true
+    },
+    {
+     "text": "Apple's denoiser runs in the game",
+     "done": false
+    },
+    {
+     "text": "Compared in motion in ship, night settlement and reflections",
+     "done": false
+    },
+    {
+     "text": "Cost measured on the MacBook",
+     "done": false
+    },
+    {
+     "text": "Same look checked on the desktop PC",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-27",
+     "time": "19:38",
+     "to": "in work",
+     "text": "Added."
+    },
+    {
+     "date": "2026-12-28",
+     "time": "03:06",
+     "to": "in work",
+     "text": "Done: Find out which light makes the grain."
+    }
+   ],
+   "date": "2026-12-28",
+   "time": "03:06"
   }
  ],
  "number": [

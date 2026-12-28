@@ -8,7 +8,7 @@
   "steps": [
     {
       "text": "Find out which light makes the grain",
-      "done": false
+      "done": true
     },
     {
       "text": "Apple's denoiser runs in the game",
@@ -33,8 +33,14 @@
       "time": "19:38",
       "to": "in work",
       "text": "Added."
+    },
+    {
+      "date": "2026-12-28",
+      "time": "03:06",
+      "to": "in work",
+      "text": "Done: Find out which light makes the grain."
     }
   ],
-  "date": "2026-12-27",
-  "time": "19:38"
+  "date": "2026-12-28",
+  "time": "03:06"
 }
