@@ -1,0 +1,21 @@
+{
+  "id": "dark-places-keep-their-detail",
+  "picture": {
+    "name": "dark-places-keep-their-detail",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1080
+  },
+  "kind": "engine",
+  "alt": "The hall of the ship by day with stairs, dark cabinets and a planter, shadows still showing detail",
+  "title": "Dark places keep their detail",
+  "text": "Shadows no longer sink into black: furniture, cabinets and seats stay readable in the ship at night, and nights stay dark. The frame time did not change in the test scene. Part of the next version.",
+  "system": "graphics",
+  "where": "unseen",
+  "mark": "better",
+  "time": "00:38",
+  "date": "2026-12-28"
+}
