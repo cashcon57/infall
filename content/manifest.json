@@ -8427,6 +8427,10 @@
     {
      "text": "Walked from the ramp to the seat without a detour",
      "done": true
+    },
+    {
+     "text": "Two cabins, a bath, a kitchen and a workshop, with walls that follow the hull",
+     "done": false
     }
    ],
    "history": [
@@ -9788,6 +9792,46 @@
    ],
    "date": "2026-12-28",
    "time": "14:04"
+  },
+  {
+   "id": "no-more-flickering-surfaces",
+   "title": "No more flickering surfaces",
+   "text": "A search through every model in the game for two surfaces in the same place, which flicker when you walk past. It runs again for every new model.",
+   "state": "in work",
+   "system": "effects",
+   "order": 1,
+   "steps": [
+    {
+     "text": "Find them in the player's ship",
+     "done": false
+    },
+    {
+     "text": "Search every model in the game",
+     "done": false
+    },
+    {
+     "text": "Search between placed parts, like doors in their frames",
+     "done": false
+    },
+    {
+     "text": "Repair what was found",
+     "done": false
+    },
+    {
+     "text": "Check every new model by itself",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-28",
+     "time": "14:10",
+     "to": "in work",
+     "text": "Added."
+    }
+   ],
+   "date": "2026-12-28",
+   "time": "14:10"
   }
  ],
  "number": [

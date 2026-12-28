@@ -1,0 +1,40 @@
+{
+  "id": "no-more-flickering-surfaces",
+  "title": "No more flickering surfaces",
+  "text": "A search through every model in the game for two surfaces in the same place, which flicker when you walk past. It runs again for every new model.",
+  "state": "in work",
+  "system": "effects",
+  "order": 1,
+  "steps": [
+    {
+      "text": "Find them in the player's ship",
+      "done": false
+    },
+    {
+      "text": "Search every model in the game",
+      "done": false
+    },
+    {
+      "text": "Search between placed parts, like doors in their frames",
+      "done": false
+    },
+    {
+      "text": "Repair what was found",
+      "done": false
+    },
+    {
+      "text": "Check every new model by itself",
+      "done": false
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-28",
+      "time": "14:10",
+      "to": "in work",
+      "text": "Added."
+    }
+  ],
+  "date": "2026-12-28",
+  "time": "14:10"
+}
