@@ -9610,6 +9610,46 @@
    ],
    "date": "2026-12-28",
    "time": "13:43"
+  },
+  {
+   "id": "ships-that-land-on-water",
+   "title": "Ships that land on water",
+   "text": "Most ships can set down on water. The engines press a dent into the sea, throw up a ring of spray, and take-off goes up through a wall of steam.",
+   "state": "idea",
+   "system": "flight",
+   "order": 3,
+   "steps": [
+    {
+     "text": "Which ships float, calculated from the hull",
+     "done": false
+    },
+    {
+     "text": "Dent, spray and steam under the engines",
+     "done": false
+    },
+    {
+     "text": "Settling, rocking and swell",
+     "done": false
+    },
+    {
+     "text": "Leaving the ship on water",
+     "done": false
+    },
+    {
+     "text": "Take-off through steam",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-28",
+     "time": "13:46",
+     "to": "idea",
+     "text": "Added."
+    }
+   ],
+   "date": "2026-12-28",
+   "time": "13:46"
   }
  ],
  "number": [
