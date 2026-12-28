@@ -8842,7 +8842,7 @@
   {
    "id": "clean-ray-tracing-without-grain",
    "title": "Clean ray tracing without grain",
-   "text": "A learned denoiser from Apple cleans up the grain of ray traced light and reflections and scales the picture up in the same step. It is compared with today's picture while moving, and its cost is measured.",
+   "text": "Ray traced light and reflections still show moving grain on the MacBook. A learned denoiser from Apple was tried and dropped, because it made every frame 7 to 8 milliseconds slower. Next up are fewer reflection rays, as long as the dark joints in the ship's floor stay dark.",
    "state": "in work",
    "system": "effects",
    "order": 1,
@@ -8852,8 +8852,8 @@
      "done": true
     },
     {
-     "text": "Apple's denoiser runs in the game",
-     "done": false
+     "text": "Apple's denoiser tried and dropped: too slow",
+     "done": true
     },
     {
      "text": "Compared in motion in ship, night settlement and reflections",
@@ -8861,10 +8861,14 @@
     },
     {
      "text": "Cost measured on the MacBook",
-     "done": false
+     "done": true
     },
     {
      "text": "Same look checked on the desktop PC",
+     "done": false
+    },
+    {
+     "text": "Fewer reflection rays: calmer and faster, floor joints stay dark",
      "done": false
     }
    ],
@@ -8880,10 +8884,22 @@
      "time": "03:06",
      "to": "in work",
      "text": "Done: Find out which light makes the grain."
+    },
+    {
+     "date": "2026-12-28",
+     "time": "05:41",
+     "to": "in work",
+     "text": "Done: Apple's denoiser tried and dropped: too slow."
+    },
+    {
+     "date": "2026-12-28",
+     "time": "05:41",
+     "to": "in work",
+     "text": "Done: Cost measured on the MacBook."
     }
    ],
    "date": "2026-12-28",
-   "time": "03:06"
+   "time": "05:41"
   }
  ],
  "number": [
