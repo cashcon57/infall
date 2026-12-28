@@ -8931,6 +8931,10 @@
     {
      "text": "In the game",
      "done": false
+    },
+    {
+     "text": "Low haze that fills valleys, with ridges rising out of it",
+     "done": false
     }
    ],
    "history": [
@@ -9027,6 +9031,18 @@
     },
     {
      "text": "Sharper land seen from orbit",
+     "done": false
+    },
+    {
+     "text": "Clouds without a repeating pattern from orbit",
+     "done": false
+    },
+    {
+     "text": "Clouds with height that throw shadows on the land",
+     "done": false
+    },
+    {
+     "text": "Soft, worn borders between regions and relief over the whole globe",
      "done": false
     }
    ],
