@@ -2,7 +2,7 @@
   "id": "resources-that-follow-the-land",
   "title": "Resources that follow the land",
   "text": "Iron, glass, ice and everything else lie where the land says they should, on whole planets: iron in the red bands of a cliff, ice where the light never reaches, wreckage along a crash trail. Learn to read a landscape and you find more.",
-  "state": "planned",
+  "state": "in work",
   "system": "mining",
   "order": 2,
   "steps": [
@@ -43,8 +43,14 @@
       "time": "17:13",
       "to": "planned",
       "text": "Done: Real elements: copper instead of volt, silicon instead of raw glass."
+    },
+    {
+      "date": "2026-12-27",
+      "time": "23:15",
+      "to": "in work",
+      "text": "The rules for Drouth are being written and tried on a map first."
     }
   ],
-  "date": "2026-12-25",
-  "time": "17:13"
+  "date": "2026-12-27",
+  "time": "23:15"
 }
