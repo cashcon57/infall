@@ -9066,6 +9066,42 @@
    "look": "00c5b8d480d2",
    "shown": "2026-12-23",
    "shown_time": "23:08"
+  },
+  {
+   "id": "baked-and-ray-traced-light-together",
+   "title": "Baked and ray traced light together",
+   "text": "Light that never changes is worked out ahead of time: far stations, distant cities and part of the light inside your ship. Everything that moves stays ray traced.",
+   "state": "planned",
+   "system": "effects",
+   "order": 2,
+   "steps": [
+    {
+     "text": "One room of the ship compared both ways",
+     "done": false
+    },
+    {
+     "text": "One station seen from far away compared both ways",
+     "done": false
+    },
+    {
+     "text": "Three light states for the ship: normal, low power, emergency",
+     "done": false
+    },
+    {
+     "text": "In the game",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-28",
+     "time": "10:26",
+     "to": "planned",
+     "text": "Added."
+    }
+   ],
+   "date": "2026-12-28",
+   "time": "10:26"
   }
  ],
  "number": [
