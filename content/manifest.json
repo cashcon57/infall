@@ -9108,54 +9108,6 @@
    "time": "10:26"
   },
   {
-   "id": "a-ship-that-works-like-a-machine",
-   "title": "A ship that works like a machine",
-   "text": "The rear hatch becomes a real machine with hinges, locks and a ramp. Engines, thrusters and flaps get a purpose you can see, and they move when you fly.",
-   "state": "in work",
-   "system": "ships",
-   "order": 1,
-   "steps": [
-    {
-     "text": "Forces and places of all nozzles worked out",
-     "done": false
-    },
-    {
-     "text": "New rear hatch with locks, seals and ramp",
-     "done": false
-    },
-    {
-     "text": "Main engines that change between air and space",
-     "done": false
-    },
-    {
-     "text": "Small thrusters set into the hull",
-     "done": false
-    },
-    {
-     "text": "Flaps and a heat shield for flying through air",
-     "done": false
-    },
-    {
-     "text": "Compared with today's ship",
-     "done": false
-    },
-    {
-     "text": "In the game",
-     "done": false
-    }
-   ],
-   "history": [
-    {
-     "date": "2026-12-28",
-     "time": "10:27",
-     "to": "in work",
-     "text": "Added."
-    }
-   ],
-   "date": "2026-12-28",
-   "time": "10:27"
-  },
-  {
    "id": "entry-takeoff-and-landing-effects",
    "title": "Entry, takeoff and landing effects",
    "text": "Glowing air around the ship when you dive in from space, sheets of sand under the engines, mist at the edges in tight turns. All of it follows how you really fly.",
@@ -9242,6 +9194,60 @@
    ],
    "date": "2026-12-28",
    "time": "10:51"
+  },
+  {
+   "id": "a-ship-that-works-like-a-machine",
+   "title": "A ship that works like a machine",
+   "text": "The rear hatch becomes a real machine with hinges, locks and a ramp. Engines, thrusters and flaps get a purpose you can see, and they move when you fly.",
+   "state": "in work",
+   "system": "ships",
+   "order": 1,
+   "steps": [
+    {
+     "text": "Forces and places of all nozzles worked out",
+     "done": true
+    },
+    {
+     "text": "New rear hatch with locks, seals and ramp",
+     "done": false
+    },
+    {
+     "text": "Main engines that change between air and space",
+     "done": false
+    },
+    {
+     "text": "Small thrusters set into the hull",
+     "done": false
+    },
+    {
+     "text": "Flaps and a heat shield for flying through air",
+     "done": false
+    },
+    {
+     "text": "Compared with today's ship",
+     "done": false
+    },
+    {
+     "text": "In the game",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-28",
+     "time": "10:27",
+     "to": "in work",
+     "text": "Added."
+    },
+    {
+     "date": "2026-12-28",
+     "time": "11:00",
+     "to": "in work",
+     "text": "Done: Forces and places of all nozzles worked out."
+    }
+   ],
+   "date": "2026-12-28",
+   "time": "11:00"
   }
  ],
  "number": [

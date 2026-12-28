@@ -8,7 +8,7 @@
   "steps": [
     {
       "text": "Forces and places of all nozzles worked out",
-      "done": false
+      "done": true
     },
     {
       "text": "New rear hatch with locks, seals and ramp",
@@ -41,8 +41,14 @@
       "time": "10:27",
       "to": "in work",
       "text": "Added."
+    },
+    {
+      "date": "2026-12-28",
+      "time": "11:00",
+      "to": "in work",
+      "text": "Done: Forces and places of all nozzles worked out."
     }
   ],
   "date": "2026-12-28",
-  "time": "10:27"
+  "time": "11:00"
 }
