@@ -13504,6 +13504,27 @@
    "mark": "new",
    "time": "07:09",
    "date": "2026-12-28"
+  },
+  {
+   "id": "golden-black-hole-orange-sand",
+   "picture": {
+    "name": "golden-black-hole-orange-sand",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1080
+   },
+   "kind": "engine",
+   "alt": "The player stands before the settlement in the evening. The golden ring of the black hole fills the sky above a parked ship.",
+   "title": "Golden black hole, orange sand",
+   "text": "Bright warm colors now turn golden instead of pink. The black hole's ring glows gold and the desert is orange at noon. Skin in direct evening sun looks tan. Part of the next version.",
+   "system": "graphics",
+   "where": "test",
+   "mark": "better",
+   "time": "09:14",
+   "date": "2026-12-28"
   }
  ]
 }
