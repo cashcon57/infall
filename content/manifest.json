@@ -13478,6 +13478,16 @@
    "release": true,
    "time": "06:59",
    "date": "2026-12-28"
+  },
+  {
+   "id": "hdr-as-a-setting",
+   "title": "HDR as a setting",
+   "text": "On displays that can do it, fire, lamps and the black hole can get brighter than white, while faces and dark places stay close to the normal picture. It is off by default and has not been judged on a real HDR display yet. Part of the next version.",
+   "system": "graphics",
+   "where": "test",
+   "mark": "new",
+   "time": "07:09",
+   "date": "2026-12-28"
   }
  ]
 }
