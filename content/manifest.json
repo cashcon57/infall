@@ -3083,50 +3083,6 @@
    }
   },
   {
-   "id": "crowds-with-errands",
-   "title": "Crowds",
-   "text": "People walking to work, shopping and waiting in line. They step around you and run when shooting starts. The target is 1,000 people in view for at most 3 ms on the graphics chip. After build 8 we compare our own crowd system with the one that comes with Unreal and keep the faster one.",
-   "state": "planned",
-   "system": "people",
-   "order": 1,
-   "steps": [
-    {
-     "text": "300 people drawn at once in a test",
-     "done": true
-    },
-    {
-     "text": "Bodies that keep their shape while moving",
-     "done": false
-    },
-    {
-     "text": "Two methods measured with 1,000 people",
-     "done": false
-    },
-    {
-     "text": "Everyday tasks",
-     "done": false
-    },
-    {
-     "text": "Panic when shooting starts",
-     "done": false
-    },
-    {
-     "text": "Crowds that look different on every world: bodies, ages, clothes, jobs",
-     "done": false
-    }
-   ],
-   "history": [
-    {
-     "date": "2026-12-22",
-     "time": "12:20",
-     "to": "planned",
-     "text": "Added."
-    }
-   ],
-   "date": "2026-12-22",
-   "time": "12:20"
-  },
-  {
    "id": "every-ship-can-be-taken-apart",
    "title": "Ships you can take apart",
    "text": "Every ship is built from real parts inside and out. Remove them, swap them or sell them.",
@@ -8900,6 +8856,62 @@
    ],
    "date": "2026-12-28",
    "time": "05:41"
+  },
+  {
+   "id": "crowds-with-errands",
+   "title": "Crowds",
+   "text": "People walking to work, shopping and waiting in line. They step around you and run when shooting starts. The target is 1,000 people in view for at most 3 ms on the graphics chip. After build 8 we compare our own crowd system with the one that comes with Unreal and keep the faster one.",
+   "state": "in work",
+   "system": "people",
+   "order": 1,
+   "steps": [
+    {
+     "text": "300 people drawn at once in a test",
+     "done": true
+    },
+    {
+     "text": "Bodies that keep their shape while moving",
+     "done": false
+    },
+    {
+     "text": "Two methods measured with 1,000 people",
+     "done": false
+    },
+    {
+     "text": "Everyday tasks",
+     "done": true
+    },
+    {
+     "text": "Panic when shooting starts",
+     "done": false
+    },
+    {
+     "text": "Crowds that look different on every world: bodies, ages, clothes, jobs",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-22",
+     "time": "12:20",
+     "to": "planned",
+     "text": "Added."
+    },
+    {
+     "date": "2026-12-28",
+     "time": "06:59",
+     "to": "planned",
+     "text": "Done: Everyday tasks."
+    },
+    {
+     "date": "2026-12-28",
+     "time": "07:00",
+     "to": "in work",
+     "text": "Seven people with their own daily hours live at the first settlement: they carry crates, sweep, talk, rest and keep watch."
+    }
+   ],
+   "date": "2026-12-28",
+   "time": "07:00"
   }
  ],
  "number": [

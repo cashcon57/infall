@@ -2,7 +2,7 @@
   "id": "crowds-with-errands",
   "title": "Crowds",
   "text": "People walking to work, shopping and waiting in line. They step around you and run when shooting starts. The target is 1,000 people in view for at most 3 ms on the graphics chip. After build 8 we compare our own crowd system with the one that comes with Unreal and keep the faster one.",
-  "state": "planned",
+  "state": "in work",
   "system": "people",
   "order": 1,
   "steps": [
@@ -20,7 +20,7 @@
     },
     {
       "text": "Everyday tasks",
-      "done": false
+      "done": true
     },
     {
       "text": "Panic when shooting starts",
@@ -37,8 +37,20 @@
       "time": "12:20",
       "to": "planned",
       "text": "Added."
+    },
+    {
+      "date": "2026-12-28",
+      "time": "06:59",
+      "to": "planned",
+      "text": "Done: Everyday tasks."
+    },
+    {
+      "date": "2026-12-28",
+      "time": "07:00",
+      "to": "in work",
+      "text": "Seven people with their own daily hours live at the first settlement: they carry crates, sweep, talk, rest and keep watch."
     }
   ],
-  "date": "2026-12-22",
-  "time": "12:20"
+  "date": "2026-12-28",
+  "time": "07:00"
 }
