@@ -9424,6 +9424,46 @@
    ],
    "date": "2026-12-28",
    "time": "12:17"
+  },
+  {
+   "id": "a-hull-that-shows-where-it-has-been",
+   "title": "A hull that shows where it has been",
+   "text": "Your ship's hull shows where it has been: desert dust, clean streaks after rain, soot from entry, salt or ash from other worlds. It can be washed. Your starting ship also gets twenty years of honest wear: faded paint, polished handles, a panel that does not quite match.",
+   "state": "planned",
+   "system": "ships",
+   "order": 2,
+   "steps": [
+    {
+     "text": "Lasting wear and character on the starting ship",
+     "done": false
+    },
+    {
+     "text": "Dust that builds up by world and time",
+     "done": false
+    },
+    {
+     "text": "Rain, flight and entry change the dirt",
+     "done": false
+    },
+    {
+     "text": "Washing the ship",
+     "done": false
+    },
+    {
+     "text": "Other ships follow the same rules",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-28",
+     "time": "12:21",
+     "to": "planned",
+     "text": "Added."
+    }
+   ],
+   "date": "2026-12-28",
+   "time": "12:21"
   }
  ],
  "number": [
