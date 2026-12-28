@@ -9150,6 +9150,50 @@
    ],
    "date": "2026-12-28",
    "time": "10:27"
+  },
+  {
+   "id": "entry-takeoff-and-landing-effects",
+   "title": "Entry, takeoff and landing effects",
+   "text": "Glowing air around the ship when you dive in from space, sheets of sand under the engines, mist at the edges in tight turns. All of it follows how you really fly.",
+   "state": "in work",
+   "system": "effects",
+   "order": 1,
+   "steps": [
+    {
+     "text": "Entry from space, seen from outside and from the seat",
+     "done": false
+    },
+    {
+     "text": "Sand and stones at takeoff and landing",
+     "done": false
+    },
+    {
+     "text": "Mist and trails in fast flight",
+     "done": false
+    },
+    {
+     "text": "Small thrusters that fire when you steer",
+     "done": false
+    },
+    {
+     "text": "Films looked at frame by frame",
+     "done": false
+    },
+    {
+     "text": "In the game",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-28",
+     "time": "10:31",
+     "to": "in work",
+     "text": "Added."
+    }
+   ],
+   "date": "2026-12-28",
+   "time": "10:31"
   }
  ],
  "number": [
