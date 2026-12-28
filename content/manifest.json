@@ -13419,6 +13419,16 @@
    "mark": "new",
    "time": "04:01",
    "date": "2026-12-28"
+  },
+  {
+   "id": "a-blow-out-can-be-heard",
+   "title": "A blow-out can be heard",
+   "text": "When an airlock door gives way, there is now a bang and a roar through all open rooms. It gets thin and dull as the air runs out. Before, the sound of a small leak played, and the loudness in the ship did not change. Part of the next version.",
+   "system": "sound",
+   "where": "test",
+   "mark": "better",
+   "time": "05:23",
+   "date": "2026-12-28"
   }
  ]
 }
