@@ -1,0 +1,40 @@
+{
+  "id": "places-that-lead-to-the-next-one",
+  "title": "Places that lead to the next one",
+  "text": "Places follow the ground, the climate and each other. Settlements, mines and wrecks form groups around a center, with worn paths between them, and from each one the next is in sight.",
+  "state": "planned",
+  "system": "land",
+  "order": 1,
+  "steps": [
+    {
+      "text": "One table of ground facts that ore, rocks, plants and places all read",
+      "done": false
+    },
+    {
+      "text": "A kit of parts for small places",
+      "done": false
+    },
+    {
+      "text": "Rules for groups, distances and paths",
+      "done": false
+    },
+    {
+      "text": "First group around the Berth, judged on foot",
+      "done": false
+    },
+    {
+      "text": "In the game",
+      "done": false
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-28",
+      "time": "10:21",
+      "to": "planned",
+      "text": "Added."
+    }
+  ],
+  "date": "2026-12-28",
+  "time": "10:21"
+}
