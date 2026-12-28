@@ -7654,6 +7654,10 @@
     {
      "text": "Flames, engines and sparks give off their own light",
      "done": false
+    },
+    {
+     "text": "Beams in haze stop at walls and people, tested with the lamps of the ship, the settlement and gunfire",
+     "done": false
     }
    ],
    "history": [
