@@ -1,0 +1,44 @@
+{
+  "id": "smooth-travel-without-stutter",
+  "title": "Smooth travel without stutter",
+  "text": "Two known sources of stutter: shaders being prepared in the middle of play, and the world loading while you move. The plan is a separate step that prepares all shaders before play, loading in small slices, and a count of long frames for every version.",
+  "state": "planned",
+  "system": "play",
+  "order": 2,
+  "steps": [
+    {
+      "text": "Count and name every long frame on a test trip",
+      "done": false
+    },
+    {
+      "text": "Collect the full list of shaders on test trips",
+      "done": false
+    },
+    {
+      "text": "A preparation screen with progress on first start and after updates",
+      "done": false
+    },
+    {
+      "text": "Create and load things in small slices while moving",
+      "done": false
+    },
+    {
+      "text": "Clear memory in small slices",
+      "done": false
+    },
+    {
+      "text": "A limit for long frames that every version must pass",
+      "done": false
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-28",
+      "time": "11:45",
+      "to": "planned",
+      "text": "Added."
+    }
+  ],
+  "date": "2026-12-28",
+  "time": "11:45"
+}
