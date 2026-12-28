@@ -8,15 +8,15 @@
   "steps": [
     {
       "text": "Research into good gathering loops",
-      "done": false
+      "done": true
     },
     {
       "text": "Tool ladder and purity designed",
-      "done": false
+      "done": true
     },
     {
       "text": "Numbers checked in a simulation",
-      "done": false
+      "done": true
     },
     {
       "text": "First step playable",
@@ -33,8 +33,26 @@
       "time": "23:18",
       "to": "in work",
       "text": "Added."
+    },
+    {
+      "date": "2026-12-27",
+      "time": "23:34",
+      "to": "in work",
+      "text": "Done: Research into good gathering loops."
+    },
+    {
+      "date": "2026-12-27",
+      "time": "23:34",
+      "to": "in work",
+      "text": "Done: Tool ladder and purity designed."
+    },
+    {
+      "date": "2026-12-27",
+      "time": "23:34",
+      "to": "in work",
+      "text": "Done: Numbers checked in a simulation."
     }
   ],
   "date": "2026-12-27",
-  "time": "23:18"
+  "time": "23:34"
 }
