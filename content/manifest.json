@@ -8539,50 +8539,6 @@
    "time": "11:09"
   },
   {
-   "id": "a-roomier-ship-inside",
-   "title": "A roomier ship inside",
-   "text": "The starting ship gets a tall hall amidships with a wide straight stair up to the cockpit and two broad openings into the lounge. The narrow side passage and the spiral stair go.",
-   "state": "in work",
-   "system": "ships",
-   "order": 1,
-   "steps": [
-    {
-     "text": "Tall hall in the empty middle of the ship",
-     "done": false
-    },
-    {
-     "text": "Wide stair in line with the cockpit",
-     "done": false
-    },
-    {
-     "text": "Two broad openings into the lounge",
-     "done": false
-    },
-    {
-     "text": "Landing with a railing",
-     "done": false
-    },
-    {
-     "text": "A better walking pace indoors",
-     "done": false
-    },
-    {
-     "text": "Walked from the ramp to the seat without a detour",
-     "done": false
-    }
-   ],
-   "history": [
-    {
-     "date": "2026-12-27",
-     "time": "13:20",
-     "to": "in work",
-     "text": "Added."
-    }
-   ],
-   "date": "2026-12-27",
-   "time": "13:20"
-  },
-  {
    "id": "raiders-that-fight-back",
    "title": "Raiders that fight back",
    "text": "Raiders under fire answer on the move, use cover, press the attack together and leave for good once they give up.",
@@ -8649,6 +8605,106 @@
    ],
    "date": "2026-12-27",
    "time": "17:26"
+  },
+  {
+   "id": "a-roomier-ship-inside",
+   "title": "A roomier ship inside",
+   "text": "The starting ship gets a tall hall amidships with a wide straight stair up to the cockpit and two broad openings into the lounge. The narrow side passage and the spiral stair go.",
+   "state": "testing",
+   "system": "ships",
+   "order": 1,
+   "kind": "engine",
+   "alt": "View from the engine room through a pressure door into a cream hall with a straight stair up to the cockpit",
+   "steps": [
+    {
+     "text": "Tall hall in the empty middle of the ship",
+     "done": true
+    },
+    {
+     "text": "Wide stair in line with the cockpit",
+     "done": true
+    },
+    {
+     "text": "Two broad openings into the lounge",
+     "done": true
+    },
+    {
+     "text": "Landing with a railing",
+     "done": true
+    },
+    {
+     "text": "A better walking pace indoors",
+     "done": true
+    },
+    {
+     "text": "Walked from the ramp to the seat without a detour",
+     "done": true
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-27",
+     "time": "13:20",
+     "to": "in work",
+     "text": "Added."
+    },
+    {
+     "date": "2026-12-27",
+     "time": "18:19",
+     "to": "in work",
+     "text": "Done: Tall hall in the empty middle of the ship."
+    },
+    {
+     "date": "2026-12-27",
+     "time": "18:19",
+     "to": "in work",
+     "text": "Done: Wide stair in line with the cockpit."
+    },
+    {
+     "date": "2026-12-27",
+     "time": "18:19",
+     "to": "in work",
+     "text": "Done: Two broad openings into the lounge."
+    },
+    {
+     "date": "2026-12-27",
+     "time": "18:19",
+     "to": "in work",
+     "text": "Done: Landing with a railing."
+    },
+    {
+     "date": "2026-12-27",
+     "time": "18:19",
+     "to": "in work",
+     "text": "Done: A better walking pace indoors."
+    },
+    {
+     "date": "2026-12-27",
+     "time": "18:19",
+     "to": "in work",
+     "text": "Done: Walked from the ramp to the seat without a detour."
+    },
+    {
+     "date": "2026-12-27",
+     "time": "18:20",
+     "to": "testing",
+     "text": "The hall, the stair and the new openings are in the project. The whole way from the ramp to the pilot's seat was walked and filmed."
+    }
+   ],
+   "date": "2026-12-27",
+   "time": "18:20",
+   "picture": {
+    "name": "a-roomier-ship-inside",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1080
+   },
+   "look": "49b5b6fb9198",
+   "shown": "2026-12-27",
+   "shown_time": "18:20"
   }
  ],
  "number": [
