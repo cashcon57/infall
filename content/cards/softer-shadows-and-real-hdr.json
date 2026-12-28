@@ -1,0 +1,46 @@
+{
+  "id": "softer-shadows-and-real-hdr",
+  "title": "Softer shadows and real HDR",
+  "text": "Shadows keep their detail instead of sinking into black, and the game can use the full brightness of an HDR display. Both versions of the picture are compared side by side.",
+  "state": "in work",
+  "system": "effects",
+  "order": 2,
+  "steps": [
+    {
+      "text": "Find where dark places lose their light",
+      "done": true
+    },
+    {
+      "text": "New tone curve and shadow settings, compared place by place",
+      "done": false
+    },
+    {
+      "text": "HDR output on displays that can do it",
+      "done": false
+    },
+    {
+      "text": "Same faces and shadows in SDR and HDR",
+      "done": false
+    },
+    {
+      "text": "Options for HDR in the settings",
+      "done": false
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-27",
+      "time": "18:44",
+      "to": "in work",
+      "text": "Added."
+    },
+    {
+      "date": "2026-12-27",
+      "time": "18:44",
+      "to": "in work",
+      "text": "Done: Find where dark places lose their light."
+    }
+  ],
+  "date": "2026-12-27",
+  "time": "18:44"
+}
