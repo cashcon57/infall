@@ -1,0 +1,40 @@
+{
+  "id": "a-camera-for-beautiful-pictures",
+  "title": "A camera for beautiful pictures",
+  "text": "Pictures from the game are taken like photographs: a real lens with a soft background, the right hour of the day, and four times as many pixels as before. All of them hang in the gallery.",
+  "state": "in work",
+  "system": "effects",
+  "order": 1,
+  "steps": [
+    {
+      "text": "A lens for every camera in the game",
+      "done": false
+    },
+    {
+      "text": "Pictures at 3840 by 2160 on the site",
+      "done": false
+    },
+    {
+      "text": "Every new picture hangs in the gallery",
+      "done": false
+    },
+    {
+      "text": "New pictures of the jetpack and the ship",
+      "done": false
+    },
+    {
+      "text": "Later: a photo mode for players",
+      "done": false
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-28",
+      "time": "16:37",
+      "to": "in work",
+      "text": "Added."
+    }
+  ],
+  "date": "2026-12-28",
+  "time": "16:37"
+}
