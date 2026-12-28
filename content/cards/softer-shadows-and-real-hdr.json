@@ -16,7 +16,7 @@
     },
     {
       "text": "HDR output on displays that can do it",
-      "done": false
+      "done": true
     },
     {
       "text": "Same faces and shadows in SDR and HDR",
@@ -24,7 +24,7 @@
     },
     {
       "text": "Options for HDR in the settings",
-      "done": false
+      "done": true
     }
   ],
   "history": [
@@ -45,8 +45,20 @@
       "time": "00:38",
       "to": "in work",
       "text": "Done: New tone curve and shadow settings, compared place by place."
+    },
+    {
+      "date": "2026-12-28",
+      "time": "07:09",
+      "to": "in work",
+      "text": "Done: HDR output on displays that can do it."
+    },
+    {
+      "date": "2026-12-28",
+      "time": "07:09",
+      "to": "in work",
+      "text": "Done: Options for HDR in the settings."
     }
   ],
   "date": "2026-12-28",
-  "time": "00:38"
+  "time": "07:09"
 }

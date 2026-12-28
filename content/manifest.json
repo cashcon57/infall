@@ -8744,58 +8744,6 @@
    "time": "23:34"
   },
   {
-   "id": "softer-shadows-and-real-hdr",
-   "title": "Softer shadows and real HDR",
-   "text": "Shadows keep their detail instead of sinking into black, and the game can use the full brightness of an HDR display. Both versions of the picture are compared side by side.",
-   "state": "in work",
-   "system": "effects",
-   "order": 2,
-   "steps": [
-    {
-     "text": "Find where dark places lose their light",
-     "done": true
-    },
-    {
-     "text": "New tone curve and shadow settings, compared place by place",
-     "done": true
-    },
-    {
-     "text": "HDR output on displays that can do it",
-     "done": false
-    },
-    {
-     "text": "Same faces and shadows in SDR and HDR",
-     "done": false
-    },
-    {
-     "text": "Options for HDR in the settings",
-     "done": false
-    }
-   ],
-   "history": [
-    {
-     "date": "2026-12-27",
-     "time": "18:44",
-     "to": "in work",
-     "text": "Added."
-    },
-    {
-     "date": "2026-12-27",
-     "time": "18:44",
-     "to": "in work",
-     "text": "Done: Find where dark places lose their light."
-    },
-    {
-     "date": "2026-12-28",
-     "time": "00:38",
-     "to": "in work",
-     "text": "Done: New tone curve and shadow settings, compared place by place."
-    }
-   ],
-   "date": "2026-12-28",
-   "time": "00:38"
-  },
-  {
    "id": "clean-ray-tracing-without-grain",
    "title": "Clean ray tracing without grain",
    "text": "Ray traced light and reflections still show moving grain on the MacBook. A learned denoiser from Apple was tried and dropped, because it made every frame 7 to 8 milliseconds slower. Next up are fewer reflection rays, as long as the dark joints in the ship's floor stay dark.",
@@ -8912,6 +8860,70 @@
    ],
    "date": "2026-12-28",
    "time": "07:00"
+  },
+  {
+   "id": "softer-shadows-and-real-hdr",
+   "title": "Softer shadows and real HDR",
+   "text": "Shadows keep their detail instead of sinking into black, and the game can use the full brightness of an HDR display. Both versions of the picture are compared side by side.",
+   "state": "in work",
+   "system": "effects",
+   "order": 2,
+   "steps": [
+    {
+     "text": "Find where dark places lose their light",
+     "done": true
+    },
+    {
+     "text": "New tone curve and shadow settings, compared place by place",
+     "done": true
+    },
+    {
+     "text": "HDR output on displays that can do it",
+     "done": true
+    },
+    {
+     "text": "Same faces and shadows in SDR and HDR",
+     "done": false
+    },
+    {
+     "text": "Options for HDR in the settings",
+     "done": true
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-27",
+     "time": "18:44",
+     "to": "in work",
+     "text": "Added."
+    },
+    {
+     "date": "2026-12-27",
+     "time": "18:44",
+     "to": "in work",
+     "text": "Done: Find where dark places lose their light."
+    },
+    {
+     "date": "2026-12-28",
+     "time": "00:38",
+     "to": "in work",
+     "text": "Done: New tone curve and shadow settings, compared place by place."
+    },
+    {
+     "date": "2026-12-28",
+     "time": "07:09",
+     "to": "in work",
+     "text": "Done: HDR output on displays that can do it."
+    },
+    {
+     "date": "2026-12-28",
+     "time": "07:09",
+     "to": "in work",
+     "text": "Done: Options for HDR in the settings."
+    }
+   ],
+   "date": "2026-12-28",
+   "time": "07:09"
   }
  ],
  "number": [
