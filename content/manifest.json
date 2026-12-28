@@ -8934,6 +8934,38 @@
    ],
    "date": "2026-12-28",
    "time": "09:14"
+  },
+  {
+   "id": "graphics-settings-for-future-hardware",
+   "title": "Graphics settings for future hardware",
+   "text": "A top graphics setting above today's best one, made for hardware that is still to come. More rays, finer clouds and air, sharper planets. The settings below it stay as fast as they are.",
+   "state": "planned",
+   "system": "effects",
+   "order": 2,
+   "steps": [
+    {
+     "text": "List what the setting raises and what each part costs",
+     "done": false
+    },
+    {
+     "text": "Built as its own mode above the best one",
+     "done": false
+    },
+    {
+     "text": "Compared in space, on the ground and inside a ship",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-28",
+     "time": "09:38",
+     "to": "planned",
+     "text": "Added."
+    }
+   ],
+   "date": "2026-12-28",
+   "time": "09:38"
   }
  ],
  "number": [
