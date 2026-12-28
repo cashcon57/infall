@@ -13254,6 +13254,16 @@
    "mark": "better",
    "time": "21:52",
    "date": "2026-12-27"
+  },
+  {
+   "id": "raiders-press-harder-and-get-stuck-less",
+   "title": "Raiders press harder and get stuck less",
+   "text": "From the second raid on, raiders aim better when nobody hits them for a few seconds, and up to three may fire at once. Staying in the line of fire costs more health than before. The first burst of each raider always misses. In test raids a robot player with shaky aim now loses 24 of 72 second raids instead of 7 of 84, and a skilled one 2 of 72. Reports of stuck raiders fell from 0.92 to 0.14 per raid, and the pause when they arrive is gone.",
+   "system": "combat",
+   "where": "test",
+   "mark": "better",
+   "time": "22:53",
+   "date": "2026-12-27"
   }
  ]
 }
