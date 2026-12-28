@@ -9650,6 +9650,52 @@
    ],
    "date": "2026-12-28",
    "time": "13:46"
+  },
+  {
+   "id": "a-report-card-for-every-movement",
+   "title": "A report card for every movement",
+   "text": "Every movement in the game gets filmed, graded and repaired, worst first: walking, limping, weapons, mining, take-off and landing.",
+   "state": "in work",
+   "system": "movement",
+   "order": 1,
+   "steps": [
+    {
+     "text": "Film every movement in the game",
+     "done": false
+    },
+    {
+     "text": "Grade each one and check each fault by eye",
+     "done": false
+    },
+    {
+     "text": "Repair the worst five",
+     "done": false
+    },
+    {
+     "text": "Film again and compare",
+     "done": false
+    },
+    {
+     "text": "Go through the whole list",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-28",
+     "time": "13:47",
+     "to": "idea",
+     "text": "Added."
+    },
+    {
+     "date": "2026-12-28",
+     "time": "13:47",
+     "to": "in work",
+     "text": "Filming and grading every movement, starting with walking, tools and the ship."
+    }
+   ],
+   "date": "2026-12-28",
+   "time": "13:47"
   }
  ],
  "number": [
