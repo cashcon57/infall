@@ -9560,6 +9560,50 @@
    ],
    "date": "2026-12-28",
    "time": "12:57"
+  },
+  {
+   "id": "planets-that-feel-immense",
+   "title": "Planets that feel immense",
+   "text": "Today every planet has a radius of 300 km, and from low orbit it looks like a ball. We are trying far larger worlds, up to the size of Earth and beyond, with small moons beside them for contrast.",
+   "state": "planned",
+   "system": "land",
+   "order": 1,
+   "steps": [
+    {
+     "text": "Size as one number for each world",
+     "done": false
+    },
+    {
+     "text": "Desert world at four sizes, seen from the ground up to orbit",
+     "done": false
+    },
+    {
+     "text": "Choose the sizes",
+     "done": false
+    },
+    {
+     "text": "Air and clouds tuned to them",
+     "done": false
+    },
+    {
+     "text": "Mountain ranges as high as real ones",
+     "done": false
+    },
+    {
+     "text": "Travel speeds, map and older saves",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-28",
+     "time": "13:19",
+     "to": "planned",
+     "text": "Added."
+    }
+   ],
+   "date": "2026-12-28",
+   "time": "13:19"
   }
  ],
  "number": [
