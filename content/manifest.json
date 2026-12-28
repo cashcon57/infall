@@ -13455,6 +13455,17 @@
    "mark": "fixed",
    "time": "06:17",
    "date": "2026-12-28"
+  },
+  {
+   "id": "build-17-is-playable",
+   "mark": "new",
+   "system": "play",
+   "build": "17",
+   "title": "Build 17 is playable",
+   "text": "People live at the first settlement, raiders fight harder, dark rooms keep their detail, and a blow-out can be heard and felt. An older save loads and flies. The automatic play test passed all 20 steps in its second run; in the first, the test robot stopped too far from a fallen raider to search him. Three played trips, two of them to space, went through.",
+   "release": true,
+   "time": "06:59",
+   "date": "2026-12-28"
   }
  ]
 }
