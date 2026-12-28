@@ -1,0 +1,40 @@
+{
+  "id": "a-jetpack-you-can-feel-in-the-whole-body",
+  "title": "A jetpack you can feel in the whole body",
+  "text": "In the air he hangs in the harness of his jetpack: he leans into the push, his legs trail behind, and his feet reach for the ground before he lands.",
+  "state": "planned",
+  "system": "movement",
+  "order": 1,
+  "steps": [
+    {
+      "text": "The body knows when the jetpack burns",
+      "done": false
+    },
+    {
+      "text": "Ignition, rising and hovering",
+      "done": false
+    },
+    {
+      "text": "Leaning, braking and banking",
+      "done": false
+    },
+    {
+      "text": "Cut-off, falling and landing",
+      "done": false
+    },
+    {
+      "text": "Judged frame by frame and by the player",
+      "done": false
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-28",
+      "time": "13:59",
+      "to": "planned",
+      "text": "Added."
+    }
+  ],
+  "date": "2026-12-28",
+  "time": "13:59"
+}
