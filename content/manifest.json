@@ -9198,6 +9198,50 @@
    ],
    "date": "2026-12-28",
    "time": "10:31"
+  },
+  {
+   "id": "nearly-every-rock-is-worth-something",
+   "title": "Nearly every rock is worth something",
+   "text": "Plain boulders, small stones, dead wood, plants and wreckage all give you something useful. Red rock gives silicon and some iron, dark rock gives iron. Rich deposits still pay far more.",
+   "state": "planned",
+   "system": "mining",
+   "order": 1,
+   "steps": [
+    {
+     "text": "What each kind of thing gives, checked against prices",
+     "done": false
+    },
+    {
+     "text": "Boulders that can be cut like ore",
+     "done": false
+    },
+    {
+     "text": "Small stones, wood and plants",
+     "done": false
+    },
+    {
+     "text": "Wreckage without an owner",
+     "done": false
+    },
+    {
+     "text": "Walk of ten minutes: at least 95 of 100 things give something",
+     "done": false
+    },
+    {
+     "text": "In the game",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-28",
+     "time": "10:51",
+     "to": "planned",
+     "text": "Added."
+    }
+   ],
+   "date": "2026-12-28",
+   "time": "10:51"
   }
  ],
  "number": [
