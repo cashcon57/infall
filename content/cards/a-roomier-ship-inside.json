@@ -2,8 +2,9 @@
   "id": "a-roomier-ship-inside",
   "title": "A roomier ship inside",
   "text": "The starting ship gets a tall hall amidships with a wide straight stair up to the cockpit and two broad openings into the lounge. The narrow side passage and the spiral stair go.",
-  "state": "testing",
+  "state": "in the game",
   "system": "ships",
+  "build": "16",
   "order": 1,
   "kind": "engine",
   "alt": "View from the engine room through a pressure door into a cream hall with a straight stair up to the cockpit",
@@ -81,10 +82,16 @@
       "time": "18:20",
       "to": "testing",
       "text": "The hall, the stair and the new openings are in the project. The whole way from the ramp to the pilot's seat was walked and filmed."
+    },
+    {
+      "date": "2026-12-27",
+      "time": "19:13",
+      "to": "in the game",
+      "text": "Playable in build 16: hall, wide stair, two broad openings into the lounge and a quicker walk indoors."
     }
   ],
   "date": "2026-12-27",
-  "time": "18:20",
+  "time": "19:13",
   "picture": {
     "name": "a-roomier-ship-inside",
     "widths": [
