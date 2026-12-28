@@ -8,7 +8,7 @@
   "steps": [
     {
       "text": "Rules for each resource: biome, height, slope, rock",
-      "done": false
+      "done": true
     },
     {
       "text": "One region of Drouth",
@@ -49,8 +49,14 @@
       "time": "23:15",
       "to": "in work",
       "text": "The rules for Drouth are being written and tried on a map first."
+    },
+    {
+      "date": "2026-12-28",
+      "time": "13:43",
+      "to": "in work",
+      "text": "Done: Rules for each resource: biome, height, slope, rock."
     }
   ],
-  "date": "2026-12-27",
-  "time": "23:15"
+  "date": "2026-12-28",
+  "time": "13:43"
 }
