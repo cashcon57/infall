@@ -1,0 +1,40 @@
+{
+  "id": "better-tools-open-better-ore",
+  "title": "Better tools open better ore",
+  "text": "Some resources can be gathered from the first minute, others need a better tool, and richer deposits reward a clean cut. What you find opens the next tool, the next part and the next trade.",
+  "state": "in work",
+  "system": "mining",
+  "order": 1,
+  "steps": [
+    {
+      "text": "Research into good gathering loops",
+      "done": false
+    },
+    {
+      "text": "Tool ladder and purity designed",
+      "done": false
+    },
+    {
+      "text": "Numbers checked in a simulation",
+      "done": false
+    },
+    {
+      "text": "First step playable",
+      "done": false
+    },
+    {
+      "text": "Placed on Drouth by the rules of the land",
+      "done": false
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-27",
+      "time": "23:18",
+      "to": "in work",
+      "text": "Added."
+    }
+  ],
+  "date": "2026-12-27",
+  "time": "23:18"
+}
