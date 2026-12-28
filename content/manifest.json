@@ -13563,6 +13563,16 @@
    "mark": "better",
    "time": "09:14",
    "date": "2026-12-28"
+  },
+  {
+   "id": "the-ship-s-tail-is-complete-from-every-side",
+   "title": "The ship's tail is complete from every side",
+   "text": "One tail panel was invisible from its inner side, so its lamp and its edge seemed to float in the air. Both panels now have an inner side in black lacquer.",
+   "system": "ships",
+   "where": "test",
+   "mark": "fixed",
+   "time": "09:51",
+   "date": "2026-12-28"
   }
  ]
 }
