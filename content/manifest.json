@@ -9308,6 +9308,46 @@
    ],
    "date": "2026-12-28",
    "time": "11:45"
+  },
+  {
+   "id": "dust-that-settles-and-keeps-your-footprints",
+   "title": "Dust that settles and keeps your footprints",
+   "text": "Dust that settles on shelves, pipes and in corners, and takes the shine off lacquer. Boots and hands wipe it away, and with time it comes back. Thick in abandoned ships, barely there in a cared-for one.",
+   "state": "planned",
+   "system": "rooms",
+   "order": 2,
+   "steps": [
+    {
+     "text": "Dust on surfaces that face up, tested and timed in one room",
+     "done": false
+    },
+    {
+     "text": "Footprints and wiped spots that stay",
+     "done": false
+    },
+    {
+     "text": "Dust that comes back with time",
+     "done": false
+    },
+    {
+     "text": "Motes that rise when dust is disturbed",
+     "done": false
+    },
+    {
+     "text": "Old, thick dust in abandoned ships",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-28",
+     "time": "12:12",
+     "to": "planned",
+     "text": "Added."
+    }
+   ],
+   "date": "2026-12-28",
+   "time": "12:12"
   }
  ],
  "number": [
