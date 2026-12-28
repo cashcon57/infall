@@ -1,0 +1,21 @@
+{
+  "id": "the-jetpack-carries-his-whole-body",
+  "mark": "better",
+  "system": "movement",
+  "where": "test",
+  "kind": "engine",
+  "time": "14:54",
+  "card": "a-jetpack-you-can-feel-in-the-whole-body",
+  "title": "The jetpack carries his whole body",
+  "text": "He used to hang in the air as if he were standing on the ground. Now he hangs from the harness, his legs trail behind, and leaning is what gives him speed. Still in testing: the standing pose is stiff.",
+  "picture": {
+    "name": "the-jetpack-carries-his-whole-body",
+    "widths": [
+      960
+    ],
+    "w": 960,
+    "h": 540
+  },
+  "alt": "The player in the air with a blue jet flame behind him, body leaning forward and knees bent, a wrecked ship and a table mountain behind",
+  "date": "2026-12-28"
+}

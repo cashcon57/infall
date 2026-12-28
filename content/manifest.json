@@ -14439,6 +14439,92 @@
    "mark": "fixed",
    "time": "09:51",
    "date": "2026-12-28"
+  },
+  {
+   "id": "the-rooms-of-your-ship-draw-faster",
+   "mark": "better",
+   "system": "performance",
+   "where": "test",
+   "time": "13:21",
+   "title": "The rooms of your ship draw faster",
+   "text": "At night the hall went from about 37 to 31.5 ms per picture, the lounge from 32.8 to 27.7. The goal is 25. The cockpit and the airlock are still the slowest, at about 35.",
+   "date": "2026-12-28"
+  },
+  {
+   "id": "new-engines-for-the-starting-ship",
+   "mark": "better",
+   "system": "ships",
+   "where": "render",
+   "kind": "mockup",
+   "time": "13:30",
+   "card": "a-ship-that-works-like-a-machine",
+   "title": "New engines for the starting ship",
+   "text": "A fan with straight, riveted blades in front, and at the back a nozzle made of plates that can open and close. A Blender model, not in the game yet.",
+   "picture": {
+    "name": "new-engines-for-the-starting-ship",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 2220,
+    "h": 1258
+   },
+   "alt": "Two views of the ship's engine, new on the left and today's on the right: the nozzle from behind and the fan from the front",
+   "date": "2026-12-28"
+  },
+  {
+   "id": "ore-follows-the-land",
+   "mark": "better",
+   "system": "mining",
+   "where": "test",
+   "time": "13:43",
+   "card": "resources-that-follow-the-land",
+   "title": "Ore follows the land",
+   "text": "Where ore lies now depends on height, slope and rock. Every lump sits firmly on the ground, on slopes too, and a few bright ones give a quarter more. All 69 tests pass, and so did the automatic play test.",
+   "date": "2026-12-28"
+  },
+  {
+   "id": "the-jetpack-carries-his-whole-body",
+   "mark": "better",
+   "system": "movement",
+   "where": "test",
+   "kind": "engine",
+   "time": "14:54",
+   "card": "a-jetpack-you-can-feel-in-the-whole-body",
+   "title": "The jetpack carries his whole body",
+   "text": "He used to hang in the air as if he were standing on the ground. Now he hangs from the harness, his legs trail behind, and leaning is what gives him speed. Still in testing: the standing pose is stiff.",
+   "picture": {
+    "name": "the-jetpack-carries-his-whole-body",
+    "widths": [
+     960
+    ],
+    "w": 960,
+    "h": 540
+   },
+   "alt": "The player in the air with a blue jet flame behind him, body leaning forward and knees bent, a wrecked ship and a table mountain behind",
+   "date": "2026-12-28"
+  },
+  {
+   "id": "a-new-cargo-hatch-for-the-starting-ship",
+   "mark": "better",
+   "system": "ships",
+   "where": "render",
+   "kind": "mockup",
+   "time": "15:05",
+   "card": "a-ship-that-works-like-a-machine",
+   "title": "A new cargo hatch for the starting ship",
+   "text": "The upper half opens into a roof with lamps, the lower half becomes the ramp. The door now fills its frame and shows its hinges and bolts. A Blender model, not in the game yet.",
+   "picture": {
+    "name": "a-new-cargo-hatch-for-the-starting-ship",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1080
+   },
+   "alt": "Four pictures of the ship's rear: on the left today's hatch closed and open, on the right the new one with a lit roof flap and a two-part ramp",
+   "date": "2026-12-28"
   }
  ]
 }

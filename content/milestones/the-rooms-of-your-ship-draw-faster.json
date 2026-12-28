@@ -1,0 +1,10 @@
+{
+  "id": "the-rooms-of-your-ship-draw-faster",
+  "mark": "better",
+  "system": "performance",
+  "where": "test",
+  "time": "13:21",
+  "title": "The rooms of your ship draw faster",
+  "text": "At night the hall went from about 37 to 31.5 ms per picture, the lounge from 32.8 to 27.7. The goal is 25. The cockpit and the airlock are still the slowest, at about 35.",
+  "date": "2026-12-28"
+}

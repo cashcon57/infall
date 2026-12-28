@@ -1,0 +1,22 @@
+{
+  "id": "a-new-cargo-hatch-for-the-starting-ship",
+  "mark": "better",
+  "system": "ships",
+  "where": "render",
+  "kind": "mockup",
+  "time": "15:05",
+  "card": "a-ship-that-works-like-a-machine",
+  "title": "A new cargo hatch for the starting ship",
+  "text": "The upper half opens into a roof with lamps, the lower half becomes the ramp. The door now fills its frame and shows its hinges and bolts. A Blender model, not in the game yet.",
+  "picture": {
+    "name": "a-new-cargo-hatch-for-the-starting-ship",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1080
+  },
+  "alt": "Four pictures of the ship's rear: on the left today's hatch closed and open, on the right the new one with a lit roof flap and a two-part ramp",
+  "date": "2026-12-28"
+}

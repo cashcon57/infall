@@ -1,0 +1,22 @@
+{
+  "id": "new-engines-for-the-starting-ship",
+  "mark": "better",
+  "system": "ships",
+  "where": "render",
+  "kind": "mockup",
+  "time": "13:30",
+  "card": "a-ship-that-works-like-a-machine",
+  "title": "New engines for the starting ship",
+  "text": "A fan with straight, riveted blades in front, and at the back a nozzle made of plates that can open and close. A Blender model, not in the game yet.",
+  "picture": {
+    "name": "new-engines-for-the-starting-ship",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 2220,
+    "h": 1258
+  },
+  "alt": "Two views of the ship's engine, new on the left and today's on the right: the nozzle from behind and the fan from the front",
+  "date": "2026-12-28"
+}
