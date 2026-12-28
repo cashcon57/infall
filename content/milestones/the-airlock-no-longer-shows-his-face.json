@@ -1,0 +1,10 @@
+{
+  "id": "the-airlock-no-longer-shows-his-face",
+  "title": "The airlock no longer shows his face",
+  "text": "When an airlock door needs room, he now steps back or sideways and keeps looking ahead, so the camera stays behind him. The mist of a blow-out also costs less time per frame. Part of the next version.",
+  "system": "movement",
+  "where": "test",
+  "mark": "fixed",
+  "time": "02:32",
+  "date": "2026-12-28"
+}
