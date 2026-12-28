@@ -2,7 +2,7 @@
   "id": "planets-that-look-real-from-orbit",
   "title": "Planets that look real from orbit",
   "text": "The goal: from low orbit you see canyons, dune seas, plains, clouds with shadows and a thin glowing rim of air. The view stays continuous from takeoff to landing. Build 8a shows smeared stripes from orbit. In tests the stripes are gone and Drouth has its own landscape, shown in the picture with the old light. It is not in the main project or a playable build yet.",
-  "state": "testing",
+  "state": "in work",
   "system": "land",
   "build": "8",
   "order": 1,
@@ -28,6 +28,14 @@
     {
       "text": "No visible jump on the way down",
       "done": false
+    },
+    {
+      "text": "One atmosphere from the ground to space, with a glowing edge and a wide belt of dusk",
+      "done": false
+    },
+    {
+      "text": "Sharper land seen from orbit",
+      "done": false
     }
   ],
   "history": [
@@ -48,10 +56,16 @@
       "time": "07:19",
       "to": "testing",
       "text": "Build 8 is packed and being played."
+    },
+    {
+      "date": "2026-12-28",
+      "time": "10:24",
+      "to": "in work",
+      "text": "Work on a new atmosphere has started. It should be the same air from the ground to deep space, with a glowing edge."
     }
   ],
-  "date": "2026-12-24",
-  "time": "07:19",
+  "date": "2026-12-28",
+  "time": "10:24",
   "picture": {
     "name": "planets-that-look-real-from-orbit",
     "widths": [
