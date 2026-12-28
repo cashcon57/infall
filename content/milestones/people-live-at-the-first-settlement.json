@@ -1,0 +1,21 @@
+{
+  "id": "people-live-at-the-first-settlement",
+  "picture": {
+    "name": "people-live-at-the-first-settlement",
+    "widths": [
+      960,
+      1280
+    ],
+    "w": 1280,
+    "h": 720
+  },
+  "kind": "engine",
+  "alt": "Two settlers sit on crates in the red desert, one with a mug, one sewing",
+  "title": "People live at the first settlement",
+  "text": "Seven settlers now have a day of their own at the first settlement: carrying crates, sweeping, sewing, sitting down with a mug, and a watch at night. They go home when raiders come and make way for the player. Part of the next version.",
+  "system": "people",
+  "where": "unseen",
+  "mark": "new",
+  "time": "04:01",
+  "date": "2026-12-28"
+}
