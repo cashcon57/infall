@@ -1,0 +1,40 @@
+{
+  "id": "great-tides-on-brine",
+  "title": "Great tides on Brine",
+  "text": "On the water world Brine the sea rises and falls by up to 15 metres in narrow bays. A moon and the black hole pull together or against each other, so you can read the next big tide from the sky. Low water uncovers reefs, wrecks and caves for a while.",
+  "state": "planned",
+  "system": "sky",
+  "order": 2,
+  "steps": [
+    {
+      "text": "Sea level that follows moon and black hole",
+      "done": false
+    },
+    {
+      "text": "One bay shown at low and high water",
+      "done": false
+    },
+    {
+      "text": "Places that only open at low water",
+      "done": false
+    },
+    {
+      "text": "Water that comes in with sound and warning",
+      "done": false
+    },
+    {
+      "text": "Harbours and people that live by the tide",
+      "done": false
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-28",
+      "time": "12:57",
+      "to": "planned",
+      "text": "Added."
+    }
+  ],
+  "date": "2026-12-28",
+  "time": "12:57"
+}
