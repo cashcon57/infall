@@ -13149,7 +13149,6 @@
    "id": "the-starting-ship-has-a-hall",
    "mark": "new",
    "system": "ships",
-   "where": "test",
    "title": "The starting ship has a hall",
    "text": "A hall with a wide stair replaces the narrow tunnel and the spiral stair. The cockpit window is in view from the engine room door, and two openings lead to the lounge. Walking from the ground outside to the pilot's seat takes 35 seconds.",
    "picture": {
@@ -13164,7 +13163,8 @@
    "alt": "Cream hall with black ribs, brass rails and a wide stair up to the cockpit, doorways to the lounge on both sides",
    "kind": "engine",
    "time": "18:20",
-   "date": "2026-12-27"
+   "date": "2026-12-27",
+   "build": "16"
   },
   {
    "id": "build-16-is-playable",
