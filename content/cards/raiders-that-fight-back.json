@@ -20,7 +20,7 @@
     },
     {
       "text": "A fight that is a danger to a beginner",
-      "done": false
+      "done": true
     },
     {
       "text": "Clothes that look like cloth",
@@ -61,8 +61,14 @@
       "time": "17:26",
       "to": "in work",
       "text": "Done: Shots from the run that hit."
+    },
+    {
+      "date": "2026-12-27",
+      "time": "22:53",
+      "to": "in work",
+      "text": "Done: A fight that is a danger to a beginner."
     }
   ],
   "date": "2026-12-27",
-  "time": "17:26"
+  "time": "22:53"
 }
