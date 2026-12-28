@@ -9748,6 +9748,46 @@
    ],
    "date": "2026-12-28",
    "time": "13:59"
+  },
+  {
+   "id": "casings-that-fall-roll-and-stay",
+   "title": "Casings that fall, roll and stay",
+   "text": "Every shot throws a casing onto the ground. It bounces, rolls, rings, gets kicked away, and still lies there when you come back.",
+   "state": "in work",
+   "system": "combat",
+   "order": 1,
+   "steps": [
+    {
+     "text": "One casing for every round, from every weapon",
+     "done": false
+    },
+    {
+     "text": "Real bouncing and rolling, on sand, steel and in weightlessness",
+     "done": false
+    },
+    {
+     "text": "They stay, also in a saved game",
+     "done": false
+    },
+    {
+     "text": "Weapon parts that move with every shot",
+     "done": false
+    },
+    {
+     "text": "Firing and reloading graded from all sides",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-28",
+     "time": "14:04",
+     "to": "in work",
+     "text": "Added."
+    }
+   ],
+   "date": "2026-12-28",
+   "time": "14:04"
   }
  ],
  "number": [
