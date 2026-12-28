@@ -1,0 +1,40 @@
+{
+  "id": "clean-ray-tracing-without-grain",
+  "title": "Clean ray tracing without grain",
+  "text": "A learned denoiser from Apple cleans up the grain of ray traced light and reflections and scales the picture up in the same step. It is compared with today's picture while moving, and its cost is measured.",
+  "state": "in work",
+  "system": "effects",
+  "order": 1,
+  "steps": [
+    {
+      "text": "Find out which light makes the grain",
+      "done": false
+    },
+    {
+      "text": "Apple's denoiser runs in the game",
+      "done": false
+    },
+    {
+      "text": "Compared in motion in ship, night settlement and reflections",
+      "done": false
+    },
+    {
+      "text": "Cost measured on the MacBook",
+      "done": false
+    },
+    {
+      "text": "Same look checked on the desktop PC",
+      "done": false
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-27",
+      "time": "19:38",
+      "to": "in work",
+      "text": "Added."
+    }
+  ],
+  "date": "2026-12-27",
+  "time": "19:38"
+}
