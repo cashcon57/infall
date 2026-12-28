@@ -1,0 +1,46 @@
+{
+  "id": "real-mountain-ranges-on-drouth",
+  "title": "Real mountain ranges on Drouth",
+  "text": "Long mountain ranges with ridges, deep valleys and foothills. Wide plains stay, so there is room to land and the peaks stand out.",
+  "state": "planned",
+  "system": "land",
+  "order": 1,
+  "steps": [
+    {
+      "text": "Measured how flat the planet is",
+      "done": true
+    },
+    {
+      "text": "One range built two ways and compared",
+      "done": false
+    },
+    {
+      "text": "Seen from the ground, from low flight and from orbit",
+      "done": false
+    },
+    {
+      "text": "Ore and landing places checked again",
+      "done": false
+    },
+    {
+      "text": "In the game",
+      "done": false
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-28",
+      "time": "09:57",
+      "to": "planned",
+      "text": "Added."
+    },
+    {
+      "date": "2026-12-28",
+      "time": "09:57",
+      "to": "planned",
+      "text": "Done: Measured how flat the planet is."
+    }
+  ],
+  "date": "2026-12-28",
+  "time": "09:57"
+}
