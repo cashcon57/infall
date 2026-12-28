@@ -1,0 +1,36 @@
+{
+  "id": "a-cleaning-robot-on-your-ship",
+  "title": "A cleaning robot on your ship",
+  "text": "A small robot that vacuums and mops your ship. It clears dust in lanes and leaves wet streaks that shine and slowly dry. It bumps into things, misses corners and can be kicked.",
+  "state": "idea",
+  "system": "rooms",
+  "order": 3,
+  "steps": [
+    {
+      "text": "Floors that get wet and dry again",
+      "done": false
+    },
+    {
+      "text": "Robot that drives lanes and returns to its dock",
+      "done": false
+    },
+    {
+      "text": "Dust and dirt removed in its track",
+      "done": false
+    },
+    {
+      "text": "Reacts to people, furniture, kicks and open airlocks",
+      "done": false
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-28",
+      "time": "12:15",
+      "to": "idea",
+      "text": "Added."
+    }
+  ],
+  "date": "2026-12-28",
+  "time": "12:15"
+}
