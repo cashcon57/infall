@@ -9384,6 +9384,46 @@
    ],
    "date": "2026-12-28",
    "time": "12:15"
+  },
+  {
+   "id": "places-that-show-who-takes-care-of-them",
+   "title": "Places that show who takes care of them",
+   "text": "Every place shows who looks after it. Homes, workshops, raider camps and abandoned ships share the same objects, but dust, wear, dirt and damage follow from the owner, the use and the time that has passed. What looks broken is broken.",
+   "state": "planned",
+   "system": "rooms",
+   "order": 2,
+   "steps": [
+    {
+     "text": "One shared material part for dust, wear, dirt and damage",
+     "done": false
+    },
+    {
+     "text": "Rules for seven kinds of keepers",
+     "done": false
+    },
+    {
+     "text": "The same room shown cared for, held by raiders and abandoned",
+     "done": false
+    },
+    {
+     "text": "Damage that changes how things work",
+     "done": false
+    },
+    {
+     "text": "Time that shows when you return to a place",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-28",
+     "time": "12:17",
+     "to": "planned",
+     "text": "Added."
+    }
+   ],
+   "date": "2026-12-28",
+   "time": "12:17"
   }
  ],
  "number": [
