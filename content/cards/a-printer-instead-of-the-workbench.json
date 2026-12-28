@@ -1,7 +1,7 @@
 {
   "id": "a-printer-instead-of-the-workbench",
-  "title": "A machine that replaces the workbench",
-  "text": "A machine in your ship makes parts out of carbon and metal. Fine lines of light draw the part in the air, dust drifts in and is pulled into threads, and the threads close into solid material from the inside out. A plate takes about 3 seconds, a large device about 15. The furnace stays and turns ore into metal for it. Small things can be made by hand, anywhere. Healing and rebuilding a body will look the same way. The first version of crafting still uses the workbench.",
+  "title": "A refinery and a printer on your ship",
+  "text": "A workshop in your ship's hold. A refinery melts ore and separates the metals. The printer turns metal and carbon into ship parts, tools, ammunition and weapons: fine lines of light draw the part, dust drifts in and closes into solid material. A plate takes about 3 seconds, a large device about 15. Weapons are finished by hand on a bench.",
   "state": "planned",
   "system": "mining",
   "order": 3,
@@ -28,6 +28,14 @@
     },
     {
       "text": "Better machines for stronger parts",
+      "done": false
+    },
+    {
+      "text": "Refinery that turns ore into separate metals",
+      "done": false
+    },
+    {
+      "text": "Weapons printed in parts and assembled on a bench",
       "done": false
     }
   ],
