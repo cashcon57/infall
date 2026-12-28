@@ -1,7 +1,7 @@
 {
   "id": "scald-a-world-that-never-turns",
   "title": "Scald, a world that never turns",
-  "text": "Scald always turns the same side to the black hole. One half burns, the other half is frozen, and people live in the strip of twilight between them, with the black hole fixed on the horizon.",
+  "text": "Scald always turns the same side to the black hole. The richest ground lies in the scorching half, so mining there means short trips from shadow to shadow, with ice from the frozen half to keep the suit cool. People live in the strip of twilight between.",
   "state": "idea",
   "system": "land",
   "order": 3,
@@ -20,6 +20,14 @@
     },
     {
       "text": "Places to land and live in the strip",
+      "done": false
+    },
+    {
+      "text": "Heat that grows the higher the black hole stands, and shade that never moves",
+      "done": false
+    },
+    {
+      "text": "A suit that uses up ice to stay cool",
       "done": false
     }
   ],
