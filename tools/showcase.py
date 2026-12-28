@@ -518,7 +518,7 @@ def publish(change, message, dry=False):
                 back = git("pull", "-q", "--rebase", "origin", "main", ok=True)
                 if back.returncode:
                     print("Note: the clone has unpublished changes of its own and was not updated. The site is fine.", file=sys.stderr)
-                print("Published. Visible in about a minute: https://cashcon57.github.io/infall/")
+                print("Published. Visible in about a minute: https://infallgame.com/")
                 return
             git("worktree", "remove", "--force", tree)
             time.sleep(1 + attempt)
