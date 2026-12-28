@@ -29,6 +29,10 @@
     {
       "text": "Weight for the whole body in every movement",
       "done": false
+    },
+    {
+      "text": "Breathing you can see, and more small idle movements",
+      "done": false
     }
   ],
   "history": [
