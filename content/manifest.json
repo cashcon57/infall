@@ -9476,6 +9476,42 @@
    ],
    "date": "2026-12-28",
    "time": "12:21"
+  },
+  {
+   "id": "scald-a-world-that-never-turns",
+   "title": "Scald, a world that never turns",
+   "text": "Scald always turns the same side to the black hole. One half burns, the other half is frozen, and people live in the strip of twilight between them, with the black hole fixed on the horizon.",
+   "state": "idea",
+   "system": "land",
+   "order": 3,
+   "steps": [
+    {
+     "text": "A sky that stands still",
+     "done": false
+    },
+    {
+     "text": "Burning side, frozen side and the strip between",
+     "done": false
+    },
+    {
+     "text": "Steady wind from the cold side to the hot side",
+     "done": false
+    },
+    {
+     "text": "Places to land and live in the strip",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-28",
+     "time": "12:53",
+     "to": "idea",
+     "text": "Added."
+    }
+   ],
+   "date": "2026-12-28",
+   "time": "12:53"
   }
  ],
  "number": [
