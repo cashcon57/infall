@@ -1,0 +1,21 @@
+{
+  "id": "lamp-light-in-haze-stops-at-walls",
+  "picture": {
+    "name": "lamp-light-in-haze-stops-at-walls",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1080
+  },
+  "kind": "engine",
+  "alt": "The settlement at midnight: a lit shop in front of a wreck with glowing openings, dark night air around it",
+  "title": "Lamp light in haze stops at walls",
+  "text": "The glow of a lamp in haze no longer passes through walls and closed hulls. At the settlement at night, the orange veil outside the large wreck is gone. No measurable cost in the test scenes. Part of the next version.",
+  "system": "graphics",
+  "where": "unseen",
+  "mark": "fixed",
+  "time": "01:19",
+  "date": "2026-12-28"
+}
