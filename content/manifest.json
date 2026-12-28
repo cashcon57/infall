@@ -13445,6 +13445,16 @@
    "mark": "better",
    "time": "05:23",
    "date": "2026-12-28"
+  },
+  {
+   "id": "armor-stays-on-raiders-at-a-distance",
+   "title": "Armor stays on raiders at a distance",
+   "text": "One type of raider showed the wrong breastplate, shoulder plates and glasses from about nine meters away. All of them now keep their look at every distance. Part of the next version.",
+   "system": "people",
+   "where": "test",
+   "mark": "fixed",
+   "time": "06:17",
+   "date": "2026-12-28"
   }
  ]
 }
