@@ -27,6 +27,10 @@
     {
       "text": "At most 3.5 ms per frame in total, 2 ms in Fast",
       "done": false
+    },
+    {
+      "text": "Clouds with real depth when seen from orbit",
+      "done": false
     }
   ],
   "history": [
