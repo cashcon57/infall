@@ -10186,6 +10186,46 @@
    ],
    "date": "2026-12-29",
    "time": "09:00"
+  },
+  {
+   "id": "a-hull-you-can-stand-next-to",
+   "title": "A hull you can stand next to",
+   "text": "The outside of your ship gets a proper surface at every distance: plates that meet in clean joints, seams that run all the way, rivets, scuffs, heat marks and streaks where they would really be. From far away the plates still read as metal and paint instead of one smooth colour.",
+   "state": "in work",
+   "system": "ships",
+   "order": 1,
+   "steps": [
+    {
+     "text": "Detail that stays visible from far away",
+     "done": false
+    },
+    {
+     "text": "Plates meet cleanly everywhere, no surface cuts through another",
+     "done": false
+    },
+    {
+     "text": "Seams run from edge to edge",
+     "done": false
+    },
+    {
+     "text": "Wear and dirt where they come from",
+     "done": false
+    },
+    {
+     "text": "Close-up pictures from all sides",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-29",
+     "time": "09:18",
+     "to": "in work",
+     "text": "Added."
+    }
+   ],
+   "date": "2026-12-29",
+   "time": "09:18"
   }
  ],
  "number": [
