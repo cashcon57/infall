@@ -14783,6 +14783,16 @@
    "mark": "work",
    "time": "23:54",
    "date": "2026-12-28"
+  },
+  {
+   "id": "automatic-landing-finishes-on-its-own",
+   "title": "Automatic landing finishes on its own",
+   "text": "If you let go of all controls during an automatic landing, the ship used to stop in mid-air after one minute. Now it lands on its own, however long that takes. A new game was played through from start to finish to check it.",
+   "system": "flight",
+   "where": "test",
+   "mark": "fixed",
+   "time": "01:21",
+   "date": "2026-12-29"
   }
  ]
 }
