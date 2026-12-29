@@ -1,0 +1,40 @@
+{
+  "id": "repairs-that-explain-themselves",
+  "title": "Repairs that explain themselves",
+  "text": "Broken parts of your ship carry a clear mark right up to your hand. Holding the button answers at once, a repair takes about a second, and missing iron is named before you press.",
+  "state": "in work",
+  "system": "play",
+  "order": 1,
+  "steps": [
+    {
+      "text": "Mark on the broken part",
+      "done": false
+    },
+    {
+      "text": "Ring that answers at once",
+      "done": false
+    },
+    {
+      "text": "Repairs in about a second",
+      "done": false
+    },
+    {
+      "text": "Missing iron named beforehand",
+      "done": false
+    },
+    {
+      "text": "Sparks and a warning lamp on the part itself",
+      "done": false
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-29",
+      "time": "09:32",
+      "to": "in work",
+      "text": "Added."
+    }
+  ],
+  "date": "2026-12-29",
+  "time": "09:32"
+}

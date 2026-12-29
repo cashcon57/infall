@@ -10232,6 +10232,78 @@
    "look": "57c57a45bb7b",
    "shown": "2026-12-23",
    "shown_time": "11:35"
+  },
+  {
+   "id": "a-first-flight-that-leads-somewhere",
+   "title": "A first flight that leads somewhere",
+   "text": "The first take-off no longer ends in a flying lesson. As soon as the ship is repaired she takes you to a signal beyond the cliffs, and there is a reason to land.",
+   "state": "in work",
+   "system": "flight",
+   "order": 1,
+   "steps": [
+    {
+     "text": "Remove the climb and land lesson",
+     "done": false
+    },
+    {
+     "text": "First flight leads to the signal",
+     "done": false
+    },
+    {
+     "text": "Something worth the trip waits there",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-29",
+     "time": "09:32",
+     "to": "in work",
+     "text": "Added."
+    }
+   ],
+   "date": "2026-12-29",
+   "time": "09:32"
+  },
+  {
+   "id": "repairs-that-explain-themselves",
+   "title": "Repairs that explain themselves",
+   "text": "Broken parts of your ship carry a clear mark right up to your hand. Holding the button answers at once, a repair takes about a second, and missing iron is named before you press.",
+   "state": "in work",
+   "system": "play",
+   "order": 1,
+   "steps": [
+    {
+     "text": "Mark on the broken part",
+     "done": false
+    },
+    {
+     "text": "Ring that answers at once",
+     "done": false
+    },
+    {
+     "text": "Repairs in about a second",
+     "done": false
+    },
+    {
+     "text": "Missing iron named beforehand",
+     "done": false
+    },
+    {
+     "text": "Sparks and a warning lamp on the part itself",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-29",
+     "time": "09:32",
+     "to": "in work",
+     "text": "Added."
+    }
+   ],
+   "date": "2026-12-29",
+   "time": "09:32"
   }
  ],
  "number": [
