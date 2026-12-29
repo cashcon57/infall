@@ -19,7 +19,7 @@
     },
     {
       "text": "Hull in the game",
-      "done": false
+      "done": true
     },
     {
       "text": "Damage and add-on parts fitted",
@@ -118,10 +118,16 @@
       "time": "23:29",
       "to": "in work",
       "text": "Done: Landing legs fold flat into the hull in flight."
+    },
+    {
+      "date": "2026-12-29",
+      "time": "03:17",
+      "to": "in work",
+      "text": "Done: Hull in the game."
     }
   ],
-  "date": "2026-12-26",
-  "time": "23:29",
+  "date": "2026-12-29",
+  "time": "03:17",
   "picture": {
     "name": "a-better-shape-for-your-ship",
     "widths": [
