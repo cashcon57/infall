@@ -1,0 +1,22 @@
+{
+  "id": "harrow-from-space",
+  "picture": {
+    "name": "harrow-from-space",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 3840,
+    "h": 2160
+  },
+  "kind": "engine",
+  "alt": "A blue ocean planet with a huge curled white storm, half in shadow",
+  "title": "Harrow from space",
+  "text": "A storm the size of a continent turns over Harrow's ocean. The clouds come from a wind simulation run ahead of time for each world.",
+  "system": "sky",
+  "card": "planets-that-look-real-from-orbit",
+  "where": "test",
+  "mark": "new",
+  "time": "05:33",
+  "date": "2026-12-29"
+}
