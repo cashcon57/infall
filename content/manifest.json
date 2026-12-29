@@ -9920,6 +9920,46 @@
    ],
    "date": "2026-12-28",
    "time": "18:35"
+  },
+  {
+   "id": "the-game-on-more-than-one-system",
+   "title": "The game on more than one system",
+   "text": "INFALL is meant for several platforms. From now on it is built and tested on a second system next to the first, so that nothing depends on one kind of computer.",
+   "state": "in work",
+   "system": "play",
+   "order": 1,
+   "steps": [
+    {
+     "text": "Remove everything that only works on one system",
+     "done": false
+    },
+    {
+     "text": "Build the game on Linux",
+     "done": false
+    },
+    {
+     "text": "Run all tests and the walking robot there",
+     "done": false
+    },
+    {
+     "text": "Compare pictures and speed, each system with its own numbers",
+     "done": false
+    },
+    {
+     "text": "Windows",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-28",
+     "time": "18:50",
+     "to": "in work",
+     "text": "Added."
+    }
+   ],
+   "date": "2026-12-28",
+   "time": "18:50"
   }
  ],
  "number": [
