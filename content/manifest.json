@@ -10190,7 +10190,7 @@
   {
    "id": "a-hull-you-can-stand-next-to",
    "title": "A hull you can stand next to",
-   "text": "The outside of your ship gets a proper surface at every distance: plates that meet in clean joints, seams that run all the way, rivets, scuffs, heat marks and streaks where they would really be. From far away the plates still read as metal and paint instead of one smooth colour.",
+   "text": "The outside of your ship gets a real surface at every distance. Every panel is its own plate and every rivet is modelled. The paint is built like car paint: primer, a colour coat with fine pearl flakes, and clear coat on top. Where it is worn you can see which layer comes through.",
    "state": "in work",
    "system": "ships",
    "order": 1,
