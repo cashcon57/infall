@@ -57,7 +57,7 @@ def big(e):
 def figure(e, sizes, eager=False):
     s = e.get("sensitive")
     inner = img(e, sizes, eager)
-    inner = f'<div class="pic">{inner}{veil(big(e))}</div>' if s else f'<a class="pic" href="{big(e)}">{inner}</a>'
+    inner = f'<div class="pic" data-picture="{big(e)}">{inner}{veil(big(e))}</div>' if s else f'<a class="pic" href="{big(e)}">{inner}</a>'
     if e.get("video"):
         v = e["video"]
         inner = (f'<video controls muted playsinline preload="none" width="{v["w"]}" height="{v["h"]}" poster="{big(e)}" aria-label="{x(e["alt"])}">'
@@ -282,7 +282,7 @@ def page_then(data, names, stamp):
         days.setdefault(m["date"], []).append(m)
     line = ""
     for d in sorted(days, reverse=True):
-        items = "".join(f'<li><time datetime="{m["date"]}T{m["time"]}">{clock(m["time"])}</time><div><h4>{x(m["title"])}</h4><p>{x(m["text"])}</p></div></li>' for m in reversed(days[d]))
+        items = "".join(f'<li id="milestone-{m["id"]}"><time datetime="{m["date"]}T{m["time"]}">{clock(m["time"])}</time><div><h4>{x(m["title"])}</h4><p>{x(m["text"])}</p></div></li>' for m in reversed(days[d]))
         line += f"<h3>{day(d)}</h3><ol reversed>{items}</ol>"
     body = f"""<header class="head"><h1>Then and now</h1><p class="lead">Drag the slider to compare. Older is on the left, newer on the right.</p>
 <p><a href="#timeline">Go to the timeline</a></p></header>
@@ -455,14 +455,34 @@ def page_numbers(data, names, stamp):
 
 
 def page_gallery(data, names, stamp):
-    """Entries with a `gallery` field: "2 The cut" = second place and the name under the picture."""
-    rows = sorted((e for k in ("state", "milestone") for e in data[k] if e.get("gallery") and e.get("picture")), key=lambda e: int(e["gallery"].split(" ", 1)[0]))
-    def piece(i, e):
-        name = e["gallery"].split(" ", 1)[1]
-        text = e.get("gallery_text") or e["text"]
-        return f'<li id="{e["id"]}">{shot(e, "100vw" if i == 0 else "(min-width: 900px) 50vw, 100vw", f"<b>{x(name)}</b> {x(text)}")}</li>'
-    body = f"""<header class="head"><h1>Gallery</h1><p>Pictures made for posters and store pages. All of them come out of the engine; only colors and contrast were changed afterwards. Click one to see it large.</p></header>
-<ul class="wall">{"".join(piece(i, e) for i, e in enumerate(rows))}</ul>"""
+    rows = [(k, e) for k in ("state", "milestone", "issue", "card") for e in data[k]
+            if e.get("gallery") not in (None, "", "off") and e.get("kind") == "engine" and e.get("picture")]
+    featured = sorted((row for row in rows if row[1]["gallery"] != "auto"), key=lambda row: int(row[1]["gallery"].split()[0]))
+    recent = sorted((row for row in rows if row[1]["gallery"] == "auto"),
+                    key=lambda row: (row[1].get("gallery_at") or row[1]["date"] + "T" + row[1]["time"], row[1]["id"]), reverse=True)
+    progress = {ident: f'progress.html#{r["id"]}' for r in log_rows(data)
+                for ident in (r["id"], *r["twins"], *(q["id"] for q in r["shots"]))}
+    locations = {**AREAS, **names}
+
+    def piece(row, sizes):
+        kind, entry = row
+        ident = entry["id"]
+        ranked = entry["gallery"] != "auto"
+        title = entry["gallery"].split(" ", 1)[1] if ranked else entry["title"]
+        place = entry.get("place") or locations.get(entry.get("system")) or entry.get("category", "INFALL").capitalize()
+        fallback = {"state": f'index.html#{entry.get("system", "")}', "milestone": f'then.html#milestone-{ident}'}
+        href = {"issue": f"issues.html#{ident}", "card": f"roadmap.html#card={ident}"}.get(kind) or progress.get(ident, fallback.get(kind))
+        text = entry.get("gallery_text") or (entry.get("text") if ranked else "")
+        note = f'<b>{x(title)}</b><span>{x(place)}</span> <a href="{href}">View entry</a>'
+        if text:
+            note += f'<p>{x(text)}</p>'
+        return f'<li id="{ident}">{shot(dict(entry, video=None), sizes, note)}</li>'
+
+    half = "(min-width: 900px) 50vw, 100vw"
+    exhibit = '<ul class="wall featured">' + "".join(piece(row, "100vw" if i == 0 else half) for i, row in enumerate(featured)) + "</ul>" if featured else ""
+    latest = '<h2 class="gallery-latest">Latest pictures</h2><ul class="wall">' + "".join(piece(row, half) for row in recent) + "</ul>" if recent else ""
+    body = f"""<header class="head"><h1>Gallery</h1><p>Screenshots from INFALL. Open a picture to see it at full size.</p></header>
+{exhibit}{latest}"""
     return shell("gallery", "Gallery", body, "Pictures from INFALL, a space game in the making.", stamp)
 
 

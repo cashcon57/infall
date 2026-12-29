@@ -4,7 +4,8 @@
     "name": "new-landscape-on-drouth",
     "widths": [
       960,
-      1920
+      1920,
+      3840
     ],
     "w": 3840,
     "h": 2160
@@ -18,5 +19,8 @@
   "where": "game",
   "mark": "new",
   "time": "04:11",
-  "date": "2026-12-29"
+  "date": "2026-12-29",
+  "gallery": "auto",
+  "place": "Drouth",
+  "gallery_at": "2026-12-29T08:33:47.889196"
 }

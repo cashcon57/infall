@@ -26,9 +26,9 @@ FIELDS = {  # needed, allowed besides
     "number": ({"scene", "ms", "size", "text", "date", "time"}, {"inner", "parts", "mode", "target"}),
     "milestone": ({"title", "text", "date", "time", "mark"}, {"system", "kind", "picture", "alt", "sensitive", "video", "release"} | LOG),
 }
+for _k in ("state", "issue", "milestone", "card"):
+    FIELDS[_k][1].update(("gallery", "gallery_text", "gallery_at", "place"))
 for _k in ("state", "issue", "milestone"):
-    if _k != "issue":
-        FIELDS[_k][1].update(("gallery", "gallery_text"))      # "2 The cut": second place on the Gallery page, and the name there
     FIELDS[_k][1].add("card")      # id of the card on the Roadmap page it belongs to
 
 
@@ -210,8 +210,15 @@ def check_entry(root, kind, e, where=None):
             raise Stop(f"{where} has a picture, so it needs --kind: {', '.join(KINDS)}.")
     elif e.get("kind"):
         raise Stop(f"{where} has a kind but no picture. Leave --kind out: the page then says \"No picture yet\".")
-    if e.get("gallery") and (not re.fullmatch(r"\d{1,2} \S.{0,59}", e["gallery"]) or not e.get("picture") or e.get("sensitive")):
-        raise Stop(f"{where}: gallery has to look like \"2 The cut\" (place and name), on an entry with a picture that is not sensitive.")
+    gallery = e.get("gallery")
+    if gallery and gallery != "off" and (not isinstance(gallery, str) or not e.get("picture") or e.get("kind") != "engine" or
+                                         (gallery != "auto" and not re.fullmatch(r"\d{1,2} \S.{0,59}", gallery))):
+        raise Stop(f'{where}: gallery is auto, off, or a rank and title such as "2 The cut", for an engine picture.')
+    if "gallery_at" in e and (not isinstance(e["gallery_at"], str) or
+                              not re.fullmatch(r"\d{4}-\d\d-\d\dT\d\d:\d\d:\d\d\.\d{6}", e["gallery_at"])):
+        raise Stop(f"{where}: gallery_at must be a local timestamp with microseconds.")
+    if e.get("place") and (not isinstance(e["place"], str) or len(e["place"]) > 90):
+        raise Stop(f"{where}: place needs to be a short location name.")
     if e.get("video") and (not e.get("picture") or e.get("sensitive")):
         raise Stop(f"{where} has a video, so it needs --picture as its still frame, and it cannot be sensitive.")
     refuse_private(json.dumps({k: v for k, v in e.items() if k not in ("picture", "video")}, ensure_ascii=False), where)
@@ -254,7 +261,12 @@ def put_cards(root, cards):
         if not re.fullmatch(r"[a-z0-9][a-z0-9-]{1,79}", c.get("id", "")):
             raise Stop(f"The id \"{c.get('id')}\" may only have a-z, 0-9 and hyphens.")
         was = old.get(c["id"], {})
-        check_entry(root, "card", c, f"The card \"{c['id']}\"")
+        small = c.pop("small", False)
+        if c.pop("no_gallery", False):
+            c["gallery"] = "off"
+        for field in ("gallery", "gallery_at", "gallery_text", "place"):
+            if field in was:
+                c.setdefault(field, was[field])
         for i in c.get("needs", []):
             if i not in ids:
                 raise Stop(f"The card \"{c['id']}\" needs \"{i}\", but there is no such public card.")
@@ -265,11 +277,19 @@ def put_cards(root, cards):
                     raise Stop(f"The card \"{c['id']}\" keeps a {f}, but the site has none.")
                 c[f] = was[f]
         if isinstance(c.get("picture"), str):
-            c["picture"] = make_picture(root, c["picture"], c["id"], None, c.get("sensitive"))
+            set_gallery(c, t)
+            c["picture"] = make_picture(root, c["picture"], c["id"], sensitive=c.get("sensitive"),
+                                        engine=c.get("kind") == "engine", small=small)
             c["shown"], c["shown_time"] = t.date().isoformat(), t.strftime("%H:%M")
             loud.append(c["id"])
         elif c.get("picture") and was.get("shown"):
             c["shown"], c["shown_time"] = was["shown"], was["shown_time"]
+        if not c.get("picture") or c.get("kind") != "engine":
+            if c.get("gallery") != "off":
+                c.pop("gallery", None)
+        if c.get("gallery") != "auto":
+            c.pop("gallery_at", None)
+        check_entry(root, "card", c, f"The card \"{c['id']}\"")
         if isinstance(c.get("video"), str):
             c["video"] = make_video(root, c["video"], c["id"])
         (folder / f"{c['id']}.json").write_text(json.dumps(c, indent=2, ensure_ascii=False) + "\n")
@@ -369,7 +389,7 @@ def size_of(path):
     return tuple(int(x) for x in out.stdout.split()[:2])
 
 
-def make_picture(root, source, name, crop=None, sensitive=False):
+def make_picture(root, source, name, crop=None, sensitive=False, *, engine=False, small=False):
     src = pathlib.Path(source).expanduser()
     if not src.is_file():
         raise Stop(f"There is no picture at {source}.")
@@ -381,18 +401,33 @@ def make_picture(root, source, name, crop=None, sensitive=False):
         if not m or int(m[1]) + int(m[3]) > w or int(m[2]) + int(m[4]) > h:
             raise Stop(f"--crop {crop} does not fit into {w}x{h}. It has to look like 900x1000+0+0.")
         w, h = int(m[1]), int(m[2])
-    if w < 800:
-        raise Stop(f"{src.name} is only {w} wide. At least 800 is needed.")
-    widths = [960] if w <= 960 else [960, min(w, 1920)]
-    widths = [min(x, w) for x in widths]
+    minimum = 1920 if engine and not small else 800
+    if w < minimum:
+        hint = " Use --small for a deliberate exception." if minimum == 1920 else ""
+        raise Stop(f"{src.name} is only {w} wide. At least {minimum} is needed.{hint}")
+    widths = [min(w, 960)]
+    if w > 960:
+        widths.append(min(w, 1920))
+    if w > 2560:
+        widths.append(min(w, 3840))
     (root / "pics").mkdir(exist_ok=True)
-    for x in widths:
-        cmd = ["cwebp", "-quiet", "-m", "6", "-q", "84", "-metadata", "none", "-sharp_yuv"]
+    for width in widths:
+        cmd = ["cwebp", "-quiet", "-m", "6", "-metadata", "none", "-sharp_yuv"]
         if crop:
             cmd += ["-crop", m[3], m[4], m[1], m[2]]
-        if x != w:
-            cmd += ["-resize", x, 0]
-        run(*cmd, src, "-o", root / "pics" / f"{name}-{x}.webp")
+        if width != w:
+            cmd += ["-resize", width, 0]
+        target = root / "pics" / f"{name}-{width}.webp"
+        if width <= 1920:
+            run(*cmd, "-q", 84, src, "-o", target)
+        else:
+            # Keep the grain when the first encode fits. Target slightly below the cap
+            # on retry because the encoder's size search is approximate.
+            run(*cmd, "-q", 92, src, "-o", target)
+            if target.stat().st_size > 2_500_000:
+                run(*cmd, "-size", 2_400_000, "-pass", 8, src, "-o", target)
+            if target.stat().st_size > 2_500_000:
+                raise Stop(f"{src.name}: the {width}-wide WebP still exceeds 2.5 MB.")
     for f in (root / "pics").glob(f"{name}-*.webp"):      # sizes of an earlier picture with this name
         if (n := re.fullmatch(re.escape(name) + r"-(\d+)\.webp", f.name)) and int(n[1]) not in widths:
             f.unlink()
@@ -538,8 +573,15 @@ def slug(text):
     return re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")[:48].strip("-")
 
 
+def set_gallery(entry, at):
+    if entry.get("picture") and entry.get("kind") == "engine":
+        entry.setdefault("gallery", "auto")
+        if entry["gallery"] == "auto":
+            entry["gallery_at"] = at.replace(tzinfo=None).isoformat(timespec="microseconds")
+
+
 def add(root, kind, raw):
-    e = {k: v for k, v in raw.items() if v not in (None, False) and k not in ("crop", "replace", "quiet")}
+    e = {k: v for k, v in raw.items() if v not in (None, False) and k not in ("crop", "replace", "quiet", "small", "no_gallery")}
     t = now()
     if "time" not in e:
         e["time"] = t.strftime("%H:%M") if e.get("date", t.date().isoformat()) == t.date().isoformat() else "12:00"
@@ -563,9 +605,13 @@ def add(root, kind, raw):
         if k != kind and (root / "content" / f / f"{e['id']}.json").exists():
             raise Stop(f"The id \"{e['id']}\" already belongs to a {k}. Choose another title, or give another --id.")
     e = {"id": e.pop("id"), **e}
+    if raw.get("no_gallery"):
+        e["gallery"] = "off"
+    set_gallery(e, t)
     check_entry(root, kind, e)
     if e.get("picture"):
-        e["picture"] = make_picture(root, e["picture"], e["id"], raw.get("crop"), e.get("sensitive"))
+        e["picture"] = make_picture(root, e["picture"], e["id"], raw.get("crop"), e.get("sensitive"),
+                                    engine=e.get("kind") == "engine", small=raw.get("small"))
     if e.get("video"):
         e["video"] = make_video(root, e["video"], e["id"])
     path.parent.mkdir(parents=True, exist_ok=True)
@@ -581,14 +627,17 @@ def find(root, ident):
     return sorted(hits, key=lambda h: h[0] == "card")[0]      # a card is changed in the project, so the other one is meant
 
 
-def edit(root, ident, changes, only=None):
+def edit(root, ident, options, only=None):
     kind, path = find(root, ident)
     if only and kind != only:
         raise Stop(f"\"{ident}\" is a {kind}, not an {only}.")
-    if kind == "card":
+    if kind == "card" and set(options) - {"gallery", "gallery_text", "place", "no_gallery"}:
         raise Stop(f"\"{ident}\" is a card of the roadmap. Change it with tools/road.sh in the project; it comes here by itself.")
     e = json.loads(path.read_text())
-    changes = {k: v for k, v in changes.items() if k != "quiet"}
+    changes = {k: v for k, v in options.items() if k not in ("quiet", "small", "no_gallery")}
+    small = str(options.get("small", False)).lower() in ("yes", "true", "1")
+    if str(options.get("no_gallery", False)).lower() in ("yes", "true", "1"):
+        changes["gallery"] = "off"
     t = now()
     if kind == "issue" and changes.get("state") == "solved" and e["state"] != "solved":
         day = changes.get("solved", t.date().isoformat())
@@ -597,10 +646,8 @@ def edit(root, ident, changes, only=None):
         if k == "id":
             raise Stop("The id cannot be changed.")
         if k == "picture" and v:
-            v = make_picture(root, v, ident, None, changes.get("sensitive", e.get("sensitive")))
-            for f in (root / "pics").glob(f"{ident}-*.webp"):
-                if f.name not in [f"{ident}-{w}.webp" for w in v["widths"]] + [f"{ident}-veil.webp"]:
-                    f.unlink()
+            v = make_picture(root, v, ident, sensitive=changes.get("sensitive", e.get("sensitive")),
+                             engine=changes.get("kind", e.get("kind")) == "engine", small=small)
         elif k == "video":
             v = make_video(root, v, ident) if v else (root / "clips" / f"{ident}.mp4").unlink(missing_ok=True)
         elif k == "shows" and isinstance(v, str):
@@ -615,6 +662,14 @@ def edit(root, ident, changes, only=None):
             e.pop(k, None)
         else:
             e[k] = v
+    if "gallery" in changes and not e.get("gallery"):
+        e["gallery"] = "off"      # preserve the meaning of edit ID gallery=
+    if "gallery" not in changes and (not e.get("picture") or e.get("kind") != "engine") and e.get("gallery") != "off":
+        e.pop("gallery", None)
+    if changes.get("gallery") == "auto" or changes.get("picture"):
+        set_gallery(e, t)
+    if e.get("gallery") != "auto":
+        e.pop("gallery_at", None)
     check_entry(root, kind, e)
     path.write_text(json.dumps(e, indent=2, ensure_ascii=False) + "\n")
 
@@ -718,6 +773,9 @@ def main():
             s.add_argument("--alt", help="what one really sees in the picture")
             s.add_argument("--crop", help="use only a part: WIDTHxHEIGHT+X+Y")
             s.add_argument("--sensitive", action="store_true", help="gore: blurred behind a warning until clicked")
+            s.add_argument("--small", action="store_true", help="allow an engine picture under 1920 pixels wide")
+            s.add_argument("--no-gallery", action="store_true", help="keep this picture out of the gallery")
+            s.add_argument("--place", help="location shown in the gallery, for example Drouth")
         return s
     def logged(s, mark=None):
         s.add_argument("--card", metavar="ID", help="the card of the roadmap this belongs to")
@@ -761,6 +819,8 @@ def main():
     logged(s, "must")
     s = cmd("edit", "Change fields of an entry: edit <id> text=\"...\" priority=high", entry=False)
     s.add_argument("ident", metavar="id"), s.add_argument("change", nargs="+", metavar="field=value")
+    s.add_argument("--small", action="store_true", help="allow a replacement engine picture under 1920 pixels wide")
+    s.add_argument("--no-gallery", action="store_true", help="keep this picture out of the gallery")
     s = cmd("remove", "Take an entry and its pictures off the site", entry=False)
     s.add_argument("ident", metavar="id")
     s = cmd("system", "Add an area such as \"Trading\", rename it or move it. Its place in the list is its place on the pages", entry=False)
@@ -806,6 +866,10 @@ def main():
         if any("=" not in c for c in a.change):
             raise Stop("Changes have to look like field=value.")
         changes = dict(c.split("=", 1) for c in a.change)
+        if a.small:
+            changes["small"] = True
+        if a.no_gallery:
+            changes["no_gallery"] = True
         publish(lambda root: (edit(root, a.ident, changes), [a.ident] if changes.get("picture") and not changes.get("quiet") else [])[1], f"Edit: {a.ident}", a.dry_run)
     elif a.cmd == "remove":
         publish(lambda root: remove(root, a.ident), f"Remove: {a.ident}", a.dry_run)

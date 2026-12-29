@@ -85,11 +85,12 @@ def pictures():
         failed += not ok
         print("ok  " if ok else "FAIL", "a smaller picture leaves no old size behind", "" if ok else left)
         (root / "pics" / "test-picture-960.webp").unlink(), (root / "pics" / "test-picture-1700.webp").unlink()
-        P = dict(M, mark="new", system="ships", kind="engine", where="test")
+        before = s.log_of(root)
+        P = dict(M, mark="new", system="ships", kind="engine", where="test", small=True)
         for title, file, more in (("Log old", "wide", {}), ("Log side", "tall", {}), ("Log twin", "small", {"alt": "The new one"}), ("Log main", "small", {"alt": "The new one", "before": "log-old", "shows": ["log-side", "log-twin"]})):
             s.add(root, "milestone", {**P, "title": title, "alt": title, "picture": str(pathlib.Path(t) / f"{file}.png"), **more})
         s.build(root)
-        s.tell_log({}, s.log_of(root), ["log-side", "log-twin", "log-main"])
+        s.tell_log(before, s.log_of(root), ["log-side", "log-twin", "log-main"])
         page = (root / "progress.html").read_text()
         entry = page[page.index('id="log-main"'):].split("</li>")[0]
         got = [n for n in ("log-old", "log-main", "log-side", "log-twin") if f"pics/{n}-960.webp" in entry]
@@ -98,6 +99,41 @@ def pictures():
         print("ok  " if ok else "FAIL", "before, after and folded pictures, each once", "" if ok else got)
 
 
+def gallery():
+    with tempfile.TemporaryDirectory() as t:
+        root = pathlib.Path(t) / "site"
+        shutil.copytree(HERE, root, ignore=shutil.ignore_patterns(".git"))
+        large, small = (pathlib.Path(t) / name for name in ("large.png", "small.png"))
+        s.run("magick", "-size", "4000x2250", "gradient:gray20-gray80", "-seed", "17", "+noise", "Gaussian", large)
+        s.run("magick", "-size", "1700x956", "xc:gray", small)
+        p = dict(M, mark="new", system="ships", kind="engine", where="test", alt="A test still")
+        try:
+            s.add(root, "milestone", dict(p, title="Tiny rejected", picture=str(small)))
+        except s.Stop as err:
+            assert "At least 1920" in str(err)
+        else:
+            raise AssertionError("A small engine picture was accepted without --small")
+        first = s.add(root, "milestone", dict(p, title="Gallery wide", picture=str(large), place="Drouth"))
+        assert first["picture"]["widths"] == [960, 1920, 3840]
+        assert (root / "pics/gallery-wide-3840.webp").stat().st_size <= 2_500_000
+        s.add(root, "milestone", dict(p, title="Gallery wounds", picture=str(small), small=True, sensitive=True))
+        s.add(root, "milestone", dict(p, title="Gallery comparison", picture=str(small), small=True, no_gallery=True))
+        s.add(root, "milestone", dict(p, title="Gallery mockup", picture=str(small), kind="mockup"))
+        legacy = next(e for e in s.load(root)["milestone"] if e.get("kind") == "engine" and not e.get("gallery"))
+        s.edit(root, legacy["id"], {"gallery": "auto", "place": "Drouth"})
+        s.build(root)
+        page = (root / "gallery.html").read_text()
+        assert page.index('id="promo-pictures"') < page.index(f'id="{legacy["id"]}"') < page.index('id="gallery-wounds"') < page.index('id="gallery-wide"')
+        assert 'id="gallery-comparison"' not in page and 'id="gallery-mockup"' not in page
+        assert 'pics/gallery-wide-3840.webp 3840w' in page and 'href="pics/gallery-wide-3840.webp"' in page
+        wounds = page.split('id="gallery-wounds"', 1)[1].split("</li>", 1)[0]
+        assert ' src="pics/gallery-wounds-veil.webp"' in wounds and 'data-unveil' in wounds
+        assert ' srcset=' not in wounds and 'data-srcset=' in wounds and 'loading="lazy"' in wounds
+        assert 'href="progress.html#gallery-wide"' in page and "<span>Drouth</span>" in page
+    print("ok   Gallery order, existing-entry opt-in, exclusion, sensitive warning and WebP variants")
+
+
 taken_back()
 pictures()
+gallery()
 sys.exit(failed)

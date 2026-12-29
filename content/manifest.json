@@ -13882,7 +13882,8 @@
     "name": "promo-buyer",
     "widths": [
      960,
-     1920
+     1920,
+     3840
     ],
     "w": 3840,
     "h": 2160
@@ -13891,7 +13892,8 @@
    "title": "The parts buyer",
    "text": "He buys ore and ship parts at the Berth. Taken in the game, colors graded.",
    "time": "15:05",
-   "date": "2026-12-25"
+   "date": "2026-12-25",
+   "gallery": "off"
   },
   {
    "id": "promo-low-water",
@@ -13903,7 +13905,8 @@
     "name": "promo-low-water",
     "widths": [
      960,
-     1920
+     1920,
+     3840
     ],
     "w": 3840,
     "h": 2160
@@ -13926,7 +13929,8 @@
     "name": "promo-pictures",
     "widths": [
      960,
-     1920
+     1920,
+     3840
     ],
     "w": 3840,
     "h": 2160
@@ -13954,7 +13958,8 @@
     "name": "promo-ribs",
     "widths": [
      960,
-     1920
+     1920,
+     3840
     ],
     "w": 3840,
     "h": 2160
@@ -13977,7 +13982,8 @@
     "name": "promo-buyer-traced",
     "widths": [
      960,
-     1920
+     1920,
+     3840
     ],
     "w": 3840,
     "h": 2160
@@ -13986,7 +13992,8 @@
    "title": "The parts buyer, path traced",
    "text": "The same man in a path traced render from the engine: 17 minutes for one picture, not real time. The rims of the glasses come from a normal render of the same moment. Colors graded.",
    "time": "15:35",
-   "date": "2026-12-25"
+   "date": "2026-12-25",
+   "gallery": "off"
   },
   {
    "id": "promo-way-up",
@@ -13998,7 +14005,8 @@
     "name": "promo-way-up",
     "widths": [
      960,
-     1920
+     1920,
+     3840
     ],
     "w": 3840,
     "h": 2160
@@ -14403,7 +14411,8 @@
     "name": "new-clothes-cap-and-goggles-for-the-player",
     "widths": [
      960,
-     1920
+     1920,
+     3840
     ],
     "w": 3840,
     "h": 2160
@@ -14425,7 +14434,8 @@
     "name": "new-picture-of-the-mining-cutter",
     "widths": [
      960,
-     1920
+     1920,
+     3840
     ],
     "w": 3840,
     "h": 2160
@@ -14447,7 +14457,8 @@
     "name": "the-parts-buyer-with-better-straps-and-glasses",
     "widths": [
      960,
-     1920
+     1920,
+     3840
     ],
     "w": 3840,
     "h": 2160
@@ -14835,7 +14846,8 @@
     "name": "the-game-now-runs-on-linux",
     "widths": [
      960,
-     1920
+     1920,
+     3840
     ],
     "w": 3840,
     "h": 2160
@@ -14849,7 +14861,8 @@
    "where": "test",
    "mark": "new",
    "time": "22:36",
-   "date": "2026-12-28"
+   "date": "2026-12-28",
+   "gallery": "off"
   },
   {
    "id": "the-linux-version-plays-from-the-first-repair-to",
@@ -14878,7 +14891,8 @@
     "name": "infall-runs-on-linux",
     "widths": [
      960,
-     1920
+     1920,
+     3840
     ],
     "w": 3840,
     "h": 2160
@@ -14892,7 +14906,10 @@
    "where": "test",
    "mark": "new",
    "time": "01:21",
-   "date": "2026-12-29"
+   "date": "2026-12-29",
+   "gallery": "auto",
+   "place": "Drouth",
+   "gallery_at": "2026-12-29T08:33:47.888364"
   },
   {
    "id": "the-new-starting-ship-is-in-the-game",
@@ -14900,7 +14917,8 @@
     "name": "the-new-starting-ship-is-in-the-game",
     "widths": [
      960,
-     1920
+     1920,
+     3840
     ],
     "w": 3840,
     "h": 2160
@@ -14914,7 +14932,10 @@
    "where": "test",
    "mark": "new",
    "time": "03:28",
-   "date": "2026-12-29"
+   "date": "2026-12-29",
+   "gallery": "auto",
+   "place": "Drouth",
+   "gallery_at": "2026-12-29T08:33:47.892326"
   },
   {
    "id": "new-landscape-on-drouth",
@@ -14922,7 +14943,8 @@
     "name": "new-landscape-on-drouth",
     "widths": [
      960,
-     1920
+     1920,
+     3840
     ],
     "w": 3840,
     "h": 2160
@@ -14936,7 +14958,10 @@
    "where": "game",
    "mark": "new",
    "time": "04:11",
-   "date": "2026-12-29"
+   "date": "2026-12-29",
+   "gallery": "auto",
+   "place": "Drouth",
+   "gallery_at": "2026-12-29T08:33:47.889196"
   },
   {
    "id": "harrow-from-space",
@@ -14944,7 +14969,8 @@
     "name": "harrow-from-space",
     "widths": [
      960,
-     1920
+     1920,
+     3840
     ],
     "w": 3840,
     "h": 2160
@@ -14958,7 +14984,10 @@
    "where": "test",
    "mark": "new",
    "time": "05:33",
-   "date": "2026-12-29"
+   "date": "2026-12-29",
+   "gallery": "auto",
+   "place": "Harrow",
+   "gallery_at": "2026-12-29T08:33:47.877491"
   },
   {
    "id": "six-worlds-with-their-own-faces-from-space",
@@ -14966,7 +14995,8 @@
     "name": "six-worlds-with-their-own-faces-from-space",
     "widths": [
      960,
-     1920
+     1920,
+     3840
     ],
     "w": 3840,
     "h": 2160
@@ -14980,7 +15010,10 @@
    "where": "test",
    "mark": "new",
    "time": "05:33",
-   "date": "2026-12-29"
+   "date": "2026-12-29",
+   "gallery": "auto",
+   "place": "Scald",
+   "gallery_at": "2026-12-29T08:33:47.891582"
   },
   {
    "id": "the-rear-hatch-at-night",
@@ -14988,7 +15021,8 @@
     "name": "the-rear-hatch-at-night",
     "widths": [
      960,
-     1920
+     1920,
+     3840
     ],
     "w": 3840,
     "h": 2160
@@ -15002,7 +15036,10 @@
    "where": "test",
    "mark": "fixed",
    "time": "05:33",
-   "date": "2026-12-29"
+   "date": "2026-12-29",
+   "gallery": "auto",
+   "place": "Drouth",
+   "gallery_at": "2026-12-29T08:33:47.893017"
   },
   {
    "id": "build-18-is-playable",
@@ -15014,6 +15051,81 @@
    "release": true,
    "time": "06:22",
    "date": "2026-12-29"
+  },
+  {
+   "id": "lamp-from-low-orbit",
+   "title": "Lamp from low orbit",
+   "text": "Clouds over the day side of Lamp. City lights begin where the night starts.",
+   "picture": {
+    "name": "lamp-from-low-orbit",
+    "widths": [
+     960,
+     1920,
+     3840
+    ],
+    "w": 3840,
+    "h": 2160
+   },
+   "alt": "Pale land under broken white clouds from low orbit, thin blue air at the edge, lights on the night side",
+   "system": "sky",
+   "place": "Lamp",
+   "kind": "engine",
+   "mark": "none",
+   "where": "test",
+   "time": "08:33",
+   "date": "2026-12-29",
+   "gallery": "auto",
+   "gallery_at": "2026-12-29T08:33:47.893269"
+  },
+  {
+   "id": "morning-in-a-canyon-on-drouth",
+   "title": "Morning in a canyon on Drouth",
+   "text": "The new landscape in morning light.",
+   "picture": {
+    "name": "morning-in-a-canyon-on-drouth",
+    "widths": [
+     960,
+     1920,
+     3840
+    ],
+    "w": 3840,
+    "h": 2160
+   },
+   "alt": "A figure with air tanks before layered red cliffs in low light, a crashed ship on the left",
+   "system": "land",
+   "place": "Drouth",
+   "kind": "engine",
+   "mark": "none",
+   "where": "test",
+   "time": "08:33",
+   "date": "2026-12-29",
+   "gallery": "auto",
+   "gallery_at": "2026-12-29T08:33:47.893663"
+  },
+  {
+   "id": "sand-ripples-on-drouth",
+   "title": "Sand ripples on Drouth",
+   "text": "Wind ripples in the sand at midday.",
+   "picture": {
+    "name": "sand-ripples-on-drouth",
+    "widths": [
+     960,
+     1920,
+     3840
+    ],
+    "w": 3840,
+    "h": 2160
+   },
+   "alt": "A figure with air tanks on rippled red sand, a rusted tank beside it, a lone tree and mesas behind",
+   "system": "land",
+   "place": "Drouth",
+   "kind": "engine",
+   "mark": "none",
+   "where": "test",
+   "time": "08:33",
+   "date": "2026-12-29",
+   "gallery": "auto",
+   "gallery_at": "2026-12-29T08:33:47.893940"
   }
  ]
 }

@@ -1,0 +1,25 @@
+{
+  "id": "morning-in-a-canyon-on-drouth",
+  "title": "Morning in a canyon on Drouth",
+  "text": "The new landscape in morning light.",
+  "picture": {
+    "name": "morning-in-a-canyon-on-drouth",
+    "widths": [
+      960,
+      1920,
+      3840
+    ],
+    "w": 3840,
+    "h": 2160
+  },
+  "alt": "A figure with air tanks before layered red cliffs in low light, a crashed ship on the left",
+  "system": "land",
+  "place": "Drouth",
+  "kind": "engine",
+  "mark": "none",
+  "where": "test",
+  "time": "08:33",
+  "date": "2026-12-29",
+  "gallery": "auto",
+  "gallery_at": "2026-12-29T08:33:47.893663"
+}

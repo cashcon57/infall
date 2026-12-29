@@ -1,0 +1,25 @@
+{
+  "id": "sand-ripples-on-drouth",
+  "title": "Sand ripples on Drouth",
+  "text": "Wind ripples in the sand at midday.",
+  "picture": {
+    "name": "sand-ripples-on-drouth",
+    "widths": [
+      960,
+      1920,
+      3840
+    ],
+    "w": 3840,
+    "h": 2160
+  },
+  "alt": "A figure with air tanks on rippled red sand, a rusted tank beside it, a lone tree and mesas behind",
+  "system": "land",
+  "place": "Drouth",
+  "kind": "engine",
+  "mark": "none",
+  "where": "test",
+  "time": "08:33",
+  "date": "2026-12-29",
+  "gallery": "auto",
+  "gallery_at": "2026-12-29T08:33:47.893940"
+}

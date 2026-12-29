@@ -1,0 +1,25 @@
+{
+  "id": "lamp-from-low-orbit",
+  "title": "Lamp from low orbit",
+  "text": "Clouds over the day side of Lamp. City lights begin where the night starts.",
+  "picture": {
+    "name": "lamp-from-low-orbit",
+    "widths": [
+      960,
+      1920,
+      3840
+    ],
+    "w": 3840,
+    "h": 2160
+  },
+  "alt": "Pale land under broken white clouds from low orbit, thin blue air at the edge, lights on the night side",
+  "system": "sky",
+  "place": "Lamp",
+  "kind": "engine",
+  "mark": "none",
+  "where": "test",
+  "time": "08:33",
+  "date": "2026-12-29",
+  "gallery": "auto",
+  "gallery_at": "2026-12-29T08:33:47.893269"
+}

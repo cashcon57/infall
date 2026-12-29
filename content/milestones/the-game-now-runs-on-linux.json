@@ -4,7 +4,8 @@
     "name": "the-game-now-runs-on-linux",
     "widths": [
       960,
-      1920
+      1920,
+      3840
     ],
     "w": 3840,
     "h": 2160
@@ -18,5 +19,6 @@
   "where": "test",
   "mark": "new",
   "time": "22:36",
-  "date": "2026-12-28"
+  "date": "2026-12-28",
+  "gallery": "off"
 }

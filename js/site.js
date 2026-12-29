@@ -34,8 +34,18 @@ document.addEventListener("click", e => {
     i.src = i.dataset.src;
     delete i.dataset.src;
   });
+  const picture = b.closest("[data-picture]");
   b.closest(".veil").remove();
-  box.querySelector("input")?.focus();
+  if (picture) {
+    const link = document.createElement("a");
+    link.className = "pic";
+    link.href = picture.dataset.picture;
+    link.append(picture.querySelector("img"));
+    picture.replaceWith(link);
+    link.focus({ preventScroll: true });
+  } else {
+    box.querySelector("input")?.focus();
+  }
 });
 
 const filters = document.querySelector(".filters");
@@ -94,13 +104,16 @@ if (bar) {
 // A picture opens large on the same page. Without this file its link opens the file.
 document.addEventListener("click", e => {
   const a = e.target.closest?.("a.pic");
-  if (!a || e.metaKey || e.ctrlKey || e.shiftKey || e.button) return;
+  if (!a || e.defaultPrevented || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || e.button ||
+      typeof HTMLDialogElement === "undefined" || typeof HTMLDialogElement.prototype.showModal !== "function") return;
   e.preventDefault();
   const box = document.createElement("dialog"), close = document.createElement("button"), pic = new Image();
-  box.className = "large"; close.type = "button"; close.textContent = "Close";
+  box.className = "large"; close.type = "button"; close.textContent = "Close"; close.autofocus = true;
   pic.src = a.href; pic.alt = a.querySelector("img").alt;
+  box.setAttribute("aria-label", pic.alt || "Full-size picture");
   box.append(close, pic);
-  box.addEventListener("click", () => box.close());
+  close.addEventListener("click", () => box.close());
+  box.addEventListener("click", e => { if (e.target === box) box.close(); });
   box.addEventListener("close", () => { box.remove(); a.focus({ preventScroll: true }); });
   document.body.append(box);
   box.showModal();

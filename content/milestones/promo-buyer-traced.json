@@ -8,7 +8,8 @@
     "name": "promo-buyer-traced",
     "widths": [
       960,
-      1920
+      1920,
+      3840
     ],
     "w": 3840,
     "h": 2160
@@ -17,5 +18,6 @@
   "title": "The parts buyer, path traced",
   "text": "The same man in a path traced render from the engine: 17 minutes for one picture, not real time. The rims of the glasses come from a normal render of the same moment. Colors graded.",
   "time": "15:35",
-  "date": "2026-12-25"
+  "date": "2026-12-25",
+  "gallery": "off"
 }

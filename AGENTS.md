@@ -32,7 +32,9 @@ Every state, solved issue, finished card and marked milestone stands there. Noth
 A solved issue shows its picture as "Before the fix"; if the picture is newer than the fix, `edit ID after=true`.
 
 ## The Gallery page (gallery.html)
-Only finished pictures that the lead has judged. An entry comes in with `tools/showcase.sh edit ID 'gallery=2 The cut' 'gallery_text=Mining on Drouth, build 9.'` (place and name; text only if the entry's own does not fit) and leaves with `edit ID gallery=`. Test scenes and path traced pictures have to say so in the text.
+Use finished pictures the lead has judged. New engine pictures appear below the seven featured pictures, newest first. Give the location with `--place "Drouth"`. Use `--no-gallery` for comparisons and `--sensitive` for graphic wounds. Use `--small` for a deliberate exception to the 1920-pixel engine minimum. Test scenes and path traced pictures have to say so in the text.
+
+Add an existing engine picture with `tools/showcase.sh edit ID gallery=auto 'place=Drouth'`. Remove it from the gallery with `tools/showcase.sh edit ID gallery=off`. Both keep the existing image files.
 
 ## Change, remove, many at once
     tools/showcase.sh edit first-playtest 'text=Build 5, played with a trackpad.'
