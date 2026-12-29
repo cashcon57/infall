@@ -1,0 +1,44 @@
+{
+  "id": "landscapes-that-look-like-real-places",
+  "title": "Landscapes that look like real places",
+  "text": "Dry stream beds, rock ledges, dunes and fallen blocks between the mountains and the pebbles. Desert plants that grow where water runs. Stones that lie in groups the way they fell. New ground colors and softer borders, starting with the desert world.",
+  "state": "in work",
+  "system": "land",
+  "order": 1,
+  "steps": [
+    {
+      "text": "new ground colors and borders",
+      "done": false
+    },
+    {
+      "text": "stream beds, ledges and dunes",
+      "done": false
+    },
+    {
+      "text": "desert plants",
+      "done": false
+    },
+    {
+      "text": "rocks in natural groups",
+      "done": false
+    },
+    {
+      "text": "light and low haze",
+      "done": false
+    },
+    {
+      "text": "the same for the other worlds",
+      "done": false
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-29",
+      "time": "00:34",
+      "to": "in work",
+      "text": "Added."
+    }
+  ],
+  "date": "2026-12-29",
+  "time": "00:34"
+}
