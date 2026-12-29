@@ -10396,6 +10396,46 @@
    ],
    "date": "2026-12-29",
    "time": "10:55"
+  },
+  {
+   "id": "real-metal-on-trim-rivets-and-screws",
+   "title": "Real metal on trim, rivets and screws",
+   "text": "Brass, steel, nickel, bronze and copper on the ship get measured values instead of half-metal ones, so trim shines and reflects like metal. Rivets and screws are bare metal parts of their own and stay bare when the paint changes.",
+   "state": "in work",
+   "system": "ships",
+   "order": 3,
+   "steps": [
+    {
+     "text": "Measured values for every metal of the player's ship",
+     "done": false
+    },
+    {
+     "text": "Bare rivet heads on the hull",
+     "done": false
+    },
+    {
+     "text": "Screws and bolts inside",
+     "done": false
+    },
+    {
+     "text": "Other makers' ships",
+     "done": false
+    },
+    {
+     "text": "Weapons and tools",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-29",
+     "time": "11:03",
+     "to": "in work",
+     "text": "Added."
+    }
+   ],
+   "date": "2026-12-29",
+   "time": "11:03"
   }
  ],
  "number": [
