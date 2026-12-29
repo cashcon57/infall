@@ -10304,6 +10304,46 @@
    ],
    "date": "2026-12-29",
    "time": "09:32"
+  },
+  {
+   "id": "paint-that-changes-while-you-watch",
+   "title": "Paint that changes while you watch",
+   "text": "Every ship wears a paint that can change its colour and finish from on board. The new colour spreads over the hull like a living blob, with a thin line of light along its edge.",
+   "state": "in work",
+   "system": "ships",
+   "order": 2,
+   "steps": [
+    {
+     "text": "Colour and finish as plain numbers on every ship",
+     "done": false
+    },
+    {
+     "text": "The blob with its edge of light",
+     "done": false
+    },
+    {
+     "text": "Choosing it from inside the ship",
+     "done": false
+    },
+    {
+     "text": "Saved with your ship",
+     "done": false
+    },
+    {
+     "text": "Other makers' ships",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-29",
+     "time": "09:55",
+     "to": "in work",
+     "text": "Added."
+    }
+   ],
+   "date": "2026-12-29",
+   "time": "09:55"
   }
  ],
  "number": [
