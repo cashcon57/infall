@@ -10544,6 +10544,54 @@
    ],
    "date": "2026-12-29",
    "time": "11:11"
+  },
+  {
+   "id": "moving-and-looking-around-indoors-second-round",
+   "title": "Moving and looking around indoors, second round",
+   "text": "Walking inside the ship and in rooms gets another round of work: in narrow places the camera is too close to the back, the pack fills the picture, and stairs, doors and tight corners are not smooth yet.",
+   "state": "planned",
+   "system": "movement",
+   "order": 1,
+   "steps": [
+    {
+     "text": "Film every room, door, stair and corner of the ship and the settlement",
+     "done": false
+    },
+    {
+     "text": "Distance and height of the camera for each kind of space",
+     "done": false
+    },
+    {
+     "text": "The pack never fills the picture",
+     "done": false
+    },
+    {
+     "text": "Doors, stairs and the airlock step without a jump",
+     "done": false
+    },
+    {
+     "text": "Starting, stopping and turning in tight rooms",
+     "done": false
+    },
+    {
+     "text": "Walking round furniture instead of bumping into it",
+     "done": false
+    },
+    {
+     "text": "Films again, judged against the first ones",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-29",
+     "time": "11:20",
+     "to": "planned",
+     "text": "Added."
+    }
+   ],
+   "date": "2026-12-29",
+   "time": "11:20"
   }
  ],
  "number": [
