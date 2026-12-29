@@ -1,0 +1,22 @@
+{
+  "id": "the-rear-hatch-at-night",
+  "picture": {
+    "name": "the-rear-hatch-at-night",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 3840,
+    "h": 2160
+  },
+  "kind": "engine",
+  "alt": "View through a round brass-ribbed hatch into a warmly lit cargo hold at night, ramp lowered",
+  "title": "The rear hatch at night",
+  "text": "The raised letters on the upper hatch could be seen in mirror writing from below when it was open. The panel behind them is closed now. The picture shows the lit cargo hold at night.",
+  "system": "ships",
+  "card": "a-ship-that-works-like-a-machine",
+  "where": "test",
+  "mark": "fixed",
+  "time": "05:33",
+  "date": "2026-12-29"
+}
