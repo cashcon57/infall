@@ -14664,6 +14664,28 @@
    "mark": "better",
    "time": "21:25",
    "date": "2026-12-28"
+  },
+  {
+   "id": "the-game-now-runs-on-linux",
+   "picture": {
+    "name": "the-game-now-runs-on-linux",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 3840,
+    "h": 2160
+   },
+   "kind": "engine",
+   "alt": "The player stands on a red desert plain in the evening. A black hole with a golden ring hangs low over the horizon, a wrecked hull with lit rooms on the left, a cream-colored ship on the right.",
+   "title": "The game now runs on Linux",
+   "text": "INFALL builds and starts on Linux with the same ray traced lighting. The first 36 automatic tests pass there. The full set of tests, speed measurements and a side by side comparison with the Mac version are still to come.",
+   "system": "play",
+   "card": "the-game-on-more-than-one-system",
+   "where": "test",
+   "mark": "new",
+   "time": "22:36",
+   "date": "2026-12-28"
   }
  ]
 }
