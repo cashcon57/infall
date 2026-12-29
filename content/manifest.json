@@ -14728,6 +14728,17 @@
    "mark": "new",
    "time": "22:36",
    "date": "2026-12-28"
+  },
+  {
+   "id": "the-linux-version-plays-from-the-first-repair-to",
+   "title": "The Linux version plays from the first repair to orbit and back",
+   "text": "The test robot started a new game on Linux and finished all 20 steps: repairs, mining, trading, two raids, takeoff, orbit, landing next to the pad, saving and loading. Three speed tests still miss their limits there. On the way it turned up a fault that affects every version: an automatic landing stops and hovers after 60 seconds without input. A fix is being tested.",
+   "system": "play",
+   "card": "the-game-on-more-than-one-system",
+   "where": "test",
+   "mark": "work",
+   "time": "23:54",
+   "date": "2026-12-28"
   }
  ]
 }
