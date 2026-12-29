@@ -8,23 +8,23 @@
   "steps": [
     {
       "text": "new ground colors and borders",
-      "done": false
+      "done": true
     },
     {
       "text": "stream beds, ledges and dunes",
-      "done": false
+      "done": true
     },
     {
       "text": "desert plants",
-      "done": false
+      "done": true
     },
     {
       "text": "rocks in natural groups",
-      "done": false
+      "done": true
     },
     {
       "text": "light and low haze",
-      "done": false
+      "done": true
     },
     {
       "text": "the same for the other worlds",
@@ -37,8 +37,38 @@
       "time": "00:34",
       "to": "in work",
       "text": "Added."
+    },
+    {
+      "date": "2026-12-29",
+      "time": "04:11",
+      "to": "in work",
+      "text": "Done: new ground colors and borders."
+    },
+    {
+      "date": "2026-12-29",
+      "time": "04:11",
+      "to": "in work",
+      "text": "Done: stream beds, ledges and dunes."
+    },
+    {
+      "date": "2026-12-29",
+      "time": "04:11",
+      "to": "in work",
+      "text": "Done: desert plants."
+    },
+    {
+      "date": "2026-12-29",
+      "time": "04:12",
+      "to": "in work",
+      "text": "Done: rocks in natural groups."
+    },
+    {
+      "date": "2026-12-29",
+      "time": "04:12",
+      "to": "in work",
+      "text": "Done: light and low haze."
     }
   ],
   "date": "2026-12-29",
-  "time": "00:34"
+  "time": "04:12"
 }
