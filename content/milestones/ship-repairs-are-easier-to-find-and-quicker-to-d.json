@@ -1,0 +1,11 @@
+{
+  "id": "ship-repairs-are-easier-to-find-and-quicker-to-d",
+  "title": "Ship repairs are easier to find and quicker to do",
+  "text": "Broken parts of the ship now spark, get brackets around them, and a named arrow shows which way they are and how far. The prompt says how much iron a repair needs before you press. Holding the button reacts at once and a repair takes about a second instead of more than five. The first task no longer sends you up only to land again. This comes with version 19.",
+  "system": "ships",
+  "card": "repairs-that-explain-themselves",
+  "where": "game",
+  "mark": "better",
+  "time": "11:49",
+  "date": "2026-12-29"
+}
