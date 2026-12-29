@@ -1,8 +1,8 @@
 {
   "id": "plants-that-bend-as-you-pass",
   "title": "Plants that bend as you pass",
-  "text": "Bushes and small trees give way when somebody walks through them, and lie down under a landing ship or a blast.",
-  "state": "planned",
+  "text": "All plants react: to the wind, to explosions, to ships that land beside them and to you when you brush against them. Afterwards they swing back.",
+  "state": "in work",
   "system": "effects",
   "order": 3,
   "steps": [
@@ -29,8 +29,14 @@
       "time": "16:15",
       "to": "planned",
       "text": "Added."
+    },
+    {
+      "date": "2026-12-29",
+      "time": "09:00",
+      "to": "in work",
+      "text": "All foliage reacts to wind, explosions and to the player."
     }
   ],
-  "date": "2026-12-23",
-  "time": "16:15"
+  "date": "2026-12-29",
+  "time": "09:00"
 }

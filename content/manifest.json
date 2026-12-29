@@ -6128,42 +6128,6 @@
    "time": "16:13"
   },
   {
-   "id": "plants-that-bend-as-you-pass",
-   "title": "Plants that bend as you pass",
-   "text": "Bushes and small trees give way when somebody walks through them, and lie down under a landing ship or a blast.",
-   "state": "planned",
-   "system": "effects",
-   "order": 3,
-   "steps": [
-    {
-     "text": "One bush, one person walking through it, with the cost",
-     "done": false
-    },
-    {
-     "text": "The landing ship and a blast",
-     "done": false
-    },
-    {
-     "text": "Plants of the first world",
-     "done": false
-    },
-    {
-     "text": "In the game",
-     "done": false
-    }
-   ],
-   "history": [
-    {
-     "date": "2026-12-23",
-     "time": "16:15",
-     "to": "planned",
-     "text": "Added."
-    }
-   ],
-   "date": "2026-12-23",
-   "time": "16:15"
-  },
-  {
    "id": "smoke-glass-and-blood-layered-correctly",
    "title": "Smoke, glass and blood layered correctly",
    "text": "When smoke, glass and drops lie in front of each other, each is drawn in its true place instead of popping to the front.",
@@ -10136,6 +10100,92 @@
    ],
    "date": "2026-12-29",
    "time": "08:35"
+  },
+  {
+   "id": "plants-that-bend-as-you-pass",
+   "title": "Plants that bend as you pass",
+   "text": "All plants react: to the wind, to explosions, to ships that land beside them and to you when you brush against them. Afterwards they swing back.",
+   "state": "in work",
+   "system": "effects",
+   "order": 3,
+   "steps": [
+    {
+     "text": "One bush, one person walking through it, with the cost",
+     "done": false
+    },
+    {
+     "text": "The landing ship and a blast",
+     "done": false
+    },
+    {
+     "text": "Plants of the first world",
+     "done": false
+    },
+    {
+     "text": "In the game",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-23",
+     "time": "16:15",
+     "to": "planned",
+     "text": "Added."
+    },
+    {
+     "date": "2026-12-29",
+     "time": "09:00",
+     "to": "in work",
+     "text": "All foliage reacts to wind, explosions and to the player."
+    }
+   ],
+   "date": "2026-12-29",
+   "time": "09:00"
+  },
+  {
+   "id": "trees-that-can-be-felled-or-blown-apart",
+   "title": "Trees that can be felled or blown apart",
+   "text": "Every tree can come down, and how it comes down follows from what was done to it. A cutter or saw goes through the trunk and the tree falls away from the cut. A blast splinters it and throws the pieces. A ship that lands on it snaps it. Fallen trees stay where they fell and can be cut up for carbon.",
+   "state": "planned",
+   "system": "land",
+   "order": 1,
+   "steps": [
+    {
+     "text": "One tree cut through, it falls and stays",
+     "done": false
+    },
+    {
+     "text": "Explosions splinter and throw",
+     "done": false
+    },
+    {
+     "text": "Ships and heavy things snap trees",
+     "done": false
+    },
+    {
+     "text": "Fire",
+     "done": false
+    },
+    {
+     "text": "Fallen wood gives carbon",
+     "done": false
+    },
+    {
+     "text": "Still lying there after loading a save",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-29",
+     "time": "09:00",
+     "to": "planned",
+     "text": "Added."
+    }
+   ],
+   "date": "2026-12-29",
+   "time": "09:00"
   }
  ],
  "number": [

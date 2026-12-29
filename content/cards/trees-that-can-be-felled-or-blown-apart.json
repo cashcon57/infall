@@ -1,0 +1,44 @@
+{
+  "id": "trees-that-can-be-felled-or-blown-apart",
+  "title": "Trees that can be felled or blown apart",
+  "text": "Every tree can come down, and how it comes down follows from what was done to it. A cutter or saw goes through the trunk and the tree falls away from the cut. A blast splinters it and throws the pieces. A ship that lands on it snaps it. Fallen trees stay where they fell and can be cut up for carbon.",
+  "state": "planned",
+  "system": "land",
+  "order": 1,
+  "steps": [
+    {
+      "text": "One tree cut through, it falls and stays",
+      "done": false
+    },
+    {
+      "text": "Explosions splinter and throw",
+      "done": false
+    },
+    {
+      "text": "Ships and heavy things snap trees",
+      "done": false
+    },
+    {
+      "text": "Fire",
+      "done": false
+    },
+    {
+      "text": "Fallen wood gives carbon",
+      "done": false
+    },
+    {
+      "text": "Still lying there after loading a save",
+      "done": false
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-29",
+      "time": "09:00",
+      "to": "planned",
+      "text": "Added."
+    }
+  ],
+  "date": "2026-12-29",
+  "time": "09:00"
+}
