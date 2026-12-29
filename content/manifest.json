@@ -10436,6 +10436,62 @@
    ],
    "date": "2026-12-29",
    "time": "11:03"
+  },
+  {
+   "id": "real-material-values-for-every-item",
+   "title": "Real material values for every item",
+   "text": "Every object in the game is made of a real substance with measured values: how much it reflects, whether it is metal, how rough it is, how far light goes in. Cloth, skin, leaves, brushed metal, lacquer and glass each get the kind of surface they have in life.",
+   "state": "in work",
+   "system": "rooms",
+   "order": 3,
+   "steps": [
+    {
+     "text": "List of every material in the game",
+     "done": false
+    },
+    {
+     "text": "Table of real substances with sources",
+     "done": false
+    },
+    {
+     "text": "The player's ship",
+     "done": false
+    },
+    {
+     "text": "Weapons, tools and suit",
+     "done": false
+    },
+    {
+     "text": "Rooms, furniture and small things",
+     "done": false
+    },
+    {
+     "text": "Land, plants and stones",
+     "done": false
+    },
+    {
+     "text": "People, cloth and skin",
+     "done": false
+    },
+    {
+     "text": "Other ships and places",
+     "done": false
+    },
+    {
+     "text": "A check for every new material",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-29",
+     "time": "11:06",
+     "to": "in work",
+     "text": "Added."
+    }
+   ],
+   "date": "2026-12-29",
+   "time": "11:06"
   }
  ],
  "number": [
