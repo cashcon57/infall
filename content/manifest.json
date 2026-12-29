@@ -10711,11 +10711,11 @@
     },
     {
      "text": "Reload built around its moving parts",
-     "done": true
+     "done": false
     },
     {
      "text": "Seen from outside and through the player's eyes",
-     "done": true
+     "done": false
     },
     {
      "text": "The other weapons",
@@ -10746,10 +10746,22 @@
      "time": "12:29",
      "to": "in work",
      "text": "Done: Seen from outside and through the player's eyes."
+    },
+    {
+     "date": "2026-12-29",
+     "time": "12:30",
+     "to": "in work",
+     "text": "Open again: Reload built around its moving parts."
+    },
+    {
+     "date": "2026-12-29",
+     "time": "12:30",
+     "to": "in work",
+     "text": "Open again: Seen from outside and through the player's eyes."
     }
    ],
    "date": "2026-12-29",
-   "time": "12:29"
+   "time": "12:30"
   }
  ],
  "number": [
