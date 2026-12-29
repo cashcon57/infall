@@ -1,0 +1,22 @@
+{
+  "id": "new-landscape-on-drouth",
+  "picture": {
+    "name": "new-landscape-on-drouth",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 3840,
+    "h": 2160
+  },
+  "kind": "engine",
+  "alt": "A person with a jetpack stands on rippled sand at dusk, facing a lone tree with the black hole setting behind a mesa",
+  "title": "New landscape on Drouth",
+  "text": "The desert of Drouth has been rebuilt: layered cliffs with rubble at their feet, sand sheets with ripples, gravel in the dry washes, trees, shrubs and scanned rocks placed by slope, water and wind. The air has its own evening and morning colors. 67 tests pass. It goes into the next version.",
+  "system": "land",
+  "card": "landscapes-that-look-like-real-places",
+  "where": "game",
+  "mark": "new",
+  "time": "04:11",
+  "date": "2026-12-29"
+}
