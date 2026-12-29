@@ -1,0 +1,52 @@
+{
+  "id": "planets-with-a-past",
+  "title": "Planets with a past",
+  "text": "Each world is worked out in the order it happened: rock, crust, volcanoes, seas, rivers, ice, wind. What you see is what is left over, so canyons lead somewhere, old beaches run round dry basins and dunes lie downwind of the rivers that brought the sand. Worked out before the game, nothing is generated while playing.",
+  "state": "in work",
+  "system": "land",
+  "order": 1,
+  "steps": [
+    {
+      "text": "A history for each of the six worlds",
+      "done": false
+    },
+    {
+      "text": "Tools checked and set up",
+      "done": false
+    },
+    {
+      "text": "Drouth: crust, seas and rivers on the whole ball",
+      "done": false
+    },
+    {
+      "text": "Drouth: the basin round the settlement up close",
+      "done": false
+    },
+    {
+      "text": "Rock layers, ores and plants follow the history",
+      "done": false
+    },
+    {
+      "text": "Drouth from orbit to the ground",
+      "done": false
+    },
+    {
+      "text": "Brine",
+      "done": false
+    },
+    {
+      "text": "Harrow, Pale, Scald and Lamp",
+      "done": false
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-29",
+      "time": "11:11",
+      "to": "in work",
+      "text": "Added."
+    }
+  ],
+  "date": "2026-12-29",
+  "time": "11:11"
+}
