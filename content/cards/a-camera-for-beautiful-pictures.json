@@ -12,11 +12,11 @@
     },
     {
       "text": "Pictures at 3840 by 2160 on the site",
-      "done": false
+      "done": true
     },
     {
       "text": "Every new picture hangs in the gallery",
-      "done": false
+      "done": true
     },
     {
       "text": "New pictures of the jetpack and the ship",
@@ -33,8 +33,20 @@
       "time": "16:37",
       "to": "in work",
       "text": "Added."
+    },
+    {
+      "date": "2026-12-29",
+      "time": "08:35",
+      "to": "in work",
+      "text": "Done: Pictures at 3840 by 2160 on the site."
+    },
+    {
+      "date": "2026-12-29",
+      "time": "08:35",
+      "to": "in work",
+      "text": "Done: Every new picture hangs in the gallery."
     }
   ],
-  "date": "2026-12-28",
-  "time": "16:37"
+  "date": "2026-12-29",
+  "time": "08:35"
 }
