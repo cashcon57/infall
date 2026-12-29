@@ -1,0 +1,40 @@
+{
+  "id": "twice-as-fast-same-picture",
+  "title": "Twice as fast, same picture",
+  "text": "The same picture in half the time. Today a frame takes about 32 to 37 thousandths of a second in most places; the goal is 18.",
+  "state": "in work",
+  "system": "play",
+  "order": 1,
+  "steps": [
+    {
+      "text": "Every expensive part named",
+      "done": false
+    },
+    {
+      "text": "The ground at half the cost",
+      "done": false
+    },
+    {
+      "text": "Bounced light and lamps at half the cost",
+      "done": false
+    },
+    {
+      "text": "Four places under 18 ms",
+      "done": false
+    },
+    {
+      "text": "Extra frames in between, as a choice",
+      "done": false
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-28",
+      "time": "18:35",
+      "to": "in work",
+      "text": "Added."
+    }
+  ],
+  "date": "2026-12-28",
+  "time": "18:35"
+}
