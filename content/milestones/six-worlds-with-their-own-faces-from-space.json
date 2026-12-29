@@ -1,0 +1,22 @@
+{
+  "id": "six-worlds-with-their-own-faces-from-space",
+  "picture": {
+    "name": "six-worlds-with-their-own-faces-from-space",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 3840,
+    "h": 2160
+  },
+  "kind": "engine",
+  "alt": "A dark volcanic planet from space with glowing lava fields and white smoke plumes, a small bright moon to the right",
+  "title": "Six worlds with their own faces from space",
+  "text": "Drouth, Harrow, Scald, Brine, Pale and Lamp now show their own land, seas and clouds from orbit. Scald has open lava with smoke drifting downwind, Lamp shows city lights on its night side, and the light on Brine's ocean depends on how rough the wind makes the water. Drouth's rings are now wide sheets of dust with gaps. Drouth is still the only world you can land on.",
+  "system": "sky",
+  "card": "planets-that-look-real-from-orbit",
+  "where": "test",
+  "mark": "new",
+  "time": "05:33",
+  "date": "2026-12-29"
+}
