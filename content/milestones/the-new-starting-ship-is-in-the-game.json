@@ -1,0 +1,22 @@
+{
+  "id": "the-new-starting-ship-is-in-the-game",
+  "picture": {
+    "name": "the-new-starting-ship-is-in-the-game",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 3840,
+    "h": 2160
+  },
+  "kind": "engine",
+  "alt": "The cream and black starting ship on its landing legs in low evening light, the side door open with its ladder down, a round engine beside it and a red cliff behind",
+  "title": "The new starting ship is in the game",
+  "text": "The ship you start with has its new hull, engines that turn from fan to nozzle, a large rear hatch with a ramp, landing legs that fold flat, and new paint. Inside, the hall, lounge, cockpit and engine room can be walked through. The furniture of the cabins, the bathroom and the hall is still made of plain blocks. An automatic play test and a flight with an older save both passed.",
+  "system": "ships",
+  "card": "a-better-shape-for-your-ship",
+  "where": "test",
+  "mark": "new",
+  "time": "03:28",
+  "date": "2026-12-29"
+}
