@@ -1,0 +1,36 @@
+{
+  "id": "weapons-that-work-like-real-machines",
+  "title": "Weapons that work like real machines",
+  "text": "Every weapon is modelled again as a working tool: its own parts for trigger, magazine, latch and bolt, worn metal and paint where hands touch it. The reload then uses those parts one after the other.",
+  "state": "in work",
+  "system": "combat",
+  "order": 1,
+  "steps": [
+    {
+      "text": "The rivet gun, new model",
+      "done": false
+    },
+    {
+      "text": "Reload built around its moving parts",
+      "done": false
+    },
+    {
+      "text": "Seen from outside and through the player's eyes",
+      "done": false
+    },
+    {
+      "text": "The other weapons",
+      "done": false
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-28",
+      "time": "22:39",
+      "to": "in work",
+      "text": "Added."
+    }
+  ],
+  "date": "2026-12-28",
+  "time": "22:39"
+}
