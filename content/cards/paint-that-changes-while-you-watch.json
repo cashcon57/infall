@@ -8,7 +8,7 @@
   "steps": [
     {
       "text": "Colour and finish as plain numbers on every ship",
-      "done": false
+      "done": true
     },
     {
       "text": "The blob with its edge of light",
@@ -33,8 +33,14 @@
       "time": "09:55",
       "to": "in work",
       "text": "Added."
+    },
+    {
+      "date": "2026-12-29",
+      "time": "10:55",
+      "to": "in work",
+      "text": "Done: Colour and finish as plain numbers on every ship."
     }
   ],
   "date": "2026-12-29",
-  "time": "09:55"
+  "time": "10:55"
 }

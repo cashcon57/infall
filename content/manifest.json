@@ -10222,46 +10222,6 @@
    "time": "09:32"
   },
   {
-   "id": "paint-that-changes-while-you-watch",
-   "title": "Paint that changes while you watch",
-   "text": "Every ship wears a paint that can change its colour and finish from on board. Any finish goes with any colour: gloss, metallic, pearl, duochrome, candy, satin, matte, chrome. The new paint spreads over the hull like a living blob, with a thin line of light along its edge.",
-   "state": "in work",
-   "system": "ships",
-   "order": 2,
-   "steps": [
-    {
-     "text": "Colour and finish as plain numbers on every ship",
-     "done": false
-    },
-    {
-     "text": "The blob with its edge of light",
-     "done": false
-    },
-    {
-     "text": "Choosing it from inside the ship",
-     "done": false
-    },
-    {
-     "text": "Saved with your ship",
-     "done": false
-    },
-    {
-     "text": "Other makers' ships",
-     "done": false
-    }
-   ],
-   "history": [
-    {
-     "date": "2026-12-29",
-     "time": "09:55",
-     "to": "in work",
-     "text": "Added."
-    }
-   ],
-   "date": "2026-12-29",
-   "time": "09:55"
-  },
-  {
    "id": "volumetric-clouds-everywhere",
    "title": "Volumetric clouds everywhere",
    "text": "On every world with air, clouds will be real volumes that you can fly into, through and out of at the top. They cast shadows on land and sea and show up in the water's reflection. The engine's own clouds cost about 11 ms per frame in our measurement, which is far too much. The new ones may cost 3.5 ms in total.",
@@ -10390,6 +10350,52 @@
    ],
    "date": "2026-12-29",
    "time": "10:41"
+  },
+  {
+   "id": "paint-that-changes-while-you-watch",
+   "title": "Paint that changes while you watch",
+   "text": "Every ship wears a paint that can change its colour and finish from on board. Any finish goes with any colour: gloss, metallic, pearl, duochrome, candy, satin, matte, chrome. The new paint spreads over the hull like a living blob, with a thin line of light along its edge.",
+   "state": "in work",
+   "system": "ships",
+   "order": 2,
+   "steps": [
+    {
+     "text": "Colour and finish as plain numbers on every ship",
+     "done": true
+    },
+    {
+     "text": "The blob with its edge of light",
+     "done": false
+    },
+    {
+     "text": "Choosing it from inside the ship",
+     "done": false
+    },
+    {
+     "text": "Saved with your ship",
+     "done": false
+    },
+    {
+     "text": "Other makers' ships",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-29",
+     "time": "09:55",
+     "to": "in work",
+     "text": "Added."
+    },
+    {
+     "date": "2026-12-29",
+     "time": "10:55",
+     "to": "in work",
+     "text": "Done: Colour and finish as plain numbers on every ship."
+    }
+   ],
+   "date": "2026-12-29",
+   "time": "10:55"
   }
  ],
  "number": [
