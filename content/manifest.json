@@ -14793,6 +14793,28 @@
    "mark": "fixed",
    "time": "01:21",
    "date": "2026-12-29"
+  },
+  {
+   "id": "infall-runs-on-linux",
+   "picture": {
+    "name": "infall-runs-on-linux",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 3840,
+    "h": 2160
+   },
+   "kind": "engine",
+   "alt": "The black hole with its golden ring, drawn by the Linux version",
+   "title": "INFALL runs on Linux",
+   "text": "The game now builds and plays on Linux as well as on the Mac. A test run got through all 20 steps of the first playthrough there. Automatic tests: 445 of 457 pass on Linux. The rest are being worked on.",
+   "system": "play",
+   "card": "the-game-on-more-than-one-system",
+   "where": "test",
+   "mark": "new",
+   "time": "01:21",
+   "date": "2026-12-29"
   }
  ]
 }
