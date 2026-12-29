@@ -2,7 +2,7 @@
   "id": "stairs-and-a-landing-that-look-built",
   "title": "Stairs and a landing that look built",
   "text": "The staircase in the ship's hall gets a proper landing with beams that carry it, handrails that run on in one curve, and thicker steps.",
-  "state": "planned",
+  "state": "in work",
   "system": "ships",
   "order": 3,
   "steps": [
@@ -33,8 +33,14 @@
       "time": "11:33",
       "to": "planned",
       "text": "Added."
+    },
+    {
+      "date": "2026-12-29",
+      "time": "12:23",
+      "to": "in work",
+      "text": "New stair and landing are being modelled."
     }
   ],
   "date": "2026-12-29",
-  "time": "11:33"
+  "time": "12:23"
 }

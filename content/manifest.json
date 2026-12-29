@@ -10594,46 +10594,6 @@
    "time": "11:20"
   },
   {
-   "id": "stairs-and-a-landing-that-look-built",
-   "title": "Stairs and a landing that look built",
-   "text": "The staircase in the ship's hall gets a proper landing with beams that carry it, handrails that run on in one curve, and thicker steps.",
-   "state": "planned",
-   "system": "ships",
-   "order": 3,
-   "steps": [
-    {
-     "text": "Landing with edge beam and supports",
-     "done": false
-    },
-    {
-     "text": "Side beams joined at top and bottom",
-     "done": false
-    },
-    {
-     "text": "Handrails level and curved at both ends",
-     "done": false
-    },
-    {
-     "text": "Thicker steps with a real edge",
-     "done": false
-    },
-    {
-     "text": "Pictures from four sides",
-     "done": false
-    }
-   ],
-   "history": [
-    {
-     "date": "2026-12-29",
-     "time": "11:33",
-     "to": "planned",
-     "text": "Added."
-    }
-   ],
-   "date": "2026-12-29",
-   "time": "11:33"
-  },
-  {
    "id": "shafts-of-light-through-the-clouds",
    "title": "Shafts of light through the clouds",
    "text": "Sunbeams and cloud shadows that slant through hazy air, seen from the ground and from a ship above the clouds.",
@@ -10672,6 +10632,52 @@
    ],
    "date": "2026-12-29",
    "time": "12:17"
+  },
+  {
+   "id": "stairs-and-a-landing-that-look-built",
+   "title": "Stairs and a landing that look built",
+   "text": "The staircase in the ship's hall gets a proper landing with beams that carry it, handrails that run on in one curve, and thicker steps.",
+   "state": "in work",
+   "system": "ships",
+   "order": 3,
+   "steps": [
+    {
+     "text": "Landing with edge beam and supports",
+     "done": false
+    },
+    {
+     "text": "Side beams joined at top and bottom",
+     "done": false
+    },
+    {
+     "text": "Handrails level and curved at both ends",
+     "done": false
+    },
+    {
+     "text": "Thicker steps with a real edge",
+     "done": false
+    },
+    {
+     "text": "Pictures from four sides",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-29",
+     "time": "11:33",
+     "to": "planned",
+     "text": "Added."
+    },
+    {
+     "date": "2026-12-29",
+     "time": "12:23",
+     "to": "in work",
+     "text": "New stair and landing are being modelled."
+    }
+   ],
+   "date": "2026-12-29",
+   "time": "12:23"
   }
  ],
  "number": [
