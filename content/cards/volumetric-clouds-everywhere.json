@@ -65,10 +65,16 @@
       "time": "09:26",
       "to": "in work",
       "text": "Seen from a few miles up the clouds still look like a flat picture. They become real volumes from the ground up to orbit."
+    },
+    {
+      "date": "2026-12-29",
+      "time": "10:32",
+      "to": "in work",
+      "text": "Done: New clouds over the first world."
     }
   ],
   "date": "2026-12-29",
-  "time": "09:26",
+  "time": "10:32",
   "picture": {
     "name": "volumetric-clouds-everywhere",
     "widths": [
