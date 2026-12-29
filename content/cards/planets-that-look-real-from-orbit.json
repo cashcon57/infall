@@ -19,11 +19,11 @@
     },
     {
       "text": "Large landforms",
-      "done": false
+      "done": true
     },
     {
       "text": "Clouds with shadows from above",
-      "done": false
+      "done": true
     },
     {
       "text": "No visible jump on the way down",
@@ -39,11 +39,11 @@
     },
     {
       "text": "Clouds without a repeating pattern from orbit",
-      "done": false
+      "done": true
     },
     {
       "text": "Clouds with height that throw shadows on the land",
-      "done": false
+      "done": true
     },
     {
       "text": "Soft, worn borders between regions and relief over the whole globe",
@@ -74,10 +74,34 @@
       "time": "10:24",
       "to": "in work",
       "text": "Work on a new atmosphere has started. It should be the same air from the ground to deep space, with a glowing edge."
+    },
+    {
+      "date": "2026-12-29",
+      "time": "05:34",
+      "to": "in work",
+      "text": "Done: Large landforms."
+    },
+    {
+      "date": "2026-12-29",
+      "time": "05:34",
+      "to": "in work",
+      "text": "Done: Clouds with shadows from above."
+    },
+    {
+      "date": "2026-12-29",
+      "time": "05:35",
+      "to": "in work",
+      "text": "Done: Clouds without a repeating pattern from orbit."
+    },
+    {
+      "date": "2026-12-29",
+      "time": "05:35",
+      "to": "in work",
+      "text": "Done: Clouds with height that throw shadows on the land."
     }
   ],
-  "date": "2026-12-28",
-  "time": "10:24",
+  "date": "2026-12-29",
+  "time": "05:35",
   "picture": {
     "name": "planets-that-look-real-from-orbit",
     "widths": [

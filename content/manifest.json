@@ -8818,99 +8818,6 @@
    "time": "10:21"
   },
   {
-   "id": "planets-that-look-real-from-orbit",
-   "title": "Planets that look real from orbit",
-   "text": "The goal: from low orbit you see canyons, dune seas, plains, clouds with shadows and a thin glowing rim of air. The view stays continuous from takeoff to landing. Build 8a shows smeared stripes from orbit. In tests the stripes are gone and Drouth has its own landscape, shown in the picture with the old light. It is not in the main project or a playable build yet.",
-   "state": "in work",
-   "system": "land",
-   "build": "8",
-   "order": 1,
-   "kind": "engine",
-   "alt": "An orange desert planet with a branching rift, ridges and clouds, a blue rim and thin rings",
-   "steps": [
-    {
-     "text": "Find the cause of the flakes and hard edges",
-     "done": true
-    },
-    {
-     "text": "Clean view at 50 miles",
-     "done": false
-    },
-    {
-     "text": "Large landforms",
-     "done": false
-    },
-    {
-     "text": "Clouds with shadows from above",
-     "done": false
-    },
-    {
-     "text": "No visible jump on the way down",
-     "done": false
-    },
-    {
-     "text": "One atmosphere from the ground to space, with a glowing edge and a wide belt of dusk",
-     "done": false
-    },
-    {
-     "text": "Sharper land seen from orbit",
-     "done": false
-    },
-    {
-     "text": "Clouds without a repeating pattern from orbit",
-     "done": false
-    },
-    {
-     "text": "Clouds with height that throw shadows on the land",
-     "done": false
-    },
-    {
-     "text": "Soft, worn borders between regions and relief over the whole globe",
-     "done": false
-    }
-   ],
-   "history": [
-    {
-     "date": "2026-12-23",
-     "time": "20:31",
-     "to": "in work",
-     "text": "Added."
-    },
-    {
-     "date": "2026-12-23",
-     "time": "20:43",
-     "to": "in work",
-     "text": "Done: Find the cause of the flakes and hard edges."
-    },
-    {
-     "date": "2026-12-24",
-     "time": "07:19",
-     "to": "testing",
-     "text": "Build 8 is packed and being played."
-    },
-    {
-     "date": "2026-12-28",
-     "time": "10:24",
-     "to": "in work",
-     "text": "Work on a new atmosphere has started. It should be the same air from the ground to deep space, with a glowing edge."
-    }
-   ],
-   "date": "2026-12-28",
-   "time": "10:24",
-   "picture": {
-    "name": "planets-that-look-real-from-orbit",
-    "widths": [
-     960,
-     1920
-    ],
-    "w": 1920,
-    "h": 1080
-   },
-   "look": "00c5b8d480d2",
-   "shown": "2026-12-23",
-   "shown_time": "23:08"
-  },
-  {
    "id": "baked-and-ray-traced-light-together",
    "title": "Baked and ray traced light together",
    "text": "Light that never changes is worked out ahead of time: far stations, distant cities and part of the light inside your ship. Everything that moves stays ray traced.",
@@ -10100,6 +10007,123 @@
    ],
    "date": "2026-12-29",
    "time": "04:12"
+  },
+  {
+   "id": "planets-that-look-real-from-orbit",
+   "title": "Planets that look real from orbit",
+   "text": "The goal: from low orbit you see canyons, dune seas, plains, clouds with shadows and a thin glowing rim of air. The view stays continuous from takeoff to landing. Build 8a shows smeared stripes from orbit. In tests the stripes are gone and Drouth has its own landscape, shown in the picture with the old light. It is not in the main project or a playable build yet.",
+   "state": "in work",
+   "system": "land",
+   "build": "8",
+   "order": 1,
+   "kind": "engine",
+   "alt": "An orange desert planet with a branching rift, ridges and clouds, a blue rim and thin rings",
+   "steps": [
+    {
+     "text": "Find the cause of the flakes and hard edges",
+     "done": true
+    },
+    {
+     "text": "Clean view at 50 miles",
+     "done": false
+    },
+    {
+     "text": "Large landforms",
+     "done": true
+    },
+    {
+     "text": "Clouds with shadows from above",
+     "done": true
+    },
+    {
+     "text": "No visible jump on the way down",
+     "done": false
+    },
+    {
+     "text": "One atmosphere from the ground to space, with a glowing edge and a wide belt of dusk",
+     "done": false
+    },
+    {
+     "text": "Sharper land seen from orbit",
+     "done": false
+    },
+    {
+     "text": "Clouds without a repeating pattern from orbit",
+     "done": true
+    },
+    {
+     "text": "Clouds with height that throw shadows on the land",
+     "done": true
+    },
+    {
+     "text": "Soft, worn borders between regions and relief over the whole globe",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-23",
+     "time": "20:31",
+     "to": "in work",
+     "text": "Added."
+    },
+    {
+     "date": "2026-12-23",
+     "time": "20:43",
+     "to": "in work",
+     "text": "Done: Find the cause of the flakes and hard edges."
+    },
+    {
+     "date": "2026-12-24",
+     "time": "07:19",
+     "to": "testing",
+     "text": "Build 8 is packed and being played."
+    },
+    {
+     "date": "2026-12-28",
+     "time": "10:24",
+     "to": "in work",
+     "text": "Work on a new atmosphere has started. It should be the same air from the ground to deep space, with a glowing edge."
+    },
+    {
+     "date": "2026-12-29",
+     "time": "05:34",
+     "to": "in work",
+     "text": "Done: Large landforms."
+    },
+    {
+     "date": "2026-12-29",
+     "time": "05:34",
+     "to": "in work",
+     "text": "Done: Clouds with shadows from above."
+    },
+    {
+     "date": "2026-12-29",
+     "time": "05:35",
+     "to": "in work",
+     "text": "Done: Clouds without a repeating pattern from orbit."
+    },
+    {
+     "date": "2026-12-29",
+     "time": "05:35",
+     "to": "in work",
+     "text": "Done: Clouds with height that throw shadows on the land."
+    }
+   ],
+   "date": "2026-12-29",
+   "time": "05:35",
+   "picture": {
+    "name": "planets-that-look-real-from-orbit",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1080
+   },
+   "look": "00c5b8d480d2",
+   "shown": "2026-12-23",
+   "shown_time": "23:08"
   }
  ],
  "number": [
