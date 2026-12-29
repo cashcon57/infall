@@ -8,15 +8,15 @@
   "steps": [
     {
       "text": "The rivet gun, new model",
-      "done": false
+      "done": true
     },
     {
       "text": "Reload built around its moving parts",
-      "done": false
+      "done": true
     },
     {
       "text": "Seen from outside and through the player's eyes",
-      "done": false
+      "done": true
     },
     {
       "text": "The other weapons",
@@ -29,8 +29,26 @@
       "time": "22:39",
       "to": "in work",
       "text": "Added."
+    },
+    {
+      "date": "2026-12-29",
+      "time": "12:29",
+      "to": "in work",
+      "text": "Done: The rivet gun, new model."
+    },
+    {
+      "date": "2026-12-29",
+      "time": "12:29",
+      "to": "in work",
+      "text": "Done: Reload built around its moving parts."
+    },
+    {
+      "date": "2026-12-29",
+      "time": "12:29",
+      "to": "in work",
+      "text": "Done: Seen from outside and through the player's eyes."
     }
   ],
-  "date": "2026-12-28",
-  "time": "22:39"
+  "date": "2026-12-29",
+  "time": "12:29"
 }

@@ -9360,46 +9360,6 @@
    "time": "13:59"
   },
   {
-   "id": "casings-that-fall-roll-and-stay",
-   "title": "Casings that fall, roll and stay",
-   "text": "Every shot throws a casing onto the ground. It bounces, rolls, rings, gets kicked away, and still lies there when you come back.",
-   "state": "in work",
-   "system": "combat",
-   "order": 1,
-   "steps": [
-    {
-     "text": "One casing for every round, from every weapon",
-     "done": false
-    },
-    {
-     "text": "Real bouncing and rolling, on sand, steel and in weightlessness",
-     "done": false
-    },
-    {
-     "text": "They stay, also in a saved game",
-     "done": false
-    },
-    {
-     "text": "Weapon parts that move with every shot",
-     "done": false
-    },
-    {
-     "text": "Firing and reloading graded from all sides",
-     "done": false
-    }
-   ],
-   "history": [
-    {
-     "date": "2026-12-28",
-     "time": "14:04",
-     "to": "in work",
-     "text": "Added."
-    }
-   ],
-   "date": "2026-12-28",
-   "time": "14:04"
-  },
-  {
    "id": "no-more-flickering-surfaces",
    "title": "No more flickering surfaces",
    "text": "A search through every model in the game for two surfaces in the same place, which flicker when you walk past. It runs again for every new model.",
@@ -9478,42 +9438,6 @@
    ],
    "date": "2026-12-28",
    "time": "18:35"
-  },
-  {
-   "id": "weapons-that-work-like-real-machines",
-   "title": "Weapons that work like real machines",
-   "text": "Every weapon is modelled again as a working tool: its own parts for trigger, magazine, latch and bolt, worn metal and paint where hands touch it. The reload then uses those parts one after the other.",
-   "state": "in work",
-   "system": "combat",
-   "order": 1,
-   "steps": [
-    {
-     "text": "The rivet gun, new model",
-     "done": false
-    },
-    {
-     "text": "Reload built around its moving parts",
-     "done": false
-    },
-    {
-     "text": "Seen from outside and through the player's eyes",
-     "done": false
-    },
-    {
-     "text": "The other weapons",
-     "done": false
-    }
-   ],
-   "history": [
-    {
-     "date": "2026-12-28",
-     "time": "22:39",
-     "to": "in work",
-     "text": "Added."
-    }
-   ],
-   "date": "2026-12-28",
-   "time": "22:39"
   },
   {
    "id": "the-game-on-more-than-one-system",
@@ -10150,78 +10074,6 @@
    "time": "09:18"
   },
   {
-   "id": "a-first-flight-that-leads-somewhere",
-   "title": "A first flight that leads somewhere",
-   "text": "The first take-off no longer ends in a flying lesson. As soon as the ship is repaired she takes you to a signal beyond the cliffs, and there is a reason to land.",
-   "state": "in work",
-   "system": "flight",
-   "order": 1,
-   "steps": [
-    {
-     "text": "Remove the climb and land lesson",
-     "done": false
-    },
-    {
-     "text": "First flight leads to the signal",
-     "done": false
-    },
-    {
-     "text": "Something worth the trip waits there",
-     "done": false
-    }
-   ],
-   "history": [
-    {
-     "date": "2026-12-29",
-     "time": "09:32",
-     "to": "in work",
-     "text": "Added."
-    }
-   ],
-   "date": "2026-12-29",
-   "time": "09:32"
-  },
-  {
-   "id": "repairs-that-explain-themselves",
-   "title": "Repairs that explain themselves",
-   "text": "Broken parts of your ship carry a clear mark right up to your hand. Holding the button answers at once, a repair takes about a second, and missing iron is named before you press.",
-   "state": "in work",
-   "system": "play",
-   "order": 1,
-   "steps": [
-    {
-     "text": "Mark on the broken part",
-     "done": false
-    },
-    {
-     "text": "Ring that answers at once",
-     "done": false
-    },
-    {
-     "text": "Repairs in about a second",
-     "done": false
-    },
-    {
-     "text": "Missing iron named beforehand",
-     "done": false
-    },
-    {
-     "text": "Sparks and a warning lamp on the part itself",
-     "done": false
-    }
-   ],
-   "history": [
-    {
-     "date": "2026-12-29",
-     "time": "09:32",
-     "to": "in work",
-     "text": "Added."
-    }
-   ],
-   "date": "2026-12-29",
-   "time": "09:32"
-  },
-  {
    "id": "volumetric-clouds-everywhere",
    "title": "Volumetric clouds everywhere",
    "text": "On every world with air, clouds will be real volumes that you can fly into, through and out of at the top. They cast shadows on land and sea and show up in the water's reflection. The engine's own clouds cost about 11 ms per frame in our measurement, which is far too much. The new ones may cost 3.5 ms in total.",
@@ -10678,6 +10530,226 @@
    ],
    "date": "2026-12-29",
    "time": "12:23"
+  },
+  {
+   "id": "a-first-flight-that-leads-somewhere",
+   "title": "A first flight that leads somewhere",
+   "text": "The first take-off no longer ends in a flying lesson. As soon as the ship is repaired she takes you to a signal beyond the cliffs, and there is a reason to land.",
+   "state": "in work",
+   "system": "flight",
+   "order": 1,
+   "steps": [
+    {
+     "text": "Remove the climb and land lesson",
+     "done": true
+    },
+    {
+     "text": "First flight leads to the signal",
+     "done": true
+    },
+    {
+     "text": "Something worth the trip waits there",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-29",
+     "time": "09:32",
+     "to": "in work",
+     "text": "Added."
+    },
+    {
+     "date": "2026-12-29",
+     "time": "12:29",
+     "to": "in work",
+     "text": "Done: Remove the climb and land lesson."
+    },
+    {
+     "date": "2026-12-29",
+     "time": "12:29",
+     "to": "in work",
+     "text": "Done: First flight leads to the signal."
+    }
+   ],
+   "date": "2026-12-29",
+   "time": "12:29"
+  },
+  {
+   "id": "casings-that-fall-roll-and-stay",
+   "title": "Casings that fall, roll and stay",
+   "text": "Every shot throws a casing onto the ground. It bounces, rolls, rings, gets kicked away, and still lies there when you come back.",
+   "state": "in work",
+   "system": "combat",
+   "order": 1,
+   "steps": [
+    {
+     "text": "One casing for every round, from every weapon",
+     "done": true
+    },
+    {
+     "text": "Real bouncing and rolling, on sand, steel and in weightlessness",
+     "done": true
+    },
+    {
+     "text": "They stay, also in a saved game",
+     "done": false
+    },
+    {
+     "text": "Weapon parts that move with every shot",
+     "done": false
+    },
+    {
+     "text": "Firing and reloading graded from all sides",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-28",
+     "time": "14:04",
+     "to": "in work",
+     "text": "Added."
+    },
+    {
+     "date": "2026-12-29",
+     "time": "12:29",
+     "to": "in work",
+     "text": "Done: One casing for every round, from every weapon."
+    },
+    {
+     "date": "2026-12-29",
+     "time": "12:29",
+     "to": "in work",
+     "text": "Done: Real bouncing and rolling, on sand, steel and in weightlessness."
+    }
+   ],
+   "date": "2026-12-29",
+   "time": "12:29"
+  },
+  {
+   "id": "repairs-that-explain-themselves",
+   "title": "Repairs that explain themselves",
+   "text": "Broken parts of your ship carry a clear mark right up to your hand. Holding the button answers at once, a repair takes about a second, and missing iron is named before you press.",
+   "state": "in work",
+   "system": "play",
+   "order": 1,
+   "steps": [
+    {
+     "text": "Mark on the broken part",
+     "done": true
+    },
+    {
+     "text": "Ring that answers at once",
+     "done": true
+    },
+    {
+     "text": "Repairs in about a second",
+     "done": true
+    },
+    {
+     "text": "Missing iron named beforehand",
+     "done": true
+    },
+    {
+     "text": "Sparks and a warning lamp on the part itself",
+     "done": true
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-29",
+     "time": "09:32",
+     "to": "in work",
+     "text": "Added."
+    },
+    {
+     "date": "2026-12-29",
+     "time": "12:29",
+     "to": "in work",
+     "text": "Done: Mark on the broken part."
+    },
+    {
+     "date": "2026-12-29",
+     "time": "12:29",
+     "to": "in work",
+     "text": "Done: Ring that answers at once."
+    },
+    {
+     "date": "2026-12-29",
+     "time": "12:29",
+     "to": "in work",
+     "text": "Done: Repairs in about a second."
+    },
+    {
+     "date": "2026-12-29",
+     "time": "12:29",
+     "to": "in work",
+     "text": "Done: Missing iron named beforehand."
+    },
+    {
+     "date": "2026-12-29",
+     "time": "12:29",
+     "to": "in work",
+     "text": "Done: Sparks and a warning lamp on the part itself."
+    }
+   ],
+   "date": "2026-12-29",
+   "time": "12:29"
+  },
+  {
+   "id": "weapons-that-work-like-real-machines",
+   "title": "Weapons that work like real machines",
+   "text": "Every weapon is modelled again as a working tool: its own parts for trigger, magazine, latch and bolt, worn metal and paint where hands touch it. The reload then uses those parts one after the other.",
+   "state": "in work",
+   "system": "combat",
+   "order": 1,
+   "steps": [
+    {
+     "text": "The rivet gun, new model",
+     "done": true
+    },
+    {
+     "text": "Reload built around its moving parts",
+     "done": true
+    },
+    {
+     "text": "Seen from outside and through the player's eyes",
+     "done": true
+    },
+    {
+     "text": "The other weapons",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-28",
+     "time": "22:39",
+     "to": "in work",
+     "text": "Added."
+    },
+    {
+     "date": "2026-12-29",
+     "time": "12:29",
+     "to": "in work",
+     "text": "Done: The rivet gun, new model."
+    },
+    {
+     "date": "2026-12-29",
+     "time": "12:29",
+     "to": "in work",
+     "text": "Done: Reload built around its moving parts."
+    },
+    {
+     "date": "2026-12-29",
+     "time": "12:29",
+     "to": "in work",
+     "text": "Done: Seen from outside and through the player's eyes."
+    }
+   ],
+   "date": "2026-12-29",
+   "time": "12:29"
   }
  ],
  "number": [

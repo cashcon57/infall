@@ -8,23 +8,23 @@
   "steps": [
     {
       "text": "Mark on the broken part",
-      "done": false
+      "done": true
     },
     {
       "text": "Ring that answers at once",
-      "done": false
+      "done": true
     },
     {
       "text": "Repairs in about a second",
-      "done": false
+      "done": true
     },
     {
       "text": "Missing iron named beforehand",
-      "done": false
+      "done": true
     },
     {
       "text": "Sparks and a warning lamp on the part itself",
-      "done": false
+      "done": true
     }
   ],
   "history": [
@@ -33,8 +33,38 @@
       "time": "09:32",
       "to": "in work",
       "text": "Added."
+    },
+    {
+      "date": "2026-12-29",
+      "time": "12:29",
+      "to": "in work",
+      "text": "Done: Mark on the broken part."
+    },
+    {
+      "date": "2026-12-29",
+      "time": "12:29",
+      "to": "in work",
+      "text": "Done: Ring that answers at once."
+    },
+    {
+      "date": "2026-12-29",
+      "time": "12:29",
+      "to": "in work",
+      "text": "Done: Repairs in about a second."
+    },
+    {
+      "date": "2026-12-29",
+      "time": "12:29",
+      "to": "in work",
+      "text": "Done: Missing iron named beforehand."
+    },
+    {
+      "date": "2026-12-29",
+      "time": "12:29",
+      "to": "in work",
+      "text": "Done: Sparks and a warning lamp on the part itself."
     }
   ],
   "date": "2026-12-29",
-  "time": "09:32"
+  "time": "12:29"
 }

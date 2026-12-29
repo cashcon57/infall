@@ -8,11 +8,11 @@
   "steps": [
     {
       "text": "One casing for every round, from every weapon",
-      "done": false
+      "done": true
     },
     {
       "text": "Real bouncing and rolling, on sand, steel and in weightlessness",
-      "done": false
+      "done": true
     },
     {
       "text": "They stay, also in a saved game",
@@ -33,8 +33,20 @@
       "time": "14:04",
       "to": "in work",
       "text": "Added."
+    },
+    {
+      "date": "2026-12-29",
+      "time": "12:29",
+      "to": "in work",
+      "text": "Done: One casing for every round, from every weapon."
+    },
+    {
+      "date": "2026-12-29",
+      "time": "12:29",
+      "to": "in work",
+      "text": "Done: Real bouncing and rolling, on sand, steel and in weightlessness."
     }
   ],
-  "date": "2026-12-28",
-  "time": "14:04"
+  "date": "2026-12-29",
+  "time": "12:29"
 }

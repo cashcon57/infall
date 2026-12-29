@@ -8,11 +8,11 @@
   "steps": [
     {
       "text": "Remove the climb and land lesson",
-      "done": false
+      "done": true
     },
     {
       "text": "First flight leads to the signal",
-      "done": false
+      "done": true
     },
     {
       "text": "Something worth the trip waits there",
@@ -25,8 +25,20 @@
       "time": "09:32",
       "to": "in work",
       "text": "Added."
+    },
+    {
+      "date": "2026-12-29",
+      "time": "12:29",
+      "to": "in work",
+      "text": "Done: Remove the climb and land lesson."
+    },
+    {
+      "date": "2026-12-29",
+      "time": "12:29",
+      "to": "in work",
+      "text": "Done: First flight leads to the signal."
     }
   ],
   "date": "2026-12-29",
-  "time": "09:32"
+  "time": "12:29"
 }
