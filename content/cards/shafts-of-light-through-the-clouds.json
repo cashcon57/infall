@@ -1,0 +1,40 @@
+{
+  "id": "shafts-of-light-through-the-clouds",
+  "title": "Shafts of light through the clouds",
+  "text": "Sunbeams and cloud shadows that slant through hazy air, seen from the ground and from a ship above the clouds.",
+  "state": "in work",
+  "system": "sky",
+  "order": 1,
+  "steps": [
+    {
+      "text": "the air is shadowed step by step",
+      "done": false
+    },
+    {
+      "text": "seen from above",
+      "done": false
+    },
+    {
+      "text": "seen from the ground morning and evening",
+      "done": false
+    },
+    {
+      "text": "soft with distance",
+      "done": false
+    },
+    {
+      "text": "speed measured",
+      "done": false
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-29",
+      "time": "12:17",
+      "to": "in work",
+      "text": "Added."
+    }
+  ],
+  "date": "2026-12-29",
+  "time": "12:17"
+}
