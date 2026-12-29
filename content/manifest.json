@@ -10350,6 +10350,46 @@
    "look": "57c57a45bb7b",
    "shown": "2026-12-23",
    "shown_time": "11:35"
+  },
+  {
+   "id": "glass-that-bends-light",
+   "title": "Glass that bends light",
+   "text": "Windows, the cockpit dome, bottles and lamp lenses bend what is behind them the way real glass does, mirror what stands around them and tint what one sees through them.",
+   "state": "in work",
+   "system": "effects",
+   "order": 1,
+   "steps": [
+    {
+     "text": "One physical glass for every pane of your ship",
+     "done": false
+    },
+    {
+     "text": "The cockpit dome reads as a curved pane, by day, in the evening and in space",
+     "done": false
+    },
+    {
+     "text": "Bottles and lamp lenses turn the picture behind them",
+     "done": false
+    },
+    {
+     "text": "Same glass on the other ships and in the settlement",
+     "done": false
+    },
+    {
+     "text": "Cost measured in all quality levels",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-29",
+     "time": "10:41",
+     "to": "in work",
+     "text": "Added."
+    }
+   ],
+   "date": "2026-12-29",
+   "time": "10:41"
   }
  ],
  "number": [
