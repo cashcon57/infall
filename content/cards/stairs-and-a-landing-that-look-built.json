@@ -1,0 +1,40 @@
+{
+  "id": "stairs-and-a-landing-that-look-built",
+  "title": "Stairs and a landing that look built",
+  "text": "The staircase in the ship's hall gets a proper landing with beams that carry it, handrails that run on in one curve, and thicker steps.",
+  "state": "planned",
+  "system": "ships",
+  "order": 3,
+  "steps": [
+    {
+      "text": "Landing with edge beam and supports",
+      "done": false
+    },
+    {
+      "text": "Side beams joined at top and bottom",
+      "done": false
+    },
+    {
+      "text": "Handrails level and curved at both ends",
+      "done": false
+    },
+    {
+      "text": "Thicker steps with a real edge",
+      "done": false
+    },
+    {
+      "text": "Pictures from four sides",
+      "done": false
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-29",
+      "time": "11:33",
+      "to": "planned",
+      "text": "Added."
+    }
+  ],
+  "date": "2026-12-29",
+  "time": "11:33"
+}
