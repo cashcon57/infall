@@ -1,0 +1,44 @@
+{
+  "id": "green-places-in-the-desert",
+  "title": "Green places in the desert",
+  "text": "The first desert world has lost its sea, but it is not dead. Deep canyons reach old water in the rock: springs, pools in the shade, trees along a creek. Storms fill dry beds for a few hours, and days later the ground flowers. From the air, a line of green shows where the water is.",
+  "state": "planned",
+  "system": "land",
+  "order": 2,
+  "steps": [
+    {
+      "text": "Springs and pools where canyons cut deep",
+      "done": false
+    },
+    {
+      "text": "Trees, reeds and hanging plants near water",
+      "done": false
+    },
+    {
+      "text": "Dry beds that run after a storm",
+      "done": false
+    },
+    {
+      "text": "Flowers some days after rain",
+      "done": false
+    },
+    {
+      "text": "Animals that gather at water",
+      "done": false
+    },
+    {
+      "text": "Wide bare plains in between",
+      "done": false
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-30",
+      "time": "11:38",
+      "to": "planned",
+      "text": "Added."
+    }
+  ],
+  "date": "2026-12-30",
+  "time": "11:38"
+}
