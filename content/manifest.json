@@ -11178,6 +11178,46 @@
    ],
    "date": "2026-12-30",
    "time": "04:13"
+  },
+  {
+   "id": "clouds-that-stay-fast-from-every-side",
+   "title": "Clouds that stay fast from every side",
+   "text": "Clouds now cost little when you look up at them, but far too much when you fly right beside a tower. They get their own way of being drawn: fine steps close to the eye, coarse steps far away, and a fixed limit that no view can exceed.",
+   "state": "in work",
+   "system": "sky",
+   "order": 3,
+   "steps": [
+    {
+     "text": "Find out why close clouds are slow",
+     "done": false
+    },
+    {
+     "text": "Own drawing pass with a fixed limit",
+     "done": false
+    },
+    {
+     "text": "Same look as the approved clouds, side by side",
+     "done": false
+    },
+    {
+     "text": "Eight thousandths of a second at most beside a tower",
+     "done": false
+    },
+    {
+     "text": "Half an hour of flight through clouds without a fault",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-30",
+     "time": "06:36",
+     "to": "in work",
+     "text": "Added."
+    }
+   ],
+   "date": "2026-12-30",
+   "time": "06:36"
   }
  ],
  "number": [
