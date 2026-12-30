@@ -1,0 +1,40 @@
+{
+  "id": "leaves-with-veins",
+  "title": "Leaves with veins",
+  "text": "Up close a leaf should look like a leaf: a midrib, side veins and a fine net between them, raised on the underside, darker than the rest when light shines through from behind. Until now most plants only have the midrib.",
+  "state": "planned",
+  "system": "land",
+  "order": 3,
+  "steps": [
+    {
+      "text": "find real leaf scans with a free licence",
+      "done": false
+    },
+    {
+      "text": "veins in color, relief and light for every plant family",
+      "done": false
+    },
+    {
+      "text": "edges, bites, dry tips and dust, no two leaves the same",
+      "done": false
+    },
+    {
+      "text": "close-up photos against the light, old and new",
+      "done": false
+    },
+    {
+      "text": "measure the cost",
+      "done": false
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-30",
+      "time": "09:41",
+      "to": "planned",
+      "text": "Added."
+    }
+  ],
+  "date": "2026-12-30",
+  "time": "09:41"
+}
