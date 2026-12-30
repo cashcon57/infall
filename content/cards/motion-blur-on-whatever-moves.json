@@ -1,7 +1,7 @@
 {
   "id": "motion-blur-on-whatever-moves",
   "title": "Motion blur on whatever moves",
-  "text": "What moves fast smears a little, and only that: a swung tool, a wheel, a branch in a gust, a ship passing overhead. What stands still stays sharp. A slider sets the strength, down to off.",
+  "text": "What moves fast smears a little, and only that: a swung tool, a wheel, a branch in a gust, a ship passing overhead. What stands still stays sharp. On by default, with a slider for the strength down to off.",
   "state": "planned",
   "system": "effects",
   "order": 2,

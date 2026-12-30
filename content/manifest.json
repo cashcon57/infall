@@ -11524,6 +11524,18 @@
     {
      "text": "Every option changes while the game runs",
      "done": false
+    },
+    {
+     "text": "No shader stutter: built before play, can be skipped",
+     "done": false
+    },
+    {
+     "text": "Limits at a half, a third and a quarter of the screen's rate, evenly paced",
+     "done": false
+    },
+    {
+     "text": "Short benchmark flight",
+     "done": false
     }
    ],
    "history": [
@@ -11536,6 +11548,46 @@
    ],
    "date": "2026-12-30",
    "time": "11:01"
+  },
+  {
+   "id": "motion-blur-on-whatever-moves",
+   "title": "Motion blur on whatever moves",
+   "text": "What moves fast smears a little, and only that: a swung tool, a wheel, a branch in a gust, a ship passing overhead. What stands still stays sharp. On by default, with a slider for the strength down to off.",
+   "state": "planned",
+   "system": "effects",
+   "order": 2,
+   "steps": [
+    {
+     "text": "Film of what blurs today: people, tools, ships, plants, debris",
+     "done": false
+    },
+    {
+     "text": "Gaps closed, plants moved by the wind included",
+     "done": false
+    },
+    {
+     "text": "Slider for the strength, changes at once",
+     "done": false
+    },
+    {
+     "text": "Right at every frame rate",
+     "done": false
+    },
+    {
+     "text": "Cost measured",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-30",
+     "time": "11:09",
+     "to": "planned",
+     "text": "Added."
+    }
+   ],
+   "date": "2026-12-30",
+   "time": "11:09"
   },
   {
    "id": "a-ring-whose-color-shows-its-motion",
@@ -11590,50 +11642,16 @@
      "time": "11:08",
      "to": "in work",
      "text": "Done: Pick one."
-    }
-   ],
-   "date": "2026-12-30",
-   "time": "11:08"
-  },
-  {
-   "id": "motion-blur-on-whatever-moves",
-   "title": "Motion blur on whatever moves",
-   "text": "What moves fast smears a little, and only that: a swung tool, a wheel, a branch in a gust, a ship passing overhead. What stands still stays sharp. A slider sets the strength, down to off.",
-   "state": "planned",
-   "system": "effects",
-   "order": 2,
-   "steps": [
-    {
-     "text": "Film of what blurs today: people, tools, ships, plants, debris",
-     "done": false
     },
-    {
-     "text": "Gaps closed, plants moved by the wind included",
-     "done": false
-    },
-    {
-     "text": "Slider for the strength, changes at once",
-     "done": false
-    },
-    {
-     "text": "Right at every frame rate",
-     "done": false
-    },
-    {
-     "text": "Cost measured",
-     "done": false
-    }
-   ],
-   "history": [
     {
      "date": "2026-12-30",
-     "time": "11:09",
-     "to": "planned",
-     "text": "Added."
+     "time": "11:11",
+     "to": "in work",
+     "text": "Done: Shift computed from the speed of the gas."
     }
    ],
    "date": "2026-12-30",
-   "time": "11:09"
+   "time": "11:11"
   }
  ],
  "number": [

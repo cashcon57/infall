@@ -41,6 +41,18 @@
     {
       "text": "Every option changes while the game runs",
       "done": false
+    },
+    {
+      "text": "No shader stutter: built before play, can be skipped",
+      "done": false
+    },
+    {
+      "text": "Limits at a half, a third and a quarter of the screen's rate, evenly paced",
+      "done": false
+    },
+    {
+      "text": "Short benchmark flight",
+      "done": false
     }
   ],
   "history": [

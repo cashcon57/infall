@@ -51,8 +51,14 @@
       "time": "11:08",
       "to": "in work",
       "text": "Done: Pick one."
+    },
+    {
+      "date": "2026-12-30",
+      "time": "11:11",
+      "to": "in work",
+      "text": "Done: Shift computed from the speed of the gas."
     }
   ],
   "date": "2026-12-30",
-  "time": "11:08"
+  "time": "11:11"
 }
