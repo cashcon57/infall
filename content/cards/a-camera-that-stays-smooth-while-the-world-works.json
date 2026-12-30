@@ -1,0 +1,44 @@
+{
+  "id": "a-camera-that-stays-smooth-while-the-world-works",
+  "title": "A camera that stays smooth while the world works harder",
+  "text": "Between two pictures of the world, the last one is shifted to where you are looking right now. Looking around would then stay smooth in heavy scenes. People and effects do not get faster from it, so it is no replacement for a fast game. First a comparison film decides whether it looks good enough.",
+  "state": "planned",
+  "system": "play",
+  "order": 2,
+  "steps": [
+    {
+      "text": "Comparison film made outside the game",
+      "done": false
+    },
+    {
+      "text": "Turning on foot as a test",
+      "done": false
+    },
+    {
+      "text": "The same test on the Linux PC",
+      "done": false
+    },
+    {
+      "text": "Weapon, picture edges and walking",
+      "done": false
+    },
+    {
+      "text": "Cockpit",
+      "done": false
+    },
+    {
+      "text": "A switch in the settings",
+      "done": false
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-30",
+      "time": "14:54",
+      "to": "planned",
+      "text": "Added."
+    }
+  ],
+  "date": "2026-12-30",
+  "time": "14:54"
+}
