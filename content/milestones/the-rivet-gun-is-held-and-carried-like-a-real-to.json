@@ -1,0 +1,11 @@
+{
+  "id": "the-rivet-gun-is-held-and-carried-like-a-real-to",
+  "title": "The rivet gun is held and carried like a real tool",
+  "text": "Walking, crouching, aiming and reloading with the rivet gun now use one recorded body movement instead of separate arms and legs. The barrel points where you aim, reloading runs at its real speed, and crouched walking with a tool works.",
+  "system": "combat",
+  "card": "weapons-that-work-like-real-machines",
+  "where": "test",
+  "mark": "better",
+  "time": "00:00",
+  "date": "2026-12-30"
+}
