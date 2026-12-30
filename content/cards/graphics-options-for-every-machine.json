@@ -1,0 +1,48 @@
+{
+  "id": "graphics-options-for-every-machine",
+  "title": "Graphics options for every machine",
+  "text": "A short graphics page for everyone and a deep one for tinkerers. Presets are named after the frame rate they aim for, from 30 up to 120 and beyond, plus unlimited. Advanced options are grouped by topic, and each one says what it changes and roughly what it costs.",
+  "state": "planned",
+  "system": "menus",
+  "order": 1,
+  "steps": [
+    {
+      "text": "List every option with its measured cost",
+      "done": false
+    },
+    {
+      "text": "Presets by frame rate, chosen for the machine at first start",
+      "done": false
+    },
+    {
+      "text": "Unlimited frame rate and a free limit",
+      "done": false
+    },
+    {
+      "text": "Advanced page in groups: clouds, light, shadows, reflections, land, plants, effects, picture",
+      "done": false
+    },
+    {
+      "text": "Live preview and frame time beside the option",
+      "done": false
+    },
+    {
+      "text": "Works on Mac and Linux",
+      "done": false
+    },
+    {
+      "text": "Every preset measured in three places",
+      "done": false
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-30",
+      "time": "11:01",
+      "to": "planned",
+      "text": "Added."
+    }
+  ],
+  "date": "2026-12-30",
+  "time": "11:01"
+}
