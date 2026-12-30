@@ -11482,49 +11482,9 @@
    "time": "10:52"
   },
   {
-   "id": "a-ring-whose-color-shows-its-motion",
-   "title": "A ring whose color shows its motion",
-   "text": "The gas in the black hole's ring moves so fast that its color changes. The side coming towards you leans to cream and gold, the side moving away sinks to ember red. The ring stays warm and orange overall.",
-   "state": "planned",
-   "system": "sky",
-   "order": 3,
-   "steps": [
-    {
-     "text": "Shift computed from the speed of the gas",
-     "done": false
-    },
-    {
-     "text": "Several strengths side by side, from space and from the ground",
-     "done": false
-    },
-    {
-     "text": "Pick one",
-     "done": false
-    },
-    {
-     "text": "Light on the land follows",
-     "done": false
-    },
-    {
-     "text": "SDR and HDR check",
-     "done": false
-    }
-   ],
-   "history": [
-    {
-     "date": "2026-12-30",
-     "time": "10:55",
-     "to": "planned",
-     "text": "Added."
-    }
-   ],
-   "date": "2026-12-30",
-   "time": "10:55"
-  },
-  {
    "id": "graphics-options-for-every-machine",
    "title": "Graphics options for every machine",
-   "text": "A short graphics page for everyone and a deep one for tinkerers. Presets are named after the frame rate they aim for, from 30 up to 120 and beyond, plus unlimited. Advanced options are grouped by topic, and each one says what it changes and roughly what it costs.",
+   "text": "A short graphics page for everyone and a deep one for tinkerers. Presets are named after the frame rate they aim for, from 30 up to 120 and beyond, plus unlimited. No option needs a restart: the settings window is see-through, the game keeps running behind it, and every change shows at once.",
    "state": "planned",
    "system": "menus",
    "order": 1,
@@ -11556,6 +11516,14 @@
     {
      "text": "Every preset measured in three places",
      "done": false
+    },
+    {
+     "text": "See-through settings window with the live game behind it",
+     "done": false
+    },
+    {
+     "text": "Every option changes while the game runs",
+     "done": false
     }
    ],
    "history": [
@@ -11568,6 +11536,64 @@
    ],
    "date": "2026-12-30",
    "time": "11:01"
+  },
+  {
+   "id": "a-ring-whose-color-shows-its-motion",
+   "title": "A ring whose color shows its motion",
+   "text": "The gas in the black hole's ring moves so fast that its color changes. The side coming towards you leans to cream and gold, the side moving away sinks to ember red. The ring stays warm and orange overall.",
+   "state": "in work",
+   "system": "sky",
+   "order": 3,
+   "steps": [
+    {
+     "text": "Shift computed from the speed of the gas",
+     "done": true
+    },
+    {
+     "text": "Several strengths side by side, from space and from the ground",
+     "done": false
+    },
+    {
+     "text": "Pick one",
+     "done": true
+    },
+    {
+     "text": "Light on the land follows",
+     "done": false
+    },
+    {
+     "text": "SDR and HDR check",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-30",
+     "time": "10:55",
+     "to": "planned",
+     "text": "Added."
+    },
+    {
+     "date": "2026-12-30",
+     "time": "11:08",
+     "to": "in work",
+     "text": "The ring's color now follows the motion of the gas in our tests. Next it is photographed in the game."
+    },
+    {
+     "date": "2026-12-30",
+     "time": "11:08",
+     "to": "in work",
+     "text": "Done: Shift computed from the speed of the gas."
+    },
+    {
+     "date": "2026-12-30",
+     "time": "11:08",
+     "to": "in work",
+     "text": "Done: Pick one."
+    }
+   ],
+   "date": "2026-12-30",
+   "time": "11:08"
   }
  ],
  "number": [

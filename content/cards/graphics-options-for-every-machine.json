@@ -1,7 +1,7 @@
 {
   "id": "graphics-options-for-every-machine",
   "title": "Graphics options for every machine",
-  "text": "A short graphics page for everyone and a deep one for tinkerers. Presets are named after the frame rate they aim for, from 30 up to 120 and beyond, plus unlimited. Advanced options are grouped by topic, and each one says what it changes and roughly what it costs.",
+  "text": "A short graphics page for everyone and a deep one for tinkerers. Presets are named after the frame rate they aim for, from 30 up to 120 and beyond, plus unlimited. No option needs a restart: the settings window is see-through, the game keeps running behind it, and every change shows at once.",
   "state": "planned",
   "system": "menus",
   "order": 1,
@@ -32,6 +32,14 @@
     },
     {
       "text": "Every preset measured in three places",
+      "done": false
+    },
+    {
+      "text": "See-through settings window with the live game behind it",
+      "done": false
+    },
+    {
+      "text": "Every option changes while the game runs",
       "done": false
     }
   ],
