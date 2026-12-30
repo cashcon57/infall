@@ -11378,6 +11378,54 @@
    ],
    "date": "2026-12-30",
    "time": "10:11"
+  },
+  {
+   "id": "plants-that-burn-break-and-stay-that-way",
+   "title": "Plants that burn, break and stay that way",
+   "text": "Any plant can be damaged step by step: leaves fly off, twigs snap, branches break. Dry plants catch fire, the fire spreads with the wind to its neighbors, and rain puts it out. What burned or broke stays that way, also in a saved game.",
+   "state": "planned",
+   "system": "land",
+   "order": 1,
+   "steps": [
+    {
+     "text": "Film sway, brushing past and blasts in the game",
+     "done": false
+    },
+    {
+     "text": "Damage in steps for small plants",
+     "done": false
+    },
+    {
+     "text": "Fire on one plant, from leaves to black wood",
+     "done": false
+    },
+    {
+     "text": "Fire that spreads with the wind and dies in the rain",
+     "done": false
+    },
+    {
+     "text": "Saved with the world",
+     "done": false
+    },
+    {
+     "text": "Cost measured in three places",
+     "done": false
+    },
+    {
+     "text": "Trees: branches that break off one by one, burning crowns, trunks that burn through and fall",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-30",
+     "time": "10:15",
+     "to": "planned",
+     "text": "Added."
+    }
+   ],
+   "date": "2026-12-30",
+   "time": "10:15"
   }
  ],
  "number": [
