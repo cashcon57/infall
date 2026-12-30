@@ -11156,7 +11156,7 @@
   {
    "id": "clouds-that-stay-fast-from-every-side",
    "title": "Clouds that stay fast from every side",
-   "text": "Clouds now cost little when you look up at them, but far too much when you fly right beside a tower. They get their own way of being drawn: fine steps close to the eye, coarse steps far away, and a fixed limit that no view can exceed.",
+   "text": "Clouds cost too much when you fly right beside a tower. We built our own way of drawing them and compared both in a film: the engine's clouds are calmer in motion, ours popped at the edges. So the engine's stay, and the work goes into making them cheaper without changing how they look.",
    "state": "in work",
    "system": "sky",
    "order": 1,
