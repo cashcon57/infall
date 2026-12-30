@@ -11652,6 +11652,50 @@
    ],
    "date": "2026-12-30",
    "time": "11:11"
+  },
+  {
+   "id": "trying-out-unreal-s-effects-fluids-sparks-things",
+   "title": "Trying out Unreal's effects: fluids, sparks, things that break",
+   "text": "Smoke that a ship pushes aside, sparks that bounce, liquids that run off an edge, crates and walls that break and stay broken. Unreal brings tools for all of it. We try them next to our own effects and take what looks better or runs faster.",
+   "state": "planned",
+   "system": "effects",
+   "order": 1,
+   "steps": [
+    {
+     "text": "Sparks: ours, lightweight and with collisions",
+     "done": false
+    },
+    {
+     "text": "Smoke and fire: live fluids, baked, ours",
+     "done": false
+    },
+    {
+     "text": "Liquid on a floor with an edge",
+     "done": false
+    },
+    {
+     "text": "Crate, wall and pane broken by shot, blast and ship",
+     "done": false
+    },
+    {
+     "text": "Cost on Mac and Linux",
+     "done": false
+    },
+    {
+     "text": "Blind pairs and decision",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-30",
+     "time": "11:12",
+     "to": "planned",
+     "text": "Added."
+    }
+   ],
+   "date": "2026-12-30",
+   "time": "11:12"
   }
  ],
  "number": [
