@@ -16430,6 +16430,32 @@
    "date": "2026-12-30",
    "gallery": "auto",
    "gallery_at": "2026-12-30T07:06:01.506025"
+  },
+  {
+   "id": "weather-that-moves-over-the-settlement",
+   "time": "07:52",
+   "picture": {
+    "name": "weather-that-moves-over-the-settlement",
+    "widths": [
+     960,
+     1920,
+     3840
+    ],
+    "w": 3840,
+    "h": 2160
+   },
+   "kind": "engine",
+   "alt": "Desert settlement with a wrecked ship, two parked ships and a tree under a closing deck of clouds",
+   "place": "Drouth",
+   "title": "Weather that moves over the settlement",
+   "text": "The clouds over Drouth now follow a weather map that runs for the whole planet. This is the settlement 25 minutes before a storm arrives, with the cloud deck closing in. It is only in the test build, and the storm itself still needs work when seen from the side and from directly below.",
+   "system": "sky",
+   "card": "weather-that-lives-on-a-whole-planet",
+   "where": "test",
+   "mark": "new",
+   "date": "2026-12-30",
+   "gallery": "auto",
+   "gallery_at": "2026-12-30T07:43:28.630776"
   }
  ]
 }
