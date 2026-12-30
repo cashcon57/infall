@@ -1,0 +1,40 @@
+{
+  "id": "every-surface-in-the-game-checked-by-a-tool",
+  "title": "Every surface in the game checked by a tool",
+  "text": "A tool goes through all textures, materials and models in the game. It finds pictures that are stretched, bump maps that are inside out, surfaces that shine the same everywhere and details that are too coarse. What it finds gets fixed, and from then on nothing faulty can be added.",
+  "state": "in work",
+  "system": "effects",
+  "order": 1,
+  "steps": [
+    {
+      "text": "All texture files measured",
+      "done": false
+    },
+    {
+      "text": "All materials checked for missing or swapped parts",
+      "done": false
+    },
+    {
+      "text": "Stretch and sharpness measured on every model",
+      "done": false
+    },
+    {
+      "text": "Everything found is fixed",
+      "done": false
+    },
+    {
+      "text": "The check runs before anything new goes into the game",
+      "done": false
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-30",
+      "time": "13:52",
+      "to": "in work",
+      "text": "Added."
+    }
+  ],
+  "date": "2026-12-30",
+  "time": "13:52"
+}
