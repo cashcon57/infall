@@ -11873,7 +11873,7 @@
    "id": "worlds-worth-walking",
    "title": "Worlds worth walking",
    "text": "Each world gets a few dense regions made for walking, trails that connect them, and wide open land between. Rocks, plants, tracks and birds hint at what is nearby. A find leads to another find, not to a checkmark. Places change while you are away.",
-   "state": "planned",
+   "state": "in work",
    "system": "play",
    "order": 1,
    "steps": [
@@ -11908,10 +11908,16 @@
      "time": "12:00",
      "to": "planned",
      "text": "Added."
+    },
+    {
+     "date": "2026-12-30",
+     "time": "12:09",
+     "to": "in work",
+     "text": "The first twelve places around the settlement are drafted. A test tool that measures empty stretches is being built."
     }
    ],
    "date": "2026-12-30",
-   "time": "12:00"
+   "time": "12:09"
   }
  ],
  "number": [
