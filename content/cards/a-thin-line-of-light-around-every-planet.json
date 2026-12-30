@@ -1,0 +1,36 @@
+{
+  "id": "a-thin-line-of-light-around-every-planet",
+  "title": "A thin line of light around every planet",
+  "text": "With the light behind it, a planet should wear a thin glowing line of air: white gold where the light stands, blue outside, deep orange close to the ground. From the side it already glows. Straight on, the line is still missing.",
+  "state": "in work",
+  "system": "sky",
+  "order": 3,
+  "steps": [
+    {
+      "text": "light the air with the whole width of the gas disk, not one point",
+      "done": false
+    },
+    {
+      "text": "same colors from near and far",
+      "done": false
+    },
+    {
+      "text": "photos from seven angles, old and new",
+      "done": false
+    },
+    {
+      "text": "measure the cost",
+      "done": false
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-30",
+      "time": "09:52",
+      "to": "in work",
+      "text": "Added."
+    }
+  ],
+  "date": "2026-12-30",
+  "time": "09:52"
+}
