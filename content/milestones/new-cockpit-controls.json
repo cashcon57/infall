@@ -16,7 +16,7 @@
   "title": "New cockpit controls",
   "text": "The gauges, switches and buttons in the player's ship are now separate modelled parts. All twelve needles move with the ship: nine follow what the flight and ship systems report, such as speed, height, thrust and cabin air. Reactor, coolant and skin temperature are estimates for now. Some labels on the lower console are still covered by their switches and are being moved. In a test build, not in the playable version yet.",
   "system": "ships",
-  "card": "a-new-cockpit-for-your-first-ship",
+  "card": "cockpit-controls-worth-leaning-in-for",
   "where": "test",
   "mark": "better",
   "time": "04:11",
