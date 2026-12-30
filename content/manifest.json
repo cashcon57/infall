@@ -12213,6 +12213,46 @@
    ],
    "date": "2026-12-30",
    "time": "14:54"
+  },
+  {
+   "id": "no-stutter-while-moving-through-the-world",
+   "title": "No stutter while moving through the world",
+   "text": "Every system gets tested on the move: walking, running, flying low, landing. Reports list the longest frames, not only the average, and shaders and scenery are prepared before they come into view.",
+   "state": "in work",
+   "system": "play",
+   "order": 1,
+   "steps": [
+    {
+     "text": "Speed reports list the longest frames and how many there were",
+     "done": false
+    },
+    {
+     "text": "Fixed routes on foot, in flight and from orbit to landing are measured on Mac and Linux",
+     "done": false
+    },
+    {
+     "text": "No shader is built while the player moves",
+     "done": false
+    },
+    {
+     "text": "Ground, plants and people arrive in small portions",
+     "done": false
+    },
+    {
+     "text": "A change that adds long frames cannot go into the game",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-30",
+     "time": "15:42",
+     "to": "in work",
+     "text": "Added."
+    }
+   ],
+   "date": "2026-12-30",
+   "time": "15:42"
   }
  ],
  "number": [
