@@ -1,0 +1,11 @@
+{
+  "id": "clouds-are-lit-from-the-side-the-sun-is-on",
+  "title": "Clouds are lit from the side the sun is on",
+  "text": "Every point in a cloud now checks how much cloud lies between it and the sun. Tops and sunny sides are white, the far sides fall into blue shade, and in the evening the sunny sides turn gold. The view from right beside a cloud still needs work.",
+  "system": "sky",
+  "card": "volumetric-clouds-everywhere",
+  "where": "test",
+  "mark": "better",
+  "time": "00:00",
+  "date": "2026-12-30"
+}
