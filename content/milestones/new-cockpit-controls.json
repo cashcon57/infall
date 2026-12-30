@@ -1,0 +1,26 @@
+{
+  "id": "new-cockpit-controls",
+  "picture": {
+    "name": "new-cockpit-controls",
+    "widths": [
+      960,
+      1920,
+      3840
+    ],
+    "w": 3840,
+    "h": 2160
+  },
+  "kind": "engine",
+  "alt": "View over the cockpit console and the cream nose of the ship in low evening light, with round gauges left and right and the blue star globe in the middle",
+  "place": "Drouth",
+  "title": "New cockpit controls",
+  "text": "The gauges, switches and buttons in the player's ship are now separate modelled parts. All twelve needles move with the ship: nine follow what the flight and ship systems report, such as speed, height, thrust and cabin air. Reactor, coolant and skin temperature are estimates for now. Some labels on the lower console are still covered by their switches and are being moved. In a test build, not in the playable version yet.",
+  "system": "ships",
+  "card": "a-new-cockpit-for-your-first-ship",
+  "where": "test",
+  "mark": "better",
+  "time": "04:11",
+  "date": "2026-12-30",
+  "gallery": "auto",
+  "gallery_at": "2026-12-30T04:11:28.904471"
+}
