@@ -1,0 +1,40 @@
+{
+  "id": "a-ring-whose-color-shows-its-motion",
+  "title": "A ring whose color shows its motion",
+  "text": "The gas in the black hole's ring moves so fast that its color changes. The side coming towards you leans to cream and gold, the side moving away sinks to ember red. The ring stays warm and orange overall.",
+  "state": "planned",
+  "system": "sky",
+  "order": 3,
+  "steps": [
+    {
+      "text": "Shift computed from the speed of the gas",
+      "done": false
+    },
+    {
+      "text": "Several strengths side by side, from space and from the ground",
+      "done": false
+    },
+    {
+      "text": "Pick one",
+      "done": false
+    },
+    {
+      "text": "Light on the land follows",
+      "done": false
+    },
+    {
+      "text": "SDR and HDR check",
+      "done": false
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-30",
+      "time": "10:55",
+      "to": "planned",
+      "text": "Added."
+    }
+  ],
+  "date": "2026-12-30",
+  "time": "10:55"
+}
