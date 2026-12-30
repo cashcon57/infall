@@ -1,0 +1,36 @@
+{
+  "id": "a-finished-game-of-about-80-gb",
+  "title": "A finished game of about 80 GB",
+  "text": "All worlds, voices and music together should take about 80 GB on the drive, 120 GB at the very most. Every version reports its size and what made it grow.",
+  "state": "in work",
+  "system": "play",
+  "order": 2,
+  "steps": [
+    {
+      "text": "Report of the package by area",
+      "done": false
+    },
+    {
+      "text": "Duplicates and unused files out",
+      "done": false
+    },
+    {
+      "text": "Shares per area",
+      "done": false
+    },
+    {
+      "text": "Size named with every version",
+      "done": false
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-30",
+      "time": "16:05",
+      "to": "in work",
+      "text": "Added."
+    }
+  ],
+  "date": "2026-12-30",
+  "time": "16:05"
+}
