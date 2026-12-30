@@ -1,0 +1,40 @@
+{
+  "id": "motion-blur-on-whatever-moves",
+  "title": "Motion blur on whatever moves",
+  "text": "What moves fast smears a little, and only that: a swung tool, a wheel, a branch in a gust, a ship passing overhead. What stands still stays sharp. A slider sets the strength, down to off.",
+  "state": "planned",
+  "system": "effects",
+  "order": 2,
+  "steps": [
+    {
+      "text": "Film of what blurs today: people, tools, ships, plants, debris",
+      "done": false
+    },
+    {
+      "text": "Gaps closed, plants moved by the wind included",
+      "done": false
+    },
+    {
+      "text": "Slider for the strength, changes at once",
+      "done": false
+    },
+    {
+      "text": "Right at every frame rate",
+      "done": false
+    },
+    {
+      "text": "Cost measured",
+      "done": false
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-30",
+      "time": "11:09",
+      "to": "planned",
+      "text": "Added."
+    }
+  ],
+  "date": "2026-12-30",
+  "time": "11:09"
+}
