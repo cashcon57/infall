@@ -15822,6 +15822,31 @@
    "time": "12:29",
    "date": "2026-12-29",
    "gallery": "off"
+  },
+  {
+   "id": "a-window-seat-in-the-lounge",
+   "picture": {
+    "name": "a-window-seat-in-the-lounge",
+    "widths": [
+     960,
+     1920,
+     3840
+    ],
+    "w": 3840,
+    "h": 2160
+   },
+   "kind": "engine",
+   "alt": "A leather bench under a large ship window at sunset, with a folded brown blanket, a pillow and a small red book. Outside lies an orange desert with a tree. A brass clock hangs on the wall to the left.",
+   "title": "A window seat in the lounge",
+   "text": "The lounge of your ship has a bench along the big side window. It has leather cushions, drawers with brass handles, a folded wool blanket, a pillow and a logbook. Two reading lamps and a clock hang on the walls beside it. The window has rounded glass corners, a rubber seal and a wall 28 cm thick. The engine outside, the leather and the ground still need work. In the test copy, not yet in a build.",
+   "system": "ships",
+   "card": "real-detail-in-every-room-of-your-ship",
+   "where": "test",
+   "mark": "new",
+   "time": "20:10",
+   "date": "2026-12-29",
+   "gallery": "auto",
+   "gallery_at": "2026-12-29T20:10:07.273566"
   }
  ]
 }
