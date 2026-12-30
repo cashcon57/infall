@@ -1,0 +1,40 @@
+{
+  "id": "shadows-shaped-by-the-glowing-ring",
+  "title": "Shadows shaped by the glowing ring",
+  "text": "The black hole's light comes from a wide ring of glowing gas, brighter on one side. Shadows, highlights on metal and spots of light under a tree should show that shape. The land must stay as crisp and rich in contrast as it is now.",
+  "state": "planned",
+  "system": "sky",
+  "order": 3,
+  "steps": [
+    {
+      "text": "measure where in the ring the light really comes from",
+      "done": false
+    },
+    {
+      "text": "three to five lights along the ring in place of one, each with its own share and color",
+      "done": false
+    },
+    {
+      "text": "day, evening, close-up and far away, old and new",
+      "done": false
+    },
+    {
+      "text": "contrast on the ground must not drop",
+      "done": false
+    },
+    {
+      "text": "measure the cost",
+      "done": false
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-30",
+      "time": "09:59",
+      "to": "planned",
+      "text": "Added."
+    }
+  ],
+  "date": "2026-12-30",
+  "time": "09:59"
+}
