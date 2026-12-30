@@ -12168,8 +12168,8 @@
   },
   {
    "id": "a-camera-that-stays-smooth-while-the-world-works",
-   "title": "A camera that stays smooth while the world works harder",
-   "text": "Between two pictures of the world, the last one is shifted to where you are looking right now. Looking around would then stay smooth in heavy scenes. People and effects do not get faster from it, so it is no replacement for a fast game. First a comparison film decides whether it looks good enough.",
+   "title": "A steady camera when a frame comes late",
+   "text": "When a picture of the world comes late, the last one is shifted to where you are looking right now, so a short drop is not felt while looking around. It only covers drops. The game has to be fast without it, and its speed is always measured with it switched off. First a comparison film decides whether it looks good enough.",
    "state": "planned",
    "system": "play",
    "order": 2,
