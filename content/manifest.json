@@ -12013,6 +12013,48 @@
    ],
    "date": "2026-12-30",
    "time": "13:12"
+  },
+  {
+   "id": "big-crowds-and-big-fights-without-stutter",
+   "title": "Big crowds and big fights without stutter",
+   "text": "Raids, busy streets and fleet battles share the work across all the processor cores, so more things can happen at once and the picture stays smooth.",
+   "state": "planned",
+   "system": "play",
+   "order": 2,
+   "steps": [
+    {
+     "text": "Processor times shown in every speed test",
+     "done": true
+    },
+    {
+     "text": "Five heavy scenes measured on Mac and Linux",
+     "done": false
+    },
+    {
+     "text": "One plan for the cores",
+     "done": false
+    },
+    {
+     "text": "What is too slow moves to its own cores",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-30",
+     "time": "13:20",
+     "to": "planned",
+     "text": "Added."
+    },
+    {
+     "date": "2026-12-30",
+     "time": "13:20",
+     "to": "planned",
+     "text": "Done: Processor times shown in every speed test."
+    }
+   ],
+   "date": "2026-12-30",
+   "time": "13:20"
   }
  ],
  "number": [
