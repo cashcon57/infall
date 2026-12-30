@@ -11965,6 +11965,54 @@
    ],
    "date": "2026-12-30",
    "time": "12:49"
+  },
+  {
+   "id": "things-wait-where-you-put-them",
+   "title": "Things wait where you put them",
+   "text": "Set a tool down on a quiet world, fly away, come back days later, and find it exactly as it was. Unless a storm, a slide or a visitor got to it first.",
+   "state": "planned",
+   "system": "land",
+   "order": 1,
+   "steps": [
+    {
+     "text": "Anything put down comes back after a load",
+     "done": false
+    },
+    {
+     "text": "No slow creeping when you walk past",
+     "done": false
+    },
+    {
+     "text": "Falling things keep solid ground when you leave",
+     "done": false
+    },
+    {
+     "text": "Nothing is forgotten, on planets of any size",
+     "done": false
+    },
+    {
+     "text": "Things react when the ground under them changes",
+     "done": false
+    },
+    {
+     "text": "Small things rest on the ground you see",
+     "done": false
+    },
+    {
+     "text": "Wind and water move them, also while you are away",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-30",
+     "time": "13:12",
+     "to": "planned",
+     "text": "Added."
+    }
+   ],
+   "date": "2026-12-30",
+   "time": "13:12"
   }
  ],
  "number": [
