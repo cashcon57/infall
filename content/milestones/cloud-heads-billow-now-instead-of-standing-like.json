@@ -1,0 +1,26 @@
+{
+  "id": "cloud-heads-billow-now-instead-of-standing-like",
+  "time": "01:54",
+  "picture": {
+    "name": "cloud-heads-billow-now-instead-of-standing-like",
+    "widths": [
+      960,
+      1920,
+      3840
+    ],
+    "w": 3840,
+    "h": 2160
+  },
+  "kind": "engine",
+  "alt": "Wide view over a white cloud deck with rounded towers in shade on the left, blue sky and a pale horizon",
+  "place": "Drouth",
+  "title": "Cloud heads billow now instead of standing like cones",
+  "text": "The tops of Drouth's clouds are built from rounded lumps at several sizes, and the fine grain along their edges is gone. In ten blind comparisons with the version before, the new one was picked seven times. Very close up they are still too soft, and flying right beside a tower is still too slow. Both are being worked on. Not in a playable build yet.",
+  "system": "sky",
+  "card": "volumetric-clouds-everywhere",
+  "where": "test",
+  "mark": "better",
+  "date": "2026-12-30",
+  "gallery": "auto",
+  "gallery_at": "2026-12-30T01:54:46.319477"
+}
