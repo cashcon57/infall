@@ -11752,6 +11752,54 @@
    ],
    "date": "2026-12-30",
    "time": "11:34"
+  },
+  {
+   "id": "rivers-shores-and-pebbles-water-worth-a-long-loo",
+   "title": "Rivers, shores and pebbles: water worth a long look",
+   "text": "A clear creek with stones on its bed. Rivers that speed up in narrow places and turn white behind rocks. Breakers that lean, fall and run back through the sand. The first test is one creek, 30 meters long. The sea on Brine already has waves that slow down over shallow ground and return from walls.",
+   "state": "planned",
+   "system": "effects",
+   "order": 1,
+   "steps": [
+    {
+     "text": "Photos of real places beside the sea as it is today",
+     "done": false
+    },
+    {
+     "text": "One creek with small stones and three large rocks",
+     "done": false
+    },
+    {
+     "text": "Rivers that run downhill",
+     "done": false
+    },
+    {
+     "text": "White water, spray and wet stone",
+     "done": false
+    },
+    {
+     "text": "Breakers on a beach",
+     "done": false
+    },
+    {
+     "text": "Falls, rapids and mist",
+     "done": false
+    },
+    {
+     "text": "The open sea in calm and storm",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-30",
+     "time": "11:37",
+     "to": "planned",
+     "text": "Added."
+    }
+   ],
+   "date": "2026-12-30",
+   "time": "11:37"
   }
  ],
  "number": [
