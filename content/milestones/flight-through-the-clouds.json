@@ -1,0 +1,28 @@
+{
+  "id": "flight-through-the-clouds",
+  "time": "12:04",
+  "picture": {
+    "name": "flight-through-the-clouds",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1080
+  },
+  "kind": "engine",
+  "alt": "Evening clouds with the glowing ring of the black hole above them",
+  "title": "Flight through the clouds",
+  "text": "33 seconds through and over the clouds of Drouth, from evening light up to the edge of space. Recorded in the engine, with clouds at higher quality than the game can run at playing speed today. Known faults: clouds look too soft up close, and small wisps pop in and out.",
+  "system": "sky",
+  "video": {
+    "name": "flight-through-the-clouds",
+    "w": 1280,
+    "h": 720
+  },
+  "where": "test",
+  "mark": "new",
+  "date": "2026-12-30",
+  "gallery": "auto",
+  "gallery_at": "2026-12-30T12:04:57.789480"
+}
