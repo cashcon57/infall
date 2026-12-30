@@ -53,6 +53,18 @@
     {
       "text": "Short benchmark flight",
       "done": false
+    },
+    {
+      "text": "Menu opens at once and stays smooth, whatever is set",
+      "done": false
+    },
+    {
+      "text": "Settings that are far too slow go back by themselves",
+      "done": false
+    },
+    {
+      "text": "Pause keeps the last picture instead of drawing the world on",
+      "done": false
     }
   ],
   "history": [
