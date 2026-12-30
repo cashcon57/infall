@@ -16339,6 +16339,31 @@
    "date": "2026-12-30",
    "gallery": "auto",
    "gallery_at": "2026-12-30T04:11:28.904471"
+  },
+  {
+   "id": "planets-bend-around-the-black-hole",
+   "picture": {
+    "name": "planets-bend-around-the-black-hole",
+    "widths": [
+     960,
+     1920,
+     3840
+    ],
+    "w": 3840,
+    "h": 2160
+   },
+   "kind": "engine",
+   "alt": "Black hole with a tilted golden disc, surrounded by a thin pale blue ring, which is the light of a planet directly behind it",
+   "title": "Planets bend around the black hole",
+   "text": "A planet that passes behind the black hole is no longer drawn in front of it. Its light now bends around the hole: first a thin crescent, then two arcs, and a full ring when it stands exactly behind. The shape is calculated from how gravity bends light. Ships behind the hole are not bent yet. In a test build, not in the playable version yet.",
+   "system": "effects",
+   "card": "the-black-hole-bends-everything-behind-it",
+   "where": "test",
+   "mark": "new",
+   "time": "04:18",
+   "date": "2026-12-30",
+   "gallery": "auto",
+   "gallery_at": "2026-12-30T04:18:28.900048"
   }
  ]
 }
