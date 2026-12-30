@@ -1,0 +1,11 @@
+{
+  "id": "bent-worlds-behind-the-black-hole-now-cost-almos",
+  "time": "13:43",
+  "title": "Bent worlds behind the black hole now cost almost nothing",
+  "text": "When a planet passes behind the black hole, its light is bent into a ring. Drawing that ring now takes 0.5 ms of a frame instead of 18.4. The sky over the settlement is about 6 ms cheaper as well. Measured on one Mac, not in a build yet.",
+  "system": "sky",
+  "card": "the-black-hole-bends-everything-behind-it",
+  "where": "test",
+  "mark": "better",
+  "date": "2026-12-30"
+}
