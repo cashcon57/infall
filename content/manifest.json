@@ -11206,6 +11206,10 @@
     {
      "text": "Half an hour of flight through clouds without a fault",
      "done": false
+    },
+    {
+     "text": "Fixed time per frame for clouds: near ones refreshed often, far ones rarely, so they never slow the rest",
+     "done": false
     }
    ],
    "history": [
