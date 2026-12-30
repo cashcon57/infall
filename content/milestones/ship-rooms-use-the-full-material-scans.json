@@ -1,0 +1,23 @@
+{
+  "id": "ship-rooms-use-the-full-material-scans",
+  "time": "14:26",
+  "picture": {
+    "name": "ship-rooms-use-the-full-material-scans",
+    "widths": [
+      960,
+      1536
+    ],
+    "w": 1536,
+    "h": 1828
+  },
+  "kind": "engine",
+  "alt": "Close-ups of seat, vent, wall and shelf in the ship, before on the left and after on the right",
+  "title": "Ship rooms use the full material scans",
+  "text": "The 761 surface finishes in the ship's rooms used only the color of their scans. They now also use the scanned bumps, roughness and shading. Leather shows wear and metal shows fine scratches. Plain painted walls look almost the same as before. Not in the playable build yet.",
+  "system": "rooms",
+  "where": "unseen",
+  "mark": "better",
+  "date": "2026-12-30",
+  "gallery": "auto",
+  "gallery_at": "2026-12-30T14:26:10.712369"
+}
