@@ -1,0 +1,44 @@
+{
+  "id": "real-glare-and-lens-flares",
+  "title": "Real glare and lens flares",
+  "text": "Very bright things glare the way they do in an eye: a soft halo and fine rays that grow in the dark. Reflections inside glass appear only where there is glass: in the helmet visor, the cockpit dome and the photo camera, computed from a real lens.",
+  "state": "planned",
+  "system": "sky",
+  "order": 2,
+  "steps": [
+    {
+      "text": "Glare from the shape of the pupil or aperture",
+      "done": false
+    },
+    {
+      "text": "Reflections computed from a real lens for photo mode and films",
+      "done": false
+    },
+    {
+      "text": "Visor and cockpit glass",
+      "done": false
+    },
+    {
+      "text": "Strength follows exposure, never over the fine detail of the ring",
+      "done": false
+    },
+    {
+      "text": "Cost and HDR check",
+      "done": false
+    },
+    {
+      "text": "Off switch",
+      "done": false
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-30",
+      "time": "10:52",
+      "to": "planned",
+      "text": "Added."
+    }
+  ],
+  "date": "2026-12-30",
+  "time": "10:52"
+}
