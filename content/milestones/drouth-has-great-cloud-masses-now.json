@@ -1,0 +1,26 @@
+{
+  "id": "drouth-has-great-cloud-masses-now",
+  "picture": {
+    "name": "drouth-has-great-cloud-masses-now",
+    "widths": [
+      960,
+      1920,
+      3840
+    ],
+    "w": 3840,
+    "h": 2160
+  },
+  "kind": "engine",
+  "alt": "View over a wide mass of clouds in the evening, copper on the lit side and violet in the shadow, with a dark blue background and thin orange streaks of glowing gas at the right edge.",
+  "place": "Drouth",
+  "title": "Drouth has great cloud masses now",
+  "text": "The clouds over Drouth used to be small single puffs. Now one connected mass covers a whole region, with peaks up to several kilometres high, valleys between them and a torn edge, and wide open desert beside it. From the ground it is a closed ceiling with a bright rim. All of it is a real volume you can fly into. It costs about as much computing time as the old clouds. Close up they are still too soft. In the test copy, not yet in a build.",
+  "system": "land",
+  "card": "volumetric-clouds-everywhere",
+  "where": "test",
+  "mark": "better",
+  "time": "20:34",
+  "date": "2026-12-29",
+  "gallery": "auto",
+  "gallery_at": "2026-12-29T20:34:06.431318"
+}
