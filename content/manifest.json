@@ -11334,6 +11334,46 @@
    ],
    "date": "2026-12-30",
    "time": "09:59"
+  },
+  {
+   "id": "a-white-hot-inner-edge-on-the-black-hole",
+   "title": "A white-hot inner edge on the black hole",
+   "text": "The innermost gas gets far brighter than the rest of the ring and fades faster toward the outside. The gold and orange outer gas and the dark center stay. Three strengths are being compared in the game.",
+   "state": "in work",
+   "system": "sky",
+   "order": 3,
+   "steps": [
+    {
+     "text": "Compare three strengths from space and from the ground",
+     "done": false
+    },
+    {
+     "text": "Pick one",
+     "done": false
+    },
+    {
+     "text": "Clean up the bright specks where the disk crosses the ring",
+     "done": false
+    },
+    {
+     "text": "Match the light on the land",
+     "done": false
+    },
+    {
+     "text": "Check normal and HDR screens",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-30",
+     "time": "10:11",
+     "to": "in work",
+     "text": "Added."
+    }
+   ],
+   "date": "2026-12-30",
+   "time": "10:11"
   }
  ],
  "number": [
