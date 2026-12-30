@@ -1,0 +1,47 @@
+{
+  "id": "a-gray-moon-deep-in-dust",
+  "title": "A gray moon, deep in dust",
+  "text": "An airless moon with craters, low gravity and a black sky at noon. Without air nothing billows or drifts: every grain flies its own arc and falls back. Boots throw small fans, wheels throw high arcs behind them, and a ship coming down drives a flat, blinding sheet of dust to the horizon.",
+  "state": "planned",
+  "system": "land",
+  "order": 2,
+  "needs": [
+    "dust-under-ships"
+  ],
+  "steps": [
+    {
+      "text": "Dust that flies without air, tested on one boot step",
+      "done": false
+    },
+    {
+      "text": "Wheels that throw it and leave ruts",
+      "done": false
+    },
+    {
+      "text": "A landing that hides the ground and clears at once when the engines stop",
+      "done": false
+    },
+    {
+      "text": "Craters, boulders and light like on a real airless moon",
+      "done": false
+    },
+    {
+      "text": "Low gravity for walking, driving and falling",
+      "done": false
+    },
+    {
+      "text": "At most 1.5 ms per frame",
+      "done": false
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-30",
+      "time": "12:49",
+      "to": "planned",
+      "text": "Added."
+    }
+  ],
+  "date": "2026-12-30",
+  "time": "12:49"
+}
