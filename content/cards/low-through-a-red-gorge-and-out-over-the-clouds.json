@@ -1,0 +1,44 @@
+{
+  "id": "low-through-a-red-gorge-and-out-over-the-clouds",
+  "title": "Low through a red gorge and out over the clouds",
+  "text": "Between high red walls, close over a dark river, round one bend after another. Then the nose goes up, the walls fall away and the sky opens. One take, filmed in the game, in a place that can also be flown by hand.",
+  "state": "planned",
+  "system": "flight",
+  "order": 1,
+  "steps": [
+    {
+      "text": "Find or shape a gorge with good bends, wide enough to fly",
+      "done": false
+    },
+    {
+      "text": "A river with a reason to be there",
+      "done": false
+    },
+    {
+      "text": "Walls that look right from close by at speed",
+      "done": false
+    },
+    {
+      "text": "Ripples and dust from the ship",
+      "done": false
+    },
+    {
+      "text": "One take from the river to the open sky",
+      "done": false
+    },
+    {
+      "text": "The same place flyable in the game",
+      "done": false
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-30",
+      "time": "11:34",
+      "to": "planned",
+      "text": "Added."
+    }
+  ],
+  "date": "2026-12-30",
+  "time": "11:34"
+}
