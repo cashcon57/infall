@@ -1,0 +1,40 @@
+{
+  "id": "a-ship-that-flies-like-a-machine",
+  "title": "A ship that flies like a machine",
+  "text": "Flaps, rudders, nozzles and engine arms move with what the ship really does. It rolls into turns, raises its nose when slow and has weight, while flying stays easy.",
+  "state": "in work",
+  "system": "flight",
+  "order": 1,
+  "steps": [
+    {
+      "text": "surfaces that move before the ship does",
+      "done": false
+    },
+    {
+      "text": "nozzles and engine arms from real thrust",
+      "done": false
+    },
+    {
+      "text": "banking, weight and attitude",
+      "done": false
+    },
+    {
+      "text": "control check on the pad",
+      "done": false
+    },
+    {
+      "text": "flown and filmed",
+      "done": false
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-29",
+      "time": "23:53",
+      "to": "in work",
+      "text": "Added."
+    }
+  ],
+  "date": "2026-12-29",
+  "time": "23:53"
+}

@@ -1,0 +1,44 @@
+{
+  "id": "rain-that-leaves-the-ground-wet",
+  "title": "Rain that leaves the ground wet",
+  "text": "Every place keeps track of its own water. Rain darkens stone, fills hollows on rock and trodden ground, turns dust to mud and dries again, shaded spots last. Later the same count makes snow, ice and thaw.",
+  "state": "in work",
+  "system": "effects",
+  "order": 2,
+  "steps": [
+    {
+      "text": "A water count for every place",
+      "done": false
+    },
+    {
+      "text": "Wet surfaces that dry again",
+      "done": false
+    },
+    {
+      "text": "Rain in the air, stopped by roofs",
+      "done": false
+    },
+    {
+      "text": "Puddles only where they belong",
+      "done": false
+    },
+    {
+      "text": "Wind at the ground from the weather map",
+      "done": false
+    },
+    {
+      "text": "Mud, snow and ice",
+      "done": false
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-30",
+      "time": "00:34",
+      "to": "in work",
+      "text": "Added."
+    }
+  ],
+  "date": "2026-12-30",
+  "time": "00:34"
+}

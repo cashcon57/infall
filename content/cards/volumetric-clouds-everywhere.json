@@ -39,6 +39,18 @@
     {
       "text": "Clouds gather in fronts, streets and storm groups, with wide open gaps between them",
       "done": false
+    },
+    {
+      "text": "Great connected masses with towers, valleys and shadows, seen from orbit",
+      "done": true
+    },
+    {
+      "text": "Worlds seen from space: real volumes instead of a painted ball as soon as they are large in view",
+      "done": false
+    },
+    {
+      "text": "Very far away: a surface made from the clouds of that moment, with no visible change",
+      "done": false
     }
   ],
   "history": [
@@ -83,10 +95,16 @@
       "time": "10:32",
       "to": "in work",
       "text": "Done: New clouds over the first world."
+    },
+    {
+      "date": "2026-12-29",
+      "time": "20:33",
+      "to": "in work",
+      "text": "Done: Great connected masses with towers, valleys and shadows, seen from orbit."
     }
   ],
   "date": "2026-12-29",
-  "time": "10:32",
+  "time": "20:33",
   "picture": {
     "name": "volumetric-clouds-everywhere",
     "widths": [

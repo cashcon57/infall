@@ -1,0 +1,62 @@
+{
+  "id": "cockpit-controls-worth-leaning-in-for",
+  "title": "Cockpit controls worth leaning in for",
+  "text": "Every button, switch, dial and gauge in the cockpit gets the same care as the new star globe: sharp at arm's length, real materials, readable markings, glass over the gauges, and needles and lamps that show what the ship is really doing.",
+  "state": "in work",
+  "system": "ships",
+  "order": 1,
+  "steps": [
+    {
+      "text": "Close-up pictures of every panel, weak spots listed",
+      "done": true
+    },
+    {
+      "text": "Switches and buttons modelled and lit up close",
+      "done": true
+    },
+    {
+      "text": "Gauges with real glass, sharp print and needles that move with the ship",
+      "done": true
+    },
+    {
+      "text": "Every label readable and saying something true",
+      "done": false
+    },
+    {
+      "text": "Star chart lines dimmer towards the far side",
+      "done": false
+    },
+    {
+      "text": "Old and new pictures of each panel",
+      "done": false
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-29",
+      "time": "22:41",
+      "to": "in work",
+      "text": "Added."
+    },
+    {
+      "date": "2026-12-29",
+      "time": "22:47",
+      "to": "in work",
+      "text": "Done: Close-up pictures of every panel, weak spots listed."
+    },
+    {
+      "date": "2026-12-30",
+      "time": "04:13",
+      "to": "in work",
+      "text": "Done: Switches and buttons modelled and lit up close."
+    },
+    {
+      "date": "2026-12-30",
+      "time": "04:13",
+      "to": "in work",
+      "text": "Done: Gauges with real glass, sharp print and needles that move with the ship."
+    }
+  ],
+  "date": "2026-12-30",
+  "time": "04:13"
+}

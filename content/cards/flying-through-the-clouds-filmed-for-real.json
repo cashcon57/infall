@@ -1,0 +1,44 @@
+{
+  "id": "flying-through-the-clouds-filmed-for-real",
+  "title": "Flying through the clouds, filmed for real",
+  "text": "The ship flies on its real controls through and between the big clouds, and cameras follow it: behind, on the wing, before the bow, and one that it races past. For pictures and films, and to see how clouds look from inside.",
+  "state": "in work",
+  "system": "flight",
+  "order": 1,
+  "steps": [
+    {
+      "text": "the robot pilot flies a course",
+      "done": false
+    },
+    {
+      "text": "five cameras",
+      "done": false
+    },
+    {
+      "text": "pictures inside and beside clouds with every cloud version",
+      "done": false
+    },
+    {
+      "text": "engine light and trails checked in the air",
+      "done": false
+    },
+    {
+      "text": "action pictures and a short film on the site",
+      "done": false
+    },
+    {
+      "text": "shimmering hot air behind the engines",
+      "done": false
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-29",
+      "time": "23:44",
+      "to": "in work",
+      "text": "Added."
+    }
+  ],
+  "date": "2026-12-29",
+  "time": "23:44"
+}

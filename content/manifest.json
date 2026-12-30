@@ -10082,108 +10082,6 @@
    "time": "09:18"
   },
   {
-   "id": "volumetric-clouds-everywhere",
-   "title": "Volumetric clouds everywhere",
-   "text": "On every world with air, clouds will be real volumes that you can fly into, through and out of at the top. They cast shadows on land and sea and show up in the water's reflection. The engine's own clouds cost about 11 ms per frame in our measurement, which is far too much. The new ones may cost 3.5 ms in total.",
-   "state": "in work",
-   "system": "sky",
-   "order": 1,
-   "kind": "engine",
-   "alt": "View from high above a blue-green sea, with cloud towers along the horizon and the black hole with its orange disc above, mirrored in the water",
-   "steps": [
-    {
-     "text": "Cost of the engine's own clouds measured",
-     "done": true
-    },
-    {
-     "text": "New clouds over the first world",
-     "done": true
-    },
-    {
-     "text": "Shadows on land and sea, and the mirror in the water",
-     "done": false
-    },
-    {
-     "text": "Flying in and out of them",
-     "done": false
-    },
-    {
-     "text": "At most 3.5 ms per frame in total, 2 ms in Fast",
-     "done": false
-    },
-    {
-     "text": "Clouds with real depth when seen from orbit",
-     "done": false
-    },
-    {
-     "text": "Uneven, frayed undersides at different heights",
-     "done": false
-    },
-    {
-     "text": "Clouds gather in fronts, streets and storm groups, with wide open gaps between them",
-     "done": false
-    }
-   ],
-   "history": [
-    {
-     "date": "2026-12-23",
-     "time": "09:40",
-     "to": "planned",
-     "text": "Added."
-    },
-    {
-     "date": "2026-12-23",
-     "time": "10:02",
-     "to": "in work",
-     "text": "Work started."
-    },
-    {
-     "date": "2026-12-23",
-     "time": "11:31",
-     "to": "in work",
-     "text": "Done: Cost of the engine's own clouds measured."
-    },
-    {
-     "date": "2026-12-23",
-     "time": "11:35",
-     "to": "in work",
-     "text": "Done: New clouds over the first world."
-    },
-    {
-     "date": "2026-12-23",
-     "time": "11:35",
-     "to": "testing",
-     "text": "First volume clouds seen in the engine, over the ocean world."
-    },
-    {
-     "date": "2026-12-29",
-     "time": "09:26",
-     "to": "in work",
-     "text": "Seen from a few miles up the clouds still look like a flat picture. They become real volumes from the ground up to orbit."
-    },
-    {
-     "date": "2026-12-29",
-     "time": "10:32",
-     "to": "in work",
-     "text": "Done: New clouds over the first world."
-    }
-   ],
-   "date": "2026-12-29",
-   "time": "10:32",
-   "picture": {
-    "name": "volumetric-clouds-everywhere",
-    "widths": [
-     960,
-     1920
-    ],
-    "w": 1920,
-    "h": 1200
-   },
-   "look": "57c57a45bb7b",
-   "shown": "2026-12-23",
-   "shown_time": "11:35"
-  },
-  {
    "id": "glass-that-bends-light",
    "title": "Glass, water and ice that bend light",
    "text": "Everything one can see through bends light as the real thing does: windows, visors, bottles and lamps, every sea, puddle and drink, ice and clear crystals. What lies behind is moved and tinted, and the surface mirrors what stands around it.",
@@ -10355,6 +10253,10 @@
     },
     {
      "text": "A check for every new material",
+     "done": false
+    },
+    {
+     "text": "Rivet gun: real metal, worn enamel over primer, tool marks",
      "done": false
     }
    ],
@@ -10786,6 +10688,496 @@
    ],
    "date": "2026-12-29",
    "time": "12:30"
+  },
+  {
+   "id": "rivet-gun-a-complete-overhaul",
+   "title": "Rivet gun: a complete overhaul",
+   "text": "The rivet gun gets a completely new model: every part has a reason, real materials, sharp up close. Its shape is under review too: today it is short and stubby, so it will either lose the extra handle or become longer.",
+   "state": "planned",
+   "system": "combat",
+   "order": 3,
+   "steps": [
+    {
+     "text": "Look at real rivet tools and at what exists in the open",
+     "done": false
+    },
+    {
+     "text": "Model with real edges, joints and fasteners",
+     "done": false
+    },
+    {
+     "text": "Materials with measured values",
+     "done": false
+    },
+    {
+     "text": "In the hands, first person and film",
+     "done": false
+    },
+    {
+     "text": "Compared with the old one",
+     "done": false
+    },
+    {
+     "text": "Shape: longer body, or short without the extra handle, judged side by side in his hands",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-29",
+     "time": "16:43",
+     "to": "planned",
+     "text": "Added."
+    }
+   ],
+   "date": "2026-12-29",
+   "time": "16:43"
+  },
+  {
+   "id": "volumetric-clouds-everywhere",
+   "title": "Volumetric clouds everywhere",
+   "text": "On every world with air, clouds will be real volumes that you can fly into, through and out of at the top. They cast shadows on land and sea and show up in the water's reflection. The engine's own clouds cost about 11 ms per frame in our measurement, which is far too much. The new ones may cost 3.5 ms in total.",
+   "state": "in work",
+   "system": "sky",
+   "order": 1,
+   "kind": "engine",
+   "alt": "View from high above a blue-green sea, with cloud towers along the horizon and the black hole with its orange disc above, mirrored in the water",
+   "steps": [
+    {
+     "text": "Cost of the engine's own clouds measured",
+     "done": true
+    },
+    {
+     "text": "New clouds over the first world",
+     "done": true
+    },
+    {
+     "text": "Shadows on land and sea, and the mirror in the water",
+     "done": false
+    },
+    {
+     "text": "Flying in and out of them",
+     "done": false
+    },
+    {
+     "text": "At most 3.5 ms per frame in total, 2 ms in Fast",
+     "done": false
+    },
+    {
+     "text": "Clouds with real depth when seen from orbit",
+     "done": false
+    },
+    {
+     "text": "Uneven, frayed undersides at different heights",
+     "done": false
+    },
+    {
+     "text": "Clouds gather in fronts, streets and storm groups, with wide open gaps between them",
+     "done": false
+    },
+    {
+     "text": "Great connected masses with towers, valleys and shadows, seen from orbit",
+     "done": true
+    },
+    {
+     "text": "Worlds seen from space: real volumes instead of a painted ball as soon as they are large in view",
+     "done": false
+    },
+    {
+     "text": "Very far away: a surface made from the clouds of that moment, with no visible change",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-23",
+     "time": "09:40",
+     "to": "planned",
+     "text": "Added."
+    },
+    {
+     "date": "2026-12-23",
+     "time": "10:02",
+     "to": "in work",
+     "text": "Work started."
+    },
+    {
+     "date": "2026-12-23",
+     "time": "11:31",
+     "to": "in work",
+     "text": "Done: Cost of the engine's own clouds measured."
+    },
+    {
+     "date": "2026-12-23",
+     "time": "11:35",
+     "to": "in work",
+     "text": "Done: New clouds over the first world."
+    },
+    {
+     "date": "2026-12-23",
+     "time": "11:35",
+     "to": "testing",
+     "text": "First volume clouds seen in the engine, over the ocean world."
+    },
+    {
+     "date": "2026-12-29",
+     "time": "09:26",
+     "to": "in work",
+     "text": "Seen from a few miles up the clouds still look like a flat picture. They become real volumes from the ground up to orbit."
+    },
+    {
+     "date": "2026-12-29",
+     "time": "10:32",
+     "to": "in work",
+     "text": "Done: New clouds over the first world."
+    },
+    {
+     "date": "2026-12-29",
+     "time": "20:33",
+     "to": "in work",
+     "text": "Done: Great connected masses with towers, valleys and shadows, seen from orbit."
+    }
+   ],
+   "date": "2026-12-29",
+   "time": "20:33",
+   "picture": {
+    "name": "volumetric-clouds-everywhere",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1200
+   },
+   "look": "57c57a45bb7b",
+   "shown": "2026-12-23",
+   "shown_time": "11:35"
+  },
+  {
+   "id": "ground-that-holds-up-from-above",
+   "title": "Ground that holds up from above",
+   "text": "The desert around the settlement looks flat and painted when you see it from ten to a hundred meters up. It gets real bumps, gullies and drifts at the sizes that are missing, stones of every size between a fist and a boulder, and plants that stand in groups where water collects.",
+   "state": "in work",
+   "system": "land",
+   "order": 1,
+   "steps": [
+    {
+     "text": "find out what is shape, material and light",
+     "done": false
+    },
+    {
+     "text": "real relief between one and sixty meters",
+     "done": false
+    },
+    {
+     "text": "stones of every size",
+     "done": false
+    },
+    {
+     "text": "plants in groups with litter around them",
+     "done": false
+    },
+    {
+     "text": "ground colors that follow the relief instead of painted patches",
+     "done": false
+    },
+    {
+     "text": "pictures old and new at noon and evening, speed measured",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-29",
+     "time": "23:13",
+     "to": "in work",
+     "text": "Added."
+    }
+   ],
+   "date": "2026-12-29",
+   "time": "23:13"
+  },
+  {
+   "id": "flying-through-the-clouds-filmed-for-real",
+   "title": "Flying through the clouds, filmed for real",
+   "text": "The ship flies on its real controls through and between the big clouds, and cameras follow it: behind, on the wing, before the bow, and one that it races past. For pictures and films, and to see how clouds look from inside.",
+   "state": "in work",
+   "system": "flight",
+   "order": 1,
+   "steps": [
+    {
+     "text": "the robot pilot flies a course",
+     "done": false
+    },
+    {
+     "text": "five cameras",
+     "done": false
+    },
+    {
+     "text": "pictures inside and beside clouds with every cloud version",
+     "done": false
+    },
+    {
+     "text": "engine light and trails checked in the air",
+     "done": false
+    },
+    {
+     "text": "action pictures and a short film on the site",
+     "done": false
+    },
+    {
+     "text": "shimmering hot air behind the engines",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-29",
+     "time": "23:44",
+     "to": "in work",
+     "text": "Added."
+    }
+   ],
+   "date": "2026-12-29",
+   "time": "23:44"
+  },
+  {
+   "id": "a-ship-that-flies-like-a-machine",
+   "title": "A ship that flies like a machine",
+   "text": "Flaps, rudders, nozzles and engine arms move with what the ship really does. It rolls into turns, raises its nose when slow and has weight, while flying stays easy.",
+   "state": "in work",
+   "system": "flight",
+   "order": 1,
+   "steps": [
+    {
+     "text": "surfaces that move before the ship does",
+     "done": false
+    },
+    {
+     "text": "nozzles and engine arms from real thrust",
+     "done": false
+    },
+    {
+     "text": "banking, weight and attitude",
+     "done": false
+    },
+    {
+     "text": "control check on the pad",
+     "done": false
+    },
+    {
+     "text": "flown and filmed",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-29",
+     "time": "23:53",
+     "to": "in work",
+     "text": "Added."
+    }
+   ],
+   "date": "2026-12-29",
+   "time": "23:53"
+  },
+  {
+   "id": "weather-that-lives-on-a-whole-planet",
+   "title": "Weather that lives on a whole planet",
+   "text": "Storms are born, travel, rain out and fade on every world with air. A storm takes about an hour to pass over you, and the clouds, rain, wind and lightning all come from the same map.",
+   "state": "in work",
+   "system": "effects",
+   "order": 2,
+   "steps": [
+    {
+     "text": "one small weather map per planet",
+     "done": false
+    },
+    {
+     "text": "clouds read it",
+     "done": false
+    },
+    {
+     "text": "rain, wind and lightning read it",
+     "done": false
+    },
+    {
+     "text": "seen from orbit and from the ground",
+     "done": false
+    },
+    {
+     "text": "measured",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-29",
+     "time": "23:53",
+     "to": "planned",
+     "text": "Added."
+    },
+    {
+     "date": "2026-12-30",
+     "time": "00:21",
+     "to": "in work",
+     "text": "Started: a small weather map per planet that runs next to the game."
+    }
+   ],
+   "date": "2026-12-30",
+   "time": "00:21"
+  },
+  {
+   "id": "rain-that-leaves-the-ground-wet",
+   "title": "Rain that leaves the ground wet",
+   "text": "Every place keeps track of its own water. Rain darkens stone, fills hollows on rock and trodden ground, turns dust to mud and dries again, shaded spots last. Later the same count makes snow, ice and thaw.",
+   "state": "in work",
+   "system": "effects",
+   "order": 2,
+   "steps": [
+    {
+     "text": "A water count for every place",
+     "done": false
+    },
+    {
+     "text": "Wet surfaces that dry again",
+     "done": false
+    },
+    {
+     "text": "Rain in the air, stopped by roofs",
+     "done": false
+    },
+    {
+     "text": "Puddles only where they belong",
+     "done": false
+    },
+    {
+     "text": "Wind at the ground from the weather map",
+     "done": false
+    },
+    {
+     "text": "Mud, snow and ice",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-30",
+     "time": "00:34",
+     "to": "in work",
+     "text": "Added."
+    }
+   ],
+   "date": "2026-12-30",
+   "time": "00:34"
+  },
+  {
+   "id": "the-black-hole-bends-everything-behind-it",
+   "title": "The black hole bends everything behind it",
+   "text": "Its glowing disc and the stars are already bent the way real light would be, stronger the closer it passes. Next: worlds and ships behind it get bent too, and the warped ring of stars around it becomes easier to see.",
+   "state": "in work",
+   "system": "effects",
+   "order": 2,
+   "steps": [
+    {
+     "text": "look at it from near and far",
+     "done": false
+    },
+    {
+     "text": "worlds and ships behind it drawn along bent light",
+     "done": false
+    },
+    {
+     "text": "the ring of bent stars clearly visible",
+     "done": false
+    },
+    {
+     "text": "the finest rings close to the edge kept sharp",
+     "done": false
+    },
+    {
+     "text": "measured",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-30",
+     "time": "00:09",
+     "to": "planned",
+     "text": "Added."
+    },
+    {
+     "date": "2026-12-30",
+     "time": "04:03",
+     "to": "in work",
+     "text": "Planets that pass behind the black hole now stretch into arcs and a full ring. Seen running in the game; cost and close-ups are next."
+    }
+   ],
+   "date": "2026-12-30",
+   "time": "04:03"
+  },
+  {
+   "id": "cockpit-controls-worth-leaning-in-for",
+   "title": "Cockpit controls worth leaning in for",
+   "text": "Every button, switch, dial and gauge in the cockpit gets the same care as the new star globe: sharp at arm's length, real materials, readable markings, glass over the gauges, and needles and lamps that show what the ship is really doing.",
+   "state": "in work",
+   "system": "ships",
+   "order": 1,
+   "steps": [
+    {
+     "text": "Close-up pictures of every panel, weak spots listed",
+     "done": true
+    },
+    {
+     "text": "Switches and buttons modelled and lit up close",
+     "done": true
+    },
+    {
+     "text": "Gauges with real glass, sharp print and needles that move with the ship",
+     "done": true
+    },
+    {
+     "text": "Every label readable and saying something true",
+     "done": false
+    },
+    {
+     "text": "Star chart lines dimmer towards the far side",
+     "done": false
+    },
+    {
+     "text": "Old and new pictures of each panel",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-29",
+     "time": "22:41",
+     "to": "in work",
+     "text": "Added."
+    },
+    {
+     "date": "2026-12-29",
+     "time": "22:47",
+     "to": "in work",
+     "text": "Done: Close-up pictures of every panel, weak spots listed."
+    },
+    {
+     "date": "2026-12-30",
+     "time": "04:13",
+     "to": "in work",
+     "text": "Done: Switches and buttons modelled and lit up close."
+    },
+    {
+     "date": "2026-12-30",
+     "time": "04:13",
+     "to": "in work",
+     "text": "Done: Gauges with real glass, sharp print and needles that move with the ship."
+    }
+   ],
+   "date": "2026-12-30",
+   "time": "04:13"
   }
  ],
  "number": [

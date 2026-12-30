@@ -1,0 +1,44 @@
+{
+  "id": "rivet-gun-a-complete-overhaul",
+  "title": "Rivet gun: a complete overhaul",
+  "text": "The rivet gun gets a completely new model: every part has a reason, real materials, sharp up close. Its shape is under review too: today it is short and stubby, so it will either lose the extra handle or become longer.",
+  "state": "planned",
+  "system": "combat",
+  "order": 3,
+  "steps": [
+    {
+      "text": "Look at real rivet tools and at what exists in the open",
+      "done": false
+    },
+    {
+      "text": "Model with real edges, joints and fasteners",
+      "done": false
+    },
+    {
+      "text": "Materials with measured values",
+      "done": false
+    },
+    {
+      "text": "In the hands, first person and film",
+      "done": false
+    },
+    {
+      "text": "Compared with the old one",
+      "done": false
+    },
+    {
+      "text": "Shape: longer body, or short without the extra handle, judged side by side in his hands",
+      "done": false
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-29",
+      "time": "16:43",
+      "to": "planned",
+      "text": "Added."
+    }
+  ],
+  "date": "2026-12-29",
+  "time": "16:43"
+}

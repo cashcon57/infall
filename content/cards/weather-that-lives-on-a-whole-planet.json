@@ -1,0 +1,46 @@
+{
+  "id": "weather-that-lives-on-a-whole-planet",
+  "title": "Weather that lives on a whole planet",
+  "text": "Storms are born, travel, rain out and fade on every world with air. A storm takes about an hour to pass over you, and the clouds, rain, wind and lightning all come from the same map.",
+  "state": "in work",
+  "system": "effects",
+  "order": 2,
+  "steps": [
+    {
+      "text": "one small weather map per planet",
+      "done": false
+    },
+    {
+      "text": "clouds read it",
+      "done": false
+    },
+    {
+      "text": "rain, wind and lightning read it",
+      "done": false
+    },
+    {
+      "text": "seen from orbit and from the ground",
+      "done": false
+    },
+    {
+      "text": "measured",
+      "done": false
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-29",
+      "time": "23:53",
+      "to": "planned",
+      "text": "Added."
+    },
+    {
+      "date": "2026-12-30",
+      "time": "00:21",
+      "to": "in work",
+      "text": "Started: a small weather map per planet that runs next to the game."
+    }
+  ],
+  "date": "2026-12-30",
+  "time": "00:21"
+}

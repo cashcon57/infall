@@ -1,0 +1,44 @@
+{
+  "id": "ground-that-holds-up-from-above",
+  "title": "Ground that holds up from above",
+  "text": "The desert around the settlement looks flat and painted when you see it from ten to a hundred meters up. It gets real bumps, gullies and drifts at the sizes that are missing, stones of every size between a fist and a boulder, and plants that stand in groups where water collects.",
+  "state": "in work",
+  "system": "land",
+  "order": 1,
+  "steps": [
+    {
+      "text": "find out what is shape, material and light",
+      "done": false
+    },
+    {
+      "text": "real relief between one and sixty meters",
+      "done": false
+    },
+    {
+      "text": "stones of every size",
+      "done": false
+    },
+    {
+      "text": "plants in groups with litter around them",
+      "done": false
+    },
+    {
+      "text": "ground colors that follow the relief instead of painted patches",
+      "done": false
+    },
+    {
+      "text": "pictures old and new at noon and evening, speed measured",
+      "done": false
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-29",
+      "time": "23:13",
+      "to": "in work",
+      "text": "Added."
+    }
+  ],
+  "date": "2026-12-29",
+  "time": "23:13"
+}
