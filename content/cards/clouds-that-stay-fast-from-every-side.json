@@ -1,7 +1,7 @@
 {
   "id": "clouds-that-stay-fast-from-every-side",
   "title": "Clouds that stay fast from every side",
-  "text": "Clouds cost too much when you fly right beside a tower. We built our own way of drawing them and compared both in a film: the engine's clouds are calmer in motion, ours popped at the edges. So the engine's stay, and the work goes into making them cheaper without changing how they look.",
+  "text": "Clouds cost too much when you fly right beside a tower. We built our own way of drawing them and compared both in a film. The engine's clouds are calmer in motion, so they stay on Linux and Windows. On the Mac ours are four to six times faster, so they are used there while we cure the pieces that pop at their edges. Making both cheaper goes on.",
   "state": "in work",
   "system": "sky",
   "order": 1,
