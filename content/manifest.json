@@ -11092,56 +11092,6 @@
    "time": "00:34"
   },
   {
-   "id": "the-black-hole-bends-everything-behind-it",
-   "title": "The black hole bends everything behind it",
-   "text": "Its glowing disc and the stars are already bent the way real light would be, stronger the closer it passes. Next: worlds and ships behind it get bent too, and the warped ring of stars around it becomes easier to see.",
-   "state": "in work",
-   "system": "effects",
-   "order": 2,
-   "steps": [
-    {
-     "text": "look at it from near and far",
-     "done": false
-    },
-    {
-     "text": "worlds and ships behind it drawn along bent light",
-     "done": false
-    },
-    {
-     "text": "the ring of bent stars clearly visible",
-     "done": false
-    },
-    {
-     "text": "the finest rings close to the edge kept sharp",
-     "done": false
-    },
-    {
-     "text": "measured",
-     "done": false
-    },
-    {
-     "text": "A bent world still shows its own land, clouds and ice",
-     "done": false
-    }
-   ],
-   "history": [
-    {
-     "date": "2026-12-30",
-     "time": "00:09",
-     "to": "planned",
-     "text": "Added."
-    },
-    {
-     "date": "2026-12-30",
-     "time": "04:03",
-     "to": "in work",
-     "text": "Planets that pass behind the black hole now stretch into arcs and a full ring. Seen running in the game; cost and close-ups are next."
-    }
-   ],
-   "date": "2026-12-30",
-   "time": "04:03"
-  },
-  {
    "id": "cockpit-controls-worth-leaning-in-for",
    "title": "Cockpit controls worth leaning in for",
    "text": "Every button, switch, dial and gauge in the cockpit gets the same care as the new star globe: sharp at arm's length, real materials, readable markings, glass over the gauges, and needles and lamps that show what the ship is really doing.",
@@ -12099,6 +12049,62 @@
    ],
    "date": "2026-12-30",
    "time": "13:52"
+  },
+  {
+   "id": "the-black-hole-bends-everything-behind-it",
+   "title": "The black hole bends everything behind it",
+   "text": "Its glowing disc and the stars are already bent the way real light would be, stronger the closer it passes. Next: worlds and ships behind it get bent too, and the warped ring of stars around it becomes easier to see.",
+   "state": "in work",
+   "system": "effects",
+   "order": 2,
+   "steps": [
+    {
+     "text": "look at it from near and far",
+     "done": false
+    },
+    {
+     "text": "worlds and ships behind it drawn along bent light",
+     "done": false
+    },
+    {
+     "text": "the ring of bent stars clearly visible",
+     "done": false
+    },
+    {
+     "text": "the finest rings close to the edge kept sharp",
+     "done": false
+    },
+    {
+     "text": "measured",
+     "done": false
+    },
+    {
+     "text": "A bent world still shows its own land, clouds and ice",
+     "done": true
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-30",
+     "time": "00:09",
+     "to": "planned",
+     "text": "Added."
+    },
+    {
+     "date": "2026-12-30",
+     "time": "04:03",
+     "to": "in work",
+     "text": "Planets that pass behind the black hole now stretch into arcs and a full ring. Seen running in the game; cost and close-ups are next."
+    },
+    {
+     "date": "2026-12-30",
+     "time": "13:56",
+     "to": "in work",
+     "text": "Done: A bent world still shows its own land, clouds and ice."
+    }
+   ],
+   "date": "2026-12-30",
+   "time": "13:56"
   }
  ],
  "number": [

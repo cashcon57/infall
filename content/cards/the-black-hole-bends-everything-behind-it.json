@@ -28,7 +28,7 @@
     },
     {
       "text": "A bent world still shows its own land, clouds and ice",
-      "done": false
+      "done": true
     }
   ],
   "history": [
@@ -43,8 +43,14 @@
       "time": "04:03",
       "to": "in work",
       "text": "Planets that pass behind the black hole now stretch into arcs and a full ring. Seen running in the game; cost and close-ups are next."
+    },
+    {
+      "date": "2026-12-30",
+      "time": "13:56",
+      "to": "in work",
+      "text": "Done: A bent world still shows its own land, clouds and ice."
     }
   ],
   "date": "2026-12-30",
-  "time": "04:03"
+  "time": "13:56"
 }
