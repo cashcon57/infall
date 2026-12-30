@@ -1,0 +1,40 @@
+{
+  "id": "canyon-walls-and-buttes-of-real-layered-rock",
+  "title": "Canyon walls and buttes of real layered rock",
+  "text": "The sides of Drouth's canyons and buttes get a scan of a real layered cliff, with the layers lying level. Close up you see single beds and cracks, from far away the bands of the whole wall.",
+  "state": "in work",
+  "system": "land",
+  "order": 1,
+  "steps": [
+    {
+      "text": "Scan on the canyon walls",
+      "done": false
+    },
+    {
+      "text": "Same scan close up on the buttes",
+      "done": false
+    },
+    {
+      "text": "Layers run on from wall to butte",
+      "done": false
+    },
+    {
+      "text": "Checked near, far and in low sun",
+      "done": false
+    },
+    {
+      "text": "In the game",
+      "done": false
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-30",
+      "time": "14:23",
+      "to": "in work",
+      "text": "Added."
+    }
+  ],
+  "date": "2026-12-30",
+  "time": "14:23"
+}
