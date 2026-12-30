@@ -49,6 +49,10 @@
     {
       "text": "From orbit the engine's own clouds take over without a visible change",
       "done": false
+    },
+    {
+      "text": "Cloud quality as a setting: 4,096, 2,048 or 1,400 samples along a ray, without grain in motion",
+      "done": false
     }
   ],
   "history": [
