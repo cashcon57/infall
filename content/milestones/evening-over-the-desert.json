@@ -1,0 +1,26 @@
+{
+  "id": "evening-over-the-desert",
+  "time": "07:06",
+  "picture": {
+    "name": "evening-over-the-desert",
+    "widths": [
+      960,
+      1920,
+      3484
+    ],
+    "w": 3484,
+    "h": 1960
+  },
+  "kind": "engine",
+  "alt": "Evening above a desert planet: a mountain of clouds on the right, dusty hills below, the golden disk of the black hole in a blue and rose sky",
+  "place": "Drouth",
+  "title": "Evening over the desert",
+  "text": "The evening sky of Drouth used to turn a flat purple. It now goes from blue-green overhead to rose at the horizon, the disk of the black hole stays golden through the air, and the land below keeps its own colour. Daylight is unchanged.",
+  "system": "sky",
+  "card": "volumetric-clouds-everywhere",
+  "where": "test",
+  "mark": "better",
+  "date": "2026-12-30",
+  "gallery": "auto",
+  "gallery_at": "2026-12-30T07:06:01.506025"
+}
