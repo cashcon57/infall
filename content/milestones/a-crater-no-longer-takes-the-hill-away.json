@@ -1,0 +1,23 @@
+{
+  "id": "a-crater-no-longer-takes-the-hill-away",
+  "time": "14:41",
+  "picture": {
+    "name": "a-crater-no-longer-takes-the-hill-away",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 2160
+  },
+  "kind": "engine",
+  "alt": "Before: the player stands below a broken landscape. After: the same place with a dune, a wreck and a cliff",
+  "title": "A crater no longer takes the hill away",
+  "text": "Every crater or ditch switched off the rocky hills up to 60 metres around it. At one wreck a furrow one metre deep lowered the ground by 13.5 metres, while the picture still showed the old hill, so the player stood underneath it. Digging now only cuts into the ground it meets, and the ground that is drawn is the ground that is walked on. A new test checks both. It comes with the next version.",
+  "system": "land",
+  "where": "test",
+  "mark": "fixed",
+  "date": "2026-12-31",
+  "gallery": "auto",
+  "gallery_at": "2026-12-31T14:41:28.414290"
+}
