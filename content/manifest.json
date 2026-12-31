@@ -17658,6 +17658,30 @@
    "gallery_at": "2026-12-30T19:55:36.955603"
   },
   {
+   "id": "canyon-walls-from-scanned-cliffs",
+   "picture": {
+    "name": "canyon-walls-from-scanned-cliffs",
+    "widths": [
+     960,
+     1920,
+     3024
+    ],
+    "w": 3024,
+    "h": 1790
+   },
+   "kind": "engine",
+   "alt": "Canyon wall before and after, with scanned cliffs",
+   "title": "Canyon walls from scanned cliffs",
+   "text": "Steep walls are now covered with scanned cliff pieces, so shape and texture belong together. Dust, layers and dark varnish follow the real shape of the rock. Known faults: gaps between some pieces and a sandfall that starts in the wrong place.",
+   "system": "land",
+   "where": "test",
+   "mark": "better",
+   "time": "19:55",
+   "date": "2026-12-30",
+   "gallery": "auto",
+   "gallery_at": "2026-12-30T19:55:55.189487"
+  },
+  {
    "id": "desert-ground-closer-to-the-photographed-scan",
    "picture": {
     "name": "desert-ground-closer-to-the-photographed-scan",
