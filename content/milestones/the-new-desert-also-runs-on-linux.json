@@ -1,0 +1,23 @@
+{
+  "id": "the-new-desert-also-runs-on-linux",
+  "picture": {
+    "name": "the-new-desert-also-runs-on-linux",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1080
+  },
+  "kind": "engine",
+  "alt": "A person with air tanks looks at a white ship and a large wreck below red cliffs, drawn on Linux",
+  "title": "The new desert also runs on Linux",
+  "text": "The new desert ground, the scanned canyon cliffs and the footprints now draw on Linux as well as on the Mac. Known faults: the shadow under the parked ship is too weak, and the first start takes too long because all the stones load at once.",
+  "system": "land",
+  "where": "test",
+  "mark": "new",
+  "time": "01:10",
+  "date": "2026-12-31",
+  "gallery": "auto",
+  "gallery_at": "2026-12-31T01:10:59.365977"
+}
