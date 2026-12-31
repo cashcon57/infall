@@ -17815,6 +17815,31 @@
    "mark": "fixed",
    "time": "21:57",
    "date": "2026-12-30"
+  },
+  {
+   "id": "white-dots-inside-clouds-are-gone",
+   "picture": {
+    "name": "white-dots-inside-clouds-are-gone",
+    "widths": [
+     960,
+     1920,
+     3224
+    ],
+    "w": 3224,
+    "h": 951
+   },
+   "kind": "engine",
+   "alt": "Two frames from inside a dark cloud: the old one crossed by lines of white dots, the new one clean",
+   "title": "White dots inside clouds are gone",
+   "text": "Flying through dense cloud, lines of small white dots flashed up every few frames. Some cloud rays started exactly at the camera, which left holes in the picture. Rays now start two meters ahead. The same frame of the same flight, before and after. Still open: a bright strip along ridges seen through fog.",
+   "system": "sky",
+   "card": "clouds-that-stay-fast-from-every-side",
+   "where": "test",
+   "mark": "fixed",
+   "time": "00:52",
+   "date": "2026-12-31",
+   "gallery": "auto",
+   "gallery_at": "2026-12-31T00:52:06.044241"
   }
  ]
 }
