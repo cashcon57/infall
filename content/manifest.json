@@ -8482,6 +8482,10 @@
     {
      "text": "Crowds that look different on every world: bodies, ages, clothes, jobs",
      "done": false
+    },
+    {
+     "text": "The far crowd wears our own clothes and walks, runs and ducks with real recordings",
+     "done": false
     }
    ],
    "history": [
@@ -11556,7 +11560,7 @@
      "done": false
     },
     {
-     "text": "new Advanced page that names each technique with its real value, cost and engine switch",
+     "text": "Advanced page that names each technique with its real value, cost and engine switch",
      "done": false
     }
    ],
