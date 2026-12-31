@@ -1,0 +1,10 @@
+{
+  "id": "first-start-loads-in-14-seconds-instead-of-36",
+  "title": "First start loads in 14 seconds instead of 36",
+  "text": "The very first start after installing used to take about 36 seconds, because the engine prepares thousands of graphics programs in case they are needed. The game now brings its own list of the programs it really uses and prepares those first. The rest will follow in the background. Four fresh first starts took 13.6 to 14.2 seconds. This is in the test version, on Mac. Other systems need their own list, and the loading bar still stops for a moment along the way.",
+  "system": "performance",
+  "where": "test",
+  "mark": "better",
+  "time": "10:40",
+  "date": "2026-12-31"
+}
