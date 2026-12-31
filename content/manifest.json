@@ -17731,6 +17731,29 @@
    "date": "2026-12-30",
    "gallery": "auto",
    "gallery_at": "2026-12-30T19:56:03.091065"
+  },
+  {
+   "id": "clouds-draw-in-about-2-ms",
+   "picture": {
+    "name": "clouds-draw-in-about-2-ms",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1080
+   },
+   "kind": "engine",
+   "alt": "Two tall cloud towers in evening light with the glowing ring behind them",
+   "title": "Clouds draw in about 2 ms",
+   "text": "The light inside the clouds is now worked out ahead of time and stored in a grid that travels with the camera. On an NVIDIA test card the clouds went from between 3.6 and 6.4 ms to between 1.1 and 2.2 ms, depending on the view. They also flicker less in a 60 fps flight. Distant cloud tops still lose some relief, so this is not in the game yet.",
+   "system": "sky",
+   "where": "test",
+   "mark": "better",
+   "time": "21:27",
+   "date": "2026-12-30",
+   "gallery": "auto",
+   "gallery_at": "2026-12-30T21:27:24.966496"
   }
  ]
 }
