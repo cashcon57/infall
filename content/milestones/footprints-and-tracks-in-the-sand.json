@@ -1,0 +1,23 @@
+{
+  "id": "footprints-and-tracks-in-the-sand",
+  "picture": {
+    "name": "footprints-and-tracks-in-the-sand",
+    "widths": [
+      960,
+      1856
+    ],
+    "w": 1856,
+    "h": 1003
+  },
+  "kind": "engine",
+  "alt": "Sand without and with footprints",
+  "title": "Footprints and tracks in the sand",
+  "text": "Boots leave prints with a raised rim that catch the light. Cost and HDR are not measured yet.",
+  "system": "land",
+  "where": "test",
+  "mark": "new",
+  "time": "19:56",
+  "date": "2026-12-30",
+  "gallery": "auto",
+  "gallery_at": "2026-12-30T19:56:03.091065"
+}
