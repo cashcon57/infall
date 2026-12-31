@@ -41,6 +41,10 @@
     {
       "text": "Gunshots get their own reaction, different from an explosion",
       "done": false
+    },
+    {
+      "text": "After an explosion or a shot everybody leaves by a way that never leads back past the danger; the far half of the hall empties too (works in the market, the avenue still needs work)",
+      "done": false
     }
   ],
   "history": [
