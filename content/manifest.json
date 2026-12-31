@@ -12343,6 +12343,50 @@
    ],
    "date": "2026-12-30",
    "time": "21:57"
+  },
+  {
+   "id": "women-and-old-people-in-the-settlement",
+   "title": "Women and old people in the settlement",
+   "text": "So far everybody in the game is one of nine bodies, and none of them is a woman. The settlement and the lonely places need women, old people and different builds, each with their own face, hair and work clothes.",
+   "state": "in work",
+   "system": "people",
+   "order": 1,
+   "steps": [
+    {
+     "text": "a finished old woman with grey hair and worn work clothes",
+     "done": false
+    },
+    {
+     "text": "a younger woman for the settlement",
+     "done": false
+    },
+    {
+     "text": "the old man dressed",
+     "done": false
+    },
+    {
+     "text": "every folk of the settlement gets a body of their own",
+     "done": false
+    },
+    {
+     "text": "mouths that move when they speak",
+     "done": false
+    },
+    {
+     "text": "checked in day and night light, close up",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-31",
+     "time": "14:50",
+     "to": "in work",
+     "text": "Added."
+    }
+   ],
+   "date": "2026-12-31",
+   "time": "14:50"
   }
  ],
  "number": [
