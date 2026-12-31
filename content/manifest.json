@@ -17733,6 +17733,29 @@
    "gallery_at": "2026-12-30T19:56:03.091065"
   },
   {
+   "id": "a-market-crowd-that-reacts-to-a-bang",
+   "picture": {
+    "name": "a-market-crowd-that-reacts-to-a-bang",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1080
+   },
+   "kind": "engine",
+   "alt": "A crowd in worn desert clothes on a dark test street under colored lamps",
+   "title": "A market crowd that reacts to a bang",
+   "text": "More than 300 people walk a test market in different clothes. After a loud bang they run or take cover, and later they come back. Everyone casts a shadow in their own pose. The first film showed people reacting in the same instant and walking through each other. A second version that fixes both is being filmed.",
+   "system": "people",
+   "where": "test",
+   "mark": "new",
+   "time": "21:27",
+   "date": "2026-12-30",
+   "gallery": "auto",
+   "gallery_at": "2026-12-30T21:27:30.639567"
+  },
+  {
    "id": "clouds-draw-in-about-2-ms",
    "picture": {
     "name": "clouds-draw-in-about-2-ms",
