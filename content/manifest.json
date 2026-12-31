@@ -18055,6 +18055,30 @@
    "date": "2026-12-31",
    "gallery": "auto",
    "gallery_at": "2026-12-31T16:07:40.844463"
+  },
+  {
+   "id": "fields-of-crystals-appear-without-a-stutter",
+   "picture": {
+    "name": "fields-of-crystals-appear-without-a-stutter",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1080
+   },
+   "kind": "engine",
+   "alt": "A traveler with two air tanks stands in front of a ring of tall glassy crystals in a pale desert",
+   "title": "Fields of crystals appear without a stutter",
+   "text": "When you arrive at a place with many crystals, each one used to be cut, seated in the ground and handed to the graphics card in a single frame. That work now runs on other processor cores and is handed back in small portions. Measured on a PC, four arrivals each: the longest frame was 32 to 38 milliseconds before and is 15 to 21 now. The crystals keep exactly the same shapes. Not in the playable version yet.",
+   "system": "performance",
+   "card": "no-stutter-while-moving-through-the-world",
+   "where": "test",
+   "mark": "better",
+   "time": "16:44",
+   "date": "2026-12-31",
+   "gallery": "auto",
+   "gallery_at": "2026-12-31T16:44:31.940526"
   }
  ]
 }
