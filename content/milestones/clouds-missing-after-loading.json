@@ -1,0 +1,10 @@
+{
+  "id": "clouds-missing-after-loading",
+  "title": "Clouds missing after loading",
+  "text": "The cloud map was laid out from wherever the first camera happened to be. Now and then that was the pole of the planet, and the sky over the settlement stayed empty. The map now belongs to the planet, so the same clouds hang over the same place every time.",
+  "system": "sky",
+  "where": "test",
+  "mark": "fixed",
+  "time": "21:27",
+  "date": "2026-12-30"
+}
