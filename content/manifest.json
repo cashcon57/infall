@@ -17656,6 +17656,30 @@
    "date": "2026-12-30",
    "gallery": "auto",
    "gallery_at": "2026-12-30T19:55:36.955603"
+  },
+  {
+   "id": "desert-ground-closer-to-the-photographed-scan",
+   "picture": {
+    "name": "desert-ground-closer-to-the-photographed-scan",
+    "widths": [
+     960,
+     1920,
+     3224
+    ],
+    "w": 3224,
+    "h": 3804
+   },
+   "kind": "engine",
+   "alt": "Three pairs of pictures of the desert ground, old and new",
+   "title": "Desert ground: closer to the photographed scan",
+   "text": "The ground now shows the scan at its real size, with sand and stones in separate colors and fine grain near the camera. Old version left, new version right, same spots. Hard edges on some sand drifts are still open.",
+   "system": "land",
+   "where": "test",
+   "mark": "better",
+   "time": "19:55",
+   "date": "2026-12-30",
+   "gallery": "auto",
+   "gallery_at": "2026-12-30T19:55:44.258096"
   }
  ]
 }
