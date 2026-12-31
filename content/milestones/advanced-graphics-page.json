@@ -1,0 +1,23 @@
+{
+  "id": "advanced-graphics-page",
+  "picture": {
+    "name": "advanced-graphics-page",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 2560,
+    "h": 1440
+  },
+  "kind": "engine",
+  "alt": "Advanced graphics page over the running game, one line per setting",
+  "title": "Advanced graphics page",
+  "text": "Every line names the technique it changes, shows the value read back from the engine and the console switch behind it. Lines that have no effect on the machine stay in the list and say why. The running game stays visible beside the menu. Measured costs and preview pictures per setting are in progress.",
+  "system": "menus",
+  "where": "test",
+  "mark": "new",
+  "time": "19:55",
+  "date": "2026-12-30",
+  "gallery": "auto",
+  "gallery_at": "2026-12-30T19:55:36.955603"
+}
