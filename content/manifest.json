@@ -17797,6 +17797,16 @@
    "mark": "fixed",
    "time": "21:27",
    "date": "2026-12-30"
+  },
+  {
+   "id": "saving-no-longer-holds-up-the-game",
+   "title": "Saving no longer holds up the game",
+   "text": "The game saves on its own every 20 seconds. Until now each save made one frame wait for the disk, 3.4 ms at worst. A background worker now does the writing, and the longest wait during play fell to under 0.5 ms. A test robot played all 20 steps, saved, loaded and stood in the same place with the same money.",
+   "system": "play",
+   "where": "test",
+   "mark": "fixed",
+   "time": "21:57",
+   "date": "2026-12-30"
   }
  ]
 }
