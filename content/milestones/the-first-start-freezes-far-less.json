@@ -1,0 +1,10 @@
+{
+  "id": "the-first-start-freezes-far-less",
+  "title": "The first start freezes far less",
+  "text": "When the world appeared for the very first time after installing, the picture stood still for about 5 seconds while graphics programs were being built. It is now 0.84 seconds, measured in two completely fresh starts of a packed test build. Unreal had prepared the programs for ordinary objects, clouds and gathering pieces in the wrong form or not at all; the game now orders the right ones while it loads. Not in the playable version yet.",
+  "system": "performance",
+  "where": "test",
+  "mark": "better",
+  "time": "08:35",
+  "date": "2026-12-31"
+}
