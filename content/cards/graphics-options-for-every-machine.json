@@ -77,6 +77,14 @@
     {
       "text": "Advanced page that names each technique with its real value, cost and engine switch",
       "done": false
+    },
+    {
+      "text": "The page shows how much graphics memory a setting needs, and no setting can crash the game by filling it",
+      "done": false
+    },
+    {
+      "text": "Options that show no difference or save nothing are taken off the page",
+      "done": false
     }
   ],
   "history": [
