@@ -1,0 +1,24 @@
+{
+  "id": "rocks-sit-in-the-sand",
+  "picture": {
+    "name": "rocks-sit-in-the-sand",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1932,
+    "h": 2274
+  },
+  "kind": "engine",
+  "alt": "The same red rock twice: above lying on the sand, below with sand banked up against it",
+  "title": "Rocks sit in the sand",
+  "text": "Rocks used to rest on the desert as if someone had put them there a minute ago. Sand now builds up against them, with a soft dusty edge where rock and ground meet. Test build, not in the playable version yet.",
+  "system": "land",
+  "card": "ground-that-holds-up-from-above",
+  "where": "test",
+  "mark": "better",
+  "time": "01:10",
+  "date": "2026-12-31",
+  "gallery": "auto",
+  "gallery_at": "2026-12-31T01:10:52.686951"
+}
