@@ -17895,6 +17895,17 @@
    "date": "2026-12-31",
    "gallery": "auto",
    "gallery_at": "2026-12-31T01:10:59.365977"
+  },
+  {
+   "id": "people-run-from-an-explosion",
+   "title": "People run from an explosion",
+   "text": "After a blast in the test market, most people used to stand still for seconds. Now a typical person within 46 feet of it is 7.5 feet away after four seconds instead of 1.3, and 22 feet away after eight. Sudden spins and jumps no longer show up in the test. Feet still slide while people walk, and the reaction to a gunshot is still too slow. Both are being worked on.",
+   "system": "people",
+   "card": "crowds-with-errands",
+   "where": "test",
+   "mark": "better",
+   "time": "07:52",
+   "date": "2026-12-31"
   }
  ]
 }
