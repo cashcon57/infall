@@ -18007,6 +18007,30 @@
    "date": "2026-12-31",
    "gallery": "auto",
    "gallery_at": "2026-12-31T14:41:28.414290"
+  },
+  {
+   "id": "flying-out-of-a-cloud-no-longer-looks-like-worms",
+   "picture": {
+    "name": "flying-out-of-a-cloud-no-longer-looks-like-worms",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 2560,
+    "h": 1200
+   },
+   "kind": "engine",
+   "alt": "Two pictures of the same moment on leaving a cloud. The left one is covered in a speckled pattern, the right one shows smooth clouds and blue sky.",
+   "title": "Flying out of a cloud no longer looks like worms",
+   "text": "For about a third of a second after leaving a cloud, the picture broke up into a crawling pattern. The first bit of fog in front of the camera was counted at full size in every pixel, even where only part of it was there. Now it counts for its real length. Left: before. Right: now. Seen on the PC in a test version, not in the playable game yet.",
+   "system": "sky",
+   "card": "clouds-that-stay-fast-from-every-side",
+   "where": "test",
+   "mark": "fixed",
+   "time": "15:03",
+   "date": "2026-12-31",
+   "gallery": "auto",
+   "gallery_at": "2026-12-31T15:03:34.753020"
   }
  ]
 }
