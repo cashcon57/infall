@@ -1,0 +1,24 @@
+{
+  "id": "the-shade-no-longer-turns-green",
+  "picture": {
+    "name": "the-shade-no-longer-turns-green",
+    "widths": [
+      960,
+      1920,
+      3840
+    ],
+    "w": 3840,
+    "h": 1080
+  },
+  "kind": "engine",
+  "alt": "The same desert view twice, a traveler in front of a wrecked freighter: on the left with green haze and green smoke, on the right with brown haze",
+  "title": "The shade no longer turns green",
+  "text": "At some times of day the haze, the smoke and everything in the shade on Drouth turned green. The light in the shade comes from a small picture of the sky, and the ring around the black hole is brighter than that picture can store. Red, green and blue were cut off separately, so the ring's orange became yellow and, mixed with the blue sky, green. Now all three are lowered together and the ring keeps its color. Checked at 14 times of day: 5 were green before, none are now. Sand at noon is a little more orange than it was. Not in the playable version yet.",
+  "system": "sky",
+  "where": "test",
+  "mark": "fixed",
+  "time": "16:51",
+  "date": "2026-12-31",
+  "gallery": "auto",
+  "gallery_at": "2026-12-31T16:51:54.195270"
+}
