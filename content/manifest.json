@@ -18160,6 +18160,16 @@
    "date": "2026-12-31",
    "gallery": "auto",
    "gallery_at": "2026-12-31T18:25:41.755053"
+  },
+  {
+   "id": "dark-rooms-are-dark",
+   "title": "Dark rooms are dark",
+   "text": "In closed rooms without a window the air had a faint blue glow, as if the sky were shining in. The haze that colors distant mountains was also applied to the few feet in front of the camera. It now starts farther out, so an unlit room is dark and keeps its own colors. Outdoors nothing changes. Checked on Mac and Linux.",
+   "system": "sky",
+   "where": "test",
+   "mark": "fixed",
+   "time": "19:42",
+   "date": "2026-12-31"
   }
  ]
 }
