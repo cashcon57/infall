@@ -18640,6 +18640,29 @@
    "date": "2027-01-01",
    "gallery": "auto",
    "gallery_at": "2027-01-01T11:10:43.190080"
+  },
+  {
+   "id": "a-herd-runs-when-a-shot-is-fired",
+   "picture": {
+    "name": "a-herd-runs-when-a-shot-is-fired",
+    "widths": [
+     960,
+     1680
+    ],
+    "w": 1680,
+    "h": 944
+   },
+   "kind": "engine",
+   "alt": "Two heavy reddish grazing animals run across a red desert plain, a yellow mining machine and cliffs behind them",
+   "title": "A herd runs when a shot is fired",
+   "text": "After a loud bang the animals of Drouth used to turn round on the spot for several seconds before they ran. Now they are off after about a second, and turn while they run. The small animals also kept a foot on the ground too long when they ran, which pulled the leg to up to three times its length at low frame rates. Fast steps are now worked out in smaller parts, and a test checks the legs from 15 to 240 pictures a second.",
+   "system": "wildlife",
+   "where": "test",
+   "mark": "fixed",
+   "time": "12:54",
+   "date": "2027-01-01",
+   "gallery": "auto",
+   "gallery_at": "2027-01-01T12:54:21.264703"
   }
  ]
 }
