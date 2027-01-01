@@ -1,0 +1,10 @@
+{
+  "id": "raiders-go-around-the-corner",
+  "title": "Raiders go around the corner",
+  "text": "Raiders chasing someone past a building used to count a turn as done too early, cut across it and push against the wall for about a second. They now finish the turn before heading for the next point. All 23 raider tests pass three times in a row on Mac and on Linux.",
+  "system": "combat",
+  "where": "test",
+  "mark": "fixed",
+  "time": "11:10",
+  "date": "2027-01-01"
+}
