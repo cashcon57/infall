@@ -1,29 +1,41 @@
 {
   "id": "every-world-gets-its-own-animals",
   "title": "Every world gets its own animals",
-  "text": "No animal from a shop that everybody knows. Each planet gets creatures that fit its ground, heat and light, with their own bodies and real ways to graze, drink, rest and run. The first one is a desert grazer for Drouth.",
-  "state": "planned",
+  "text": "Each planet gets creatures that fit its ground, heat and light, with their own bodies and real ways to graze, drink, rest and run. And in every size: small ones like mice, herds the size of cattle, giants like elephants, and a few as big as a tyrannosaur. Drouth comes first.",
+  "state": "in work",
   "system": "wildlife",
   "order": 2,
   "steps": [
     {
       "text": "drawings of a desert grazer for Drouth",
+      "done": true
+    },
+    {
+      "text": "the drawings as bodies from the free generator, seen from all sides",
+      "done": true
+    },
+    {
+      "text": "the Dustscoop: clean body with a skeleton, real eyes, hide from real scans",
       "done": false
     },
     {
-      "text": "the same drawing through the free generator and a paid one, compared from all sides",
-      "done": false
-    },
-    {
-      "text": "clean body with a skeleton and fur or hide from real scans",
-      "done": false
-    },
-    {
-      "text": "graze, drink, lie down, get up, rub, run from recordings",
+      "text": "the Dustscoop: graze, drink, lie down, get up, dig, run, from recordings",
       "done": false
     },
     {
       "text": "a herd of them on Drouth, filmed and judged",
+      "done": false
+    },
+    {
+      "text": "one animal of every other size on Drouth: mouse, fox, elephant, tyrannosaur",
+      "done": false
+    },
+    {
+      "text": "the Saltkeel and the Washrake",
+      "done": false
+    },
+    {
+      "text": "the same for the other worlds",
       "done": false
     }
   ],
@@ -33,8 +45,14 @@
       "time": "23:50",
       "to": "planned",
       "text": "Added."
+    },
+    {
+      "date": "2027-01-01",
+      "time": "01:19",
+      "to": "in work",
+      "text": "Three desert animals drawn and built as bodies. Animals now come in every size, from mouse to tyrannosaur."
     }
   ],
-  "date": "2026-12-31",
-  "time": "23:50"
+  "date": "2027-01-01",
+  "time": "01:19"
 }

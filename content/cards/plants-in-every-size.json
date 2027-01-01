@@ -1,0 +1,40 @@
+{
+  "id": "plants-in-every-size",
+  "title": "Plants in every size",
+  "text": "Each world gets its own plants on every scale: crusts and cushions a thumb high, grass, bushes, trees, and a few giants that serve as landmarks. Young, old, dead and broken ones, growing where water and wind allow.",
+  "state": "planned",
+  "system": "land",
+  "order": 2,
+  "steps": [
+    {
+      "text": "six plants of Drouth drawn at true scale",
+      "done": false
+    },
+    {
+      "text": "bodies from scans, each kind in several ages",
+      "done": false
+    },
+    {
+      "text": "placed by water, wind and shade",
+      "done": false
+    },
+    {
+      "text": "sway, bend and break",
+      "done": false
+    },
+    {
+      "text": "the same for the other worlds",
+      "done": false
+    }
+  ],
+  "history": [
+    {
+      "date": "2027-01-01",
+      "time": "01:19",
+      "to": "planned",
+      "text": "Added."
+    }
+  ],
+  "date": "2027-01-01",
+  "time": "01:19"
+}
