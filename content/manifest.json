@@ -18482,6 +18482,29 @@
    "date": "2027-01-01",
    "gallery": "auto",
    "gallery_at": "2027-01-01T06:28:04.051019"
+  },
+  {
+   "id": "sandfalls-follow-the-whole-cliff",
+   "picture": {
+    "name": "sandfalls-follow-the-whole-cliff",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1080
+   },
+   "kind": "engine",
+   "alt": "A thin stream of sand slides down a red cliff and falls as a pale veil from a ledge in the shade",
+   "title": "Sandfalls follow the whole cliff",
+   "text": "Sand now runs down the full height of a desert wall: thin handfuls slide along the rock, glow where the sun reaches them, and drop from the ledges as a see-through veil. The longest one in the test canyon falls 135 feet. Still to do: measure what they cost and test them on Linux.",
+   "system": "effects",
+   "where": "test",
+   "mark": "better",
+   "time": "06:52",
+   "date": "2027-01-01",
+   "gallery": "auto",
+   "gallery_at": "2027-01-01T06:52:32.061802"
   }
  ]
 }
