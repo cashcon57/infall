@@ -1,0 +1,23 @@
+{
+  "id": "a-rock-that-gets-up-and-leaves",
+  "picture": {
+    "name": "a-rock-that-gets-up-and-leaves",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1080
+  },
+  "kind": "engine",
+  "alt": "A low animal with a pale, cracked shell shaped like a flat rock lies on red desert ground, a second one and an orange freighter behind it",
+  "title": "A rock that gets up and leaves",
+  "text": "A flat animal with a shell like weathered stone now lives among the boulders of the desert. It walks on six legs, always with enough feet on the ground to stay steady. A second six-legged animal walks beside it. Lying down and getting up again is still being fixed.",
+  "system": "wildlife",
+  "where": "test",
+  "mark": "new",
+  "time": "08:57",
+  "date": "2027-01-01",
+  "gallery": "auto",
+  "gallery_at": "2027-01-01T08:57:44.827567"
+}
