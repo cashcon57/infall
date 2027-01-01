@@ -18528,6 +18528,29 @@
    "date": "2027-01-01",
    "gallery": "auto",
    "gallery_at": "2027-01-01T07:44:31.307902"
+  },
+  {
+   "id": "three-more-animals-walk-the-desert",
+   "picture": {
+    "name": "three-more-animals-walk-the-desert",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1080
+   },
+   "kind": "engine",
+   "alt": "A massive pale animal with deep skin folds and a low heavy brow looks into the camera on red desert ground, others of its herd behind it",
+   "title": "Three more animals walk the desert",
+   "text": "A heavy, wrinkled plains animal with a low brow, a scaly one with a paddle tail, and a tall one that carries its face in its chest. All three stand, graze and run in the real desert of the game now. Their feet are still too smooth, and the way they get up from the ground is still being tested.",
+   "system": "wildlife",
+   "where": "test",
+   "mark": "new",
+   "time": "08:30",
+   "date": "2027-01-01",
+   "gallery": "auto",
+   "gallery_at": "2027-01-01T08:30:43.906597"
   }
  ]
 }
