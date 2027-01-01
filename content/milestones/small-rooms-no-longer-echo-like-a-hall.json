@@ -1,0 +1,10 @@
+{
+  "id": "small-rooms-no-longer-echo-like-a-hall",
+  "title": "Small rooms no longer echo like a hall",
+  "text": "A cabin measured as a space over 300 feet long, because an open doorway let the sound probes escape into the desert. Voices indoors rang for two to three seconds. The probe now stops at openings, and the same cabin measures 34 by 23 feet with under one second of echo.",
+  "system": "sound",
+  "where": "test",
+  "mark": "fixed",
+  "time": "02:21",
+  "date": "2027-01-01"
+}
