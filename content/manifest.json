@@ -12545,6 +12545,56 @@
    ],
    "date": "2027-01-01",
    "time": "01:46"
+  },
+  {
+   "id": "life-in-the-sky",
+   "title": "Life in the sky",
+   "text": "Every living world gets its own flying animals, from swarms the size of a fingernail to gliders with a wingspan of six meters. Large ones circle in warm rising air and glide along cliffs. Small ones travel in flocks, land to feed and take off together when something startles them.",
+   "state": "in work",
+   "system": "wildlife",
+   "order": 1,
+   "steps": [
+    {
+     "text": "flight that follows air, weight and warmth",
+     "done": false
+    },
+    {
+     "text": "a pair that circles in rising air",
+     "done": false
+    },
+    {
+     "text": "a large glider along the cliffs",
+     "done": false
+    },
+    {
+     "text": "flocks that turn, land and startle",
+     "done": false
+    },
+    {
+     "text": "insects over water and dry pods",
+     "done": false
+    },
+    {
+     "text": "night and storm keep them down",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2027-01-01",
+     "time": "14:20",
+     "to": "planned",
+     "text": "Added."
+    },
+    {
+     "date": "2027-01-01",
+     "time": "14:20",
+     "to": "in work",
+     "text": "The first three flyers of Drouth are designed. Their flight is being written now."
+    }
+   ],
+   "date": "2027-01-01",
+   "time": "14:20"
   }
  ],
  "number": [
