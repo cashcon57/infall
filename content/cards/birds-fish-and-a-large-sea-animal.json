@@ -1,7 +1,7 @@
 {
   "id": "birds-fish-and-a-large-sea-animal",
-  "title": "Life under water that makes its own light",
-  "text": "Animals in every sea, many of them glowing at dusk, in caves and in deep water. By day you see schools of fish and grazers in the shallows. At night the water sparks wherever something moves, so you can see a hunter coming and it can see you. Each glow means something: alarm, bait, courtship or poison. One very large, calm animal lives in each sea. The lagoon on Brine comes first, with birds above it.",
+  "title": "Life in every water, and some of it makes its own light",
+  "text": "Streams, rivers, lakes and seas each have their own animals. Some never leave the water, some breathe air and haul out on the bank to dry and sleep, some only come to drink or to hunt. Many glow at dusk, in caves and in deep water, and each glow means something: alarm, bait, courtship or poison. One very large, calm animal lives in each sea. The lagoon on Brine comes first, with birds above it.",
   "state": "planned",
   "system": "wildlife",
   "order": 2,
@@ -10,11 +10,19 @@
   ],
   "steps": [
     {
+      "text": "Drawings for a stream, a river, a lake, a shore and the open sea",
+      "done": false
+    },
+    {
       "text": "Water that sparks when touched, at the lagoon by night",
       "done": false
     },
     {
       "text": "A school of fish",
+      "done": false
+    },
+    {
+      "text": "One that swims like a seal and sleeps on the rocks",
       "done": false
     },
     {
@@ -27,6 +35,10 @@
     },
     {
       "text": "Life under the ice of Pale",
+      "done": false
+    },
+    {
+      "text": "The dark river of Drouth and the long lakes of Harrow",
       "done": false
     }
   ],
@@ -42,8 +54,14 @@
       "time": "12:05",
       "to": "planned",
       "text": "Planned, with the glowing water at the lagoon first."
+    },
+    {
+      "date": "2027-01-01",
+      "time": "01:46",
+      "to": "planned",
+      "text": "Now also covers fresh water, and animals that live half on land."
     }
   ],
-  "date": "2026-12-23",
-  "time": "12:05"
+  "date": "2027-01-01",
+  "time": "01:46"
 }

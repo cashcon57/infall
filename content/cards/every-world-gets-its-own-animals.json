@@ -1,7 +1,7 @@
 {
   "id": "every-world-gets-its-own-animals",
   "title": "Every world gets its own animals",
-  "text": "Each planet gets creatures that fit its ground, heat and light, with their own bodies and real ways to graze, drink, rest and run. They come in every size, from mice to giants as big as a tyrannosaur, and each size has a number of kinds: furry, scaled, pouched, shelled, and some that fit no type we know. Giants stay rare. Drouth comes first.",
+  "text": "Each planet gets creatures that fit its ground, heat and light, with their own bodies and real ways to graze, drink, rest and run. They come in every size, from mice to giants as big as a tyrannosaur, and each size has a number of kinds: furry, scaled, pouched, shelled, and some that fit no type we know. Giants stay rare. Some fly, and there is a world of crawling and winged insects too. Drouth comes first.",
   "state": "in work",
   "system": "wildlife",
   "order": 2,
@@ -40,6 +40,14 @@
     },
     {
       "text": "more kinds for each rung of size on Drouth, unlike each other in build and habits, and a handful of giants",
+      "done": false
+    },
+    {
+      "text": "life in the sky of Drouth: small flocks, circling gliders, one very large one",
+      "done": false
+    },
+    {
+      "text": "small crawlers and winged swarms that gather at lamps, water and dung",
       "done": false
     },
     {
