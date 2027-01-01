@@ -18736,6 +18736,29 @@
    "date": "2027-01-01",
    "gallery": "auto",
    "gallery_at": "2027-01-01T14:10:54.538263"
+  },
+  {
+   "id": "every-wrinkle-on-the-dustscoop",
+   "picture": {
+    "name": "every-wrinkle-on-the-dustscoop",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1080
+   },
+   "kind": "engine",
+   "alt": "A large reddish brown animal with a long snout, deep skin folds and split hooves stands in a red desert",
+   "title": "Every wrinkle on the Dustscoop",
+   "text": "The Dustscoop's skin now shows the fine folds on its neck, shoulders and legs up close. The detail comes from a much heavier model, but the animal in the game has no more triangles than before. The hollow above its eye is gone too.",
+   "system": "wildlife",
+   "where": "test",
+   "mark": "better",
+   "time": "14:34",
+   "date": "2027-01-01",
+   "gallery": "auto",
+   "gallery_at": "2027-01-01T14:34:54.736969"
   }
  ]
 }
