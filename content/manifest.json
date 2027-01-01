@@ -12556,7 +12556,7 @@
    "steps": [
     {
      "text": "flight that follows air, weight and warmth",
-     "done": false
+     "done": true
     },
     {
      "text": "a pair that circles in rising air",
@@ -12591,10 +12591,16 @@
      "time": "14:20",
      "to": "in work",
      "text": "The first three flyers of Drouth are designed. Their flight is being written now."
+    },
+    {
+     "date": "2027-01-01",
+     "time": "16:35",
+     "to": "in work",
+     "text": "Done: flight that follows air, weight and warmth."
     }
    ],
    "date": "2027-01-01",
-   "time": "14:20"
+   "time": "16:35"
   }
  ],
  "number": [
