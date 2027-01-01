@@ -18436,6 +18436,29 @@
    "date": "2027-01-01",
    "gallery": "auto",
    "gallery_at": "2027-01-01T05:17:03.033933"
+  },
+  {
+   "id": "a-herd-on-two-legs",
+   "picture": {
+    "name": "a-herd-on-two-legs",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1080
+   },
+   "kind": "engine",
+   "alt": "Three long-tailed, two-legged animals with pale armored heads on a red desert plain, two of them feeding, a cliff behind them",
+   "title": "A herd on two legs",
+   "text": "The second desert animal now runs on sound legs. It bends down to feed while others keep watch, and the whole herd takes off when a shot is fired. Its skin still gets finer detail and claws you can see.",
+   "system": "wildlife",
+   "where": "test",
+   "mark": "new",
+   "time": "05:56",
+   "date": "2027-01-01",
+   "gallery": "auto",
+   "gallery_at": "2027-01-01T05:56:51.124842"
   }
  ]
 }
