@@ -18413,6 +18413,29 @@
    "mark": "work",
    "time": "04:33",
    "date": "2027-01-01"
+  },
+  {
+   "id": "first-desert-animal-standing-in-the-game",
+   "picture": {
+    "name": "first-desert-animal-standing-in-the-game",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1080
+   },
+   "kind": "engine",
+   "alt": "A heavy red-brown animal with a pale belly and pale legs feeds on a stony desert plain, its snout in the sand. Behind it a red layered cliff, a tall cloud and a column of dust.",
+   "title": "First desert animal standing in the game",
+   "text": "The Dustscoop, a grazing animal the size of a cow, now stands on Drouth as a herd of eight. It feeds with its snout in the sand, looks up, and walks on. Desert dust settles on its back and legs. Still to do: real fur instead of smooth skin, and a front leg whose skin tears open from some angles.",
+   "system": "wildlife",
+   "where": "test",
+   "mark": "work",
+   "time": "05:17",
+   "date": "2027-01-01",
+   "gallery": "auto",
+   "gallery_at": "2027-01-01T05:17:03.033933"
   }
  ]
 }
