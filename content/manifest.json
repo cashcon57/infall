@@ -18617,6 +18617,29 @@
    "mark": "fixed",
    "time": "11:10",
    "date": "2027-01-01"
+  },
+  {
+   "id": "the-first-small-desert-animal",
+   "picture": {
+    "name": "the-first-small-desert-animal",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1080
+   },
+   "kind": "engine",
+   "alt": "A cat-sized animal with ridged brown skin looks out from a deep fold of skin around its head, standing on red desert sand",
+   "title": "The first small desert animal",
+   "text": "The Loampeel is about the size of a cat and carries its face deep inside a folded collar of skin. It now stands and walks in the desert in a test build. Its feet still sit slightly off the sand, which is being worked on.",
+   "system": "wildlife",
+   "where": "test",
+   "mark": "new",
+   "time": "11:10",
+   "date": "2027-01-01",
+   "gallery": "auto",
+   "gallery_at": "2027-01-01T11:10:43.190080"
   }
  ]
 }
