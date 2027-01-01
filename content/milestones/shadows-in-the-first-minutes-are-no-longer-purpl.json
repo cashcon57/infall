@@ -1,0 +1,24 @@
+{
+  "id": "shadows-in-the-first-minutes-are-no-longer-purpl",
+  "picture": {
+    "name": "shadows-in-the-first-minutes-are-no-longer-purpl",
+    "widths": [
+      960,
+      1920,
+      2576
+    ],
+    "w": 2576,
+    "h": 1456
+  },
+  "kind": "engine",
+  "alt": "Four pictures of a desert at low light, old on the left and new on the right. On the left the shadows are purple and the sand is yellow-green, on the right the shadows are dark brown and the sand is reddish brown.",
+  "title": "Shadows in the first minutes are no longer purple",
+  "text": "When the light was low, deep shadows in the desert turned purple and the sand around them yellow-green. The light that fills the shade took its color from a different sky than the one the player sees. Both now use the same sky. In test pictures from the start of the game the shadows are dark brown, the sand keeps its own color, and the contrast between light and shade is almost the same as before.",
+  "system": "sky",
+  "where": "test",
+  "mark": "fixed",
+  "time": "18:13",
+  "date": "2026-12-31",
+  "gallery": "auto",
+  "gallery_at": "2026-12-31T18:13:22.161349"
+}
