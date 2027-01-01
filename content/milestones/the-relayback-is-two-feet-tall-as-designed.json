@@ -1,0 +1,23 @@
+{
+  "id": "the-relayback-is-two-feet-tall-as-designed",
+  "picture": {
+    "name": "the-relayback-is-two-feet-tall-as-designed",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1080
+  },
+  "kind": "engine",
+  "alt": "A sand-colored animal with a high hump and a dark face between its front legs stands on a stony plain",
+  "title": "The Relayback is two feet tall, as designed",
+  "text": "An earlier entry said every animal had its real size. Two did not. The Relayback, a pack hunter, was more than twice too large; it now has a new body at the right size. The Yokejaw is still too small and will be corrected next.",
+  "system": "wildlife",
+  "where": "test",
+  "mark": "fixed",
+  "time": "17:46",
+  "date": "2027-01-01",
+  "gallery": "auto",
+  "gallery_at": "2027-01-01T17:46:30.660773"
+}
