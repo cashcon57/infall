@@ -18330,6 +18330,16 @@
    "date": "2026-12-31"
   },
   {
+   "id": "faces-follow-the-mood-of-a-line",
+   "title": "Faces follow the mood of a line",
+   "text": "Each recorded line now carries its mood from word to word: brows, eyes and mouth corners move with it, on top of the lip movement. So far one character uses it. The mouth still opens too little on loud words.",
+   "system": "people",
+   "where": "test",
+   "mark": "better",
+   "time": "02:21",
+   "date": "2027-01-01"
+  },
+  {
    "id": "small-rooms-no-longer-echo-like-a-hall",
    "title": "Small rooms no longer echo like a hall",
    "text": "A cabin measured as a space over 300 feet long, because an open doorway let the sound probes escape into the desert. Voices indoors rang for two to three seconds. The probe now stops at openings, and the same cabin measures 34 by 23 feet with under one second of echo.",
