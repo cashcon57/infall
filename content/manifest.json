@@ -18663,6 +18663,29 @@
    "date": "2027-01-01",
    "gallery": "auto",
    "gallery_at": "2027-01-01T12:54:21.264703"
+  },
+  {
+   "id": "the-dustscoop-gets-a-new-body",
+   "picture": {
+    "name": "the-dustscoop-gets-a-new-body",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1080
+   },
+   "kind": "engine",
+   "alt": "A heavy sand-brown animal with folds on its neck, a pale belly and split hooves stands on a stony desert plain in front of a yellow mining machine",
+   "title": "The Dustscoop gets a new body",
+   "text": "The heavy grazer of Drouth has a more detailed body: folds on neck and shoulder, hooves, lids that close, and a mouth with a palate, teeth and a tongue. It moves on the same skeleton as before, so walking, grazing and running stayed. Full-detail bodies with Nanite were tried next to it. On a Mac they cost 2.4 ms a frame for a herd of 14, the version with detail levels 1.4 ms, so the levels stay.",
+   "system": "wildlife",
+   "where": "test",
+   "mark": "better",
+   "time": "14:10",
+   "date": "2027-01-01",
+   "gallery": "auto",
+   "gallery_at": "2027-01-01T14:10:54.538263"
   }
  ]
 }
