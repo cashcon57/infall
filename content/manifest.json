@@ -18459,6 +18459,29 @@
    "date": "2027-01-01",
    "gallery": "auto",
    "gallery_at": "2027-01-01T05:56:51.124842"
+  },
+  {
+   "id": "the-desert-runner-gets-real-skin",
+   "picture": {
+    "name": "the-desert-runner-gets-real-skin",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1080
+   },
+   "kind": "engine",
+   "alt": "A two-legged animal with wrinkled reddish skin lowers its head to the desert ground, rock walls behind it",
+   "title": "The desert runner gets real skin",
+   "text": "The two-legged desert animal now wears the skin from its original design: folds at the shoulder and knee, fine scales, fur on the neck. Still to do: a small flap of skin at the groin and a hard line where the neck fur ends.",
+   "system": "wildlife",
+   "where": "test",
+   "mark": "better",
+   "time": "06:28",
+   "date": "2027-01-01",
+   "gallery": "auto",
+   "gallery_at": "2027-01-01T06:28:04.051019"
   }
  ]
 }
