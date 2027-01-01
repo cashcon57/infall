@@ -12405,64 +12405,6 @@
    }
   },
   {
-   "id": "every-world-gets-its-own-animals",
-   "title": "Every world gets its own animals",
-   "text": "Each planet gets creatures that fit its ground, heat and light, with their own bodies and real ways to graze, drink, rest and run. And in every size: small ones like mice, herds the size of cattle, giants like elephants, and a few as big as a tyrannosaur. Drouth comes first.",
-   "state": "in work",
-   "system": "wildlife",
-   "order": 2,
-   "steps": [
-    {
-     "text": "drawings of a desert grazer for Drouth",
-     "done": true
-    },
-    {
-     "text": "the drawings as bodies from the free generator, seen from all sides",
-     "done": true
-    },
-    {
-     "text": "the Dustscoop: clean body with a skeleton, real eyes, hide from real scans",
-     "done": false
-    },
-    {
-     "text": "the Dustscoop: graze, drink, lie down, get up, dig, run, from recordings",
-     "done": false
-    },
-    {
-     "text": "a herd of them on Drouth, filmed and judged",
-     "done": false
-    },
-    {
-     "text": "one animal of every other size on Drouth: mouse, fox, elephant, tyrannosaur",
-     "done": false
-    },
-    {
-     "text": "the Saltkeel and the Washrake",
-     "done": false
-    },
-    {
-     "text": "the same for the other worlds",
-     "done": false
-    }
-   ],
-   "history": [
-    {
-     "date": "2026-12-31",
-     "time": "23:50",
-     "to": "planned",
-     "text": "Added."
-    },
-    {
-     "date": "2027-01-01",
-     "time": "01:19",
-     "to": "in work",
-     "text": "Three desert animals drawn and built as bodies. Animals now come in every size, from mouse to tyrannosaur."
-    }
-   ],
-   "date": "2027-01-01",
-   "time": "01:19"
-  },
-  {
    "id": "plants-in-every-size",
    "title": "Plants in every size",
    "text": "Each world gets its own plants on every scale: crusts and cushions a thumb high, grass, bushes, trees, and a few giants that serve as landmarks. Young, old, dead and broken ones, growing where water and wind allow.",
@@ -12501,6 +12443,78 @@
    ],
    "date": "2027-01-01",
    "time": "01:19"
+  },
+  {
+   "id": "every-world-gets-its-own-animals",
+   "title": "Every world gets its own animals",
+   "text": "Each planet gets creatures that fit its ground, heat and light, with their own bodies and real ways to graze, drink, rest and run. They come in every size, from mice to giants as big as a tyrannosaur, and each size has a number of kinds: furry, scaled, pouched, shelled, and some that fit no type we know. Giants stay rare. Drouth comes first.",
+   "state": "in work",
+   "system": "wildlife",
+   "order": 2,
+   "steps": [
+    {
+     "text": "drawings of a desert grazer for Drouth",
+     "done": true
+    },
+    {
+     "text": "the drawings as bodies from the free generator, seen from all sides",
+     "done": true
+    },
+    {
+     "text": "the Dustscoop: clean body with a skeleton, real eyes, hide from real scans",
+     "done": false
+    },
+    {
+     "text": "the Dustscoop: graze, drink, lie down, get up, dig, run, from recordings",
+     "done": false
+    },
+    {
+     "text": "a herd of them on Drouth, filmed and judged",
+     "done": false
+    },
+    {
+     "text": "drawings of the other sizes: mouse, fox, elephant, tyrannosaur",
+     "done": true
+    },
+    {
+     "text": "one animal of every other size on Drouth: mouse, fox, elephant, tyrannosaur",
+     "done": false
+    },
+    {
+     "text": "the Saltkeel and the Washrake",
+     "done": false
+    },
+    {
+     "text": "more kinds for each rung of size on Drouth, unlike each other in build and habits, and a handful of giants",
+     "done": false
+    },
+    {
+     "text": "the same for the other worlds",
+     "done": false
+    }
+   ],
+   "history": [
+    {
+     "date": "2026-12-31",
+     "time": "23:50",
+     "to": "planned",
+     "text": "Added."
+    },
+    {
+     "date": "2027-01-01",
+     "time": "01:19",
+     "to": "in work",
+     "text": "Three desert animals drawn and built as bodies. Animals now come in every size, from mouse to tyrannosaur."
+    },
+    {
+     "date": "2027-01-01",
+     "time": "01:37",
+     "to": "in work",
+     "text": "Four more sizes drawn. Next come more kinds for each size, with very different builds."
+    }
+   ],
+   "date": "2027-01-01",
+   "time": "01:37"
   }
  ],
  "number": [
