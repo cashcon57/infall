@@ -18350,6 +18350,28 @@
    "date": "2027-01-01"
   },
   {
+   "id": "eight-hunters-designed",
+   "picture": {
+    "name": "eight-hunters-designed",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 2438,
+    "h": 3428
+   },
+   "kind": "goal",
+   "alt": "Painted designs of eight hunting animals, each standing and hunting",
+   "title": "Eight hunters designed",
+   "text": "Painted designs, not in the game yet. Each one hunts in its own way and has its own prey.",
+   "system": "wildlife",
+   "card": "every-world-gets-its-own-animals",
+   "mark": "work",
+   "time": "02:55",
+   "date": "2027-01-01",
+   "gallery": "off"
+  },
+  {
    "id": "fourteen-animals-designed-for-the-water",
    "picture": {
     "name": "fourteen-animals-designed-for-the-water",
