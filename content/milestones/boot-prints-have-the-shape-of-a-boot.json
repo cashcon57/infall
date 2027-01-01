@@ -1,0 +1,23 @@
+{
+  "id": "boot-prints-have-the-shape-of-a-boot",
+  "picture": {
+    "name": "boot-prints-have-the-shape-of-a-boot",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 2016,
+    "h": 1256
+  },
+  "kind": "engine",
+  "alt": "Four pictures of a person in work boots standing among prints in the sand, old on the left and new on the right. The old prints look like boxes with a grid, the new ones like the soles of boots.",
+  "title": "Boot prints have the shape of a boot",
+  "text": "Prints in the sand were made of three rounded boxes, so toe and heel came out square. They now have a round toe and heel, a narrow middle, a left and a right foot, and a rim of sand that is higher in some places than in others. The player leaves the same prints.",
+  "system": "land",
+  "where": "test",
+  "mark": "better",
+  "time": "18:25",
+  "date": "2026-12-31",
+  "gallery": "auto",
+  "gallery_at": "2026-12-31T18:25:41.755053"
+}
