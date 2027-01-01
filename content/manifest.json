@@ -18584,6 +18584,29 @@
    "mark": "fixed",
    "time": "09:20",
    "date": "2027-01-01"
+  },
+  {
+   "id": "the-dustscoop-looks-where-it-is-running",
+   "picture": {
+    "name": "the-dustscoop-looks-where-it-is-running",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1080
+   },
+   "kind": "engine",
+   "alt": "A heavy reddish brown animal with a broad flat snout runs across stony desert ground in front of a canyon wall",
+   "title": "The Dustscoop looks where it is running",
+   "text": "The large desert grazer has a new face and a new coat, both taken from its drawing. Its neck now turns only as far as a heavy animal's would, and less the faster it moves. Before, it could run with its head turned almost backward. The hooves are still simple and are being remade.",
+   "system": "wildlife",
+   "where": "test",
+   "mark": "better",
+   "time": "10:29",
+   "date": "2027-01-01",
+   "gallery": "auto",
+   "gallery_at": "2027-01-01T10:29:28.470368"
   }
  ]
 }
