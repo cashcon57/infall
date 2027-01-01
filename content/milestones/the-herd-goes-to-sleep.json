@@ -1,0 +1,23 @@
+{
+  "id": "the-herd-goes-to-sleep",
+  "picture": {
+    "name": "the-herd-goes-to-sleep",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 1920,
+    "h": 1080
+  },
+  "kind": "engine",
+  "alt": "A large orange-brown grazing animal lies on the desert floor with its long muzzle on the sand, a wrecked yellow freighter behind it",
+  "title": "The herd goes to sleep",
+  "text": "The grazing animals of the desert now lie down the way cattle do: front knees first, then the hindquarters, and up again the other way round. Most of the herd sleeps with the muzzle on the ground while a few stand guard. A loud noise gets them all on their feet before they run. The head and the coat are still being reworked.",
+  "system": "wildlife",
+  "where": "test",
+  "mark": "new",
+  "time": "07:44",
+  "date": "2027-01-01",
+  "gallery": "auto",
+  "gallery_at": "2027-01-01T07:44:31.307902"
+}
