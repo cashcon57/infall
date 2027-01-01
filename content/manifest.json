@@ -3941,42 +3941,6 @@
    "time": "23:32"
   },
   {
-   "id": "animals-that-have-other-things-to-do",
-   "title": "Wildlife",
-   "text": "Animals that graze, sleep, hunt and run away whether or not you are there. Some are friendly, some glow, some will kill you. The first one, a large shaggy grazer, walks around in a test scene in Unreal.",
-   "state": "planned",
-   "system": "wildlife",
-   "order": 2,
-   "kind": "old",
-   "alt": "Shaggy animals with glowing bulbs in a red forest, old version.",
-   "made": "Screenshot from the old Godot version.",
-   "history": [
-    {
-     "date": "2026-12-22",
-     "time": "12:20",
-     "to": "idea",
-     "text": "Added."
-    },
-    {
-     "date": "2026-12-22",
-     "time": "23:36",
-     "to": "planned",
-     "text": "Planned."
-    }
-   ],
-   "date": "2026-12-22",
-   "time": "23:36",
-   "picture": {
-    "name": "animals-that-have-other-things-to-do",
-    "widths": [
-     960,
-     1920
-    ],
-    "w": 1920,
-    "h": 1080
-   }
-  },
-  {
    "id": "mining-that-feels-good-on-a-controller",
    "title": "Mining that feels good on a controller",
    "text": "The same cut as with a mouse or trackpad: half a trigger shows the line, a full trigger cuts, and the controller shakes lightly with the grain of the rock.",
@@ -12397,6 +12361,48 @@
    ],
    "date": "2026-12-31",
    "time": "16:53"
+  },
+  {
+   "id": "animals-that-have-other-things-to-do",
+   "title": "Wildlife",
+   "text": "Animals that graze, sleep, hunt and run away whether or not you are there. Some are friendly, some glow, some will kill you. The first one, a large shaggy grazer, walks around in a test scene in Unreal.",
+   "state": "in work",
+   "system": "wildlife",
+   "order": 2,
+   "kind": "old",
+   "alt": "Shaggy animals with glowing bulbs in a red forest, old version.",
+   "made": "Screenshot from the old Godot version.",
+   "history": [
+    {
+     "date": "2026-12-22",
+     "time": "12:20",
+     "to": "idea",
+     "text": "Added."
+    },
+    {
+     "date": "2026-12-22",
+     "time": "23:36",
+     "to": "planned",
+     "text": "Planned."
+    },
+    {
+     "date": "2026-12-31",
+     "time": "21:31",
+     "to": "in work",
+     "text": "The herd gets a day of its own: grazing, water, rest in the heat, and somebody always keeping watch."
+    }
+   ],
+   "date": "2026-12-31",
+   "time": "21:31",
+   "picture": {
+    "name": "animals-that-have-other-things-to-do",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1080
+   }
   }
  ],
  "number": [

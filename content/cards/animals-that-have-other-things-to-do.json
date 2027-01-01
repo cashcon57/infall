@@ -2,7 +2,7 @@
   "id": "animals-that-have-other-things-to-do",
   "title": "Wildlife",
   "text": "Animals that graze, sleep, hunt and run away whether or not you are there. Some are friendly, some glow, some will kill you. The first one, a large shaggy grazer, walks around in a test scene in Unreal.",
-  "state": "planned",
+  "state": "in work",
   "system": "wildlife",
   "order": 2,
   "kind": "old",
@@ -20,10 +20,16 @@
       "time": "23:36",
       "to": "planned",
       "text": "Planned."
+    },
+    {
+      "date": "2026-12-31",
+      "time": "21:31",
+      "to": "in work",
+      "text": "The herd gets a day of its own: grazing, water, rest in the heat, and somebody always keeping watch."
     }
   ],
-  "date": "2026-12-22",
-  "time": "23:36",
+  "date": "2026-12-31",
+  "time": "21:31",
   "picture": {
     "name": "animals-that-have-other-things-to-do",
     "widths": [
