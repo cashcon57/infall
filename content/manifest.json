@@ -18759,6 +18759,29 @@
    "date": "2027-01-01",
    "gallery": "auto",
    "gallery_at": "2027-01-01T14:34:54.736969"
+  },
+  {
+   "id": "every-animal-now-has-its-real-size",
+   "picture": {
+    "name": "every-animal-now-has-its-real-size",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1080
+   },
+   "kind": "engine",
+   "alt": "A pale, heavy four-legged hunter with a folded hood of skin and a heavy brow stands in a red desert, two more behind it",
+   "title": "Every animal now has its real size",
+   "text": "Most of the desert animals were drawn at the wrong size. A two-legged runner was twice as long as designed, and the largest hunter was an eighth of its real length. The cause was one wrong number in the code that places the herds. A new test now measures every animal against its design. In the picture: the Yokejaw, a hunter about 8 feet long.",
+   "system": "wildlife",
+   "where": "test",
+   "mark": "fixed",
+   "time": "15:16",
+   "date": "2027-01-01",
+   "gallery": "auto",
+   "gallery_at": "2027-01-01T15:16:12.634571"
   }
  ]
 }
