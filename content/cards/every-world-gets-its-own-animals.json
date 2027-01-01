@@ -1,0 +1,40 @@
+{
+  "id": "every-world-gets-its-own-animals",
+  "title": "Every world gets its own animals",
+  "text": "No animal from a shop that everybody knows. Each planet gets creatures that fit its ground, heat and light, with their own bodies and real ways to graze, drink, rest and run. The first one is a desert grazer for Drouth.",
+  "state": "planned",
+  "system": "wildlife",
+  "order": 2,
+  "steps": [
+    {
+      "text": "drawings of a desert grazer for Drouth",
+      "done": false
+    },
+    {
+      "text": "the same drawing through the free generator and a paid one, compared from all sides",
+      "done": false
+    },
+    {
+      "text": "clean body with a skeleton and fur or hide from real scans",
+      "done": false
+    },
+    {
+      "text": "graze, drink, lie down, get up, rub, run from recordings",
+      "done": false
+    },
+    {
+      "text": "a herd of them on Drouth, filmed and judged",
+      "done": false
+    }
+  ],
+  "history": [
+    {
+      "date": "2026-12-31",
+      "time": "23:50",
+      "to": "planned",
+      "text": "Added."
+    }
+  ],
+  "date": "2026-12-31",
+  "time": "23:50"
+}
