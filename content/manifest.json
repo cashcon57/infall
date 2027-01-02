@@ -18993,6 +18993,29 @@
    "date": "2027-01-02",
    "gallery": "auto",
    "gallery_at": "2027-01-02T01:22:15.157095"
+  },
+  {
+   "id": "the-stoneblot-gets-a-clean-mouth",
+   "picture": {
+    "name": "the-stoneblot-gets-a-clean-mouth",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 1920,
+    "h": 1032
+   },
+   "kind": "engine",
+   "alt": "Two close-ups of the same animal's mouth: above, ragged with black gaps; below, a clean mouth line",
+   "title": "The Stoneblot gets a clean mouth",
+   "text": "Close up, the Stoneblot's mouth was a torn black gap with a second black slit above the lip. It now has a proper mouth line with lips and a dark inside. The slit had a different cause: empty black areas in the animal's skin picture were showing through at the seams. Those areas are now filled with the surrounding skin on all the desert animals that had them. Still to do: a few small creases on the Stoneblot's lips, and dark folds where the Dropstile's right wing meets its body.",
+   "system": "wildlife",
+   "where": "test",
+   "mark": "fixed",
+   "time": "02:58",
+   "date": "2027-01-02",
+   "gallery": "auto",
+   "gallery_at": "2027-01-02T02:58:59.643299"
   }
  ]
 }
