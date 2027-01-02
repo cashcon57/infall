@@ -1,0 +1,21 @@
+{
+  "id": "animal-movement-starts-over-from-recordings",
+  "picture": {
+    "name": "animal-movement-starts-over-from-recordings",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 2560,
+    "h": 720
+  },
+  "kind": "mockup",
+  "alt": "Two plain clay figures of a dog in mid stride: the left one moves from a recording, the right one is computed",
+  "title": "Animal movement starts over, from recordings",
+  "text": "The walk and run of the desert animals were computed, and they looked it. From now on movement comes from recordings of living animals, fitted to each body. The first source is 16 minutes of a Labrador walking, running, jumping and sitting, published under the MIT license. In blind tests with a plain clay figure, the recording was told apart from a computed walk four times out of four. Next, the recordings go onto the Dustscoop and the Yokejaw.",
+  "system": "wildlife",
+  "where": "test",
+  "mark": "work",
+  "time": "23:09",
+  "date": "2027-01-01"
+}
