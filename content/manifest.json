@@ -19084,6 +19084,30 @@
    "mark": "fixed",
    "time": "06:18",
    "date": "2027-01-02"
+  },
+  {
+   "id": "dust-clouds-are-no-longer-half-black",
+   "picture": {
+    "name": "dust-clouds-are-no-longer-half-black",
+    "widths": [
+     960,
+     1920,
+     2572
+    ],
+    "w": 2572,
+    "h": 900
+   },
+   "kind": "engine",
+   "alt": "The same dust cloud twice: on the left with a black half and a hard edge, on the right evenly lit",
+   "title": "Dust clouds are no longer half black",
+   "text": "In many test starts one half of every dust cloud turned black, green or violet, with a hard vertical edge in the middle of the screen. A single invalid value had got stuck in the engine's stored lighting for dust and smoke. Dust, smoke and sand now recognise such values and use the light next to them instead. All five test starts with the change were clean.",
+   "system": "effects",
+   "where": "test",
+   "mark": "fixed",
+   "time": "07:38",
+   "date": "2027-01-02",
+   "gallery": "auto",
+   "gallery_at": "2027-01-02T07:38:54.152318"
   }
  ]
 }
