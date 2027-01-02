@@ -19026,6 +19026,30 @@
    "mark": "better",
    "time": "03:33",
    "date": "2027-01-02"
+  },
+  {
+   "id": "cutter-smoke-no-longer-glows-at-night",
+   "picture": {
+    "name": "cutter-smoke-no-longer-glows-at-night",
+    "widths": [
+     960,
+     1920,
+     2892
+    ],
+    "w": 2892,
+    "h": 918
+   },
+   "kind": "engine",
+   "alt": "Two pictures of a person cutting the ground at night. On the left a bright white cloud hangs over the cut, on the right only sparks and the glow of the arc are visible.",
+   "title": "Cutter smoke no longer glows at night",
+   "text": "The smoke of the mining cutter was lit as if the sun were always up, so at night it hung in the dark as a bright white cloud with a straight edge. It now takes its light from the place it is in: the arc, nearby lamps, shade, and the sun when there is one. By day it looks as before, and the cutting itself has not changed. In the picture, the old version is on the left and the new one on the right.",
+   "system": "mining",
+   "where": "test",
+   "mark": "fixed",
+   "time": "04:12",
+   "date": "2027-01-02",
+   "gallery": "auto",
+   "gallery_at": "2027-01-02T04:12:07.441865"
   }
  ]
 }
