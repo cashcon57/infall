@@ -1,0 +1,24 @@
+{
+  "id": "muzzle-flashes-are-short-again",
+  "picture": {
+    "name": "muzzle-flashes-are-short-again",
+    "widths": [
+      960,
+      1920,
+      2880
+    ],
+    "w": 2880,
+    "h": 1080
+  },
+  "kind": "engine",
+  "alt": "Six pictures of a shot fired at night. In the upper row the ground turns white and haze remains, in the lower row the light is gone after a thirtieth of a second.",
+  "title": "Muzzle flashes are short again",
+  "text": "At night a shotgun blast turned the ground pure white for several frames, and a bright haze hung in the air for about half a second afterwards. The flash is now weaker and lasts two frames at 60 frames per second, and it no longer leaves light behind in the air. The same change was made to the other three guns that flash. By day the shots look as before. In the picture, the old version is in the upper row and the new one in the lower row.",
+  "system": "combat",
+  "where": "test",
+  "mark": "fixed",
+  "time": "04:23",
+  "date": "2027-01-02",
+  "gallery": "auto",
+  "gallery_at": "2027-01-02T04:23:01.539645"
+}
