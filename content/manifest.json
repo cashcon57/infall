@@ -18878,6 +18878,29 @@
    "mark": "work",
    "time": "23:09",
    "date": "2027-01-01"
+  },
+  {
+   "id": "the-bankfold-is-rebuilt-at-full-size",
+   "picture": {
+    "name": "the-bankfold-is-rebuilt-at-full-size",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 2560,
+    "h": 1440
+   },
+   "kind": "engine",
+   "alt": "A six-legged reddish animal the size of a house walks past a person in the desert",
+   "title": "The Bankfold is rebuilt at full size",
+   "text": "The largest desert animal is 18 feet tall and about 43 feet long. Its body was rebuilt: the pits in the skin are closed, wrinkles hold up at close range, and black spots caused by inverted surface normals are gone on all eleven animals. Still missing: footprints, wet eyes, finer pores, and natural movement.",
+   "system": "wildlife",
+   "where": "test",
+   "mark": "work",
+   "time": "00:14",
+   "date": "2027-01-02",
+   "gallery": "auto",
+   "gallery_at": "2027-01-02T00:14:13.606584"
   }
  ]
 }
