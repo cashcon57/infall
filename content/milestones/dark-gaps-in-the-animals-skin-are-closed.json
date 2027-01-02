@@ -1,0 +1,23 @@
+{
+  "id": "dark-gaps-in-the-animals-skin-are-closed",
+  "picture": {
+    "name": "dark-gaps-in-the-animals-skin-are-closed",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 2560,
+    "h": 900
+  },
+  "kind": "engine",
+  "alt": "The Bankfold's head in the desert, before and after: the dark hole behind the eye and the black edges are gone",
+  "title": "Dark gaps in the animals' skin are closed",
+  "text": "The bodies of five desert animals carried a hidden second layer of skin, partly facing the wrong way. In the game this showed as black edges, dark holes and slits. The layer is removed. On the Bankfold, the hole behind the eye and the black edges on the head and foreleg are gone. On the Dropstile, the slits in the wings are closed. The bodies also need about a third fewer triangles up close. The Stoneblot still has a ragged line along its mouth, which is a separate fault and comes next.",
+  "system": "wildlife",
+  "where": "test",
+  "mark": "fixed",
+  "time": "01:22",
+  "date": "2027-01-02",
+  "gallery": "auto",
+  "gallery_at": "2027-01-02T01:22:15.157095"
+}
