@@ -19016,6 +19016,16 @@
    "date": "2027-01-02",
    "gallery": "auto",
    "gallery_at": "2027-01-02T02:58:59.643299"
+  },
+  {
+   "id": "the-shopkeeper-and-the-radio-voice-are-acted-aga",
+   "title": "The shopkeeper and the radio voice are acted again",
+   "text": "The shopkeeper's ten lines and the 26 radio lines from the ship were recorded again, with more feeling. The radio also has a new line that warns you when you are bleeding. In test, not in the released build yet.",
+   "system": "sound",
+   "where": "test",
+   "mark": "better",
+   "time": "03:33",
+   "date": "2027-01-02"
   }
  ]
 }
