@@ -19074,6 +19074,16 @@
    "date": "2027-01-02",
    "gallery": "auto",
    "gallery_at": "2027-01-02T04:23:01.539645"
+  },
+  {
+   "id": "an-explosion-beside-a-body-no-longer-stops-the-g",
+   "title": "An explosion beside a body no longer stops the game",
+   "text": "A mining charge throws 160 fragments. When one went off right under a fallen raider, the game worked out every fragment as a separate gunshot, and the picture stood still for about a tenth of a second. The fragments of one charge that hit the same part of a body now count as one wound with the full damage. In the first measurement the main thread needed 6 milliseconds in the slowest frame instead of 105. What is left is a shorter hitch at the first explosion of a session, when the graphics programs for it are made.",
+   "system": "combat",
+   "where": "test",
+   "mark": "fixed",
+   "time": "06:18",
+   "date": "2027-01-02"
   }
  ]
 }
