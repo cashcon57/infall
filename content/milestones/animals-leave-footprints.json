@@ -1,0 +1,23 @@
+{
+  "id": "animals-leave-footprints",
+  "picture": {
+    "name": "animals-leave-footprints",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 2560,
+    "h": 1440
+  },
+  "kind": "engine",
+  "alt": "A huge reddish animal walks away from a row of round footprints in the sand, a person in the distance",
+  "title": "Animals leave footprints",
+  "text": "Every foot of an animal now presses a print into the ground. Depth follows from the weight on the foot and its area: the 18-foot Bankfold leaves wide prints with a pushed-up rim in sand, and shallow ones on hard clay. Prints of small hooves are still being adjusted.",
+  "system": "wildlife",
+  "where": "test",
+  "mark": "new",
+  "time": "00:28",
+  "date": "2027-01-02",
+  "gallery": "auto",
+  "gallery_at": "2027-01-02T00:28:59.776133"
+}
