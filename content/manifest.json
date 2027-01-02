@@ -18880,6 +18880,29 @@
    "date": "2027-01-01"
   },
   {
+   "id": "shirts-are-tucked-in-and-belts-sit-straight",
+   "picture": {
+    "name": "shirts-are-tucked-in-and-belts-sit-straight",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 2560,
+    "h": 1440
+   },
+   "kind": "engine",
+   "alt": "Two settlers in work clothes talk in front of a cream-colored ship",
+   "title": "Shirts are tucked in and belts sit straight",
+   "text": "The clothes of two settlers are now fitted directly to their bodies. Belts run level, the shirt goes into the trousers, and the button strip ends at the belt. All 150 tests pass with the new clothes. Folds on the thighs still look too regular.",
+   "system": "people",
+   "where": "test",
+   "mark": "better",
+   "time": "00:14",
+   "date": "2027-01-02",
+   "gallery": "auto",
+   "gallery_at": "2027-01-02T00:14:19.857114"
+  },
+  {
    "id": "the-bankfold-is-rebuilt-at-full-size",
    "picture": {
     "name": "the-bankfold-is-rebuilt-at-full-size",
