@@ -19108,6 +19108,29 @@
    "date": "2027-01-02",
    "gallery": "auto",
    "gallery_at": "2027-01-02T07:38:54.152318"
+  },
+  {
+   "id": "clouds-stay-calm-when-you-fly-past-them",
+   "picture": {
+    "name": "clouds-stay-calm-when-you-fly-past-them",
+    "widths": [
+     960,
+     1920
+    ],
+    "w": 2560,
+    "h": 1440
+   },
+   "kind": "engine",
+   "alt": "The same clouds twice in flight: on the left the old version with grain on the surface, on the right the new one, smooth",
+   "title": "Clouds stay calm when you fly past them",
+   "text": "On PC and Linux, fine grain shimmered across near clouds and bits of their edges flickered. Near clouds are no longer filled in from older frames, and their light is stored instead of worked out again for every pixel. Surfaces now stay smooth in flight. Small crumbs can still show along edges that pass by quickly; that is being worked on. The Mac keeps its own, faster cloud renderer.",
+   "system": "sky",
+   "where": "test",
+   "mark": "better",
+   "time": "10:26",
+   "date": "2027-01-02",
+   "gallery": "auto",
+   "gallery_at": "2027-01-02T10:26:55.240657"
   }
  ]
 }
