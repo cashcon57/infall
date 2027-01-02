@@ -1,0 +1,23 @@
+{
+  "id": "two-small-animals-get-their-missing-skin",
+  "picture": {
+    "name": "two-small-animals-get-their-missing-skin",
+    "widths": [
+      960,
+      1920
+    ],
+    "w": 2560,
+    "h": 1440
+  },
+  "kind": "engine",
+  "alt": "A low animal with a wide ribbed collar walks across sand, a row of small footprints behind it",
+  "title": "Two small animals get their missing skin",
+  "text": "The importer ignored the third texture of two small animals, so parts of them showed the wrong picture. The Loampeel's feet now have their own skin. Both animals leave fine trails in the sand.",
+  "system": "wildlife",
+  "where": "test",
+  "mark": "fixed",
+  "time": "00:41",
+  "date": "2027-01-02",
+  "gallery": "auto",
+  "gallery_at": "2027-01-02T00:41:56.061208"
+}
